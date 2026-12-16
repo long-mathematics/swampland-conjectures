@@ -19,6 +19,12 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 The revised paper incorporates the internal audit, including the comparison of tensor conventions and a second proof of connected monodromy. This AI-assisted research draft awaits external mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
 
+### Numerical tadpole bound in type IIB
+
+**F06 · Disproved for the special-point extension by [Becker et al.](https://arxiv.org/abs/2407.16758v2)** · [Derivation and scope](TADPOLE.md) · [Exact checker](verify_tadpole.py)
+
+We reproduced 68 massive fields at covering-space charge 20 in the non-geometric $2^6$ model. Our computer-assisted calculation gives a **sharp maximum of $17/5$** at the Fermat point with $\tau=i$ for fluxes using at most four nonzero coefficients in their basis. The 64 maximizing coefficient vectors on the unique representative support agree with (4.8). The optimum beyond four terms and the generic questions F04–F05 remain open in this project.
+
 ## Results by others
 
 These precise cases have answers even though their broader catalog questions may remain open.
@@ -50,4 +56,4 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 ## Reproducing the work
 
-Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the Hodge calculations. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the Hodge calculations and `python3 verify_tadpole.py` for the four-term bound. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.

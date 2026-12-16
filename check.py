@@ -7,7 +7,7 @@ check_six_planes()
 check_residues()
 check_planes()
 check_norms()
-assert Fraction(68,20)==Fraction(17,5)>Fraction(3,2)
+assert Fraction(68,20)==Fraction(17,5)>Fraction(3,2)  # Full enumeration in verify_tadpole.py
 assert 823580 < 4*454**2   # Wu v1, final estimate
 assert (root/'swampland.html').read_text().count('<tr data-a=')==len(rows)
 assert len([l for l in md if l.startswith('| **')])==len(rows)
