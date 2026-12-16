@@ -2,9 +2,9 @@
 
 **16 December 2026** · [Proof](papers/isolated-hodge.pdf) · [Source](papers/isolated-hodge.tex) · [Checker](verify_hodge.py)
 
-## Follow-up audit
+## Revised manuscript
 
-The [adversarial audit](HODGE-AUDIT.md) checks the frozen proof, supplies the tensor comparison, and gives alternative arguments for isolation and connected monodromy. It also gives a six-plane contradiction. [Independent arithmetic checks](audit_hodge.py) cover the intersection and counting formulas. External review remains pending.
+The [adversarial audit](HODGE-AUDIT.md) refers to the original manuscript at commit 2e0a71a. The revised proof incorporates its tensor comparison, isolation check and alternative argument for connected monodromy. Theorem 1 now uses only six planes for the counting step. Theorem 2 treats the full lattice. [Independent arithmetic checks](audit_hodge.py) cover the intersection and counting formulas. External review remains pending.
 
 ## Scope of the claim
 
@@ -12,14 +12,14 @@ Checked the [journal formulation](https://doi.org/10.1007/JHEP08(2024)039), p. 2
 
 | Step | Evidence and remaining review |
 | --- | --- |
-| Algebraicity | [Baldi–Klingler–Ullmo v4](https://arxiv.org/abs/2107.08838v4), Theorem 1.1 and Corollary 1.6 with n = 4 and d = 6. The full locus is countable by subvarieties. Only the positive-period union is used as a closed algebraic set. |
-| Isolation | Lemma 2 bounds each zero-period subvariety by dimension 35 via the top period differential. Project the complement of the Fermat point in each such subvariety to the 460-dimensional space of directions. The argument needs a very general complex direction. It would be insufficient merely to show every component on the pencil was a point. |
-| Level | Lemma 2 uses the constant section through the Fermat point to prove surjectivity on fundamental groups. Lemma 3 uses the connected monodromy Lie algebra from §9.1 of the same paper and its Definitions 4.13 and 4.15. In this Calabi–Yau case exterior squaring kills the possible top degree four. The surviving degree three suffices. |
+| Algebraicity | [Baldi–Klingler–Ullmo v4](https://arxiv.org/abs/2107.08838v4), Theorems 1.1 and 1.5, with simple adjoint group and level computed directly in §2. The full locus is countable by subvarieties. Only the positive-period union is used as a closed algebraic set. |
+| Isolation | Section 2 bounds each zero-period subvariety by dimension 35 via the top period differential. Project the complement of the Fermat point in each such subvariety to the 460-dimensional space of directions. The argument needs a very general complex direction. It would be insufficient merely to show every component on the pencil was a point. |
+| Level | Section 3 uses the constant section through the Fermat point to prove surjectivity on fundamental groups. Section 2 uses BKU §9.1 for the universal connected monodromy group and Definitions 4.13 and 4.15 for its level. In this Calabi–Yau case exterior squaring kills the possible top degree four. The surviving degree three suffices. |
 | Hodge rank | [Braun, Fortin, Lopez Garcia and Villaflor Loyola v2](https://arxiv.org/abs/2401.00470v2), §§2.1–2.2. The character argument gives the rational subspace directly. A basis of the saturated integral lattice is unnecessary. |
-| Small proof | Three orthogonal combinations of planes and pigeonholing already violate the proposed estimate. This part needs no four-square formula. |
+| Small proof | Theorem 1 uses six disjoint planes with self-intersection 21, three differences and pigeonholing. This part needs no four-square formula. |
 | Growth exponent | A fifth direction fixes parity. [Jacobi’s formula, Ewell Theorem 1](https://www.fq.math.ca/Scanned/41-3/ewell.pdf) gives the lower bound after fixing the other coordinates. An integral projection using four directions gives the upper bound. |
 
-The proof is unconditional in the ordinary mathematical sense. It uses published theorems and no unproved arithmetic conjecture. It is a project draft awaiting independent review. The strongest checks for a reader are the direction-avoidance and monodromy arguments in Lemma 2, and the distinction between changing the base and varying the norm.
+The proof is unconditional in the ordinary mathematical sense. It uses published theorems and no unproved arithmetic conjecture. It is a project draft awaiting independent review. The strongest checks for a reader are the direction-avoidance and monodromy arguments in §§2–3, and the distinction between changing the base and varying the norm.
 
 ## Reproduction
 
@@ -27,6 +27,8 @@ Run `python3 verify_hodge.py` with Python 3.10 or later. The script enumerates t
 
 | Quantity | Result |
 | --- | --- |
+| Six-plane differences | 42 times the identity in rank 3 |
+| Boxes in Theorem 1 | Norm interval and multiplicity checked for B = 1 through 32 |
 | Primitive dimensions | 1, 426, 1751, 426, 1 |
 | Degree-three adjoint multiplicity | 426 |
 | Plane labels with fixed pairing | 216 |
@@ -36,4 +38,4 @@ Run `python3 verify_hodge.py` with Python 3.10 or later. The script enumerates t
 
 The script assumes the geometric identification of the character spaces and the cycle intersections. It does not select a line, certify monodromy or prove the asymptotic theorem by sampling.
 
-The paper builds from a clean directory containing only `isolated-hodge.tex`. Run `latexmk -pdf -interaction=nonstopmode -halt-on-error isolated-hodge.tex`. The four-page build uses pdfLaTeX, US Letter, 11 pt Latin Modern, one-inch margins and linked citations. The final build log had no missing characters, unresolved references or box warnings. The metadata and all four rendered pages were checked locally. No submission has been made.
+The paper builds from a clean directory containing only `isolated-hodge.tex`. Run `latexmk -pdf -interaction=nonstopmode -halt-on-error isolated-hodge.tex`. The five-page build uses pdfLaTeX, US Letter, 11 pt Latin Modern, one-inch margins and linked citations. The final build log had no missing characters, unresolved references or box warnings. The metadata and all five rendered pages were checked locally. All seven bibliography links resolved. No submission has been made.

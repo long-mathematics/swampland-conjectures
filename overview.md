@@ -12,12 +12,12 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 | Question | Status and argument |
 | --- | --- |
-| Can one such point support polynomially many classes? | **Yes. F20 is disproved in our draft.** A very general pencil through the Fermat sextic has level three. After deleting finitely many other exceptional fibers, the entire Hodge tensor locus consists of the Fermat point. Three explicit orthogonal classes already contradict the bound. |
-| How fast does the count grow in this example? | **Solved here for the exponent.** The primitive Hodge lattice has rank 1,751. For all sufficiently large $n$ we prove $N(288n)\ge c n^{1749/2}$. For all positive $L$ we prove $N(L)\le C L^{1749/2}\log(2L)$. |
+| Can one such point support polynomially many classes? | **Theorem 1 · F20 disproved in our revised draft.** Six disjoint planes give three classes with Gram matrix $42I_3$. On one level-three pencil with a single exceptional point they give $N(L)\gg\sqrt L$ for infinitely many $L$. |
+| How fast does the count grow in this example? | **Theorem 2 · Solved here for the exponent.** The primitive Hodge lattice has rank 1,751. For all sufficiently large $n$ we prove $N(288n)\ge c n^{1749/2}$. For all positive $L$ we prove $N(L)\le C L^{1749/2}\log(2L)$. |
 | Does the count of distinct isolated base points obey a subpolynomial bound? | **Unsolved in general.** In our family that count is always zero or one. The construction leaves the broader question open. |
 | Can the pencil be given explicitly over a number field? | **Open in this project.** The avoidance argument chooses a very general complex direction. The planes in the special fiber are explicit. |
 
-The internal audit found no fatal gap and supplies the comparison of tensor conventions. This AI-assisted research draft awaits external mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
+The revised paper incorporates the internal audit, including the comparison of tensor conventions and a second proof of connected monodromy. This AI-assisted research draft awaits external mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
 
 ## Results by others
 

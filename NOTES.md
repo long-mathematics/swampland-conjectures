@@ -4,9 +4,9 @@ Updated 16 December 2026 · [Catalog](CATALOG.md) · [Priority list](README.md)
 
 ## Counting pairs
 
-**F20 · Disproved here in a research draft.** [Proof](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Checks](verify_hodge.py) · [Verification scope](VERIFICATION.md)
+**F20 · Disproved here in the revised draft. External review pending.** [Proof](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Checks](verify_hodge.py) · [Verification scope](VERIFICATION.md)
 
-The [published conjecture, p. 23](https://doi.org/10.1007/JHEP08(2024)039) counts pairs. On a very general pencil through the Fermat sextic, the complete Hodge tensor locus is finite. Removing the other exceptional points leaves one point. The variation has level three. Its exceptional fiber has primitive Hodge rank 1,751. Even three of the 27 explicit orthogonal plane combinations suffice for a contradiction.
+The [published conjecture, p. 23](https://doi.org/10.1007/JHEP08(2024)039) counts pairs. On a very general pencil through the Fermat sextic, the complete Hodge tensor locus is finite. Removing the other exceptional points leaves one point. The variation has level three. Theorem 1 uses six disjoint planes. Their three pairwise differences have Gram matrix $42I_3$. For every positive integer $B$, some $126B^2\le L<504B^2$ has $N(L)\ge B/9$. Theorem 2 uses the rank-1,751 primitive Hodge lattice to obtain growth exponent $1749/2$ on $L=288n$.
 
 [Baldi, Klingler and Ullmo](https://arxiv.org/abs/2107.08838v4) give algebraicity for the union of positive-period special subvarieties. The remaining special subvarieties have dimension at most 35 in the 461-dimensional parameter space. Projection away from the Fermat point lets us avoid all of them away from that point simultaneously. The argument works with analytic isolation and does not require the full Hodge locus conjecture.
 

@@ -1,8 +1,9 @@
 """Run data validation, arithmetic examples and consistency checks."""
 from fractions import Fraction
 from build import counts, root, rows, md
-from verify_hodge import check_residues, check_planes, check_norms
+from verify_hodge import check_six_planes, check_residues, check_planes, check_norms
 
+check_six_planes()
 check_residues()
 check_planes()
 check_norms()

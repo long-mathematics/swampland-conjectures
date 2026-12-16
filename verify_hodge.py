@@ -4,6 +4,23 @@ from itertools import product
 from math import comb, isqrt
 from fractions import Fraction
 
+def check_six_planes():
+    # Theorem 1 uses only the six disjoint planes and their normal sequences.
+    square = comb(3,2) - 3*6 + 6**2
+    diffs = [[int(j==2*i)-int(j==2*i+1) for j in range(6)] for i in range(3)]
+    assert all(sum(d)==0 for d in diffs)
+    for i,u in enumerate(diffs):
+        for j,v in enumerate(diffs):
+            assert square*sum(a*b for a,b in zip(u,v)) == 42*(i==j)
+    for B in range(1,33):
+        norms=Counter(42*(x*x+y*y+z*z) for x,y,z in product(range(B,2*B),repeat=3))
+        assert sum(norms.values())==B**3
+        assert 126*B**2<=min(norms)<=max(norms)<504*B**2
+        assert len(norms)<=9*B**2
+        L,count=norms.most_common(1)[0]
+        assert 9*count>=B and (9*count)**2*504>=L
+    print('Six planes, Gram 42 I_3, norm intervals and multiplicities for B=1..32 verified')
+
 def check_residues():
     chars = {b for b in product(range(1,6),repeat=6) if sum(b)%6==0}
     h = Counter(sum(b)//6-1 for b in chars)
@@ -71,6 +88,7 @@ def check_norms():
     print('Jacobi through 256, parity choices through 256, common exponent',exp)
     print('At L = 288, 576, 864 the 27-dimensional sublattice supplies',a[1:4])
 if __name__=='__main__':
+    check_six_planes()
     check_residues()
     check_planes()
     check_norms()
