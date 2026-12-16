@@ -1,0 +1,440 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\prim}{\mathrm{prim}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\SSS}{\mathcal S}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\ad}{\mathrm{ad}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Zar}{\mathrm{Zar}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\ind}{\mathrm{ind}}
+\title{Counting Hodge Classes in the Flux Landscape:\\
+A Sharp Rank Theorem for Isolated Points}
+\author{Christopher D. Long}
+\date{16 December 2026}
+\hypersetup{pdftitle={Counting Hodge Classes in the Flux Landscape: A Sharp Rank Theorem for Isolated Points},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a rank criterion for the subpolynomial growth proposed in Conjecture~1 of Grimm and Monnee. For a fixed polarized integral variation of even weight, the number of analytically isolated points of the extra Hodge tensor locus supporting a new class of square at most $X$ is $O_\varepsilon(X^\varepsilon)$. There is no hypothesis on the level or the generic group. If the exact-square pair counts are finite and $R$ is the maximum rank of the integral Hodge lattices at the isolated points of the extra tensor locus, their upper growth exponent is $\max(0,R/2-1)$, also for indivisible classes. We give a cumulative asymptotic and, for $R\ge5$, an exact-square formula with local densities and a power-saving error. The geometric argument applies Ax--Schanuel over the Zariski closure of a moving analytic germ. Rational translates rule out equality in the necessary dimension estimate.
+\end{abstract}
+
+\section{Two counting problems}
+A single point can carry many Hodge classes of the same square. In the sextic pencil of~\cite{Long} there is just one exceptional point, but the number of classes of large even square $L$ has order $L^{1749/2}$. We show that the exponent comes from the rank $1751$ of its Hodge lattice by a rule valid for arbitrary polarized integral variations.
+
+Let $V$ be a polarized integral variation of Hodge structure of weight $2k$ on a smooth connected complex quasi-projective variety $S$. Use the sign of the integral polarization $Q$ for which $q(v)=Q(v,v)$ is positive definite on the real middle classes. We work modulo torsion. Let $I$ be the set of isolated points, in the ordinary complex topology, of the locus of extra rational Hodge tensors relative to a very general fiber. Thus some neighborhood of each $z\in I$ contains no other point of that locus. We distinguish this from being a point component of one tensor condition, and from maximality among strict special subvarieties. We treat a second convention in Section~\ref{sec:high}.
+
+Write
+\[
+ \Lambda_z=V_{\Z,z}\cap V_z^{k,k},\qquad
+ P_z=\{v\in\Lambda_z:v\text{ stays Hodge on a neighborhood by flat transport}\}.
+\]
+Both are saturated in $V_{\Z,z}$. By analytic continuation on the universal cover the $P_z$ form a local system of isometric lattices of constant rank $g$. These are exactly the generic classes in a marking, since the remaining countably many rational vectors have proper analytic Hodge loci. Call a class outside $P_z$ \emph{new}. A new class at $z\in I$ is isolated for its own Hodge condition. Indeed it is itself an extra tensor, or one can use its rank-one orthogonal projector if only type $(0,0)$ tensors are used. The rational image line of a Hodge projector has middle type by conjugation.
+
+\begin{theorem}[Base points]\label{th:base}
+For every $\varepsilon>0$,
+\[
+ \#\{z\in I:\exists v\in\Lambda_z\setminus P_z,\ q(v)\le X\}
+ \ll_{V,\varepsilon} X^\varepsilon\qquad (X\ge1).
+\]
+The same bound holds for isolated points of the locus of new classes in $V$ itself. It also applies to new tensors in any fixed finite collection of even-weight tensor constructions, with their induced polarizations, at points of $I$. Clear any fixed denominators in the pairings on dual lattices.
+\end{theorem}
+
+For $L\ge1$ put
+\[
+ N(L)=\sum_{z\in I}\#\{v\in\Lambda_z:q(v)=L\},\qquad
+ R=\max_{z\in I}\rank\Lambda_z
+\]
+with empty maximum zero. Write $N_{\ind}$ for the count restricted to indivisible vectors, those not divisible by an integer greater than one. We read isolation in the ordinary topology and take the exact equality on $q$ from~\cite[Conjecture~1, (4.1)--(4.2) and Appendix~A]{GM}.
+
+\begin{theorem}[Sharp rank theorem]\label{th:rank}
+The counts $N(L)$ are all finite if and only if $g=0$ or $I$ is finite. Under these equivalent conditions, for $A=N$ and $A=N_{\ind}$,
+\begin{equation}\label{eq:lim}
+ \limsup_{L\to\infty}\frac{\log(1+A(L))}{\log L}
+       =\max(0,R/2-1).
+\end{equation}
+In particular, subpolynomial growth holds precisely for $R\le2$.
+If $R\ge1$, writing $\omega_R=\vol(B^R_1)$ and $\Delta_z$ for the covolume in the metric $Q$ on the real span, we have
+\begin{equation}\label{eq:ball}
+ \sum_{1\le L\le X}N(L)=C X^{R/2}
+     +O_{V,\varepsilon}(X^{(R-1)/2+\varepsilon}),\qquad
+ C=\omega_R\sum_{\substack{z\in I\\\rank\Lambda_z=R}}\Delta_z^{-1}\in(0,\infty).
+\end{equation}
+For $N_{\ind}$ and $R\ge2$ replace $C$ by $C/\zeta(R)$. For $R=1$ each rank-one point contributes exactly two indivisible classes once its minimum square is reached.
+\end{theorem}
+
+For $g>0$ and infinite $I$, every positive square represented by the generic lattice gives infinitely many pairs, including arbitrarily large squares by scaling. For \emph{new} pairs alone all our counting results apply without a finiteness assumption. In this case retain only points with $\Lambda_z\ne P_z$ in defining $R$ and the sums over points. The exponent uses the full lattice rank there because the removed sublattice has strictly smaller rank. We use $N$ for the chosen count in what follows.
+
+\begin{theorem}[Exact squares]\label{th:local}
+If $R\ge5$, put $\eta_R=(R-4)^2/(8R^2)$. For finite all-pair counts or for new pairs,
+\begin{equation}\label{eq:main}
+ N(L)=\frac{\pi^{R/2}}{\Gamma(R/2)}L^{R/2-1}
+ \sum_{\rank\Lambda_z=R}\frac{1}{\Delta_z}\prod_p\beta_{z,p}(L)
+ + O_{V,\varepsilon}(L^{R/2-1-\eta_R+\varepsilon}),
+\end{equation}
+where
+\[
+ \beta_{z,p}(L)=\lim_{a\to\infty}p^{-a(R-1)}
+ \#\{x\in\Lambda_z/p^a\Lambda_z:q(x)\equiv L\bmod p^a\}.
+\]
+For $N_{\ind}$ require $x\not\equiv0\bmod p$ in every local factor. The sums over points converge absolutely and uniformly in $L$. In particular
+\[
+ N_{\ind}(L)\le N(L)\ll_V L^{R/2-1}.
+\]
+On some fixed arithmetic progression both counts are $\gg_V L^{R/2-1}$ for all sufficiently large $L$.
+\end{theorem}
+
+\paragraph{Relation to earlier work.}
+Urbanik~\cite[Definitions 1.7--1.9 and Theorem 1.10]{Urbanik} proves a subpolynomial estimate for a sum of degrees of isolated atypical special subvarieties of zero period dimension, subject to a defining tensor condition and $\Q$-simplicity. His method of combining height control, blocks and Ax--Schanuel motivates the proof here. His Corollary~1.12 concerns a count in which a given subvariety is counted once. In~\eqref{eq:lim} different vectors at the same point contribute separately. Section~\ref{sec:high} checks the direct application of his theorem in the standard orthogonal case. Our general proof works with the incidence of vectors and flags and requires no identification of a tensor stabilizer with a generic Mumford--Tate group.
+
+The bound on isolated pairs in the generalized tadpole problem~\cite[Conjecture~3]{GM} concerns a different isolation condition. Here isolation of the base point supplies a strict inequality on \emph{every} algebraic branch through it. That strict inequality is what allows all monodromy groups in Theorem~\ref{th:base}. We obtain no charge bound for stabilization in families of Calabi--Yau fourfolds.
+
+\section{The dimension inequality on an algebraic branch}\label{sec:orbit}
+Twist to weight zero. Fix a simply connected marked neighborhood of $z$ in $S$ and write $F(s)$ for its period flag. Let $Y\subset S$ be an irreducible algebraic subvariety of dimension $m>0$ through $z$, and $B$ a local irreducible analytic branch of $Y$ at $z$. Put $X=Y^{\rm sm}$. Take a representative for which $B^\circ=B\cap X$ is connected and dense in $B$. Indeed the regular part of a small irreducible representative is connected, and removing the intersection with $Y^{\rm sing}$ preserves connectedness~\cite[Proposition 7.6 and Theorem 2.7]{Adamus}.
+
+\paragraph{Restriction to the monodromy domain.}
+Base the monodromy representation of $X$ at $x\in B^\circ$ in the given marking, and let $H$ be the identity component of its Zariski closure over $\Q$. Paths in $B^\circ$ respect the marking. In particular we use the monodromy of the entire smooth algebraic variety $X$. Pass to a connected finite \'etale cover $X'\to X$ so the monodromy image $\Gamma$ lies in $H(\R)^\circ$ and is torsion free, by taking finite-index subgroups and imposing level three. Its Zariski closure is $H$, since passage to finite index preserves the identity component. Choose a lift of $x$.
+
+The pure variation on $X'$ is admissible~\cite[\S3, before Definition 3.3]{GK}. By Andr\'e's theorem~\cite[Theorem 1]{Andre}, $H$ is normal in the derived generic Mumford--Tate group in this marking. Here one takes the generic group on $X'$, which agrees with that on $X$ by local continuation. The lifted period map on the universal cover of $X'$ takes values in
+\[
+ D=H(\R)^\circ F(x).
+\]
+For this containment we use the proof of~\cite[Theorem 7.2]{GK}. The quotient period map by $H$ has trivial connected monodromy and is constant, and the fibers in the pure domain are the indicated orbits. Continuing from $x$ along paths in $B^\circ$ thus gives $F(B^\circ)\subset D$ in the original marking.
+
+\paragraph{The endpoint.}
+The complex orbit $H(\C)F(x)$ is projective~\cite[\S1.2]{BT}. Indeed the Hodge cocharacter normalizes $H$ by normality and the containment of each Hodge group in the generic group. The stabilizer of the filtration in $H_\C$ is its associated parabolic, since it consists of the elements having a limit under conjugation by the cocharacter with the filtration sign. Thus the orbit is closed in the flag variety, so
+\[
+ F_0=F(z)\in H(\C)F(x),\qquad
+ \check D=H(\C)F_0=H(\C)F(x),\qquad d=\dim_\C\check D .
+\]
+The Hodge circle still normalizes $H_\R$ at $F_0$, by continuity of the circle in the polarized period domain and closedness of the normalizer. Consequently $\mathfrak h=\Lie H_\C$ has a grading by Hodge type $(j,-j)$ at $F_0$, and the flag stabilizer has Lie algebra $\bigoplus_{j\ge0}\mathfrak h^j$. The projection of $\Lie H_\R$ onto the tangent space $\bigoplus_{j<0}\mathfrak h^j$ is surjective as a real map, since $X+\bar X$ projects to $X$ for every negative $X$. Hence $H(\R)^\circ F_0$ is open in $\check D$. It meets $D$ by convergence from $B^\circ$, so equals $D$. This proves $F(B)\subset D$ after shrinking, including at a singular endpoint, without assuming the real orbit closed.
+
+\begin{lemma}\label{lem:smooth}
+If $v\in V_{\Q,z}$ is Hodge at $z$, the condition $v\in F^0$ on $\check D$ is smooth near $F_0$ of codimension
+\[
+ c=\sum_{j<0}\dim_\C(\mathfrak h^j v).
+\]
+The derivative of its defining section modulo $F^0$ has rank $c$ there.
+\end{lemma}
+\begin{proof}
+Here $\mathfrak h^j$ denotes the grade $(j,-j)$. Use $X\in\bigoplus_{j<0}\mathfrak h^j$ as coordinates via $\exp(X)F_0$. The condition reads $\exp(-X)v\in F_0^0$. All nonconstant terms applied to $v$ have negative grade. Thus $\exp(-X)v=v$, equivalently $Xv=0$ by nilpotence. The derivative is $-Xv$ modulo $F_0^0$, and the different grades are independent.
+\end{proof}
+
+\begin{proposition}[Strict inequality]\label{prop:strict}
+If $v$ is new at $z\in I$, then $m<c$ for every $Y,B$ above. The same conclusion holds if $z$ is isolated in the union of loci of new classes in $V$.
+\end{proposition}
+\begin{proof}
+The inverse image on $B$ of the local flag locus of Lemma~\ref{lem:smooth} is isolated at $z$, so $m\le c$ by the dimension theorem. Suppose $m=c$. Let $f$ be a tuple of $c$ local holomorphic defining functions for this locus with independent differentials. Consider the incidence germ
+\[
+ \{(s,u)\in B\times H(\C): f(u^{-1}F(s))=0\}
+ \quad\text{at }(z,1).
+\]
+Every component has dimension at least $\dim H$, and the fiber over $1$ is isolated. The projection is therefore finite as a germ and its image contains a neighborhood of $1$. Indeed one can take a small closed ball on $B$ with no zero on its boundary, and then shrink the parameter neighborhood. The projection is proper with compact analytic fibers in the open ball, hence finite. Its image is analytic by Remmert's theorem~\cite[Theorem 5.12]{Adamus} and has full dimension. This argument does not require smoothness of $B$ or reducedness of the isolated intersection.
+
+The real orbit at $F_0$ is open, and the locus cut out by $f$ has positive codimension. Thus arbitrarily close to $1$ there are $u\in H(\Q)$ with $f(u^{-1}F_0)\ne0$, by real approximation~\cite[Theorem 25.70]{Milne}. For such $u$ the projection just considered supplies a nearby $s\ne z$ where $uv$ is Hodge. This rational vector is new since it is not Hodge at $z$ in the same marking. Clear denominators. The ball could have been taken inside the isolating neighborhood, a contradiction.
+\end{proof}
+
+\section{Counting the base points}\label{sec:count}
+\begin{lemma}[Exclusion of moving curves]\label{lem:curve}
+Suppose $v$ is Hodge at $z$, isolated for its own Hodge condition, and $m<c$ holds for every branch as in Proposition~\ref{prop:strict}. For any complex algebraic curve $A\subset V_\C$ through $v$, the analytic germ
+\[
+ \{(w,s)\in A\times S:w\in F^0(s)\}\quad\text{at }(v,z)
+\]
+projects to the constant germ $z$.
+\end{lemma}
+\begin{proof}
+Otherwise take a holomorphic arc $(w(t),s(t))$ through the given point with $s(t)$ nonconstant. Such an arc is obtained by slicing an irreducible component not contained in $s=z$ to a curve and normalizing. Let $Y$ be the Zariski closure of the base arc. It is irreducible, and every smaller open subarc has the same closure by the identity theorem. Choose a branch $B$ containing the germ and use its monodromy domain as in Section~\ref{sec:orbit}. Away from $0$ the arc lies in $Y^{\rm sm}$ after shrinking.
+
+Choose a small open parameter disc away from $0$ and lift $s(t)$ there to $s'(t)\in X'$ using continuation in $B^\circ$ from the chosen lift of $x$. Every smaller disc projects densely in the Zariski topology of $X'$. Indeed a proper closed subset has dimension less than $m$ and its image under the finite map is closed of the same dimension, contradicting density in $X$. Let $Z$ be the irreducible Zariski closure of $(s'(t),F(s(t)))$ in $X'\times\check D$. Further restriction to an open subdisc preserves $Z$.
+
+Apply Bakker--Tsimerman~\cite[Theorem 1.1]{BT} to the polarized integral variation on the smooth quasi-projective $X'$. Its lifted graph is the analytic fiber product
+\[
+ W=(X')^{\rm an}\times_{\Gamma\backslash D}D\ \subset\ (X')^{\rm an}\times D .
+\]
+It has dimension $m$ since it is locally a union of graphs of lifts. Our disc lies in $W$ with the chosen marking. Take an irreducible analytic component $U$ of $Z^{\rm an}\cap W$ containing a subdisc of the parametrized graph. Such a component exists by local finiteness of the component decomposition and the identity theorem on the parameter disc. Thus $\dim U\ge1$ and its projection is Zariski dense in $X'$. The exceptional conclusion of Ax--Schanuel, containment in a proper weak Mumford--Tate subvariety of $X'$, is impossible by algebraicity. In the ambient dimension $m+d$ this gives
+\[
+ (m+d)-\dim U\ \ge\ (m+d)-\dim Z+d,
+ \qquad\text{hence}\qquad \dim Z\ge d+1 .
+\]
+The same lower bound follows from~\cite[Theorem 1.1 and Remark 7.3]{GK} since the weak domain of the dense projection has dimension $d$. The algebraic base throughout this application is the smooth variety $X'$.
+
+On the other hand consider the algebraic incidence
+\[
+ C=\{(w,F)\in A\times\check D:w\in F^0\}.
+\]
+At $(v,F_0)$ its local dimension is at most $1+d-c$. Indeed $c$ equations have independent derivatives in flag directions by Lemma~\ref{lem:smooth}. Solving these in the ambient $V_\C\times\check D$ leaves a product with $d-c$ free coordinates after restriction to $A$, even at a singular point of $A$. The original arc in $C$ lies near $0$ in the finite union of algebraic components through $(v,F_0)$. The Zariski closure $E$ of their projection to flags has dimension at most $1+d-c$. Taking the disc above sufficiently near $0$ gives $Z\subset X'\times E$, so $\dim Z\le m+1+d-c$. This contradicts $m<c$.
+
+\end{proof}
+
+\begin{lemma}[Height in a marking]\label{lem:height}
+There is a finite cover by definable open charts with flat markings and $\R_{\rm an,exp}$-definable period lifts on which any integral Hodge vector of square at most $X$ has coordinates $O_V(X)$.
+\end{lemma}
+\begin{proof}
+Use the marked sectors of Bakker, Klingler and Tsimerman~\cite[Theorem 1.5, \S4 and Definition 4.11]{BKT}, with the maximal compact for the Hodge metric as in their erratum~\cite[\S1.5]{Err}. See also~\cite[proof of Proposition 5.1]{BGST} and~\cite[Theorem 2.1 and Lemma 2.2]{Urbanik} for the polynomial height formulation. In a normal crossings compactification take smaller polydisks with bounded intervals of argument of length less than $2\pi$ in punctured coordinates. Finite power maps for unipotent monodromy admit definable inverse branches on these sectors. The remaining compact part needs only finitely many ordinary charts.
+
+The reduction statement in~\cite[\S4.5]{BKT} gives finitely many choices of basis in which the Hodge metric matrix $b$ satisfies $|b_{ij}|\ll b_{ii}$ and $\prod b_{ii}\ll\det b$. Fixed rational changes of lattice can be cleared by scaling the basis vectors to integral vectors. Put $D_b=\operatorname{diag}(b_{ii})$. Then $D_b^{-1}b$ has bounded entries and determinant bounded away from zero, so its inverse is bounded. For the coordinate column $x$ of $v$, the entries of $y=bx$ are $Q(e_i,v)\in\Z$ because the Weil operator fixes $v$. Cauchy--Schwarz gives $|y_i|^2\le b_{ii}X$. Thus $|y_i|/b_{ii}\le X$ by integrality, also when $y_i=0$. This proves the claim by applying the bounded inverse to $D_b^{-1}y$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:base}]
+Fix one chart $U$ and use real coordinates on the base. The relation
+\[
+ Z=\{(w,s)\in V_\R\times U:w\in F^0(s)\}
+\]
+is definable. Take the definable subset on which $s$ is isolated in $Z_w$. It has finite fibers over $w$, so by cell decomposition is a finite union of graphs of continuous definable maps $\alpha:E\to U$. Refine the domains so that on each the positive function
+\[
+ \rho(w)=\inf\big(\{1\}\cup
+ \{\|s-\alpha(w)\|:s\in Z_w,\ s\ne\alpha(w)\}\big)
+\]
+is continuous. The distance is taken to all other solutions, including nonisolated ones. This refinement prevents a change of branch at a collision.
+
+By Pila's block theorem~\cite[Definition 3.4 and Theorem 3.6]{Pila}, the integral vectors in $E$ of height $O_V(X)$ are covered by $O_{V,\varepsilon}(X^\varepsilon)$ blocks $W\subset E$ drawn from finitely many definable families. A block is locally semialgebraic at each of its points, by the equal-dimensional regularity in that definition. Indeed it is relatively open in the containing regular semialgebraic manifold by invariance of domain.
+
+We claim that at every counted input $v\in W$ with $z=\alpha(v)$ the map $\alpha|_W$ is locally constant. Put $L_z=F^0(z)\cap V_\R$. If the germ of $W$ at $v$ is not contained in $L_z$, semialgebraic curve selection gives a real semialgebraic arc in $W\setminus L_z$ tending to $v$. Its complex Zariski closure has dimension one. Indeed the graph of each coordinate over the parameter interval is semialgebraic with empty interior in the plane, so is contained in the zero set of a nonzero polynomial by a finite sign decomposition. Shrink the interval to avoid the finitely many parameters at which any such polynomial vanishes identically in the coordinate. The resulting graph lies in an algebraic set of dimension one over this open parameter set, and its projection to $W$ is nonconstant. The corresponding graph values tend to $z$ and differ from $z$. Lemma~\ref{lem:curve} and Proposition~\ref{prop:strict} exclude this. If the germ lies in $L_z$, then $z\in Z_w$ for all nearby $w\in W$. By continuity, $\|\alpha(w)-z\|<\rho(w)$ there, which forces $\alpha(w)=z$.
+
+The open subset of local constancy in each block forms a definable family, so the number of its connected components is uniformly bounded by o-minimality~\cite[Theorems 3.2 and 3.12]{Coste}. There is just one value per component. Summing over blocks, graphs and charts proves the estimate by Lemma~\ref{lem:height}. This proof never requires definability of $I$ or a bound on the number of vectors giving one value. It applies unchanged to either isolation locus in Proposition~\ref{prop:strict}. For a tensor construction its new classes are extra tensors in the original variation, so the same isolating neighborhood works whenever such a class occurs.
+\end{proof}
+
+\section{Other isolation conventions and the orthogonal case}\label{sec:high}
+
+The argument also treats a weaker isolation condition when all moving factors have sufficiently high level. Let $J$ consist of the exceptional points which lie on no positive-dimensional strict special subvariety. Here we use the special subvarieties of~\cite[\S1 and Definition 4.4]{BKU}, the irreducible components of the Hodge tensor locus in the sense of Hodge theory. By the algebraicity theorem of Cattani, Deligne and Kaplan~\cite[Theorem 1.1 and Corollaries 1.2--1.3]{CDK}, the flat translates of a new class give a proper algebraic Hodge locus. Each positive-dimensional component is contained in a positive-dimensional strict special subvariety, by taking its special closure on the base. Thus a new class at a point of $J$ is isolated for its own condition. Clearly $I\subseteq J$. Accumulation from other tensor conditions is allowed in $J$.
+
+\begin{proposition}\label{pr:high}
+Suppose each $\Q$-simple ideal of the connected algebraic monodromy Lie algebra of $S$ has some nonzero Hodge grade of absolute value at least three. Theorems~\ref{th:base}--\ref{th:local} hold with $I$ replaced by $J$ for the extra tensor locus. The hypothesis is level at least three in the convention of~\cite[Definitions 4.13 and 4.15]{BKU} for nontrivial connected monodromy.
+\end{proposition}
+\begin{proof}
+Fix $z\in J$ and a new $v\in\Lambda_z$. We verify $m<c$ for each $Y,B$ as before. The generic Mumford--Tate group of $Y$ agrees with that of $S$, since otherwise $Y$ would lie in a positive-dimensional strict special subvariety through $z$. Thus $\mathfrak h$ is the complexification of a rational ideal of the ambient derived Lie algebra by Andr\'e's theorem. It is also contained in the ambient monodromy algebra, so is a sum of its rational simple factors. Hodge grade dimensions on these factors are constant along the period orbit, including at $F_0$.
+
+Write $c_1=\dim\mathfrak h^{-1}v$. We first show $m\le c_1$. On the smooth local flag locus $T$ of Lemma~\ref{lem:smooth} the horizontal bundle of the domain maps to the normal bundle with constant rank $c_1$ locally. Indeed the stabilizer of $v$ in $H(\C)$ acts locally transitively there by the exponential coordinates in that lemma, and preserves the horizontal distribution. Select $c_1$ of the local equations $f$ whose differentials span the image of the conormal bundle in the dual horizontal bundle, and call the remaining equations $b$. On the horizontal bundle near $F_0$ we have
+\[
+ db=A\,df+P f+U b
+\]
+for a holomorphic matrix $A$ and matrices of horizontal covectors $P,U$. To see this, solve along $T$ using a nonzero minor, extend the coefficients and use the ideal of $T$. On any normalized analytic arc in $B$ through $z$ on which $f(F(s))=0$, horizontality and uniqueness for a linear differential equation give $b(F(s))=0$. Thus the $c_1$ equations already isolate $z$ by analytic curve selection, proving the bound even for a singular branch.
+
+If $c=c_1$, every grade of absolute value at least two in $\mathfrak h$ kills $v$, by reality. In each rational simple factor choose a real simple summand with a nonzero grade of absolute value at least three. The noncompact real simple summands are generated in degree one by~\cite[Proposition 7.4]{BKU}. This applies on $Y^{\rm sm}$ and persists at $F_0$ by the real orbit description. The intersection with the Lie stabilizer of $v$ is a real Hodge--Lie subalgebra in the sense of~\cite[Definition 4.9]{BKU}. Indeed it is invariant under the Hodge circle and hence the Cartan involution given by the Weil operator. Intersecting its complexification with the corresponding compact real form gives a compact real form of the subalgebra, so it is reductive and the restricted involution is Cartan on its derived algebra. By~\cite[Proposition 7.5]{BKU} it contains the whole chosen summand. Since the stabilizer is rational it then contains the rational simple factor. Indeed the absolute simple ideals in its complexification are permuted transitively by Galois, and the chosen real summand contains at least one after complexification. This gives $c=0$, impossible for $m>0$. Hence $m<c$. The counting proof from Lemma~\ref{lem:curve} onwards now applies.
+\end{proof}
+
+\paragraph{Direct check against Urbanik's theorem.}
+Suppose the generic special Mumford--Tate group is the full $\mathrm{SO}(V,Q)$ in the standard representation, $\dim V\ge6$, and some $h^{k+j,k-j}$ with $j\ge2$ is positive. Consider $z\in J$ with a nonzero class $v$. The group fixes no nonzero vector and its adjoint is $\Q$-simple. On the full domain the $\mathrm{SO}(v^\perp)(\R)$-orbit through the flag is locally the locus where $v$ is Hodge, by Lemma~\ref{lem:smooth} applied to the full group and openness of the real orbit in the stabilizer flag variety. It has codimension $\sum_{j>0}h^{k+j,k-j}$, by evaluating skew operators on $v$. In fact $x\mapsto (Q(x,v)w-Q(x,w)v)/q(v)$ sends $v$ to any prescribed negative-type $w$. The horizontal argument above on $S$ gives $\dim S\le h^{k+1,k-1}$, so the definition is atypical.
+
+The generic special Mumford--Tate group of this subdomain is precisely $\mathrm{SO}(v^\perp)$. The special Mumford--Tate group at $z$ fixes $v$, so its own domain lies in this orbit. This gives atypicality also in the sense of~\cite[Definition 1.2]{Urbanik}. The Hodge circle on $v^\perp$ is nontrivial, so its real connected conjugates generate a Zariski-dense subgroup by simplicity of the complex Lie algebra in dimension at least five. For each proper rational algebraic subgroup the locus where the circle is contained in it is closed real analytic with empty interior. There are only countably many such subgroups. This verifies the stabilizer condition in~\cite[Definition 1.9]{Urbanik} inside the ambient group. Locally the projected inverse image involves only finitely many vectors of the given square, by uniform comparison of Hodge metrics in a relatively compact marking for a lattice-preserving arithmetic group. Each condition through $z$ isolates it, since every such nonzero vector is new. Thus $z$ is a point component, maximal among strict special subvarieties, of period dimension zero and degree one. Passing to a finite \'etale cover to arrange connected-group monodromy if necessary does not lose points. Urbanik's Theorem~1.10 applies with tensor degree one and norm bound $X$. This verifies the orthogonal case independently of our block argument. For smaller groups equality of the generic group of a subdomain with the stabilizer of a particular vector would require a separate argument.
+
+\section{Lattice estimates and the rank criterion}\label{sec:lattice}
+For the all-pairs count, finiteness of $I$ suffices for finite shells, and if $g=0$ use Theorem~\ref{th:base}. The converse follows by transporting a generic nonzero class. Thus in both counting conventions we have a collection of active lattices satisfying
+\begin{equation}\label{eq:thin}
+ \#\{z:M_z\le T\}\ll_{V,\varepsilon}T^\varepsilon,\quad T\ge1,
+\end{equation}
+where $M_z$ is the shortest length of a counted vector. We retain only points with some counted vector. Here and below a point is active at radius $T$ if $M_z\le T$. In the new case the omitted sublattice has rank $g<\rank\Lambda_z$. In the full case only zero is omitted. The empty collection is immediate.
+
+For a positive definite integral lattice $\Lambda$ of rank $r$ and covolume $\Delta$, choose $w_i$ successively shortest outside the span of their predecessors. Put $\lambda_i=\|w_i\|$. Then
+\begin{equation}\label{eq:det}
+ 1\le\lambda_1\le\cdots\le\lambda_r,\qquad
+ \prod_i\lambda_i\ll_r\Delta\le\prod_i\lambda_i,\qquad
+ M_z\le\lambda_r\quad(\Lambda=\Lambda_z).
+\end{equation}
+Indeed in orthonormal coordinates adapted to the flag of the $w_i$, divide coordinate $i$ by $\lambda_i$. A nonzero lattice vector with last nonzero coordinate $j$ had length at least $\lambda_j$, so now has length at least one. Packing balls of radius $1/2$ proves the first covolume inequality. Hadamard proves the second. At least one $w_i$ lies outside the omitted subspace. In particular for any $\sigma>0$, dyadic summation gives
+\begin{equation}\label{eq:tail}
+ \sum_{\lambda_r>T}\Delta_z^{-\sigma}\ll_{V,\sigma,\varepsilon}T^{-\sigma+\varepsilon}
+\end{equation}
+on each fixed rank, since $\#\{z:\lambda_r\le T\}\ll_{V,\varepsilon}T^\varepsilon$.
+
+\begin{lemma}\label{lem:shell}
+Let $r_\Lambda(L)$ count all vectors of square $L$ in $\Lambda$. For $r\ge3$,
+\[
+ r_\Lambda(L)\ll_{r,\varepsilon} L^{r/2-1+\varepsilon}
+   \left(\lambda_r^{-1}+L^{-1/2}\right).
+\]
+For $r=1,2$ the bound is $O_\varepsilon(L^\varepsilon)$.
+\end{lemma}
+\begin{proof}
+By~\eqref{eq:det} the $w_i$ generate a sublattice of bounded index $b$. Cramer's rule gives coordinates $u_i/b$ in this basis with $u_i\in\Z$, $|u_i|\ll_r\sqrt L/\lambda_i$. If $\lambda_r>\sqrt L$ the last coordinate vanishes by the shortest-vector construction. For $r=1$ there are at most two solutions. Otherwise fix $u_3,\ldots,u_r$, with at most
+\[
+ O_r\left(L^{(r-3)/2}(1+\sqrt L/\lambda_r)\right)
+\]
+choices for $r\ge3$. If $\lambda_2>\sqrt L$ the whole shell is on a line. In the remaining case, after multiplying by $b^2$ the two variables satisfy
+\[
+ Ax^2+2Bxy+Cy^2+2Ex+2Fy+G=0,\qquad D=AC-B^2>0 .
+\]
+All coefficients are integral of size $O_r(L)$ because $\|u_iw_i\|\ll_r\sqrt L$ for the fixed coordinates and $\lambda_1,\lambda_2\le\sqrt L$. The map
+\[
+ X=Dy+AF-BE,\qquad Y=Ax+By+E
+\]
+is injective and gives $X^2+DY^2=K=(AF-BE)^2+D(E^2-AG)$. There is at most one solution if $K\le0$. Otherwise $X+Y\sqrt{-D}$ is an algebraic integer of norm $K$ in the maximal order of an imaginary quadratic field, even when $D$ has square factors. Unique ideal factorization gives at most $\tau(K)$ ideals of that norm, since at $p^a$ there are at most $a+1$ choices. Each principal ideal has at most six generators, by unit separation on the unit circle. The divisor bound gives $O_{r,\varepsilon}(L^\varepsilon)$ possibilities, as $K\ll_r L^4$.
+\end{proof}
+
+\paragraph{An arithmetic criterion without isolation.}
+For any collection of positive definite integral lattices with bounded ranks and finite shell counts, write $B(L)$ for the number of lattices representing $L$. If $R$ is the maximum rank, Lemma~\ref{lem:shell} gives
+\[
+ 2B(L)\le N(L)\ll_{R,\varepsilon}B(L)L^{\max(0,R/2-1)+\varepsilon}.
+\]
+This holds also for indivisible representations with both counts so restricted. A single lattice of rank $R\ge3$ forces exponent at least $R/2-1$ by the ball argument below applied to that lattice alone. Thus subpolynomial growth is equivalent to subpolynomial growth of $B(L)$ together with $R\le2$. Theorem~\ref{th:base} supplies the stronger cumulative estimate needed for~\eqref{eq:ball}.
+
+\begin{proof}[Proof of Theorem~\ref{th:rank}]
+Apply Lemma~\ref{lem:shell} on the $O_{V,\varepsilon}(L^\varepsilon)$ active fibers with $M_z\le\sqrt L$, adjusting $\varepsilon$ throughout. This gives the upper bound in~\eqref{eq:lim}. For $R\le2$ nonnegativity suffices for the reverse inequality.
+
+For the cumulative result put $T=\sqrt X$. In a rank-$r$ lattice the number of nonzero vectors in the ball of radius $T$ is
+\[
+ \omega_r T^r/\Delta+O_r(T^{r-1}).
+\]
+If $\lambda_r>T$, all such points span a proper subspace, so the assertion follows from unit separation and~\eqref{eq:det}. Otherwise the Voronoi cell has radius at most $r\lambda_r/2$ by rounding in the independent vectors above. Comparison with balls of radii $T+r\lambda_r/2$ and $\max(0,T-r\lambda_r/2)$ gives error $O_r(T^{r-1}\lambda_r/\Delta)=O_r(T^{r-1})$. The omitted sublattice costs at most $O_r(T^{r-1})$ by packing.
+
+Summing over $M_z\le T$ gives~\eqref{eq:ball}. Lower ranks are absorbed in the error, and the discarded main terms for rank $R$ satisfy
+\[
+ T^R\sum_{M_z>T}\Delta_z^{-1}
+ \le T^R\sum_{\lambda_R>T}\Delta_z^{-1}
+ \ll_{V,\varepsilon} T^{R-1+\varepsilon}
+\]
+by~\eqref{eq:det} and~\eqref{eq:tail}. This uses only the last minimum. Generic vectors of smaller length may be present when counting new classes. For indivisible vectors use M\"obius inversion over $b\le\sqrt X$, replacing $X$ by $X/b^2$. Newness is invariant under scaling. If $R\ge2$, the errors sum by convergence of $\sum b^{-(R-1+2\varepsilon)}$ and extending the main sum to infinity costs $O_V(\sqrt X)$. Rank one is immediate. For $R\ge3$ subtract the indivisible asymptotic at $X/2$ from that at $X$ and average over the integers in the interval. Some $L$ there has $N_{\ind}(L)\gg_V L^{R/2-1}$, proving sharpness.
+\end{proof}
+
+\section{Local densities with a uniform error}\label{sec:theta}
+We give the uniformity needed to sum over a possibly infinite collection of lattices. The main term is the classical local-density expression, cf.~\cite[(1)--(2)]{Waibel} with matrix twice our Gram matrix. A direct Fourier argument will suffice. All constants in the next lemma depend only on $r$.
+
+\begin{lemma}\label{lem:poisson}
+Let $\Lambda$ have rank $r\ge5$ and put $\kappa=1-4/r$. For its densities as in Theorem~\ref{th:local} one has
+\begin{align}
+ \Delta^{-1}\prod_p\beta_p(L)&\ll_r \Delta^{-\kappa},\label{eq:save}\\
+ r_\Lambda(L)&=\frac{\pi^{r/2}}{\Gamma(r/2)}
+  \frac{L^{r/2-1}}{\Delta}\prod_p\beta_p(L)
+  +O_r(\lambda_r^r L^{r/4}).\label{eq:one}
+\end{align}
+\end{lemma}
+\begin{proof}
+Use $e(t)=\exp(2\pi i t)$ and write $\Lambda^*$ for the Euclidean dual. For $(a,b)=1$ and $\xi\in\Lambda^*$ set
+\[
+ G_b(a,\xi)=\sum_{x\bmod b\Lambda}e((a q(x)+\langle \xi,x\rangle)/b).
+\]
+Squaring the absolute value and translating by a residue $h$ leaves only $h$ killed by twice the Gram matrix modulo $b$, by orthogonality. There are at most $2^r\Delta^2$ such residues by Smith normal form. Therefore
+\[
+ |G_b(a,\xi)|\le\min(b^r,2^{r/2}\Delta b^{r/2}).
+\]
+Put $S_b=b^{-r}\sum_{a\bmod b}^* e(-aL/b)G_b(a,0)$, with star denoting reduced residues. The Chinese remainder theorem gives multiplicativity, and additive orthogonality gives
+\[
+ \sum_{j=0}^a S_{p^j}
+ =p^{-a(r-1)}\#\{x\bmod p^a\Lambda:q(x)\equiv L\bmod p^a\}.
+\]
+Thus $\sum_{b\ge1}S_b=\prod_p\beta_p(L)$ by absolute convergence. In fact
+\[
+ \Delta^{-1}\sum_b|S_b|\ll_r
+ \sum_b\min(b/\Delta,b^{1-r/2})\ll_r\Delta^{4/r-1},
+\]
+splitting at $\Delta^{2/r}$. This proves~\eqref{eq:save}.
+
+For~\eqref{eq:one} let $P=\sqrt L$ and
+$\Theta(t)=\sum_{x\in\Lambda}e^{-q(x)/L}e(tq(x))$.
+Integrate $\Theta(t)e(-Lt)$ over $\R/\Z$ to get $\exp(-1)r_\Lambda(L)$. Use the Farey dissection of order $\lfloor P\rfloor$ around reduced $a/b$, with boundaries at mediants. Each half-width is comparable to $1/(bP)$, since consecutive fractions have cross determinant one and denominator sum greater than $\lfloor P\rfloor$. Small bounded $L$ can also be handled by unit separation and~\eqref{eq:save}. For $t=a/b+\theta$ write $u=L^{-1}-2\pi i\theta$. Poisson summation on cosets gives
+\[
+ \Theta(t)=\frac{(\pi/u)^{r/2}}{b^r\Delta}
+ \sum_{\xi\in\Lambda^*}G_b(a,\xi)
+        \exp\left(-\frac{\pi^2\|\xi\|^2}{b^2u}\right),
+\]
+with the branch positive on the positive real axis.
+
+First take $\xi=0$. Extending the integrals in $\theta$ to the line costs at most
+\[
+ \ll_r \sum_{b\le P}b^{1-r/2}(bP)^{r/2-1}\ll_r P^{r/2}.
+\]
+Extending the denominator sum costs $O_r(P^{r-2}\sum_{b>P}b^{1-r/2})=O_r(P^{r/2})$. The integral on the line is
+\[
+ \int_\R (\pi/u)^{r/2} e(-L\theta)\,d\theta
+ =\frac{\pi^{r/2}}{\Gamma(r/2)}\exp(-1)L^{r/2-1}
+\]
+by Fourier inversion of the gamma density. This gives the main term with the initial damping.
+
+For $\xi\ne0$ the dual minimum is at least $1/\lambda_r$, since some $\langle \xi,w_i\rangle$ is a nonzero integer. Put $s=L|\theta|$. The real part of $1/u$ is comparable to $P^2/(1+s)^2$. The sum of the absolute Gaussian factors over nonzero $\xi$ is therefore
+\[
+ \ll_r \left(\frac{\lambda_r b(1+s)}P\right)^r.
+\]
+Indeed the number of nonzero dual vectors of length at most $t$ is $O_r((t\lambda_r)^r)$ by packing, also below the minimum, and integration against the Gaussian gives the estimate. Using the Gauss bound and summing the integrals, the total nonzero contribution is at most a constant times
+\[
+ P^{r-2}\sum_{b\le P}b^{1-r/2}
+ \int_0^{C P/b}(1+s)^{-r/2}
+          \left(\frac{\lambda_r b(1+s)}P\right)^r ds
+ \ll_r\lambda_r^r P^{r/2}.
+\]
+Indeed the integral is $O_r((\lambda_r b/P)^r(P/b)^{1+r/2})$, canceling the outer power of $b$. Removing the damping proves~\eqref{eq:one}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:local}]
+Write $r=R$, $\delta=(r-4)/(8r)$ and $\kappa=1-4/r$, so $\eta_R=\delta\kappa$. Ranks below $r$, including omitted proper sublattices at active points, contribute $O_{V,\varepsilon}(L^{r/2-3/2+\varepsilon})$ by Lemma~\ref{lem:shell} and~\eqref{eq:thin}. For rank $r$ with $\lambda_r\le L^\delta$, all points are active at radius $\sqrt L$, and summing~\eqref{eq:one} costs an error
+\[
+ O_{V,\varepsilon}(L^{r/4+r\delta+\varepsilon}).
+\]
+For $\lambda_r>L^\delta$ only $O_{V,\varepsilon}(L^\varepsilon)$ active points need be counted. Lemma~\ref{lem:shell} gives total $O_{V,\varepsilon}(L^{r/2-1-\delta+\varepsilon})$ there. The entire omitted main term, including inactive points, is $O_{V,\varepsilon}(L^{r/2-1-\delta\kappa+\varepsilon})$ by~\eqref{eq:save} and~\eqref{eq:tail}. These estimates give~\eqref{eq:main}, including uniform convergence.
+
+For indivisibility invert over $b^2\mid L$ with weights $\mu(b)$. The errors remain of the asserted size since $r/2-1-\eta_R>1/2$. At a prime $p$ the primitive density is
+\[
+ \beta^{\ind}_p(L)=\beta_p(L)
+   -\mathbf 1_{p^2\mid L}\,p^{2-r}\beta_p(L/p^2),
+\]
+where the second term is taken only for $p^2\mid L$. This follows by writing $x=py$ in the congruence. At other primes scaling by $p$ is invertible, so the finite inversion gives precisely the asserted product. Primitive densities are nonnegative and bounded by the original ones.
+
+Finally fix a rank-$r$ lattice in the sum and a primitive vector $x_0$ of square $L_0$. Away from primes dividing twice the determinant of its Gram matrix, the squared Gauss sum estimate has kernel size one. Thus $\beta_p^{\ind}(L)=1+O_r(p^{1-r/2})$ uniformly in $L$, using the geometric series for $\sum_{j\ge1}|S_{p^j}|$ and the primitive correction. Outside a finite set the product is bounded below by a positive constant. At each remaining prime choose a partial derivative of $q$ at $x_0$ of finite valuation $h$. Prescribe $L\equiv L_0\bmod p^{2h+1}$ and let the other coordinates vary in their corresponding residue classes modulo $p^{2h+1}$. The one-variable Hensel lemma gives a solution congruent to $x_0$ modulo $p$ in the remaining coordinate. These choices give a uniform positive lower bound for the primitive density. The Chinese remainder theorem and~\eqref{eq:main} prove the progression assertion.
+\end{proof}
+
+\paragraph{What the rank measures.}
+The rank controls the exponent even if different fibers contribute on different congruence classes. The leading coefficient in~\eqref{eq:main} records those local restrictions. On the pencil of~\cite{Long} the sum has one term, and the more detailed computation there identifies the admissible large squares as the even ones. In general we neither assume finiteness of the entire isolated tensor locus nor deduce it from the subpolynomial bound.
+\section{Examples and the role of isolation}
+
+\paragraph{Repeated summands.}
+Take $j$ copies of the variation in~\cite{Long} with orthogonal direct sum polarization. A tensor construction on the sum decomposes into tensor constructions on the original variation by the fixed inclusions and projections. Thus the exceptional tensor locus is unchanged, while the Hodge lattice is the orthogonal sum of $j$ copies. For $j\ge2$ the group acting diagonally is a proper subgroup of the full orthogonal group. The exponent becomes $1751j/2-1$, including for indivisible vectors.
+
+\paragraph{A low-level boundary case.}
+We give a direct illustration of the distinction between $I$ and $J$. On the modular curve $Y(3)$ of full level three~\cite[Lemma 8.7 and Theorem 8.8]{MF} take the symmetric tensors in the tensor square of the standard elliptic variation. Use the product of the alternating pairings. In a marking with Hodge line $\C(e_1+\tau e_2)$, $\Im\tau>0$, a vector
+\[
+ a e_1^{\otimes2}+b(e_1\otimes e_2+e_2\otimes e_1)+c e_2^{\otimes2}
+\]
+has square $2(ac-b^2)$. The real middle line is spanned by the triple $(1,\Re\tau,|\tau|^2)$ by taking the symmetrized product with the conjugate line. It contains a nonzero integral vector precisely at imaginary quadratic $\tau$. These points are dense, since rational real and positive rational imaginary parts suffice. They are exceptional, as the generic rank is zero. Thus $I$ is empty, but they all lie in $J$ since the base is a curve. The maximum rank there is one. The connected monodromy is the image of $\mathrm{SL}_2$ by the symmetric square, since the two opposite unipotent subgroups already lie in the Zariski closure of the level-three subgroup. Its adjoint Hodge grading has level one.
+
+For $J$ the exact upper exponent here is $1/2$, even with indivisibility. Indeed, take integers
+\[
+ T\le a\le 2T,\qquad 1\le b\le T/4,\qquad
+ 3T\le c\le4T,\qquad \gcd(a,b)=1.
+\]
+There are $\gg T^3$ triples by elementary M\"obius inversion. They yield distinct points $\tau=(b+i\sqrt{ac-b^2})/a$ in the interior of the standard modular fundamental region~\cite[Theorem 2.12]{MF}. Primitivity and positive $a$ distinguish the triples on their rays. Since $ac-b^2\asymp T^2$, some shell has $\gg T$ such pairs.
+
+Conversely, after reduction to the closed standard region, up to sign one has $|2b|\le a\le c$ and $a\ll\sqrt n$ for $ac-b^2=n$. Passing to level three costs only a bounded factor. For fixed $a$, $b^2\equiv-n\bmod a$ gives $O_\varepsilon(a^\varepsilon\gcd(a,n)^{1/2})$ choices in this interval. Indeed at $p^e$ dividing $a$ exactly, if $p^e\mid n$ there are $p^{\lfloor e/2\rfloor}$ roots. Otherwise the valuation must be even, say $2t<e$, and removal of $p^{2t}$ leaves at most four unit roots and $p^t$ lifts per root. Summing uses
+\[
+ \sum_{a\le C\sqrt n}\gcd(a,n)^{1/2}
+ \le C\sqrt n\sum_{d\mid n}d^{-1/2}\ll_\varepsilon n^{1/2+\varepsilon}.
+\]
+This proves the asserted exponent and shows why the extension to $J$ needs a hypothesis.
+
+\clearpage
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{Adamus} J. Adamus, \href{https://www.math.uwo.ca/faculty/adamus/teaching/9607B2025/CAGI.pdf}{Complex Analytic Geometry}, Part I, lecture notes, University of Western Ontario, 2015.
+\bibitem{Andre} Y. Andr\'e, \href{https://www.numdam.org/article/CM_1992__82_1_1_0.pdf}{Mumford--Tate groups of mixed Hodge structures and the theorem of the fixed part}, Compositio Math. 82 (1992), 1--24.
+\bibitem{BGST} B. Bakker, T.~W. Grimm, C. Schnell and J. Tsimerman, \href{https://arxiv.org/abs/2112.06995v3}{Finiteness for self-dual classes in integral variations of Hodge structure}, \'Epijournal de G\'eom\'etrie Alg\'ebrique, special volume in honour of C. Voisin (2023), article 1.
+\bibitem{BKT} B. Bakker, B. Klingler and J. Tsimerman, \href{https://arxiv.org/abs/1810.04801v2}{Tame topology of arithmetic quotients and algebraicity of Hodge loci}, J. Amer. Math. Soc. 33 (2020), 917--939.
+\bibitem{Err} B. Bakker, B. Klingler and J. Tsimerman, \href{https://benjamin-bakker.github.io/DefArithErr.pdf}{Erratum: Tame topology of arithmetic quotients and algebraicity of Hodge loci}, J. Amer. Math. Soc. 36 (2023), 1305--1308, \S1.5.
+\bibitem{BT} B. Bakker and J. Tsimerman, \href{https://arxiv.org/abs/1712.05088v1}{The Ax--Schanuel conjecture for variations of Hodge structures}, Invent. Math. 217 (2019), 77--94.
+\bibitem{BKU} G. Baldi, B. Klingler and E. Ullmo, \href{https://doi.org/10.1007/s00222-023-01226-0}{On the distribution of the Hodge locus}, Invent. Math. 235 (2024), 441--487. Numbering follows \href{https://arxiv.org/abs/2107.08838v4}{arXiv:2107.08838v4}.
+\bibitem{CDK} E. Cattani, P. Deligne and A. Kaplan, \href{https://arxiv.org/abs/alg-geom/9402009}{On the locus of Hodge classes}, J. Amer. Math. Soc. 8 (1995), 483--506. \href{https://doi.org/10.1090/S0894-0347-1995-1273413-2}{doi:10.1090/S0894-0347-1995-1273413-2}.
+\bibitem{Coste} M. Coste, \href{https://arxiv.org/abs/2611.32426v1}{An introduction to o-minimal geometry}, lecture notes, arXiv:2611.32426.
+\bibitem{GK} Z. Gao and B. Klingler, \href{https://doi.org/10.1007/s00208-023-02614-w}{The Ax--Schanuel conjecture for variations of mixed Hodge structures}, Math. Ann. 388 (2024), 3847--3895. Numbering follows \href{https://arxiv.org/abs/2101.10938v3}{arXiv:2101.10938v3}.
+\bibitem{GM} T.~W. Grimm and J. Monnee, \href{https://doi.org/10.1007/JHEP08(2024)039}{Finiteness theorems and counting conjectures for the flux landscape}, JHEP 08 (2024), 039. \href{https://arxiv.org/abs/2311.09295v3}{arXiv:2311.09295v3}.
+\bibitem{Long} C. D. Long, \href{https://hexagonmath.org/2612.02809}{Counting Hodge classes in the flux landscape: A counterexample to Conjecture 1 of Grimm and Monnee}, submitted preprint, Hexagon 2612.02809 (2026).
+\bibitem{Milne} J. S. Milne, \href{https://www.jmilne.org/math/Books/iAG2017.pdf}{Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field}, Cambridge University Press, 2017.
+\bibitem{MF} J. S. Milne, \href{https://www.jmilne.org/math/CourseNotes/MFletter.pdf}{Modular Functions and Modular Forms}, course notes, Chapters 2 and 8.
+\bibitem{Pila} J. Pila, \href{https://doi.org/10.4007/annals.2011.173.3.11}{O-minimality and the Andr\'e--Oort conjecture for $\C^n$}, Ann. of Math. 173 (2011), 1779--1840.
+\bibitem{Urbanik} D. Urbanik, \href{https://arxiv.org/abs/2512.04491v1}{On the complexity of atypical special points}, arXiv:2512.04491v1 (2025).
+\bibitem{Waibel} F. Waibel, \href{https://doi.org/10.1017/S0305004122000081}{Uniform bounds for norms of theta series and arithmetic applications}, Math. Proc. Cambridge Philos. Soc. 173 (2022), 669--691. Equations cited from \href{https://arxiv.org/abs/2012.04311v2}{arXiv:2012.04311v2}.
+\end{thebibliography}
+\end{document}

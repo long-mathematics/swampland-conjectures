@@ -4,7 +4,15 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 **16 December 2026** · Private research · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
-## Questions answered in our draft
+## Counting Hodge classes in the flux landscape
+
+**A sharp rank theorem for isolated points** · [Paper](papers/hodge-rank.pdf) · [TeX](papers/hodge-rank.tex) · [Proof and citation audit](HODGE-RANK-AUDIT.md) · [Arithmetic checks](check_hodge_rank.py)
+
+For any fixed polarized integral variation of even weight, the draft bounds the number of topologically isolated points of the extra Hodge tensor locus carrying a new class of square at most $X$ by $O_\varepsilon(X^\varepsilon)$. A class is new if it does not remain Hodge nearby. The proof uses the monodromy on the smooth locus of each algebraic closure and applies Ax–Schanuel on a finite cover.
+
+When all exact-square pair counts are finite, their upper growth exponent is $\max(0,R/2-1)$, where $R$ is the largest Hodge lattice rank at those isolated points. The same exponent holds for indivisible classes. At rank at least five the draft gives a local-density formula with a power-saving error. The weaker maximality convention requires a separate level hypothesis. Independent review is pending.
+
+### Earlier counterexample
 
 **Counting Hodge classes over one isolated point** · [PDF](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Exact checks](verify_hodge.py) · [Verification](VERIFICATION.md) · [Adversarial audit](HODGE-AUDIT.md)
 
@@ -14,7 +22,7 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 | --- | --- |
 | Can one such point support polynomially many classes? | **Theorem 1 · F20 disproved in our revised draft.** Six disjoint planes give three classes with Gram matrix $42I_3$. On one level-three pencil with a single exceptional point they give $N(L)\gg\sqrt L$ for infinitely many $L$. |
 | How fast does the count grow in this example? | **Theorem 2 · Solved here for the exponent.** The primitive Hodge lattice has rank 1,751. For all sufficiently large $n$ we prove $N(288n)\ge c n^{1749/2}$. For all positive $L$ we prove $N(L)\le C L^{1749/2}\log(2L)$. |
-| Does the count of distinct isolated base points obey a subpolynomial bound? | **Unsolved in general.** In our family that count is always zero or one. The construction leaves the broader question open. |
+| Does the count of distinct isolated base points obey a subpolynomial bound? | **Theorem 1 of the [rank paper](papers/hodge-rank.pdf).** Yes for topologically isolated points carrying a new class, even cumulatively up to the given square. |
 | Can the pencil be given explicitly over a number field? | **Open in this project.** The avoidance argument chooses a very general complex direction. The planes in the special fiber are explicit. |
 
 The revised paper incorporates the internal audit, including the comparison of tensor conventions and a second proof of connected monodromy. This AI-assisted research draft awaits external mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
@@ -317,4 +325,4 @@ The three scores in each row give **importance / research fit / approachability*
 
 ## Reproducing the work
 
-Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the Hodge calculations. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil and `python3 check_hodge_rank.py` for the rank paper. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
