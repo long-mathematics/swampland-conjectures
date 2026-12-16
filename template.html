@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swampland · Research catalog</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f6f1;color:#172934;max-width:1550px;margin:auto;padding:32px 4vw;font:15px/1.5 system-ui,sans-serif}
+header{border-top:4px solid #14394a;padding-top:17px}header small,td small{letter-spacing:.09em;font-weight:650;text-transform:uppercase;color:#39636a}h1{font:normal clamp(36px,5vw,62px)/1.1 Georgia;margin:14px 0}
+p{max-width:920px;margin:12px 0}a{color:#076667;text-underline-offset:3px}form{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 10px}
+button,input,select{cursor:pointer;border:1px solid #c1cdca;border-radius:5px;background:white;padding:10px 12px;color:inherit;font:inherit;font-size:14px;max-width:100%}
+input{cursor:text;flex:1;min-width:min(235px,100%)}select{max-width:100%}button{background:#153a4b;color:white}button:hover{background:#286173}
+section{max-height:72vh;overflow:auto;border-block:1px solid #bacac9;background:white;margin-top:10px}
+table{border-collapse:separate;border-spacing:0;min-width:960px;width:100%;font-size:14px}
+th{background:#173a4b;color:#fff;position:sticky;top:0;padding:12px 8px;text-align:left;font-weight:550;font-size:13px}th:first-child{width:22%;padding-left:16px}th:last-child{width:27%}
+td{vertical-align:top;padding:15px 9px;border-bottom:1px solid #dfe6e6}td:first-child{padding-left:16px}tr:nth-child(even){background:#f5f8f7}tr:hover{background:#fff5dc}td b{display:block;font:600 17px/1.25 Georgia;margin:4px 0 7px}td div{margin-top:6px;font-size:12px}td a{display:inline-block;margin-right:7px}
+.num{text-align:center;font-variant-numeric:tabular-nums;font-weight:bold;font-size:16px;color:#57686f}.n9,.n10{color:#036f63}.n10{background:#dfefea}
+td span{font-size:12px;font-weight:bold;color:#126454}.Challenged{color:#993c28}.Debated{color:#865917}.Partial{color:#3b5e96}
+aside{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}output{font-weight:bold}details{font-size:14px}summary{cursor:pointer;color:#086060}
+@media print{form,aside{display:none}section{max-height:none;overflow:visible}table{min-width:0;font-size:10px}tr{break-inside:avoid}th{position:static;color:black}body{padding:0}}
+</style></head><body>
+<header><small>Long Mathematics &nbsp; / &nbsp; Private research &nbsp; / &nbsp; 15 December 2026</small><h1>Swampland conjectures</h1></header>
+<p>@@count conjectures, variants and connected questions. <b>Importance</b> rates a resolution, with 10 reserved for a breakthrough. <b>Fit</b> measures overlap with our research. <b>Approach</b> rates the first check on a scale of 1 to 10.</p>
+<details><summary>How to read the ratings and evidence</summary>
+<p>10 for fit means direct reuse of our period, attractor, lattice or exact optimization work. For approachability, 8–10 means a concrete calculation or short argument, 6–7 a special case, 4–5 substantial development and 1–3 a foundational obstacle. A first check can leave the general conjecture open.</p>
+<p>Open marks an unresolved target in the screened sources. Partial indicates a conditional result or a known subclass. Debated flags unsettled formulations or interpretations. Challenged includes adverse evidence and counterexamples to specific versions. Related questions include proposed follow-ups. This is a working inventory.</p></details>
+<form id="controls"><input type="search" id="q" aria-label="Search" placeholder="Search by term, ID or paper">@@filters<select id="sort" aria-label="Sort by"><option value="">Catalog order</option><option value="i">Highest importance</option><option value="f">Highest research fit</option><option value="p">Most approachable</option></select><button type="reset">Reset</button></form>
+<aside><output aria-live="polite" id="total">@@count of @@count entries</output><a href="https://github.com/long-mathematics/swampland-conjectures/blob/main/NOTES.md" rel="noreferrer">Read the research notes ↗</a></aside>
+<section><table><thead><tr><th>Research target</th><th>Importance</th><th>Fit</th><th>Approach</th><th>Claim or question and sources</th><th>First check</th></tr></thead><tbody>@@rows</tbody></table></section>
+<script>
+const el=id=>document.getElementById(id),body=document.querySelector('tbody'),rows=[...body.rows];
+const search=rows.map(r=>[r,r.dataset.a+' '+r.innerText+' '+[...r.querySelectorAll('a')].map(a=>a.title).join(' ')]);
+function update(){
+ const term=el('q').value.trim().toLowerCase(),key=el('sort').value;
+ const list=search.filter(([r,t])=>t.toLowerCase().includes(term)&&[['area','a'],['kind','k'],['status','s']].every(([n,d])=>!el(n).value||el(n).value===r.dataset[d])).map(x=>x[0]);
+ if(key)list.sort((a,b)=>b.dataset[key]-a.dataset[key]);
+ body.replaceChildren(...list);el('total').textContent=list.length+' of '+rows.length+' entries';document.querySelector('section').scrollTop=0;
+}
+el('controls').oninput=update;el('controls').onreset=()=>setTimeout(update,0);el('controls').onsubmit=e=>e.preventDefault();
+</script></body></html>

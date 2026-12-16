@@ -1,0 +1,154 @@
+# Sources by identifier
+
+[Catalog](CATALOG.md) · Versions used for screening. Each catalog row links to its supporting sources.
+
+- [0906.0987v4](https://arxiv.org/abs/0906.0987v4) · String Universality in Six Dimensions
+- [1110.5916v3](https://arxiv.org/abs/1110.5916v3) · Constraints on 6D Supergravity Theories with Abelian Gauge Symmetry
+- [1402.2287v2](https://arxiv.org/abs/1402.2287v2) · Naturalness and the Weak Gravity Conjecture
+- [1509.06374v2](https://arxiv.org/abs/1509.06374v2) · Sharpening the Weak Gravity Conjecture with Dimensional Reduction
+- [1606.08437v3](https://arxiv.org/abs/1606.08437v3) · Evidence for a Lattice Weak Gravity Conjecture
+- [1610.01533v3](https://arxiv.org/abs/1610.01533v3) · Non-supersymmetric AdS and the Swampland
+- [1707.05811v1](https://arxiv.org/abs/1707.05811v1) · Constraining the EW Hierarchy from the Weak Gravity Conjecture
+- [1802.08264v2](https://arxiv.org/abs/1802.08264v2) · Infinite Distances in Field Space and Massless Towers of States
+- [1804.07322v1](https://arxiv.org/abs/1804.07322v1) · A Note on 4D Heterotic String Vacua, FI-terms and the Swampland
+- [1806.08362v3](https://arxiv.org/abs/1806.08362v3) · De Sitter Space and the Swampland
+- [1808.03483v1](https://arxiv.org/abs/1808.03483v1) · Theta-problem and the String Swampland
+- [1808.05958v3](https://arxiv.org/abs/1808.05958v3) · Tensionless Strings and the Weak Gravity Conjecture
+- [1810.02095v1](https://arxiv.org/abs/1810.02095v1) · The swampland conjecture and the Higgs expectation value
+- [1810.05169v1](https://arxiv.org/abs/1810.05169v1) · A Stringy Test of the Scalar Weak Gravity Conjecture
+- [1810.05337v2](https://arxiv.org/abs/1810.05337v2) · Constraints on symmetry from holography
+- [1810.05338v2](https://arxiv.org/abs/1810.05338v2) · Symmetries in quantum field theory and quantum gravity
+- [1810.05506v2](https://arxiv.org/abs/1810.05506v2) · Distance and de Sitter Conjectures on the Swampland
+- [1810.11002v2](https://arxiv.org/abs/1810.11002v2) · Quantum Breaking Bound on de Sitter and Swampland
+- [1811.02571v3](https://arxiv.org/abs/1811.02571v3) · Infinite Distance Networks in Field Space and Charge Orbits
+- [1811.07908v2](https://arxiv.org/abs/1811.07908v2) · A Spin-2 Conjecture on the Swampland
+- [1811.08889v2](https://arxiv.org/abs/1811.08889v2) · Further refining the de Sitter swampland conjecture
+- [1811.11698v2](https://arxiv.org/abs/1811.11698v2) · Eternal Inflation and the Refined Swampland Conjecture
+- [1903.08878v2](https://arxiv.org/abs/1903.08878v2) · A Strong Scalar Weak Gravity Conjecture and Some Implications
+- [1905.06956v3](https://arxiv.org/abs/1905.06956v3) · Weak Gravity Conjecture, Black Hole Entropy, and Modular Invariance
+- [1905.13213v1](https://arxiv.org/abs/1905.13213v1) · Swampland Bounds on the Abelian Gauge Sector
+- [1906.02206v2](https://arxiv.org/abs/1906.02206v2) · Repulsive Forces and the Weak Gravity Conjecture
+- [1906.05225v2](https://arxiv.org/abs/1906.05225v2) · AdS and the Swampland
+- [1909.10355v2](https://arxiv.org/abs/1909.10355v2) · Cobordism Classes and the Swampland
+- [1909.11063v5](https://arxiv.org/abs/1909.11063v5) · Trans-Planckian Censorship and the Swampland
+- [1910.00453v3](https://arxiv.org/abs/1910.00453v3) · Swampland, Gradient Flow and Infinite Distance
+- [1910.01135v2](https://arxiv.org/abs/1910.01135v2) · Emergent Strings from Infinite Distance Limits
+- [1910.01648v4](https://arxiv.org/abs/1910.01648v4) · Festina Lente: EFT Constraints from Charged Black Hole Evaporation in de Sitter
+- [1910.04804v1](https://arxiv.org/abs/1910.04804v1) · Transplanckian Censorship and the Local Swampland Distance Conjecture
+- [1912.09485v3](https://arxiv.org/abs/1912.09485v3) · A Conjecture on the Minimal Size of Bound States
+- [2003.06274v2](https://arxiv.org/abs/2003.06274v2) · O-plane Backreaction and Scale Separation in Type IIA Flux Vacua
+- [2003.09740v2](https://arxiv.org/abs/2003.09740v2) · Discrete Symmetries, Weak Coupling Conjecture and Scale Separation in AdS Vacua
+- [2003.10452v1](https://arxiv.org/abs/2003.10452v1) · Supersymmetric Protection and the Swampland
+- [2004.00030v2](https://arxiv.org/abs/2004.00030v2) · The web of swampland conjectures and the TCC bound
+- [2004.06738v3](https://arxiv.org/abs/2004.06738v3) · Baby Universes, Holography, and the Swampland
+- [2004.06929v1](https://arxiv.org/abs/2004.06929v1) · Special Geometry and the Swampland
+- [2004.10768v2](https://arxiv.org/abs/2004.10768v2) · Merging the Weak Gravity and Distance Conjectures Using BPS Extremal Black Holes
+- [2004.12476v2](https://arxiv.org/abs/2004.12476v2) · Revisiting the Scalar Weak Gravity Conjecture
+- [2006.01021v2](https://arxiv.org/abs/2006.01021v2) · Moduli Stabilisation and the Holographic Swampland
+- [2006.15154v2](https://arxiv.org/abs/2006.15154v2) · Swampland Conjectures for Strings and Membranes
+- [2008.11729v2](https://arxiv.org/abs/2008.11729v2) · Cobordism Conjecture, Anomalies, and the String Lamppost Principle
+- [2009.12650v2](https://arxiv.org/abs/2009.12650v2) · Attractors are not algebraic
+- [2010.02063v1](https://arxiv.org/abs/2010.02063v1) · The Attractor Conjecture for Calabi-Yau variations of Hodge structures
+- [2010.09769v2](https://arxiv.org/abs/2010.09769v2) · Boundedness of elliptic Calabi-Yau varieties with a rational section
+- [2010.10519v3](https://arxiv.org/abs/2010.10519v3) · The Tadpole Problem
+- [2011.10040v3](https://arxiv.org/abs/2011.10040v3) · A CFT Distance Conjecture
+- [2011.12331v2](https://arxiv.org/abs/2011.12331v2) · The Black Hole Entropy Distance Conjecture and Black Hole Evaporation
+- [2011.13956v2](https://arxiv.org/abs/2011.13956v2) · De Sitter Quantum Breaking, Swampland Conjectures and Thermal Strings
+- [2012.00009v2](https://arxiv.org/abs/2012.00009v2) · Chern-Weil Global Symmetries and How Quantum Gravity Avoids Them
+- [2012.00034v1](https://arxiv.org/abs/2012.00034v1) · The Convex Hull Swampland Distance Conjecture and Bounds on Non-geodesics
+- [2102.01111v2](https://arxiv.org/abs/2102.01111v2) · Lectures on the Swampland Program in String Compactifications
+- [2102.03205v3](https://arxiv.org/abs/2102.03205v3) · Swampland geometry and the gauge couplings
+- [2103.10437v2](https://arxiv.org/abs/2103.10437v2) · The Gravitino Swampland Conjecture
+- [2104.03325v1](https://arxiv.org/abs/2104.03325v1) · Swampland Conjectures and Infinite Flop Chains
+- [2104.05726v3](https://arxiv.org/abs/2104.05726v3) · The EFT stringy viewpoint on large distances
+- [2104.07036v2](https://arxiv.org/abs/2104.07036v2) · Non-Invertible Global Symmetries and Completeness of the Spectrum
+- [2104.08288v3](https://arxiv.org/abs/2104.08288v3) · The Gravitino and the Swampland
+- [2104.10181v2](https://arxiv.org/abs/2104.10181v2) · A Gravitino Distance Conjecture
+- [2104.10186v1](https://arxiv.org/abs/2104.10186v1) · Purely non-perturbative AdS vacua and the swampland
+- [2107.00087v2](https://arxiv.org/abs/2107.00087v2) · The Swampland Conjectures: A bridge from Quantum Gravity to Particle Physics
+- [2107.02814v2](https://arxiv.org/abs/2107.02814v2) · Supersymmetry Breaking and Stability in String Vacua: brane dynamics, bubbles and the swampland
+- [2107.06900v2](https://arxiv.org/abs/2107.06900v2) · The four-dimensional null energy condition as a swampland conjecture
+- [2107.07546v2](https://arxiv.org/abs/2107.07546v2) · Swampland Conjectures for an Almost Topological Gravity Theory
+- [2107.08838v4](https://arxiv.org/abs/2107.08838v4) · On the distribution of the Hodge locus
+- [2107.09098v2](https://arxiv.org/abs/2107.09098v2) · Dynamical Cobordism and Swampland Distance Conjectures
+- [2108.00021v2](https://arxiv.org/abs/2108.00021v2) · Modular Curves and the Refined Distance Conjecture
+- [2108.04594v3](https://arxiv.org/abs/2108.04594v3) · On Convexity of Charged Operators in CFTs and the Weak Gravity Conjecture
+- [2108.08309v1](https://arxiv.org/abs/2108.08309v1) · The Weak Gravity Conjecture and BPS Particles
+- [2110.10157v2](https://arxiv.org/abs/2110.10157v2) · Compactness of Brane Moduli and the String Lamppost Principle in $d>6$
+- [2111.00015v1](https://arxiv.org/abs/2111.00015v1) · Finiteness and the Swampland
+- [2112.06995v3](https://arxiv.org/abs/2112.06995v3) · Finiteness for self-dual classes in integral variations of Hodge structure
+- [2112.08383v1](https://arxiv.org/abs/2112.08383v1) · Taming the Landscape of Effective Theories
+- [2112.11467v1](https://arxiv.org/abs/2112.11467v1) · The Desert and the Swampland
+- [2201.08380v2](https://arxiv.org/abs/2201.08380v2) · The Weak Gravity Conjecture: A Review
+- [2204.05331v2](https://arxiv.org/abs/2204.05331v2) · The Tadpole Conjecture in Asymptotic Limits
+- [2205.12293v3](https://arxiv.org/abs/2205.12293v3) · The Dark Dimension and the Swampland
+- [2206.00697v1](https://arxiv.org/abs/2206.00697v1) · Tameness, Strings, and the Distance Conjecture
+- [2206.03494v3](https://arxiv.org/abs/2206.03494v3) · Axionic Festina Lente
+- [2206.04063v1](https://arxiv.org/abs/2206.04063v1) · Sharpening the Distance Conjecture in Diverse Dimensions
+- [2208.00009v2](https://arxiv.org/abs/2208.00009v2) · The Asymptotic Weak Gravity Conjecture for Open Strings
+- [2208.13360v1](https://arxiv.org/abs/2208.13360v1) · Holographic Consistency and the Sign of the Gauss-Bonnet Parameter
+- [2210.10057v2](https://arxiv.org/abs/2210.10057v2) · The Tameness of Quantum Field Theory, Part I -- Amplitudes
+- [2210.10797v2](https://arxiv.org/abs/2210.10797v2) · Quantum Gravity Bounds on N=1 Effective Theories in Four Dimensions
+- [2211.05128v1](https://arxiv.org/abs/2211.05128v1) · The Tadpole Conjecture in the Interior of Moduli Space
+- [2212.03908v2](https://arxiv.org/abs/2212.03908v2) · The Emergence Proposal in Quantum Gravity and the Species Scale
+- [2212.04517v3](https://arxiv.org/abs/2212.04517v3) · Negative scalar potentials and the swampland: an Anti-Trans-Planckian Censorship Conjecture
+- [2212.06169v2](https://arxiv.org/abs/2212.06169v2) · AdS scale separation and the distance conjecture
+- [2212.10573v2](https://arxiv.org/abs/2212.10573v2) · Moduli Space Reconstruction and Weak Gravity
+- [2301.08262v3](https://arxiv.org/abs/2301.08262v3) · A counterexample to the CFT convexity conjecture
+- [2302.04275v2](https://arxiv.org/abs/2302.04275v2) · The Tameness of Quantum Field Theory, Part II -- Structures and CFTs
+- [2303.03423v2](https://arxiv.org/abs/2303.03423v2) · Dynamical Cobordism Conjecture: Solutions for End-of-the-World Branes
+- [2303.12103v2](https://arxiv.org/abs/2303.12103v2) · Revisiting the Refined Distance Conjecture
+- [2303.13580v1](https://arxiv.org/abs/2303.13580v1) · Bounds on Species Scale and the Distance Conjecture
+- [2303.13585v2](https://arxiv.org/abs/2303.13585v2) · Non-BPS path to the string lamppost
+- [2305.07701v2](https://arxiv.org/abs/2305.07701v2) · Bounds on Field Range for Slowly Varying Positive Potentials
+- [2306.16450v2](https://arxiv.org/abs/2306.16450v2) · Entropy Bounds and the Species Scale Distance Conjecture
+- [2306.17213v5](https://arxiv.org/abs/2306.17213v5) · No Asymptotic Acceleration without Higher-Dimensional de Sitter Vacua
+- [2308.01331v1](https://arxiv.org/abs/2308.01331v1) · Dense Geodesics, Tower Alignment, and the Sharpened Distance Conjecture
+- [2309.10024v2](https://arxiv.org/abs/2309.10024v2) · Gopakumar-Vafa Invariants and the Emergent String Conjecture
+- [2311.00022v1](https://arxiv.org/abs/2311.00022v1) · Regge growth of isolated massive spin-2 particles and the Swampland
+- [2311.01501v1](https://arxiv.org/abs/2311.01501v1) · A Universal Pattern in Quantum Gravity at Infinite Distance
+- [2311.09295v3](https://arxiv.org/abs/2311.09295v3) · Finiteness Theorems and Counting Conjectures for the Flux Landscape
+- [2312.04619v2](https://arxiv.org/abs/2312.04619v2) · The Minimal Weak Gravity Conjecture
+- [2402.19358v1](https://arxiv.org/abs/2402.19358v1) · A Rigorous Holographic Bound on AdS Scale Separation
+- [2404.12422v2](https://arxiv.org/abs/2404.12422v2) · Exact Flux Vacua, Symmetries, and the Structure of the Landscape
+- [2405.00083v2](https://arxiv.org/abs/2405.00083v2) · Density of States, Black Holes and the Emergent String Conjecture
+- [2405.00674v2](https://arxiv.org/abs/2405.00674v2) · Universal Bounds on CFT Distance Conjecture
+- [2405.11611v3](https://arxiv.org/abs/2405.11611v3) · Swampland and the Geometry of Marked Moduli Spaces
+- [2405.20332v1](https://arxiv.org/abs/2405.20332v1) · Taxonomy of Infinite Distance Limits
+- [2406.03435v2](https://arxiv.org/abs/2406.03435v2) · Stabilizing massless fields with fluxes in Landau-Ginzburg models
+- [2406.13751v2](https://arxiv.org/abs/2406.13751v2) · Candidate de Sitter Vacua
+- [2407.03715v3](https://arxiv.org/abs/2407.03715v3) · A distance conjecture beyond moduli?
+- [2407.16758v2](https://arxiv.org/abs/2407.16758v2) · Tadpole conjecture in non-geometric backgrounds
+- [2407.20316v1](https://arxiv.org/abs/2407.20316v1) · A Distance Conjecture for Branes
+- [2411.19155v3](https://arxiv.org/abs/2411.19155v3) · Finite Landscape of 6d N=(1,0) Supergravity
+- [2412.03640v3](https://arxiv.org/abs/2412.03640v3) · Finiteness and the Emergence of Dualities
+- [2502.14951v1](https://arxiv.org/abs/2502.14951v1) · Confined monopoles and failure of the Lattice Weak Gravity Conjecture
+- [2503.05862v2](https://arxiv.org/abs/2503.05862v2) · Formulating the Weak Gravity Conjecture in AdS Space
+- [2505.03868v1](https://arxiv.org/abs/2505.03868v1) · The Computational Complexity of the Weak Gravity Conjecture
+- [2507.06295v1](https://arxiv.org/abs/2507.06295v1) · Explicit Bounds on the Spectrum of 6d N=(1,0) Supergravity
+- [2507.20949v1](https://arxiv.org/abs/2507.20949v1) · A finite 6d supergravity landscape from anomalies
+- [2508.18401v1](https://arxiv.org/abs/2508.18401v1) · The Boundary of Symmetric Moduli Spaces and the Swampland Distance Conjecture
+- [2509.02632v1](https://arxiv.org/abs/2509.02632v1) · Hitchhiker's Guide to the Swampland: The Cosmologist's Handbook to the string-theoretical Swampland Programme
+- [2601.18863v3](https://arxiv.org/abs/2601.18863v3) · Tame Complexity of Effective Field Theories in the Quantum Gravity Landscape
+- [2603.04494v1](https://arxiv.org/abs/2603.04494v1) · Nonabelian Lattice Weak Gravity Conjecture and Monopole Confinement
+- [2603.17713v2](https://arxiv.org/abs/2603.17713v2) · Rational points in the 6d supergravity landscape and simple current extensions
+- [2605.03525v1](https://arxiv.org/abs/2605.03525v1) · The weak gravity conjecture in perturbative strings
+- [2605.05305v1](https://arxiv.org/abs/2605.05305v1) · Positivity of the gravitational path integral implies the axionic weak gravity conjecture
+- [2607.04602v2](https://arxiv.org/abs/2607.04602v2) · Kaluza-Klein tower thresholds and scheme dependence of the species scale
+- [2607.20603v1](https://arxiv.org/abs/2607.20603v1) · Moduli-Space Laplacians, Asymptotic Geometry, and the Emergent String Conjecture
+- [2607.20777v1](https://arxiv.org/abs/2607.20777v1) · Flux Vacua Near the Boundary of Large Complex Structure
+- [2607.28726v1](https://arxiv.org/abs/2607.28726v1) · Towers of Operators in CFTs and Convexity Bounds at Large Charge
+- [2608.28333v2](https://arxiv.org/abs/2608.28333v2) · Stress-Testing Swampland Bounds with Class S Theories
+- [2610.19707v1](https://arxiv.org/abs/2610.19707v1) · The Weil-Petersson diameter of moduli space for large genus
+- [2610.31749v1](https://arxiv.org/abs/2610.31749v1) · Gauge It or Break It: Lectures on Global Symmetries and the Cobordism Conjecture
+- [2611.02559v1](https://arxiv.org/abs/2611.02559v1) · Thermal Festina Lente
+- [2611.10116v1](https://arxiv.org/abs/2611.10116v1) · Scale-separated quasi-dS and the Swampland
+- [2612.02568v1](https://arxiv.org/abs/2612.02568v1) · The Magnetic Weak Gravity Conjecture from the Gravitational Path Integral
+- [2612.19035v1](https://arxiv.org/abs/2612.19035v1) · Isolated $\mathcal{N}=1$, $D=4$ Minkowski Vacua
+- [2612.22035v1](https://arxiv.org/abs/2612.22035v1) · On the branes behind scale-separated AdS$_{3}$ flux vacua in massless IIA and their M-theory uplift
+- [Moore](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) · Moore attractor project · internal context and questions
+- [hep-th/0301240v2](https://arxiv.org/abs/hep-th/0301240v2) · de Sitter Vacua in String Theory
+- [hep-th/0509212v2](https://arxiv.org/abs/hep-th/0509212v2) · The String Landscape and the Swampland
+- [hep-th/0601001v2](https://arxiv.org/abs/hep-th/0601001v2) · The String Landscape, Black Holes and Gravity as the Weakest Force
+- [hep-th/0605264v1](https://arxiv.org/abs/hep-th/0605264v1) · On the Geometry of the String Landscape and the Swampland
+- [hep-th/9807087v3](https://arxiv.org/abs/hep-th/9807087v3) · Arithmetic and Attractors
