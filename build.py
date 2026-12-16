@@ -92,7 +92,7 @@ for area,k in zip(sections,counts):
         if ident=='F20':
             ref='papers/isolated-hodge.pdf'
         if ident=='F06':
-            desc+=' [Exact check](TADPOLE.md)'
+            desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md)'
         if ident=='D19':
             desc+=' [Comparison](NOTES.md#class-s-diameter)'
         tag=renamed.get(status,status)

@@ -1,6 +1,6 @@
 # The numerical tadpole bound for fluxes with at most four terms
 
-16 December 2026 · F06 · [Exact checker](verify_tadpole.py) · [Catalog](README.md#f06)
+16 December 2026 · F06 · [Exact checker](verify_tadpole.py) · [Catalog](README.md#f06) · [Extension to five terms](FIVE-TERM.md)
 
 **Result under the stated model equations.** At the Fermat point of the $2^6$ Landau–Ginzburg orientifold with $\tau=i$, the maximum of $r/Q$ over quantized nonzero $(2,1)$ fluxes with at most four nonzero coefficients in the specified $\chi_\ell$ basis and $Q\le40$ is **$17/5$**. Here $Q=N_{\rm flux}$ in covering-space units and $r$ is the complex Hessian rank on 90 deformation variables and the axiodilaton. There is one maximizing support up to coordinate permutations. On its displayed representative there are 64 maximizing vectors, counting phases.
 
@@ -78,4 +78,4 @@ For the displayed maximizer one can also read off the last eight ranks. The four
 
 Run `python3 verify_tadpole.py` using Python 3.10 or later. The checker uses the standard library and no downloaded flux lists. The derivation assumes the cited period, tadpole and mass formulas. The calculation above was run locally and has no external certification.
 
-A ratio strictly above $17/5$ would require $Q\le26$ since $r\le91$. A next step is to search five-term supports at this smaller cutoff, followed by a proof or counterexample for the full lattice. The sparse result depends on the chosen basis.
+A ratio strictly above $17/5$ would require $Q\le26$ since $r\le91$. The [five-term search](FIVE-TERM.md) now closes that case with the same maximum. The unrestricted lattice problem remains open. The sparse result depends on the chosen basis.

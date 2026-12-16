@@ -21,9 +21,9 @@ The revised paper incorporates the internal audit, including the comparison of t
 
 ### Numerical tadpole bound in type IIB
 
-**F06 · Disproved for the special-point extension by [Becker et al.](https://arxiv.org/abs/2407.16758v2)** · [Derivation and scope](TADPOLE.md) · [Exact checker](verify_tadpole.py)
+**F06 · Disproved for the special-point extension by [Becker et al.](https://arxiv.org/abs/2407.16758v2)** · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv)
 
-We reproduced 68 massive fields at covering-space charge 20 in the non-geometric $2^6$ model. Our computer-assisted calculation gives a **sharp maximum of $17/5$** at the Fermat point with $\tau=i$ for fluxes using at most four nonzero coefficients in their basis. The 64 maximizing coefficient vectors on the unique representative support agree with (4.8). The optimum beyond four terms and the generic questions F04–F05 remain open in this project.
+We reproduced 68 massive fields at covering-space charge 20 in the non-geometric $2^6$ model. Our computer-assisted calculation gives a **sharp maximum of $17/5$** at the Fermat point with $\tau=i$ for fluxes using at most five nonzero coefficients in their basis. Exactly five terms tie the record at charge 20. At charge 24 the highest rank is 75, giving $25/8$. Any improvement needs at least six terms and charge at most 26. The unrestricted optimum and the generic questions F04–F05 remain open in this project.
 
 ## Results by others
 
@@ -234,7 +234,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="f03"></a>F03 | [Semialgebraicity of self-dual loci](https://arxiv.org/abs/2112.06995v3) | **Unsolved** | 8/10/6 | When can the definable self-dual locus of §1.4 be described semialgebraically in the algebraic bundle? |
 | <a name="f04"></a>F04 | [Tadpole conjecture, linear cost](https://arxiv.org/abs/2204.05331v2) | **Unsolved** | 10/10/6 | In large families the induced charge Q should grow at least linearly with the number of stabilized moduli under the relevant genericity assumptions. |
 | <a name="f05"></a>F05 | [Tadpole obstruction to full stabilization](https://arxiv.org/abs/2211.05128v1) | **Unsolved** | 10/9/5 | At generic large complex-structure dimension the required F-theory charge is proposed to exceed the asymptotic budget near one quarter per modulus. |
-| <a name="f06"></a>F06 | [Numerical tadpole bound in type IIB](https://arxiv.org/abs/2407.16758v2) | **Disproved** | 8/10/9 | Extending r/Q < 3/2 to partial stabilization at the non-geometric 2⁶ Fermat point fails. Becker et al. give 68/20. Our exact check gives maximum 17/5 through four nonzero terms at τ = i. [Exact check](TADPOLE.md) |
+| <a name="f06"></a>F06 | [Numerical tadpole bound in type IIB](https://arxiv.org/abs/2407.16758v2) | **Disproved** | 8/10/9 | Extending r/Q < 3/2 to partial stabilization at the non-geometric 2⁶ Fermat point fails. Becker et al. give 68/20. Our exact check gives maximum 17/5 through five nonzero terms at τ = i. [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) |
 | <a name="f07"></a>F07 | [Higher-order stabilization](https://arxiv.org/abs/2407.16758v2) | **Unsolved** | 9/10/7 | How does the tadpole cost change when massless directions are obstructed at higher order? |
 | <a name="f08"></a>F08 | [Massless Minkowski conjecture](https://arxiv.org/abs/2612.19035v1) | **Counterexamples reported** | 9/9/7 | The broad claim that every supersymmetric Minkowski vacuum retains a massless modulus faces non-geometric constructions. The classical geometric scope differs. |
 | <a name="f09"></a>F09 | [Certified flux counts near a boundary](https://arxiv.org/abs/2607.20777v1) | **Unsolved** | 8/10/7 | Can one bound the error in the number and multiplicity of vacua found with truncated periods? |
@@ -317,4 +317,4 @@ The three scores in each row give **importance / research fit / approachability*
 
 ## Reproducing the work
 
-Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the Hodge calculations and `python3 verify_tadpole.py` for the four-term bound. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the Hodge calculations. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
