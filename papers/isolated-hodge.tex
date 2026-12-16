@@ -1,0 +1,138 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\HL}{\operatorname{HL}}
+\newcommand{\prim}{\mathrm{prim}}
+\newcommand{\thetitle}{Counting Hodge classes over one isolated point}
+\newcommand{\theauthors}{Long Mathematics Swampland Project}
+\hypersetup{pdftitle={\thetitle},pdfauthor={\theauthors}}
+\title{\thetitle}
+\author{\theauthors}
+\date{16 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grimm and Monnee conjecture subpolynomial growth for the number of integral Hodge classes of prescribed self-intersection over isolated points of the Hodge tensor locus. We construct a level-three variation on an open subset of a complex projective line for which the entire exceptional tensor locus consists of the Fermat sextic point. Its primitive Hodge lattice has rank $1751$. For every sufficiently large integer $n$, at least $c n^{1749/2}$ distinct pairs have self-intersection $288n$. A smaller construction with planes alone already contradicts the conjecture.
+\end{abstract}
+
+\section{The count}
+For a polarized integral variation $V$ of weight four on a smooth complex algebraic base $M$, write $\HL(M,V^\otimes)$ for the points admitting extra rational Hodge tensors relative to a very general fiber. This is the convention in Appendix A of Grimm and Monnee~\cite{GM}. With $Q$ the polarization, set
+\begin{equation}\label{eq:count}
+ N(L)=\#\{(z,v): z\text{ isolated in }\HL(M,V^\otimes),\
+ v\in V_{z,\Z}\cap V_z^{2,2},\ Q(v,v)=L\}.
+\end{equation}
+Conjecture 1 of~\cite[p.~23, (4.1)--(4.2)]{GM} predicts $N(L)=O_\varepsilon(L^\varepsilon)$ for every $\varepsilon>0$ at level at least three. The level refers to the Hodge grading on the algebraic monodromy Lie algebra~\cite[Definitions 4.13 and 4.15]{BKU}.
+
+\begin{theorem}\label{th:main}
+There is a smooth family of sextic fourfolds over a nonempty Zariski open $M\subset\PP^1_\C$ with primitive middle variation $V$ of level three such that $\HL(M,V^\otimes)=\{o\}$. For some $c,C>0$, all sufficiently large positive integers $n$ and all positive integers $L$,
+\begin{equation}\label{eq:growth}
+ N(288n)\ \ge\ c n^{1749/2},\qquad N(L)\ \le\ C L^{1749/2}\log(2L).
+\end{equation}
+\end{theorem}
+
+The variation and the base are fixed before choosing $L$. Even a count of one distinct base point at each represented norm can therefore coexist with large multiplicity in~\eqref{eq:count}. Our construction uses a very general complex pencil. Conjecture 1 imposes no field of definition on the base or requirement of a full deformation space.
+
+\section{A pencil with an isolated exceptional fiber}
+Let $U\subset\PP^{461}$ parametrize smooth sextics in $\PP^5$, and let $o$ correspond to $X\colon \sum_{i=0}^{5}x_i^6=0$. Take the universal primitive $H^4$ modulo torsion with its cup product. The Hodge--Riemann relations give the required polarization.
+
+\begin{lemma}\label{lem:slice}
+For a very general line $\ell$ through $o$, its smooth part $C=\ell\cap U$ meets the full Hodge tensor locus of $U$ in a finite set. The monodromy image on $C$ equals the universal image.
+\end{lemma}
+\begin{proof}
+We use two separate results recorded in Baldi, Klingler and Ullmo~\cite{BKU}. By their Theorem 1.1 (Cattani--Deligne--Kaplan), the exceptional set is a countable union of proper closed irreducible algebraic special subvarieties. By Corollary 1.6 with $(n,d)=(4,6)$, the union $P$ of those of positive period dimension is closed algebraic in $U$. It is proper by countability over $\C$.
+
+Every special subvariety of zero period dimension has codimension at least two here. Indeed, the differential of the top period line has rank $426$ everywhere. For a smooth sextic $Y$, adjunction gives $K_Y\simeq\mathcal O_Y$. Contraction with a volume form identifies $H^1(T_Y)$ with $H^1(\Omega_Y^3)$ and gives the differential after the Kodaira--Spencer map. The normal sequence gives a surjection
+\[
+ H^0(\mathcal O_Y(6))\longrightarrow H^1(T_Y)
+\]
+since $H^1(T_{\PP^5}|_Y)=0$ by the Euler sequence and line bundle cohomology. The source is the parameter tangent space after choosing an equation. Its dimension is $462-1$. The kernel has dimension $35$ by the Euler sequence and $H^0(T_Y)=H^{3,0}(Y)=0$. A local lift of a constant period map is constant since the arithmetic orbits are discrete. Thus the tangent space of the smooth part of any zero-period subvariety lies in this $35$-dimensional kernel.
+
+Lines through $o$ are parametrized by $\PP^{460}$. For each such zero-period subvariety $Z$, projection of $Z\setminus\{o\}$ from $o$ has closure of dimension at most $35$. Avoid these countably many proper closed sets of directions. Also avoid lines contained in the projective closure of $P$. The remaining lines meet $P$ in finitely many points and the other special subvarieties only possibly at $o$. This rules out accumulation even in the analytic topology.
+
+For the monodromy assertion, take the nonempty open set $B$ of directions meeting the discriminant transversely in its smooth part. Such directions exist by generic smoothness of projection of the reduced discriminant from $o$ in characteristic zero. The incidence space
+\[
+ I_B=\{(b,y):b\in B,\ y\in\ell_b\cap U\}
+\]
+is a topological fiber bundle over $B$ with connected fiber a punctured projective line. Locally the distinct punctures move in disjoint disks, giving local trivializations. The section $b\mapsto(b,o)$ gives a splitting on fundamental groups. Consequently the fiber and the section generate $\pi_1(I_B)$. The evaluation $I_B\to U$ contracts the section and induces a surjection on fundamental groups. Indeed, off the section it identifies with a dense Zariski open subset of $U$, and loops in a smooth complex variety can be perturbed off a proper closed algebraic subset. Changing base points along a path in the fiber gives the same surjectivity at $o$. Hence $\pi_1(C,o)\to\pi_1(U,o)$ is onto for each $b\in B$. Intersecting this open condition with the preceding very general conditions proves the lemma.
+\end{proof}
+
+\begin{lemma}\label{lem:level}
+The restricted variation has level three and its Hodge tensor locus is the intersection with the universal one. The point $o$ belongs to that intersection.
+\end{lemma}
+\begin{proof}
+The connected algebraic monodromy of the universal primitive variation is the full special orthogonal group, by the hypersurface monodromy theorem as used in~\cite[\S9.1, Remark 9.1]{BKU}. Lemma~\ref{lem:slice} preserves it. Its simple Lie algebra identifies with $(\bigwedge^2 V)(4)$. The Hodge numbers of $V$ are $(1,426,1751,426,1)$, as computed below. The degree-four piece would require two independent $(4,0)$ vectors. The degree-three piece contains $V^{4,0}\wedge V^{3,1}\ne0$. Thus the level is precisely three.
+
+The curve contains a point outside the universal exceptional set. Its maximal Mumford--Tate dimension therefore equals the universal maximum. The characterization of Hodge-generic points by this dimension~\cite[\S4.2]{BKU} gives the equality of loci. At a generic point the derived Mumford--Tate group contains the connected monodromy group, so its standard representation has no invariant line. At $o$ the difference of two disjoint planes in $X$ is a nonzero primitive Hodge class, as also follows from Section~\ref{sec:planes}. The rational orthogonal projector onto its line is an extra Hodge tensor in $\operatorname{End}(V_o)$. Thus $o$ is exceptional.
+\end{proof}
+
+Delete the other finitely many exceptional points from $C$ to form $M$. This preserves the generic group and the monodromy image, since deleting finitely many points induces a surjection on fundamental groups. This step is optional for isolation.
+
+\section{The integral lattice at the Fermat point}
+Let $\Lambda=H^4(X,\Z)_{\prim}\cap H^{2,2}(X)$ modulo torsion. We recall the maximal Hodge rank calculation of~\cite[\S\S2.1--2.2]{BF}. The residue basis has indices $0\le\beta_i\le4$ with $\sum_i\beta_i=6k$ and Hodge type $(4-k,k)$. Thus the Hodge numbers are the coefficients at degrees $0,6,12,18,24$ in $(1+t+\cdots+t^4)^6$. In particular
+\[
+ h^{2,2}_{\prim}=\binom{17}{5}-6\binom{12}{5}+15\binom{7}{5}=1751.
+\]
+The diagonal group $(\mu_6)^6/\mu_6$ acts on rational cohomology. Each residue spans a distinct character line indexed by $(\beta_i+1)_i$ modulo six. The character projectors have coefficients in $\Q(\zeta_6)$, whose only nonidentity automorphism negates all character indices. It sends $\beta_i$ to $4-\beta_i$ and preserves the set with $k=2$. The sum of those projectors is therefore rational. Its image over $\C$ is precisely the primitive $(2,2)$ space, so $\Lambda$ is positive definite of rank $1751$.
+
+This already disproves the bound. In any integral basis, the $B^{1751}$ vectors with coordinates in $[B,2B)$ have integral norms between two fixed positive multiples of $B^2$. Pigeonholing yields an unbounded sequence of $L$ with $N(L)\gg L^{1749/2}$. We next specify a progression.
+
+\section{An explicit progression of norms}\label{sec:planes}
+Choose the six roots $\alpha_0,\ldots,\alpha_5$ of $t^6=-1$. For $a\in\{0,\ldots,5\}^3$ let $P_a$ be the plane cut out by $x_{2j}=\alpha_{a_j}x_{2j+1}$ for $0\le j\le2$. Denote its class by the same symbol. If two labels agree in $m$ positions their intersection number $I_m$ depends only on $m$. Indeed, $I_0=0$ by disjointness. Varying one matching entry over its six values gives a sum of planes of class $h^2$, where $h$ is the hyperplane class. The two fixed equations cut out their union with multiplicity one by factorization of the remaining binary sextic. Intersecting with the other plane gives $I_m+5I_{m-1}=1$ by induction. Thus
+\[
+ (I_0,I_1,I_2,I_3)=(0,1,-4,21).
+\]
+For each $u\in\{0,1,2\}^3$ form the alternating sum
+\[
+ D_u=\sum_{e\in\{0,1\}^3}(-1)^{e_0+e_1+e_2}P_{2u+e}.
+\]
+These integral classes lie in primitive cohomology since $h^2\cdot D_u=0$. For distinct labels $u,u'$ one coordinate has disjoint label pairs, so alternating in that coordinate gives zero pairing. Each square is $8(21+12+3)=288$. In particular, the $27$ vectors are independent. Even without the maximal Hodge rank calculation, take coefficients in $\{1,\ldots,B\}$ on just three of them. The $B^3$ vectors have at most $3B^2$ different squared lengths. A shell with at least $B/3$ vectors has $L\le864B^2$, and the chosen norms must be unbounded by positive definiteness. This already contradicts the proposed estimate for $\varepsilon=1/4$.
+
+\newpage
+\section{The growth exponent}
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+Write $q(x)=Q(x,x)$ and select five of the $D_u$, denoting them by $d_1,\ldots,d_5$. The orthogonal complement of these five vectors in $\Lambda$ has rank $1746$, since the five equations are independent and integral. In a fixed basis of this complement take all vectors $w$ with coordinates bounded in absolute value by $\delta\sqrt n$. Choose $\delta>0$ sufficiently small that $288q(w)\le n/4$ throughout the box. There are $\gg n^{1746/2}$ choices.
+
+Take an integer $a$ of parity opposite to $n$ with $|a|\le\sqrt n/2$. There are $\gg\sqrt n$ choices for large $n$. Then $m=n-a^2-288q(w)$ is odd and at least $n/2$. For $s>0$ Jacobi's four-square formula~\cite[Theorem 1]{Ewell} counts ordered signed representations by
+\begin{equation}\label{eq:four}
+ r_4(s)=8\sum_{\substack{d\mid s\\4\nmid d}}d .
+\end{equation}
+Thus $r_4(m)\ge8m\ge4n$. Each representation $m=\sum_{i=1}^4 b_i^2$ gives
+\[
+ v=288w+a d_5+\sum_{i=1}^4 b_i d_i,\qquad
+ q(v)=288\big(288q(w)+a^2+m\big)=288n.
+\]
+Pairing with the $d_i$ recovers $288b_i$ and $288a$, and then $w$ is determined. The product of the three lower bounds gives the first inequality in~\eqref{eq:growth}.
+
+For the upper bound every pair lies over $o$. Given $v\in\Lambda$ with $q(v)=L$, put $t_i=Q(v,d_i)$ for $1\le i\le4$. The vector
+\[
+ y=288v-\sum_{i=1}^4 t_i d_i
+ \quad\text{satisfies}\quad q(y)+288\sum_{i=1}^4t_i^2=288^2 L.
+\]
+It belongs to the rank-$1747$ integral orthogonal complement of the first four vectors. Positive definiteness bounds each of its coordinates in a fixed basis by $O(\sqrt L)$, giving $O(L^{1747/2})$ possibilities. For fixed $y$ the sum of four squares is fixed at some $s\le288L$. For $s=0$ there is one choice. Otherwise~\eqref{eq:four} bounds the number by $8s\sum_{j\le s}1/j=O(L\log(2L))$. The data recover $v$, proving the second inequality.
+\end{proof}
+
+\noindent
+The example concerns labeled pairs in the Hodge bundle. A fixed finite stabilizer changes the estimate by at most its order. Counting distinct base points or imposing a physical tadpole cap leads to a different question. No assertion is made about the existence of a particular number-field pencil or about vacua satisfying extra physical constraints.
+
+\medskip
+\noindent\emph{AI-assisted research draft for independent mathematical review.}
+\begingroup\small\raggedright
+\begin{thebibliography}{9}
+\bibitem{GM} T.~W. Grimm and J. Monnee, \href{https://doi.org/10.1007/JHEP08(2024)039}{Finiteness theorems and counting conjectures for the flux landscape}, JHEP 08 (2024), 039. \href{https://arxiv.org/abs/2311.09295v3}{arXiv:2311.09295v3}.
+\bibitem{BKU} G. Baldi, B. Klingler and E. Ullmo, \href{https://arxiv.org/abs/2107.08838v4}{On the distribution of the Hodge locus}, arXiv:2107.08838v4.
+\bibitem{BF} A.~P. Braun, H. Fortin, D. Lopez Garcia and R. Villaflor Loyola, \href{https://arxiv.org/abs/2401.00470v2}{More on $G$-flux and general Hodge cycles on the Fermat sextic}, arXiv:2401.00470v2.
+\bibitem{Ewell} J.~A. Ewell, \href{https://www.fq.math.ca/Scanned/41-3/ewell.pdf}{An elementary proof of Jacobi's four-square theorem}, Fibonacci Quart. 41 (2003), 224--228.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,54 +1,314 @@
 # Swampland conjectures
 
-**Private research program · 15 December 2026**
-[Full catalog](CATALOG.md) · [Research notes](NOTES.md) · [Downloadable data](catalog.csv) · [Source index](SOURCES.md) · [Offline browser](swampland.html)
+Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support.
 
-Which low-energy theories can arise from quantum gravity? The catalog tracks **27 core proposals, 82 variants and 51 connected conjectures or research questions**. The most promising starting point for us is the difference between counting Hodge classes and counting the points where they occur.
+**16 December 2026** · Private research · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
-## First investigations
+## Questions answered in our draft
 
-| ID | Target | Importance | Fit | Approach | First deliverable |
-|---|---|---:|---:|---:|---|
-| [F20](NOTES.md#counting-pairs) | Isolated Hodge pairs | 9 | 10 | 9 | Check whether a rank-three lattice occurs over an eligible isolated point. We give a conditional obstruction. |
-| [D19](NOTES.md#class-s-diameter) | Class S diameter | 9 | 9 | 8 | Compare the published prediction with a subsequent preprint using thick endpoints. D20 covers the remaining physical question. |
-| [F02](NOTES.md#finite-fibers) | Effective flux counts | 9 | 10 | 8 | Give separate bounds for isolated solutions and positive-dimensional components. |
-| [L04](NOTES.md#six-dimensional-bounds) | Six-dimensional anomaly bounds | 8 | 10 | 8 | Reproduce one linear-programming bound in exact arithmetic and identify the missing string constraints. |
-| [F06](NOTES.md#tadpole-normalizations) | Numerical tadpole bound | 8 | 10 | 9 | Reproduce a reported violation before testing the broader linear-growth claim F04. |
-| [D01](CATALOG.md#d) | Distance conjecture | 10 | 10 | 6 | In a Calabi–Yau degeneration, isolate the gap between a light charge orbit and a stable tower. |
-| [F04](CATALOG.md#f) | Tadpole growth | 10 | 10 | 6 | Bound charge per stabilized modulus uniformly in one asymptotic sector. |
+**Counting Hodge classes over one isolated point** · [PDF](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Exact checks](verify_hodge.py) · [Proof audit](VERIFICATION.md)
 
-This ordering favors a question we can decide or narrow with a checkable argument. The first two rows involve existing claims under pressure. A successful audit has a different payoff from settling an open universal principle.
+[Grimm and Monnee, p. 23, equations (4.1)–(4.2)](https://doi.org/10.1007/JHEP08(2024)039) predict that for a polarized variation of even weight and level at least three, the number of pairs $(z,v)$ at self-intersection $L$ grows more slowly than every positive power of $L$. The point $z$ must be isolated in the locus of extra Hodge tensors.
 
-## Browse the nine areas
+| Question | Status and argument |
+| --- | --- |
+| Can one such point support polynomially many classes? | **Yes. F20 is disproved in our draft.** A very general pencil through the Fermat sextic has level three. After deleting finitely many other exceptional fibers, the entire Hodge tensor locus consists of the Fermat point. Three explicit orthogonal classes already contradict the bound. |
+| How fast does the count grow in this example? | **Solved here for the exponent.** The primitive Hodge lattice has rank 1,751. For all sufficiently large $n$ we prove $N(288n)\ge c n^{1749/2}$. For all positive $L$ we prove $N(L)\le C L^{1749/2}\log(2L)$. |
+| Does the count of distinct isolated base points obey a subpolynomial bound? | **Unsolved in general.** In our family that count is always zero or one. The construction leaves the broader question open. |
+| Can the pencil be given explicitly over a number field? | **Open in this project.** The avoidance argument chooses a very general complex direction. The planes in the special fiber are explicit. |
 
-| Area | Rows | Key distinction |
-|---|---:|---|
-| [Symmetry and topology](CATALOG.md#s) | 12 | Electric, magnetic, defect and BPS completeness use different charges. |
-| [Weak gravity](CATALOG.md#w) | 28 | Every site, a common sublattice and multiples depending on direction differ. |
-| [Moduli geometry](CATALOG.md#g) | 22 | Marked spaces and their duality quotients can have different geometry. |
-| [Distance and strings](CATALOG.md#d) | 25 | Asymptotic decay, the onset of light states and uniform rates are distinct. |
-| [Emergence and species](CATALOG.md#e) | 9 | Loop scaling can survive a change of subtraction prescription. |
-| [Fluxes and Calabi–Yau geometry](CATALOG.md#f) | 24 | Charge vectors, vacuum components and isolated points require different counts. |
-| [String universality](CATALOG.md#l) | 7 | Spectrum bounds leave a separate realization problem. |
-| [Anti-de Sitter](CATALOG.md#a) | 10 | A Kaluza–Klein gap need not be the lightest tower or the lightest modulus. |
-| [Cosmology](CATALOG.md#c) | 23 | A positive maximum challenges a pure gradient bound while allowing a tachyon. |
+This is an AI-assisted research draft awaiting independent mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
 
-## Scoring and evidence
+## Results by others
 
-Each scale runs from 1 to 10. These are research judgments, with no implied statistical precision or composite ranking.
+These precise cases have answers even though their broader catalog questions may remain open.
 
-* **Importance** estimates what a decisive resolution of the stated issue would mean. **10** is a breakthrough, 8–9 a major result, 6–7 a significant narrower result, 4–5 a useful technical step and 1–3 a limited refinement. For challenged rows we rate the underlying issue. Repeating a known calculation would earn much less.
-* **Research fit** measures reuse of our work. **10** means direct overlap with an active problem or exact proof technique, 8–9 a close transfer, 6–7 adjacent mathematics, 4–5 limited overlap and 1–3 a new specialty. The strongest precedents are [Moore attractors](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89), [period comparison](https://github.com/long-mathematics/research-radar/blob/fa3fa8bd83c47c01ae4ea4b8584a3d2efbbc7f2b/notes/octic.md), [exact optimization](https://github.com/long-mathematics/research-radar/blob/fa3fa8bd83c47c01ae4ea4b8584a3d2efbbc7f2b/notes/pivot.md) and [Feynman periods](https://github.com/long-mathematics/feynman-periods). We assign less credit for topics requiring new expertise in nonperturbative vacuum dynamics.
-* **Approachability** rates the listed first check for our team. **10** means a decisive bounded check with all inputs in hand, 8–9 a concrete calculation or short argument, 6–7 a tractable special case with a missing ingredient, 4–5 substantial development and 1–3 a foundational barrier. A high score can coexist with a very difficult general conjecture.
+| Question | Resolution and scope |
+| --- | --- |
+| S01, S02, S04 and S05 in holography | [Harlow and Ooguri](https://arxiv.org/abs/1810.05338v2) exclude global symmetries and treat long-range gauge completeness under AdS/CFT hypotheses. Compactness uses an additional boundary condition. |
+| W04, W07 and W25 in toroidal orbifolds | **Disproved in general.** The [example near (4.31)](https://arxiv.org/abs/2201.08380v2) violates primitive-charge and lightest-particle requirements while twice every lattice vector works. |
+| W21 for general conformal field theories | **Disproved as proposed.** A [clockwork construction](https://arxiv.org/abs/2301.08262v3) defeats the uniform order-one starting charge. The projected three-dimensional result in W22 has narrower hypotheses. |
+| D17 in two dimensions | [A vanishing nontrivial primary dimension](https://arxiv.org/abs/2405.00674v2) forces infinite distance, exponential decay and a tower under the paper’s unitarity assumptions. |
+| F01 for fixed self-intersection | [Bakker, Grimm, Schnell and Tsimerman, Theorem 1.1](https://arxiv.org/abs/2112.06995v3) prove definability, properness over the base and finite fibers for the self-dual locus. Positive-dimensional components can still contain infinitely many points. |
+| F24 in positive period dimension | [Baldi, Klingler and Ullmo, Theorem 1.5](https://arxiv.org/abs/2107.08838v4) give algebraicity for the factorwise positive-period locus at level at least three. Corollary 1.6 covers the sextic family. |
 
-**Open** means the stated target remains unresolved in the sources screened. **Partial** marks a controlled subclass, implication or conditional argument. **Debated** signals materially different formulations, assumptions or competing interpretations. **Challenged** identifies adverse evidence or an explicit counterexample to the indicated version. These are screening labels. The 160 entries include ten challenged formulations retained to prevent rediscovery. The 51 related rows include our own follow-up questions and broader mathematical conjectures. A linked paper can supply motivation without asserting our precise follow-up.
+## Implications
 
-## Scope and use
+Read an arrow as a deduction with the stated hypotheses. It makes no assertion that the premise holds universally. The IDs link to the register below.
 
-This is a working inventory. It covers the original [Vafa](https://arxiv.org/abs/hep-th/0509212v2) and [Ooguri–Vafa](https://arxiv.org/abs/hep-th/0605264v1) programs, the nine numbered [compactification lecture conjectures](https://arxiv.org/abs/2102.01111v2), the main families in the [cosmology survey](https://arxiv.org/abs/2509.02632v1) and the [weak-gravity review](https://arxiv.org/abs/2201.08380v2), with targeted follow-up through 15 December. We searched arXiv and INSPIRE by family, reviewed source abstracts and inspected selected paper sections for the distinctions in the notes. We did not replay every proof. No finite list captures every proposed coefficient, model-specific application or conjecture connected through a chain of implications.
+| Implication | Reason and scope | Evidence |
+| --- | --- | --- |
+| [W04](#w04) → [W05](#w05) → [W06](#w06) → [W01](#w01) | Full lattice to sublattice to tower to electric weak gravity. A finite-index subgroup contains a multiple of every lattice vector. Use one nontrivial charge lattice and the same extremality convention. | [2201.08380v2](https://arxiv.org/abs/2201.08380v2) |
+| [W04](#w04) → [W25](#w25) | Coverage of all nonzero sites includes the primitive generator on each rational ray. | [W04](#w04) |
+| [W07](#w07) → [W01](#w01) | A superextremal lightest charged particle is an electric witness. | [W07](#w07) |
+| [W25](#w25) → [W01](#w01) | A superextremal smallest-charge particle is also a witness. | [W25](#w25) |
+| [W26](#w26) → [W01](#w01) | A particle below the black-hole threshold satisfies the weaker existence requirement. | [W26](#w26) |
+| [W03](#w03) → [W01](#w01) | For a single Abelian factor with antiparticles and an attained extremal support value, covering the unit interval supplies a superextremal state. | [1402.2287v2](https://arxiv.org/abs/1402.2287v2) |
+| [S02](#s02) + [S03](#s03) → [S04](#s04) | For compact gauge groups in the cited setting, exclude all the relevant topological operators, including non-invertible ones. Ordinary group-like one-form symmetry alone can miss representations. | [2104.07036v2](https://arxiv.org/abs/2104.07036v2) |
+| [G03](#g03) → [G04](#g04) | An actually finite total volume bounds every ball. This uses the unregulated metric version. | [2412.03640v3](https://arxiv.org/abs/2412.03640v3) |
+| [G10](#g10) → [G09](#g09) | At most one geodesic for all pairs includes the asymptotic pairs on the same marked space. | [2405.11611v3](https://arxiv.org/abs/2405.11611v3) |
+| [G12](#g12) → [G11](#g11) | A common bound on the number of massless fields covers each regular theory in that class. | [G12](#g12) |
+| [G17](#g17) → [G16](#g16) | Apply the common complexity bound to a single theory above the fixed positive cutoff. | [2601.18863v3](https://arxiv.org/abs/2601.18863v3) |
+| [G17](#g17) → [G15](#g15) | The theory-space part of the sharp complexity proposal gives ordinary definability on that same cutoff domain. | [2601.18863v3](https://arxiv.org/abs/2601.18863v3) |
+| [D03](#d03) → [D01](#d01) | The sharpened rate has a positive lower bound in fixed dimension greater than two. | [2206.04063v1](https://arxiv.org/abs/2206.04063v1) |
+| [D07](#d07) → [D03](#d03) | Integrate the projected logarithmic slope along a unit-speed escaping geodesic for the same tower, using the decay-bound formulation of D03. | [2308.01331v1](https://arxiv.org/abs/2308.01331v1) |
+| [D06](#d06) + [D07](#d07) → [D05](#d05) | Density gives the lower support bound by continuity on directions for bounded tower gradients. This yields containment in the closed convex hull. | [2308.01331v1](https://arxiv.org/abs/2308.01331v1) |
+| [D08](#d08) → [D03](#d03) | Take the maximum worldvolume dimension to be one, in the particle-tower case. | [2407.20316v1](https://arxiv.org/abs/2407.20316v1) |
+| [E01](#e01) → [E02](#e02) | If the full kinetic term comes from the same tower loops in the same prescription, their sum gives the leading scaling. | [2212.03908v2](https://arxiv.org/abs/2212.03908v2) |
+| [F14](#f14) → [F13](#f13) | Uniform finite-index support gives infinitely many multiples on every eligible rational ray. The particle interpretation must be the same. | [2108.08309v1](https://arxiv.org/abs/2108.08309v1) |
+| [F05](#f05) → [F04](#f04) | A strict positive linear cost for generic full stabilization implies a linear lower bound on that subclass alone. | [2010.10519v3](https://arxiv.org/abs/2010.10519v3) |
+| [L01](#l01) → [L02](#l02) | Restrict string universality to six dimensions and eight supercharges. | [0906.0987v4](https://arxiv.org/abs/0906.0987v4) |
+| [A02](#a02) → [A01](#a01) | The exponent one half is positive. This implication applies to the supersymmetric sequences covered by A02. | [1906.05225v2](https://arxiv.org/abs/1906.05225v2) |
+| [A07](#a07) → [A06](#a06) | An instability principle for every non-supersymmetric vacuum includes non-supersymmetric AdS vacua. | [2102.01111v2](https://arxiv.org/abs/2102.01111v2) |
+| [C02](#c02) → [C03](#c03) → [C01](#c01) | The gradient alternative suffices for the disjunction. At a smooth positive minimum the gradient vanishes and the Hessian has no negative eigenvalue. Assume a complete field set and positive constants. | [1810.05506v2](https://arxiv.org/abs/1810.05506v2) |
+| [C04](#c04) → [C03](#c03) | For normalized gradient norm x and least normalized Hessian eigenvalue y, x^q − ay ≥ b with fixed positive a and b implies x^q ≥ b/2 or y ≤ −b/(2a). The refined bound must allow these constants. | [1811.08889v2](https://arxiv.org/abs/1811.08889v2) |
+| [C06](#c06) → [C05](#c05) | The strong slope threshold is positive. Match the asymptotic region, gradient definition and normalization. | [2306.17213v5](https://arxiv.org/abs/2306.17213v5) |
 
-Use the HTML file locally for search, sorting and filters. It requires no server. Edit the CSV and source index, then run `python3 build.py` and `python3 check.py` with Python 3.10 or later. Keep project-specific scores and cross-links private.
+**Where the arrows stop.** W05 does not give W04, as the orbifold example shows. WGC extremality and repulsive force differ in the presence of [massless scalar exchange](https://arxiv.org/abs/1906.02206v2). A finite-volume quotient need not have finite diameter. D03’s asymptotic slope does not specify D02’s onset scale. A02 by itself need not control the Kaluza–Klein gap in A04 if another tower is light. A positive maximum can violate C02 while satisfying C03. F01 at each fixed norm gives no growth bound as the norm varies, as our F20 example demonstrates.
 
-## Notation
+## Conjecture status and sources
 
-AdS and dS mean anti-de Sitter and de Sitter space. EFT means effective field theory, CFT means conformal field theory and OV refers to Ooguri and Vafa. BPS states saturate a supersymmetry mass or tension bound. In the weak gravity rows, superextremal includes equality unless strictness is specified. Rates use canonical field distance in reduced Planck units. Compare normalizations before combining statements from different sources. A tadpole budget bounds net induced charge available for fluxes and other sources.
+| Assessment | Entries |
+| --- | ---: |
+| Unsolved | 81 |
+| Debated | 37 |
+| Partial | 31 |
+| Disproved | 5 |
+| Disproved here (draft) | 1 |
+| Challenged | 1 |
+| Counterexamples reported | 3 |
+| Contradicted in preprint | 1 |
+| **Total** | **160** |
+
+**Unsolved** means open in the works screened. **Partial** includes conditional arguments, verified subclasses and limited evidence, with the scope indicated in the row. **Debated** flags a formulation or interpretation still in dispute. **Disproved** applies to the version in that row. Reported counterexamples, conflicting preprints and our project draft carry separate labels. A linked source can motivate a follow-up question we formulated ourselves. The [full catalog](CATALOG.md) gives the first check for each question.
+
+[Symmetry, charges and topology](#area-s) · [Weak gravity and extremality](#area-w) · [Moduli geometry and finiteness](#area-g) · [Distance, light towers and strings](#area-d) · [Emergence and the species scale](#area-e) · [Fluxes, stabilization and Calabi–Yau geometry](#area-f) · [String universality and low-dimensional classification](#area-l) · [Anti-de Sitter space, scale separation and stability](#area-a) · [Positive potentials, cosmology and consistency conditions](#area-c)
+
+The three scores in each row give **importance / research fit / approachability**, each out of 10. A 10 for importance means a breakthrough. Approachability rates a first check. Click a title for its source, or see the [full catalog](CATALOG.md) for all references.
+
+<a name="area-s"></a>
+
+### Symmetry, charges and topology
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="s01"></a>S01 | [No global symmetries](https://arxiv.org/abs/1810.05338v2) | **Partial** | 10/6/3 | Consistent quantum gravity has no exact internal global symmetry, including discrete ones. Holographic proofs require boundary hypotheses. *The holographic argument requires a suitable boundary theory.* |
+| <a name="s02"></a>S02 | [No higher-form global symmetries](https://arxiv.org/abs/1810.05338v2) | **Partial** | 9/7/5 | Genuine extended operators cannot carry unscreened exact global higher-form charges. *The holographic argument extends to higher forms under its bulk and boundary assumptions.* |
+| <a name="s03"></a>S03 | [No non-invertible global symmetries](https://arxiv.org/abs/2610.31749v1) | **Debated** | 9/7/5 | An exact topological defect implementing a non-invertible symmetry must be accounted for by gauging or breaking. The defect definition matters. |
+| <a name="s04"></a>S04 | [Charge completeness](https://arxiv.org/abs/1810.05338v2) | **Partial** | 10/8/5 | All charges allowed by the actual compact gauge group occur in the physical spectrum. Composites may count. *Holography gives a long-range case. The global group matters.* |
+| <a name="s05"></a>S05 | [Compact gauge group](https://arxiv.org/abs/1810.05338v2) | **Partial** | 9/7/4 | Internal continuous gauge groups in the usual quantum gravity setting are compact. AdS results assume the appropriate boundary symmetry. *The boundary argument requires an additional condition on the CFT.* |
+| <a name="s06"></a>S06 | [Magnetic and higher-form completeness](https://arxiv.org/abs/2502.14951v1) | **Unsolved** | 8/8/6 | Every allowed magnetic or higher-form charge has a dynamical carrier of the appropriate dimension. |
+| <a name="s07"></a>S07 | [BPS completeness](https://arxiv.org/abs/2108.08309v1) | **Debated** | 9/9/5 | Charges independently allowed to support a supersymmetric state are populated by such states in the relevant chamber. |
+| <a name="s08"></a>S08 | [Cobordism conjecture](https://arxiv.org/abs/2008.11729v2) | **Unsolved** | 10/7/4 | The relevant quantum-gravity bordism groups vanish once all physical defects and transitions are included. |
+| <a name="s09"></a>S09 | [Dynamical cobordism](https://arxiv.org/abs/2107.09098v2) | **Unsolved** | 7/6/4 | Topological endings should admit physical end-of-space solutions, often at finite spacetime distance with a running scalar. |
+| <a name="s10"></a>S10 | [Chern–Weil symmetries](https://arxiv.org/abs/2012.00009v2) | **Unsolved** | 8/7/5 | Characteristic-class currents should be gauged or broken by the full theory. |
+| <a name="s11"></a>S11 | [Baby universe hypothesis](https://arxiv.org/abs/2004.06738v3) | **Debated** | 9/4/2 | In the proposed higher-dimensional setting the baby-universe Hilbert space is one-dimensional. |
+| <a name="s12"></a>S12 | [Weak coupling for discrete symmetries](https://arxiv.org/abs/2003.09740v2) | **Unsolved** | 8/7/5 | Large discrete gauge order constrains continuous couplings through black-hole discharge in the proposed setting. |
+
+<a name="area-w"></a>
+
+### Weak gravity and extremality
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="w01"></a>W01 | [Electric weak gravity (WGC)](https://arxiv.org/abs/2605.03525v1) | **Partial** | 10/8/4 | A long-range Abelian force admits a charged state at or above the relevant black-hole charge-to-mass threshold. Perturbative bosonic string results have limited scope. *The perturbative bosonic string argument is restricted to its worldsheet assumptions.* |
+| <a name="w02"></a>W02 | [Magnetic WGC](https://arxiv.org/abs/2612.02568v1) | **Partial** | 10/7/4 | In weakly coupled 4D Einstein–Maxwell theory the effective description breaks down at or below order e times the Planck mass. *The December derivation assumes a gravitational path-integral positivity condition.* |
+| <a name="w03"></a>W03 | [Convex hull condition](https://arxiv.org/abs/2505.03868v1) | **Unsolved** | 9/9/8 | For several Abelian factors, the convex hull of charge-to-mass vectors including antiparticles contains the extremality body. |
+| <a name="w04"></a>W04 | [Full lattice WGC](https://arxiv.org/abs/2502.14951v1) | **Disproved** | 8/9/7 | Every nonzero allowed site supports a superextremal particle. String examples violate the unrestricted statement. |
+| <a name="w05"></a>W05 | [Sublattice WGC](https://arxiv.org/abs/2201.08380v2) | **Partial** | 10/9/6 | One finite-index sublattice has a superextremal particle at every nonzero site. *The cited orbifold admits twice every vector.* |
+| <a name="w06"></a>W06 | [Tower WGC](https://arxiv.org/abs/2201.08380v2) | **Partial** | 9/9/6 | For each nonzero lattice vector some positive multiple supports a superextremal particle. The multiple may depend on the vector. *Follows for each example satisfying W05, including the even-sublattice example.* |
+| <a name="w07"></a>W07 | [Strong or lightest-particle WGC](https://arxiv.org/abs/2201.08380v2) | **Disproved** | 8/7/4 | The lightest charged particle should pass extremality. Orbifold compactifications violate this choice even when the sublattice condition holds. |
+| <a name="w08"></a>W08 | [Strict WGC outside supersymmetry](https://arxiv.org/abs/1610.01533v3) | **Unsolved** | 9/7/4 | Extremality saturation should be protected by supersymmetry, with a strict superextremal channel otherwise. |
+| <a name="w09"></a>W09 | [Repulsive force conjecture](https://arxiv.org/abs/2004.10768v2) | **Unsolved** | 9/8/5 | Some like-charged states repel or exert zero net force including massless scalar exchange. |
+| <a name="w10"></a>W10 | [Higher-form WGC](https://arxiv.org/abs/2006.15154v2) | **Unsolved** | 8/8/5 | A charged extended object meets the appropriate charge-to-tension bound for a form gauge field. |
+| <a name="w11"></a>W11 | [Membrane WGC](https://arxiv.org/abs/1610.01533v3) | **Unsolved** | 8/7/5 | Flux-changing membranes meet the domain-wall version of the extremality bound under the specified potential and boundary conditions. |
+| <a name="w12"></a>W12 | [Axionic WGC](https://arxiv.org/abs/2605.05305v1) | **Unsolved** | 9/8/5 | Some instanton has action times decay constant at most order its charge in Planck units. |
+| <a name="w13"></a>W13 | [Multi-axion WGC and alignment](https://arxiv.org/abs/1402.2287v2) | **Unsolved** | 8/9/7 | Normalized instanton charge vectors cover every direction with the prescribed convex hull bound. |
+| <a name="w14"></a>W14 | [Scalar WGC](https://arxiv.org/abs/1906.02206v2) | **Debated** | 8/7/5 | For a light scalar, some particle has sufficiently strong scalar coupling relative to gravity. |
+| <a name="w15"></a>W15 | [Strong scalar WGC](https://arxiv.org/abs/1903.08878v2) | **Debated** | 7/6/6 | A pointwise inequality relates the second through fourth derivatives of a single canonical scalar potential. |
+| <a name="w16"></a>W16 | [Non-Abelian WGC](https://arxiv.org/abs/2603.04494v1) | **Unsolved** | 8/8/5 | Superextremal representations populate the appropriate weight lattice or a finite-index subset. |
+| <a name="w17"></a>W17 | [Confined monopole explanation](https://arxiv.org/abs/2603.04494v1) | **Unsolved** | 8/9/8 | Failure of the lattice WGC is proposed to accompany confined fractional monopoles. Center quotients may control the non-Abelian deficit. |
+| <a name="w18"></a>W18 | [Minimal WGC under circle reduction](https://arxiv.org/abs/1509.06374v2) | **Debated** | 8/7/5 | A physical lower radius for circle reduction may let a finite particle spectrum satisfy the reduction test. |
+| <a name="w19"></a>W19 | [Asymptotic tower WGC](https://arxiv.org/abs/2208.00009v2) | **Unsolved** | 9/8/5 | At weak gauge coupling a superextremal tower should emerge. Decompactification can change the relevant dimension. |
+| <a name="w20"></a>W20 | [AdS weak gravity](https://arxiv.org/abs/2201.08380v2) | **Debated** | 9/6/4 | A charged operator spectrum should permit the appropriate AdS discharge channel. Flat-space mass inequalities have inequivalent translations. |
+| <a name="w21"></a>W21 | [CFT charge convexity](https://arxiv.org/abs/2301.08262v3) | **Disproved** | 8/7/6 | A clockwork construction refutes the proposed superadditivity of the minimum dimension on multiples of an order-one charge in general CFTs. |
+| <a name="w22"></a>W22 | [Restricted large-charge convexity](https://arxiv.org/abs/2301.08262v3) | **Partial** | 7/8/6 | Which charge projections and large-charge regimes restore the sign bound on the constant term in three-dimensional CFTs? *The projected single-charge bound holds under the stated moduli-space hypotheses.* |
+| <a name="w23"></a>W23 | [Black-hole entropy and extremality shifts](https://arxiv.org/abs/2201.08380v2) | **Unsolved** | 8/8/6 | Do consistency conditions on higher-derivative corrections force large extremal black holes toward greater charge-to-mass ratios? |
+| <a name="w24"></a>W24 | [Heterotic massless charge semigroup](https://arxiv.org/abs/1804.07322v1) | **Unsolved** | 7/9/8 | In the proposed 4D heterotic models nonnegative sums of massless charges form a sublattice, allowing Fayet–Iliopoulos cancellation. |
+| <a name="w25"></a>W25 | [Smallest-charge WGC](https://arxiv.org/abs/2201.08380v2) | **Disproved** | 7/8/7 | The primitive charge should have a superextremal particle. In the orbifold example near Eq. (4.31) the odd sector fails while the even sublattice works. |
+| <a name="w26"></a>W26 | [Particle WGC below the black-hole threshold](https://arxiv.org/abs/2312.04619v2) | **Unsolved** | 9/7/4 | A non-black-hole particle should satisfy the bound even if small extremal black holes could already satisfy a mild version. |
+| <a name="w27"></a>W27 | [Scalar scattering version](https://arxiv.org/abs/2004.12476v2) | **Debated** | 7/7/5 | Leading nonrelativistic scalar interactions should dominate their gravitational counterpart in the proposed comparison. |
+| <a name="w28"></a>W28 | [Bound state conjecture](https://arxiv.org/abs/1912.09485v3) | **Debated** | 7/6/5 | A renormalizable theory with heaviest stable particle mass m is conjectured to have no bound state of radius below 1/m in natural units. |
+
+<a name="area-g"></a>
+
+### Moduli geometry and finiteness
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="g01"></a>G01 | [No continuous free parameters (OV 0)](https://arxiv.org/abs/hep-th/0605264v1) | **Unsolved** | 9/7/4 | Continuous choices within a quantum-gravity family arise as scalar expectation values. |
+| <a name="g02"></a>G02 | [Infinite diameter (OV 1)](https://arxiv.org/abs/1802.08264v2) | **Unsolved** | 9/9/6 | A positive-dimensional moduli space in the original setting has points arbitrarily far from any base point. |
+| <a name="g03"></a>G03 | [Finite moduli volume](https://arxiv.org/abs/2412.03640v3) | **Partial** | 9/9/6 | The physical scalar space at finite Planck scale should have finite volume, with regulator qualifications in the original proposal. *Finite volume holds in arithmetic locally symmetric examples.* |
+| <a name="g04"></a>G04 | [Compactifiability](https://arxiv.org/abs/2508.18401v1) | **Unsolved** | 9/9/6 | Metric ball volumes should grow no faster than Euclidean volume in the stated dimension, allowing the proposed subpower slack. |
+| <a name="g05"></a>G05 | [Semisimple duality action](https://arxiv.org/abs/2412.03640v3) | **Unsolved** | 8/10/7 | The full duality representation on the charge space should split into irreducibles under the finiteness conditions. |
+| <a name="g06"></a>G06 | [Asymptotic negative curvature (OV 3)](https://arxiv.org/abs/2405.11611v3) | **Disproved** | 8/9/7 | The physical scalar curvature was expected to be negative near infinity in dimension above one. Calabi–Yau examples have positive divergence. |
+| <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/2405.11611v3) | **Debated** | 7/8/6 | A nontrivial loop class should not attain a positive minimum length in the intended physical space. |
+| <a name="g08"></a>G08 | [Contractible marked moduli](https://arxiv.org/abs/2405.11611v3) | **Partial** | 9/9/5 | Marking all observables should give a contractible parameter space. *The cited cases include marked torus moduli.* |
+| <a name="g09"></a>G09 | [Asymptotic geodesic uniqueness](https://arxiv.org/abs/2405.11611v3) | **Unsolved** | 8/8/5 | In the marked asymptotic region two points admit at most one geodesic in the formulation of Conjecture 2′. |
+| <a name="g10"></a>G10 | [Unique shortest path](https://arxiv.org/abs/2405.11611v3) | **Unsolved** | 9/8/5 | The global marked version requires at most one geodesic and exactly one shortest path, allowing piecewise passage through finite-distance singularities. |
+| <a name="g11"></a>G11 | [Finitely many massless fields](https://arxiv.org/abs/2509.02632v1) | **Partial** | 9/8/5 | A fixed gravitational effective theory at a regular point has finitely many independent massless fields. *Controlled compactifications with finite cohomology give restricted examples.* |
+| <a name="g12"></a>G12 | [Uniform spectrum bounds](https://arxiv.org/abs/2507.20949v1) | **Partial** | 10/9/5 | For a fixed dimension and supersymmetry class, massless field counts should be bounded across theories. Six-dimensional arguments use extra inputs. *See L03 for two different sets of six-dimensional inputs.* |
+| <a name="g13"></a>G13 | [Finite landscape at fixed cutoff](https://arxiv.org/abs/2601.18863v3) | **Unsolved** | 10/9/4 | At fixed dimension and positive cutoff in Planck units only finitely many inequivalent effective families should remain after the stated restrictions. |
+| <a name="g14"></a>G14 | [Tameness of fields and couplings](https://arxiv.org/abs/2206.00697v1) | **Partial** | 10/10/6 | Valid scalar domains and coupling maps should be definable in an appropriate o-minimal structure. Period maps provide a controlled case. *Definable period maps give a class of examples.* |
+| <a name="g15"></a>G15 | [Tameness of theory space](https://arxiv.org/abs/2112.06995v3) | **Unsolved** | 9/10/5 | The allowed family of effective theories itself should have a definable parameterization under the cutoff assumptions. |
+| <a name="g16"></a>G16 | [Local finite complexity](https://arxiv.org/abs/2601.18863v3) | **Unsolved** | 8/9/6 | A consistent effective theory admits a description with finite complexity in a sharply o-minimal structure. |
+| <a name="g17"></a>G17 | [Uniform finite complexity](https://arxiv.org/abs/2601.18863v3) | **Unsolved** | 9/9/5 | In fixed dimension at a fixed positive cutoff, theory-space complexity and the complexity of two-derivative descriptions admit common bounds. |
+| <a name="g18"></a>G18 | [Tame amplitudes and correlators](https://arxiv.org/abs/2210.10057v2) | **Partial** | 8/9/6 | Which amplitudes and correlation functions remain definable after integration, continuation or resummation? *The perturbative result treats each fixed loop order in renormalizable theories.* |
+| <a name="g19"></a>G19 | [Finite quantum-gravity amplitudes](https://arxiv.org/abs/2412.03640v3) | **Debated** | 9/7/3 | Finiteness of appropriately compactified amplitudes could underlie spectrum and duality constraints. |
+| <a name="g20"></a>G20 | [Special geometry structure criterion](https://arxiv.org/abs/2102.03205v3) | **Unsolved** | 8/10/6 | When does a candidate special Kähler system have the arithmetic monodromy and period structure required for quantum gravity? |
+| <a name="g21"></a>G21 | [Graviphoton theta problem](https://arxiv.org/abs/1808.03483v1) | **Unsolved** | 8/10/7 | For the proposed 4D theories with eight supercharges and only hypermultiplet matter, the graviphoton modular invariant should be real. |
+| <a name="g22"></a>G22 | [Supersymmetric protection](https://arxiv.org/abs/2004.06929v1) | **Unsolved** | 8/9/5 | Exact protection beyond manifest supersymmetry should trace to a higher-supersymmetry theory. |
+
+<a name="area-d"></a>
+
+### Distance, light towers and strings
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="d01"></a>D01 | [Swampland distance (OV 2)](https://arxiv.org/abs/2508.18401v1) | **Partial** | 10/10/6 | At infinite geodesic distance in moduli space a tower has characteristic mass falling exponentially in Planck distance with positive rate. *Locally symmetric results assume compactifiability and spectrum conditions.* |
+| <a name="d02"></a>D02 | [Refined distance conjecture](https://arxiv.org/abs/2108.00021v2) | **Debated** | 9/8/5 | Exponential lightening becomes effective within order-one Planck distance. A large prefactor can postpone a light tower. |
+| <a name="d03"></a>D03 | [Sharpened distance conjecture](https://arxiv.org/abs/2004.10768v2) | **Partial** | 10/9/6 | Along each qualifying asymptotic geodesic in d dimensions a tower has decay rate at least 1/√(d−2) in canonical units. *Examples and asymptotic bounds depend on the tower and normalization.* |
+| <a name="d04"></a>D04 | [Convex hull distance conjecture](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 9/9/7 | Projected tower gradients must cover the required set of asymptotic directions, constraining curved scalar trajectories. |
+| <a name="d05"></a>D05 | [Tower scalar WGC](https://arxiv.org/abs/2308.01331v1) | **Unsolved** | 9/9/7 | At each point the convex hull of negative log-mass gradients of towers contains a ball of radius 1/√(d−2). |
+| <a name="d06"></a>D06 | [Dense infinite-distance directions](https://arxiv.org/abs/2508.18401v1) | **Unsolved** | 8/9/6 | Directions of geodesics reaching infinite distance are dense at each point. |
+| <a name="d07"></a>D07 | [Tower alignment](https://arxiv.org/abs/2308.01331v1) | **Unsolved** | 8/9/6 | One tower maintains the required projected slope everywhere along a given escaping geodesic. |
+| <a name="d08"></a>D08 | [Brane distance conjecture](https://arxiv.org/abs/2407.20316v1) | **Unsolved** | 8/8/5 | For each allowed worldvolume cutoff p, some tower or fundamental brane of dimension at most p lightens with rate at least 1/√(d−p−1). |
+| <a name="d09"></a>D09 | [Distance beyond moduli](https://arxiv.org/abs/2012.00034v1) | **Debated** | 8/8/4 | Which paths lifted by a potential admit a physical distance and an exponentially light tower? |
+| <a name="d10"></a>D10 | [Generalized distance in configuration space](https://arxiv.org/abs/2212.06169v2) | **Debated** | 8/7/4 | Metric and flux deformations may support a distance principle beyond ordinary scalar moduli. |
+| <a name="d11"></a>D11 | [Emergent string conjecture](https://arxiv.org/abs/2309.10024v2) | **Partial** | 10/9/5 | An infinite-distance limit is decompactification or a limit with a weakly coupled asymptotically tensionless critical string in a suitable dual frame. *The Kähler limits studied include M-theory and type IIA on Calabi–Yau threefolds.* |
+| <a name="d12"></a>D12 | [Distant axionic string](https://arxiv.org/abs/2210.10797v2) | **Unsolved** | 9/9/6 | Every suitable 4D minimal supersymmetric infinite-distance end can be reached by an effective axionic string flow. |
+| <a name="d13"></a>D13 | [Integral weight](https://arxiv.org/abs/2210.10797v2) | **Unsolved** | 8/9/7 | Along those flows the leading tower mass squared scales as an integral power of tension. The stronger version restricts weights to 1, 2 or 3. |
+| <a name="d14"></a>D14 | [Moduli-space Laplacian spectrum](https://arxiv.org/abs/2607.20603v1) | **Unsolved** | 8/9/6 | Leading light tower masses are proposed asymptotic Laplacian eigenfunctions with quantized eigenvalues. |
+| <a name="d15"></a>D15 | [Stable monodromy towers](https://arxiv.org/abs/1811.02571v3) | **Unsolved** | 9/10/7 | Do infinite light charge orbits in Calabi–Yau degenerations yield infinitely many populated stable one-particle states? |
+| <a name="d16"></a>D16 | [Multi-parameter distance limits](https://arxiv.org/abs/2206.00697v1) | **Unsolved** | 9/10/7 | Can a finite list of towers cover all allowed paths and faces with uniform asymptotic estimates? |
+| <a name="d17"></a>D17 | [CFT distance conjecture](https://arxiv.org/abs/2405.00674v2) | **Partial** | 10/8/5 | The higher-dimensional CFT distance conjecture links infinite distance to higher-spin symmetry and exponential gap closure. A two-dimensional analog is proved in the gap-closing direction. *The two-dimensional result concerns a closing operator gap.* |
+| <a name="d18"></a>D18 | [CFT sharp rate at large central charge](https://arxiv.org/abs/2608.28333v2) | **Counterexamples reported** | 8/8/6 | A uniform sharpened rate across all large-central-charge sequences faces reported Class S violations at fixed rank and growing quiver size. |
+| <a name="d19"></a>D19 | [Class S diameter prediction](https://arxiv.org/abs/2610.19707v1) | **Contradicted in preprint** | 9/9/8 | The proposed O(√g) Weil–Petersson diameter is incompatible with Wu’s Ω(√g log g) bound. The physical transfer is D20. [Comparison](NOTES.md#class-s-diameter) |
+| <a name="d20"></a>D20 | [Class S physical field range](https://arxiv.org/abs/2610.19707v1) | **Unsolved** | 9/9/7 | Does a controlled region inherit long distances in the physical metric as genus and rank grow? |
+| <a name="d21"></a>D21 | [Black-hole entropy distance](https://arxiv.org/abs/2011.12331v2) | **Unsolved** | 8/8/5 | Large entropy can correspond to infinite distance in a space of black-hole geometries with a light tower. |
+| <a name="d22"></a>D22 | [Gravitino distance](https://arxiv.org/abs/2104.08288v3) | **Unsolved** | 8/7/5 | A continuously vanishing gravitino mass in the proposed setting is accompanied by a tower with power-law mass scaling. |
+| <a name="d23"></a>D23 | [Massive spin-two conjecture](https://arxiv.org/abs/2311.00022v1) | **Debated** | 7/5/4 | A parametrically light massive spin-two field forces a mass-dependent cutoff and additional states. |
+| <a name="d24"></a>D24 | [Ricci or gradient flow distance](https://arxiv.org/abs/1910.00453v3) | **Debated** | 7/7/4 | An infinite-distance fixed point along a suitable geometric flow should be accompanied by a light tower. |
+| <a name="d25"></a>D25 | [Local distance conjecture](https://arxiv.org/abs/1910.04804v1) | **Unsolved** | 8/7/5 | Large localized scalar excursions in asymptotically flat space are bounded logarithmically by the size in cutoff units. |
+
+<a name="area-e"></a>
+
+### Emergence and the species scale
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="e01"></a>E01 | [Strong emergence](https://arxiv.org/abs/2607.04602v2) | **Debated** | 10/8/4 | Infrared kinetic terms arise entirely by integrating out towers up to the gravitational cutoff, with no independent bare term in the proposed prescription. |
+| <a name="e02"></a>E02 | [Weak emergence](https://arxiv.org/abs/1802.08264v2) | **Partial** | 9/9/6 | Tower loops reproduce the leading parametric scaling of couplings or moduli metrics. *Tower-loop examples give scaling tests within a fixed prescription.* |
+| <a name="e03"></a>E03 | [Species scale](https://arxiv.org/abs/2212.03908v2) | **Partial** | 10/7/5 | The gravitational cutoff is of order the Planck scale divided by N raised to 1/(d−2), counting the relevant species below that cutoff. *The cutoff definition affects comparisons of thresholds.* |
+| <a name="e04"></a>E04 | [Species gradient bound](https://arxiv.org/abs/2607.04602v2) | **Unsolved** | 8/8/6 | The logarithmic slope of the species scale remains bounded in Planck units even away from infinity. |
+| <a name="e05"></a>E05 | [Species scale distance](https://arxiv.org/abs/2306.16450v2) | **Unsolved** | 8/8/6 | At infinite distance the cutoff decays exponentially with dimension-dependent upper and lower rate bounds. |
+| <a name="e06"></a>E06 | [Universal tower–species relation](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 9/9/7 | At an asymptotic limit the metric inner product of the log gradients of leading mass and species scale tends to 1/(d−2). |
+| <a name="e07"></a>E07 | [Realizability of tower polytopes](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 8/9/8 | Which combinations allowed by the conditional classification arise from actual duality frames? |
+| <a name="e08"></a>E08 | [BPS desert](https://arxiv.org/abs/2112.11467v1) | **Unsolved** | 8/9/6 | The maximal BPS gap falls faster with massless multiplicity than naive species scaling suggests in the proposed families. |
+| <a name="e09"></a>E09 | [Operational definition of the cutoff](https://arxiv.org/abs/2405.00083v2) | **Debated** | 8/8/5 | When do the loop breakdown, higher-derivative and black-hole definitions agree parametrically? |
+
+<a name="area-f"></a>
+
+### Fluxes, stabilization and Calabi–Yau geometry
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="f01"></a>F01 | [Finiteness of flux vacua](https://arxiv.org/abs/2112.06995v3) | **Partial** | 10/10/7 | For bounded tadpole and fixed compactification data, do physically distinct isolated vacua form a finite set after duality? Self-dual Hodge loci give a controlled case. *The fixed-norm self-dual theorem controls components and finite fibers.* |
+| <a name="f02"></a>F02 | [Effective counts for self-dual fluxes](https://arxiv.org/abs/2601.18863v3) | **Partial** | 9/10/8 | Can one compute useful bounds on components and isolated vacua as the allowed norm grows in a specified family? *Our F20 count treats a Hodge sublocus in a single family. The broader self-dual problem remains open.* |
+| <a name="f03"></a>F03 | [Semialgebraicity of self-dual loci](https://arxiv.org/abs/2112.06995v3) | **Unsolved** | 8/10/6 | When can the definable self-dual locus of §1.4 be described semialgebraically in the algebraic bundle? |
+| <a name="f04"></a>F04 | [Tadpole conjecture, linear cost](https://arxiv.org/abs/2204.05331v2) | **Unsolved** | 10/10/6 | In large families the induced charge Q should grow at least linearly with the number of stabilized moduli under the relevant genericity assumptions. |
+| <a name="f05"></a>F05 | [Tadpole obstruction to full stabilization](https://arxiv.org/abs/2211.05128v1) | **Unsolved** | 10/9/5 | At generic large complex-structure dimension the required F-theory charge is proposed to exceed the asymptotic budget near one quarter per modulus. |
+| <a name="f06"></a>F06 | [Numerical tadpole bound in type IIB](https://arxiv.org/abs/2407.16758v2) | **Counterexamples reported** | 8/10/9 | The extension imposing n_massive/Q < 3/2 on non-geometric partial stabilization faces a reported 68/20 in the 2⁶ model. |
+| <a name="f07"></a>F07 | [Higher-order stabilization](https://arxiv.org/abs/2407.16758v2) | **Unsolved** | 9/10/7 | How does the tadpole cost change when massless directions are obstructed at higher order? |
+| <a name="f08"></a>F08 | [Massless Minkowski conjecture](https://arxiv.org/abs/2612.19035v1) | **Counterexamples reported** | 9/9/7 | The broad claim that every supersymmetric Minkowski vacuum retains a massless modulus faces non-geometric constructions. The classical geometric scope differs. |
+| <a name="f09"></a>F09 | [Certified flux counts near a boundary](https://arxiv.org/abs/2607.20777v1) | **Unsolved** | 8/10/7 | Can one bound the error in the number and multiplicity of vacua found with truncated periods? |
+| <a name="f10"></a>F10 | [Finiteness of Calabi–Yau threefold types](https://arxiv.org/abs/2010.09769v2) | **Partial** | 10/9/4 | Are there only finitely many deformation types of smooth projective Calabi–Yau threefolds in the chosen strict class? *Boundedness up to codimension one is known in elliptic settings with section and bounded index.* |
+| <a name="f11"></a>F11 | [Morrison–Kawamata cone conjecture](https://arxiv.org/abs/2212.10573v2) | **Unsolved** | 9/10/6 | Does the appropriate automorphism or birational group admit a rational polyhedral fundamental domain on the effective nef or movable cone? |
+| <a name="f12"></a>F12 | [BPS black-hole cone](https://arxiv.org/abs/2212.10573v2) | **Unsolved** | 9/10/6 | In the specified 5D M-theory setting, do BPS black-hole directions fill the dual of the effective divisor cone with the required boundary qualifications? |
+| <a name="f13"></a>F13 | [Holomorphic curve towers](https://arxiv.org/abs/2212.10573v2) | **Unsolved** | 9/10/7 | Along each eligible rational BPS ray, are there single-particle curve states at infinitely many multiples? |
+| <a name="f14"></a>F14 | [Finite-index curve support](https://arxiv.org/abs/2108.08309v1) | **Unsolved** | 9/10/6 | Can one choose one finite index working across all eligible directions for the BPS particle condition? |
+| <a name="f15"></a>F15 | [Moore attractor arithmeticity](https://arxiv.org/abs/2009.12650v2) | **Partial** | 9/10/5 | Which Calabi–Yau attractors admit a number-field model? Shimura cases and conditional higher-dimensional counterexamples constrain a blanket claim. *Some Shimura cases give CM points. The cited negative result assumes Zilber–Pink.* |
+| <a name="f16"></a>F16 | [Special coordinates at attractors](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Unsolved** | 9/10/6 | When do normalized period coordinates at an attractor have algebraic values? |
+| <a name="f17"></a>F17 | [Rank-two attractor finiteness](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Unsolved** | 9/10/6 | When are rank-two points finite outside special subfamilies without fixing the charge discriminant? |
+| <a name="f18"></a>F18 | [Integral charge descent](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Unsolved** | 8/10/7 | Which attractor charge lattices or discriminants survive Galois conjugation of a model? |
+| <a name="f19"></a>F19 | [Connectivity of flux sectors](https://arxiv.org/abs/2612.22035v1) | **Unsolved** | 8/9/5 | When can distinct quantized vacua be joined through open-string field space or controlled topology change? |
+| <a name="f20"></a>F20 | [Isolated Hodge pairs, Grimm–Monnee 1](papers/isolated-hodge.pdf) | **Disproved here (draft)** | 9/10/9 | Grimm and Monnee predict subpolynomial growth of pairs at fixed self-intersection. Our level-three pencil has just one exceptional point and at least c·n^(1749/2) pairs at L = 288n for all large n. |
+| <a name="f21"></a>F21 | [Sharp flux complexity, Grimm–Monnee 2](https://arxiv.org/abs/2601.18863v3) | **Unsolved** | 9/10/6 | Self-dual flux loci should admit sharp o-minimal descriptions with format O(h^(3,1)) and degree polynomial in the tadpole limit. |
+| <a name="f22"></a>F22 | [Hodge tadpole, Grimm–Monnee 3](https://arxiv.org/abs/2311.09295v3) | **Unsolved** | 9/10/7 | Above dimension thresholds C₁ and C₂L, every component of the Hodge locus with norm at most L should have positive dimension, with prescribed uniformity. |
+| <a name="f23"></a>F23 | [Hodge conjecture for fourfold fluxes](https://arxiv.org/abs/2311.09295v3) | **Unsolved** | 10/10/4 | Are rational (2,2) flux classes on smooth projective fourfolds represented by rational combinations of algebraic cycles? |
+| <a name="f24"></a>F24 | [Hodge-theoretic Zilber–Pink](https://arxiv.org/abs/2311.09295v3) | **Unsolved** | 10/10/5 | Can one control atypical special subvarieties including isolated points relevant to flux and attractor loci? |
+
+<a name="area-l"></a>
+
+### String universality and low-dimensional classification
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="l01"></a>L01 | [String lamppost principle](https://arxiv.org/abs/2303.13585v2) | **Partial** | 10/8/3 | Every consistent quantum gravity should have a string or M-theory realization. Arguments above six dimensions use supersymmetry and classification inputs. *The argument above six dimensions uses supersymmetry and classification inputs.* |
+| <a name="l02"></a>L02 | [Six-dimensional string universality](https://arxiv.org/abs/2411.19155v3) | **Unsolved** | 10/9/5 | Every consistent 6D theory with eight supercharges should have a string construction. |
+| <a name="l03"></a>L03 | [Sharp 6D tensor and rank caps](https://arxiv.org/abs/2507.06295v1) | **Partial** | 9/9/7 | A tensor-branch argument gives T ≤ 193 and gauge rank ≤ 480. Which inputs suffice for sharp bounds? *Different assumptions give different upper bounds. See the research notes.* |
+| <a name="l04"></a>L04 | [Six-dimensional anomaly certificates](https://arxiv.org/abs/2411.19155v3) | **Unsolved** | 8/10/8 | How much can the weaker tensor cap be improved by adding explicit probe-string constraints to the anomaly optimization? |
+| <a name="l05"></a>L05 | [Abelian rank and charge bounds](https://arxiv.org/abs/1110.5916v3) | **Partial** | 8/9/6 | What are the sharp allowed Abelian ranks and primitive charges in 6D, including exceptional tensor sectors? *Probe-string bounds require hypotheses on the tensor sector.* |
+| <a name="l06"></a>L06 | [Hodge bounds for elliptic threefolds](https://arxiv.org/abs/2507.06295v1) | **Partial** | 9/9/5 | Can one establish the proposed h^(1,1) ≤ 491 for the relevant elliptic threefolds from geometry with explicit assumptions? *The physical deduction uses the six-dimensional spectrum bounds.* |
+| <a name="l07"></a>L07 | [Rational worldsheet realizations](https://arxiv.org/abs/2603.17713v2) | **Unsolved** | 8/8/5 | Which allowed 6D spectra admit a rational worldsheet description with consistent current algebra extensions? |
+
+<a name="area-a"></a>
+
+### Anti-de Sitter space, scale separation and stability
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="a01"></a>A01 | [AdS distance conjecture](https://arxiv.org/abs/1906.05225v2) | **Unsolved** | 10/8/4 | As the negative cosmological constant approaches zero in Planck units a tower becomes light as a positive power of its magnitude. |
+| <a name="a02"></a>A02 | [Strong AdS distance](https://arxiv.org/abs/2612.22035v1) | **Debated** | 10/8/4 | Supersymmetric sequences should have a tower at the inverse AdS radius, corresponding to exponent one half. Proposed scale-separated families test this. |
+| <a name="a03"></a>A03 | [Discrete refinement of strong AdS distance](https://arxiv.org/abs/2003.09740v2) | **Unsolved** | 8/8/5 | A growing discrete higher-form symmetry may modify the mass-radius relation and permit a hierarchy. |
+| <a name="a04"></a>A04 | [Parametric scale separation](https://arxiv.org/abs/2612.22035v1) | **Debated** | 10/8/4 | Can controlled compactifications make the Kaluza–Klein gap arbitrarily large in AdS units? A different tower could still obey A02. |
+| <a name="a05"></a>A05 | [No pure AdS gravity limit](https://arxiv.org/abs/1906.05225v2) | **Partial** | 9/7/4 | Can the light single-trace spectrum reduce to pure supergravity along a sequence with growing central charge? *The holographic bound applies to a class of superconformal spectra.* |
+| <a name="a06"></a>A06 | [Non-supersymmetric AdS instability](https://arxiv.org/abs/2102.01111v2) | **Unsolved** | 10/6/3 | Every non-supersymmetric AdS vacuum in the intended class, especially flux-supported cases, admits a decay or instability. |
+| <a name="a07"></a>A07 | [No absolutely stable non-supersymmetric vacuum](https://arxiv.org/abs/2107.02814v2) | **Debated** | 10/5/2 | The stronger proposal extends eventual decay beyond AdS, including nonsupersymmetric Minkowski space. |
+| <a name="a08"></a>A08 | [Circle reductions and neutrino bounds](https://arxiv.org/abs/2107.00087v2) | **Debated** | 8/6/5 | Do realistic particle spectra avoid forbidden stable lower-dimensional AdS vacua after compactification? |
+| <a name="a09"></a>A09 | [Mixed anomalous dimensions](https://arxiv.org/abs/2006.01021v2) | **Unsolved** | 8/7/5 | When does consistency of a weakly coupled AdS dual impose a definite sign on mixed anomalous dimensions? |
+| <a name="a10"></a>A10 | [AdS moduli scale separation](https://arxiv.org/abs/2107.07546v2) | **Debated** | 9/7/5 | The lightest modulus cannot be parametrically heavier than the inverse AdS radius in the proposed setting. |
+
+<a name="area-c"></a>
+
+### Positive potentials, cosmology and consistency conditions
+
+| ID | Question or conjecture | Status | Scores | Statement and scope |
+| --- | --- | --- | --- | --- |
+| <a name="c01"></a>C01 | [No metastable de Sitter](https://arxiv.org/abs/2406.13751v2) | **Debated** | 10/7/3 | No controlled quantum-gravity vacuum is a metastable positive-energy minimum. Candidate string constructions remain central to the debate. |
+| <a name="c02"></a>C02 | [Original de Sitter gradient bound](https://arxiv.org/abs/1810.05506v2) | **Challenged** | 9/6/5 | Every positive potential obeys a uniform positive lower bound on its logarithmic gradient. Positive extrema including maxima challenge this form. |
+| <a name="c03"></a>C03 | [Refined de Sitter](https://arxiv.org/abs/1810.05506v2) | **Debated** | 10/7/4 | At positive potential either the gradient is sufficiently steep or the smallest covariant Hessian eigenvalue sufficiently negative relative to the potential. |
+| <a name="c04"></a>C04 | [Further refined de Sitter](https://arxiv.org/abs/1811.08889v2) | **Unsolved** | 7/7/6 | A weighted inequality combines a power of the normalized gradient with the minimum normalized Hessian eigenvalue. |
+| <a name="c05"></a>C05 | [Asymptotic de Sitter](https://arxiv.org/abs/2004.00030v2) | **Unsolved** | 9/8/5 | Positive potentials at infinite field distance obey a nonzero asymptotic slope bound within the controlled regime. |
+| <a name="c06"></a>C06 | [Strong asymptotic slope](https://arxiv.org/abs/2611.10116v1) | **Debated** | 9/8/5 | The stronger proposed threshold is 2/√(d−2) in canonical Planck units. Directional and full gradient versions differ. |
+| <a name="c07"></a>C07 | [No asymptotic acceleration](https://arxiv.org/abs/2306.17213v5) | **Debated** | 9/6/4 | Sustained accelerated expansion should be impossible in controlled asymptotic regimes. |
+| <a name="c08"></a>C08 | [Asymptotic acceleration implies de Sitter](https://arxiv.org/abs/2306.17213v5) | **Unsolved** | 8/6/4 | A lower-dimensional asymptotically accelerating solution would require a higher-dimensional metastable de Sitter vacuum. |
+| <a name="c09"></a>C09 | [Control of KKLT-type uplift](https://arxiv.org/abs/2406.13751v2) | **Debated** | 10/9/5 | Can one certify a candidate after stabilizing all moduli and bounding warping, loop and higher-derivative corrections? |
+| <a name="c10"></a>C10 | [No scale-separated quasi-de Sitter](https://arxiv.org/abs/2611.10116v1) | **Unsolved** | 9/8/5 | Can a weak-coupling regime have a shallow positive potential and a tower safely above the Hubble scale? |
+| <a name="c11"></a>C11 | [Trans-Planckian censorship (TCC)](https://arxiv.org/abs/1909.11063v5) | **Debated** | 9/5/4 | An initially sub-Planckian wavelength should never cross outside the Hubble radius during the allowed expanding history. |
+| <a name="c12"></a>C12 | [Anti-trans-Planckian censorship](https://arxiv.org/abs/2212.04517v3) | **Debated** | 7/5/4 | A proposed analogue for contraction limits modes entering the ultraviolet and constrains negative potentials. |
+| <a name="c13"></a>C13 | [Positive-potential field range](https://arxiv.org/abs/2305.07701v2) | **Partial** | 8/7/6 | Under tower and species assumptions the diameter of slowly varying positive regions grows at most logarithmically in the inverse potential. *The logarithmic estimate uses the species cutoff and emergent string inputs.* |
+| <a name="c14"></a>C14 | [Quantum breaking of de Sitter](https://arxiv.org/abs/2011.13956v2) | **Debated** | 8/5/3 | The number of Hubble times is proposed to be bounded by horizon entropy divided by light-species count. |
+| <a name="c15"></a>C15 | [Festina Lente](https://arxiv.org/abs/1910.01648v4) | **Debated** | 9/6/4 | Charged particles in quasi-de Sitter should satisfy a lower mass bound of order m² ≳ g·abs(q)·H·M_Pl in four dimensions. |
+| <a name="c16"></a>C16 | [Axionic Festina Lente](https://arxiv.org/abs/2206.03494v3) | **Unsolved** | 7/7/5 | The proposed dimensional reduction yields a vacuum-energy-dependent lower bound on instanton action times axion decay constant. |
+| <a name="c17"></a>C17 | [Thermal Festina Lente](https://arxiv.org/abs/2611.02559v1) | **Unsolved** | 7/5/4 | A thermal background can strengthen the discharge constraint on charged masses under vacuum domination. |
+| <a name="c18"></a>C18 | [Gravitino sound speed](https://arxiv.org/abs/2103.10437v2) | **Debated** | 7/5/4 | The proposed consistency condition excludes a vanishing gravitino sound speed in a controlled effective theory. |
+| <a name="c19"></a>C19 | [Four-dimensional null energy condition](https://arxiv.org/abs/2107.06900v2) | **Debated** | 8/5/3 | In the proposed M-theory setting a controlled description requires nonnegative null energy in flat or closed 4D cosmologies. |
+| <a name="c20"></a>C20 | [Positive Gauss–Bonnet coupling](https://arxiv.org/abs/2208.13360v1) | **Debated** | 7/6/5 | The proposal constrains the sign of the Gauss–Bonnet coefficient in the specified higher-dimensional holographic theories. |
+| <a name="c21"></a>C21 | [Dark dimension hypothesis](https://arxiv.org/abs/2205.12293v3) | **Debated** | 8/5/3 | Additional assumptions relating dark energy and a tower select a single mesoscopic extra dimension. |
+| <a name="c22"></a>C22 | [Tower mass versus scalar potential](https://arxiv.org/abs/2004.00030v2) | **Unsolved** | 8/8/5 | A proposed correspondence relates the falloff of tower masses to the scaling of the potential in controlled limits. |
+| <a name="c23"></a>C23 | [Exclusion of eternal inflation](https://arxiv.org/abs/1810.11002v2) | **Debated** | 8/5/4 | Do quantum-gravity bounds forbid self-reproduction near shallow positive maxima? The refined derivative condition alone leaves marginal regimes. |
+
+## Reproducing the work
+
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the Hodge calculations. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.

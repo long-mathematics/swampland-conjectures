@@ -1,0 +1,31 @@
+S01	The holographic argument requires a suitable boundary theory.
+S02	The holographic argument extends to higher forms under its bulk and boundary assumptions.
+S04	Holography gives a long-range case. The global group matters.
+S05	The boundary argument requires an additional condition on the CFT.
+W01	The perturbative bosonic string argument is restricted to its worldsheet assumptions.
+W02	The December derivation assumes a gravitational path-integral positivity condition.
+W05	The cited orbifold admits twice every vector.
+W06	Follows for each example satisfying W05, including the even-sublattice example.
+W22	The projected single-charge bound holds under the stated moduli-space hypotheses.
+G03	Finite volume holds in arithmetic locally symmetric examples.
+G08	The cited cases include marked torus moduli.
+G11	Controlled compactifications with finite cohomology give restricted examples.
+G12	See L03 for two different sets of six-dimensional inputs.
+G14	Definable period maps give a class of examples.
+G18	The perturbative result treats each fixed loop order in renormalizable theories.
+D01	Locally symmetric results assume compactifiability and spectrum conditions.
+D03	Examples and asymptotic bounds depend on the tower and normalization.
+D11	The Kähler limits studied include M-theory and type IIA on Calabi–Yau threefolds.
+D17	The two-dimensional result concerns a closing operator gap.
+E02	Tower-loop examples give scaling tests within a fixed prescription.
+E03	The cutoff definition affects comparisons of thresholds.
+F01	The fixed-norm self-dual theorem controls components and finite fibers.
+F02	Our F20 count treats a Hodge sublocus in a single family. The broader self-dual problem remains open.
+F10	Boundedness up to codimension one is known in elliptic settings with section and bounded index.
+F15	Some Shimura cases give CM points. The cited negative result assumes Zilber–Pink.
+L01	The argument above six dimensions uses supersymmetry and classification inputs.
+L03	Different assumptions give different upper bounds. See the research notes.
+L05	Probe-string bounds require hypotheses on the tensor sector.
+L06	The physical deduction uses the six-dimensional spectrum bounds.
+A05	The holographic bound applies to a class of superconformal spectra.
+C13	The logarithmic estimate uses the species cutoff and emergent string inputs.

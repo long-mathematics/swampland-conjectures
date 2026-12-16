@@ -1,16 +1,16 @@
 # First research notes
 
-15 December 2026 · [Catalog](CATALOG.md) · [Priority list](README.md)
+Updated 16 December 2026 · [Catalog](CATALOG.md) · [Priority list](README.md)
 
 ## Counting pairs
 
-**F20 · Conditional obstruction.** Grimm and Monnee [v3, §4.1, Conjecture 1 and Appendix A](https://arxiv.org/pdf/2311.09295v3#page=25) impose level at least three on an even-weight polarized integral variation. At fixed positive self-intersection L they count pairs (z,v), with z isolated in the Hodge tensor locus and v an integral middle Hodge class at z. They propose a bound by a constant times L^ε for every ε > 0. Their revision excludes a known issue with reduced level on special loci. The following is a separate multiplicity test.
+**F20 · Disproved here in a research draft.** [Proof](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Checks](verify_hodge.py) · [Verification scope](VERIFICATION.md)
 
-**Lemma.** Suppose a single eligible z contributes all vectors of a rank-r positive definite integral Hodge sublattice in its fiber, with r ≥ 3. Then infinitely many norms L have at least a constant times L^(r/2−1) distinct pairs at this one z.
+The [published conjecture, p. 23](https://doi.org/10.1007/JHEP08(2024)039) counts pairs. On a very general pencil through the Fermat sextic, the complete Hodge tensor locus is finite. Removing the other exceptional points leaves one point. The variation has level three. Its exceptional fiber has primitive Hodge rank 1,751. Even three of the 27 explicit orthogonal plane combinations suffice for a contradiction.
 
-**Argument.** Choose an integral basis of the sublattice. Take integer coordinates from B through 2B−1 in each direction. Positive definiteness puts the B^r vectors in a norm interval from cB² to CB², with positive constants depending only on the Gram matrix. There are at most O(B²) integral norms, so a shell contains at least a constant times B^(r−2) vectors. As B tends to infinity the selected norms escape to infinity. This contradicts the proposed bound for any ε strictly between zero and r/2−1. Dividing by a fixed finite stabilizer changes only the constant. The script checks small boxes for the identity form. The proof is the counting argument.
+[Baldi, Klingler and Ullmo](https://arxiv.org/abs/2107.08838v4) give algebraicity for the union of positive-period special subvarieties. The remaining special subvarieties have dimension at most 35 in the 461-dimensional parameter space. Projection away from the Fermat point lets us avoid all of them away from that point simultaneously. The argument works with analytic isolation and does not require the full Hodge locus conjecture.
 
-**What remains.** Establish an eligible point and the intended meaning of isolation. An isolated component of a countable union can differ from an isolated point in its analytic topology. For a primitive variation one needs rank three inside that variation. Counting only distinct z, imposing a moving quotient, or selecting a restricted set of fluxes changes the problem. We have not established an unconditional counterexample. A useful test family is a one-dimensional slice through a high-rank special fiber of a hypersurface family. Verify the generic adjoint level on the slice, Hodge tensors and isolation separately. The [positive-period-dimension theorem](https://arxiv.org/abs/2107.08838v4) leaves a zero-dimensional check.
+**Follow-up.** A repaired question could count distinct isolated base points carrying a class of norm L. In this example that number is at most one. A second direction is to obtain an explicit pencil over a number field, which the very general choice does not provide. See the [original conditional argument](https://github.com/long-mathematics/swampland-conjectures/blob/5d9f9d7b309220220b765c381a9205823a1f6b4a/NOTES.md#counting-pairs).
 
 ## Class S diameter
 

@@ -109,6 +109,7 @@
 - [2311.01501v1](https://arxiv.org/abs/2311.01501v1) · A Universal Pattern in Quantum Gravity at Infinite Distance
 - [2311.09295v3](https://arxiv.org/abs/2311.09295v3) · Finiteness Theorems and Counting Conjectures for the Flux Landscape
 - [2312.04619v2](https://arxiv.org/abs/2312.04619v2) · The Minimal Weak Gravity Conjecture
+- [2401.00470v2](https://arxiv.org/abs/2401.00470v2) · More on G-flux and General Hodge Cycles on the Fermat Sextic
 - [2402.19358v1](https://arxiv.org/abs/2402.19358v1) · A Rigorous Holographic Bound on AdS Scale Separation
 - [2404.12422v2](https://arxiv.org/abs/2404.12422v2) · Exact Flux Vacua, Symmetries, and the Structure of the Landscape
 - [2405.00083v2](https://arxiv.org/abs/2405.00083v2) · Density of States, Black Holes and the Emergent String Conjecture

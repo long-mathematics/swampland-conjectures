@@ -1,0 +1,53 @@
+# Swampland conjectures
+
+Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support.
+
+**16 December 2026** · Private research · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
+
+## Questions answered in our draft
+
+**Counting Hodge classes over one isolated point** · [PDF](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Exact checks](verify_hodge.py) · [Proof audit](VERIFICATION.md)
+
+[Grimm and Monnee, p. 23, equations (4.1)–(4.2)](https://doi.org/10.1007/JHEP08(2024)039) predict that for a polarized variation of even weight and level at least three, the number of pairs $(z,v)$ at self-intersection $L$ grows more slowly than every positive power of $L$. The point $z$ must be isolated in the locus of extra Hodge tensors.
+
+| Question | Status and argument |
+| --- | --- |
+| Can one such point support polynomially many classes? | **Yes. F20 is disproved in our draft.** A very general pencil through the Fermat sextic has level three. After deleting finitely many other exceptional fibers, the entire Hodge tensor locus consists of the Fermat point. Three explicit orthogonal classes already contradict the bound. |
+| How fast does the count grow in this example? | **Solved here for the exponent.** The primitive Hodge lattice has rank 1,751. For all sufficiently large $n$ we prove $N(288n)\ge c n^{1749/2}$. For all positive $L$ we prove $N(L)\le C L^{1749/2}\log(2L)$. |
+| Does the count of distinct isolated base points obey a subpolynomial bound? | **Unsolved in general.** In our family that count is always zero or one. The construction leaves the broader question open. |
+| Can the pencil be given explicitly over a number field? | **Open in this project.** The avoidance argument chooses a very general complex direction. The planes in the special fiber are explicit. |
+
+This is an AI-assisted research draft awaiting independent mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
+
+## Results by others
+
+These precise cases have answers even though their broader catalog questions may remain open.
+
+| Question | Resolution and scope |
+| --- | --- |
+| S01, S02, S04 and S05 in holography | [Harlow and Ooguri](https://arxiv.org/abs/1810.05338v2) exclude global symmetries and treat long-range gauge completeness under AdS/CFT hypotheses. Compactness uses an additional boundary condition. |
+| W04, W07 and W25 in toroidal orbifolds | **Disproved in general.** The [example near (4.31)](https://arxiv.org/abs/2201.08380v2) violates primitive-charge and lightest-particle requirements while twice every lattice vector works. |
+| W21 for general conformal field theories | **Disproved as proposed.** A [clockwork construction](https://arxiv.org/abs/2301.08262v3) defeats the uniform order-one starting charge. The projected three-dimensional result in W22 has narrower hypotheses. |
+| D17 in two dimensions | [A vanishing nontrivial primary dimension](https://arxiv.org/abs/2405.00674v2) forces infinite distance, exponential decay and a tower under the paper’s unitarity assumptions. |
+| F01 for fixed self-intersection | [Bakker, Grimm, Schnell and Tsimerman, Theorem 1.1](https://arxiv.org/abs/2112.06995v3) prove definability, properness over the base and finite fibers for the self-dual locus. Positive-dimensional components can still contain infinitely many points. |
+| F24 in positive period dimension | [Baldi, Klingler and Ullmo, Theorem 1.5](https://arxiv.org/abs/2107.08838v4) give algebraicity for the factorwise positive-period locus at level at least three. Corollary 1.6 covers the sextic family. |
+
+## Implications
+
+Read an arrow as a deduction with the stated hypotheses. It makes no assertion that the premise holds universally. The IDs link to the register below.
+
+@@relations
+
+**Where the arrows stop.** W05 does not give W04, as the orbifold example shows. WGC extremality and repulsive force differ in the presence of [massless scalar exchange](https://arxiv.org/abs/1906.02206v2). A finite-volume quotient need not have finite diameter. D03’s asymptotic slope does not specify D02’s onset scale. A02 by itself need not control the Kaluza–Klein gap in A04 if another tower is light. A positive maximum can violate C02 while satisfying C03. F01 at each fixed norm gives no growth bound as the norm varies, as our F20 example demonstrates.
+
+## Conjecture status and sources
+
+@@counts
+
+**Unsolved** means open in the works screened. **Partial** includes conditional arguments, verified subclasses and limited evidence, with the scope indicated in the row. **Debated** flags a formulation or interpretation still in dispute. **Disproved** applies to the version in that row. Reported counterexamples, conflicting preprints and our project draft carry separate labels. A linked source can motivate a follow-up question we formulated ourselves. The [full catalog](CATALOG.md) gives the first check for each question.
+
+@@register
+
+## Reproducing the work
+
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the Hodge calculations. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.

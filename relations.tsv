@@ -1,0 +1,25 @@
+W04 → W05 → W06 → W01	Full lattice to sublattice to tower to electric weak gravity. A finite-index subgroup contains a multiple of every lattice vector. Use one nontrivial charge lattice and the same extremality convention.	2201.08380v2
+W04 → W25	Coverage of all nonzero sites includes the primitive generator on each rational ray.	W04
+W07 → W01	A superextremal lightest charged particle is an electric witness.	W07
+W25 → W01	A superextremal smallest-charge particle is also a witness.	W25
+W26 → W01	A particle below the black-hole threshold satisfies the weaker existence requirement.	W26
+W03 → W01	For a single Abelian factor with antiparticles and an attained extremal support value, covering the unit interval supplies a superextremal state.	1402.2287v2
+S02 + S03 → S04	For compact gauge groups in the cited setting, exclude all the relevant topological operators, including non-invertible ones. Ordinary group-like one-form symmetry alone can miss representations.	2104.07036v2
+G03 → G04	An actually finite total volume bounds every ball. This uses the unregulated metric version.	2412.03640v3
+G10 → G09	At most one geodesic for all pairs includes the asymptotic pairs on the same marked space.	2405.11611v3
+G12 → G11	A common bound on the number of massless fields covers each regular theory in that class.	G12
+G17 → G16	Apply the common complexity bound to a single theory above the fixed positive cutoff.	2601.18863v3
+G17 → G15	The theory-space part of the sharp complexity proposal gives ordinary definability on that same cutoff domain.	2601.18863v3
+D03 → D01	The sharpened rate has a positive lower bound in fixed dimension greater than two.	2206.04063v1
+D07 → D03	Integrate the projected logarithmic slope along a unit-speed escaping geodesic for the same tower, using the decay-bound formulation of D03.	2308.01331v1
+D06 + D07 → D05	Density gives the lower support bound by continuity on directions for bounded tower gradients. This yields containment in the closed convex hull.	2308.01331v1
+D08 → D03	Take the maximum worldvolume dimension to be one, in the particle-tower case.	2407.20316v1
+E01 → E02	If the full kinetic term comes from the same tower loops in the same prescription, their sum gives the leading scaling.	2212.03908v2
+F14 → F13	Uniform finite-index support gives infinitely many multiples on every eligible rational ray. The particle interpretation must be the same.	2108.08309v1
+F05 → F04	A strict positive linear cost for generic full stabilization implies a linear lower bound on that subclass alone.	2010.10519v3
+L01 → L02	Restrict string universality to six dimensions and eight supercharges.	0906.0987v4
+A02 → A01	The exponent one half is positive. This implication applies to the supersymmetric sequences covered by A02.	1906.05225v2
+A07 → A06	An instability principle for every non-supersymmetric vacuum includes non-supersymmetric AdS vacua.	2102.01111v2
+C02 → C03 → C01	The gradient alternative suffices for the disjunction. At a smooth positive minimum the gradient vanishes and the Hessian has no negative eigenvalue. Assume a complete field set and positive constants.	1810.05506v2
+C04 → C03	For normalized gradient norm x and least normalized Hessian eigenvalue y, x^q − ay ≥ b with fixed positive a and b implies x^q ≥ b/2 or y ≤ −b/(2a). The refined bound must allow these constants.	1811.08889v2
+C06 → C05	The strong slope threshold is positive. Match the asymptotic region, gradient definition and normalization.	2306.17213v5
