@@ -6,7 +6,7 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 ## Questions answered in our draft
 
-**Counting Hodge classes over one isolated point** · [PDF](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Exact checks](verify_hodge.py) · [Proof audit](VERIFICATION.md)
+**Counting Hodge classes over one isolated point** · [PDF](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Exact checks](verify_hodge.py) · [Verification](VERIFICATION.md) · [Adversarial audit](HODGE-AUDIT.md)
 
 [Grimm and Monnee, p. 23, equations (4.1)–(4.2)](https://doi.org/10.1007/JHEP08(2024)039) predict that for a polarized variation of even weight and level at least three, the number of pairs $(z,v)$ at self-intersection $L$ grows more slowly than every positive power of $L$. The point $z$ must be isolated in the locus of extra Hodge tensors.
 
@@ -17,7 +17,7 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 | Does the count of distinct isolated base points obey a subpolynomial bound? | **Unsolved in general.** In our family that count is always zero or one. The construction leaves the broader question open. |
 | Can the pencil be given explicitly over a number field? | **Open in this project.** The avoidance argument chooses a very general complex direction. The planes in the special fiber are explicit. |
 
-This is an AI-assisted research draft awaiting independent mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
+The internal audit found no fatal gap and supplies the comparison of tensor conventions. This AI-assisted research draft awaits external mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
 
 ## Results by others
 

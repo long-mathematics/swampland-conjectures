@@ -2,6 +2,10 @@
 
 **16 December 2026** · [Proof](papers/isolated-hodge.pdf) · [Source](papers/isolated-hodge.tex) · [Checker](verify_hodge.py)
 
+## Follow-up audit
+
+The [adversarial audit](HODGE-AUDIT.md) checks the frozen proof, supplies the tensor comparison, and gives alternative arguments for isolation and connected monodromy. It also gives a six-plane contradiction. [Independent arithmetic checks](audit_hodge.py) cover the intersection and counting formulas. External review remains pending.
+
 ## Scope of the claim
 
 Checked the [journal formulation](https://doi.org/10.1007/JHEP08(2024)039), p. 23, equations (4.1)–(4.2) and Appendix A, against [arXiv v3](https://arxiv.org/abs/2311.09295v3), §4.1. Both count points of the bundle, including the class label, with the base point isolated in the extra-tensor locus. We use the revised version throughout. An earlier version counted connected components without the current isolation condition.
