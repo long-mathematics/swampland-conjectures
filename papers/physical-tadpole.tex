@@ -1,0 +1,731 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Charge and Stabilization on Calabi--Yau Fourfolds},pdfauthor={Christopher D. Long}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\tr}{\operatorname{tr}}
+\title{Charge and Stabilization on Calabi--Yau Fourfolds}
+\author{Christopher D. Long}
+\date{\small Research draft \qquad 16 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+On the Fermat sextic we give a shifted-quantized primitive Hodge flux of Hessian rank
+426 and charge $447/4$, three units above the available charge. A second flux
+has rank exactly 415 at charge $435/4$. A third has corank one and an isolated
+critical point of multiplicity three above budget. For resolved Borcea--Voisin
+quotients from a nodal sextic and six lines we exclude isolation within budget
+through four nodes for the full shifted lattice. The proof combines a projection
+argument at two with Poisson summation. On the elliptic model over $\mathbb P^3$
+we construct a transverse integral flux of rank at least 2336 at charge 944
+and an explicit full-rank flux above budget. The general physical problem remains open.
+\end{abstract}
+
+\section{Three different tests}
+We work with the free part of integral cohomology. We consider the classical supersymmetric Minkowski equations for complex structure.
+Write $m=h^{3,1}(X)$ and $Q(G)=\frac12\int_X G^2$. We distinguish the conditions
+\begin{align}
+ &G\in H^{2,2}(X,\R),\quad JG=0,\quad G+c_2(X)/2\in H^4(X,\Z),\label{eq:quant}\\
+ &Q(G)+N=\chi(X)/24,\qquad N\in\Z_{\ge0},\label{eq:budget}\\
+ &\rk(\partial_i\partial_j W)=m,\qquad W(z)=\int_X G\wedge\Omega(z).\label{eq:rank}
+\end{align}
+Here $J$ is Kähler, $G$ is transported flatly, and $\Omega$ is a local holomorphic
+generator of the top line. In F-theory one also needs a suitable elliptic fibration
+and transversality, in particular vanishing pairings with two base divisors and
+with the section and a base divisor in the usual section model \cite{quant,physics}.
+There are no claims about stabilizing Kähler or brane moduli.
+
+At a Hodge point $W=dW=0$. In a full local deformation space the top form and
+its first derivatives span $F^3$ by contraction with $\Omega$. Thus the reduced
+Hodge germ is the critical germ of $W$, since $W$ is constant along each local
+critical component through the point. Full rank implies isolation. Section~\ref{sec:jet}
+exhibits the failure of the converse.
+
+Bena, Blåbäck, Graña and Lüst \cite{bena} propose a linear charge cost and a
+refined slope greater than $1/3$ for large numbers of moduli in smooth F-theory
+compactifications. The distinction between a numerical extrapolation and that proposal
+matters. In the simply connected smooth projective elliptic class with a rational
+section, $m\le M_4$ by \cite[Corollary 1.3]{bds}. For nonzero $G$ satisfying
+\eqref{eq:quant}, positivity and integrality of $2G$ imply $Q\ge1/8$.
+If \eqref{eq:budget} also holds, the identity
+$\chi/24=(8+h^{1,1}+m-h^{2,1})/4$ improves this to $Q\ge1/4$. Hence
+$Q\ge m/(4M_4)$ in this class with budget. This yields no useful order-one slope.
+
+\section{Two charge certificates on the Fermat sextic}
+Let $X$ be $\sum_{j=0}^5x_j^6=0$ in $\mathbb P^5$, with hyperplane class $H$.
+Put $u=e^{\pi i/6}$, $r=\sqrt[3]{2}$ and
+$R=\C[x_0,\ldots,x_5]/(x_0^5,\ldots,x_5^5)$. We use the cycle formulas
+of Braun, Fortin, López Garcia and Villaflor Loyola \cite[Sections 2--4]{sextic}
+and the complete-intersection period formula \cite{vill}. The following
+normalization fixes every relative sign used in our certificates.
+A subscript permutation $a$ specifies the ordered variables $y_i=x_{a_i}$.
+
+For $h=(h_0,h_1,h_2)$ write $C_a^h$ for the primitive projection of the
+plane $y_{2j}=u^{2h_j+1}y_{2j+1}$, $0\le j<3$. Its polynomial is
+\[
+ P_C=\operatorname{sgn}(a)\prod_{j=0}^2
+ \sum_{l=0}^4 u^{(2h_j+1)(l+1)}y_{2j}^{4-l}y_{2j+1}^l .
+\]
+For $h=(h_0,h_1)$ put $z_i=y_i$ except
+$z_2=u^{2h_0}y_2$, $z_5=u^{2h_1}y_5$. The type-three surface is given by
+\[
+ z_0^2=r z_1 z_2,\quad z_3^2=r z_4 z_5,\quad
+ z_1^3+z_2^3+i(z_4^3+z_5^3)=0.
+\]
+Define $T_a^h$ as its primitive projection multiplied by $-\operatorname{sgn}(a)$.
+With $D(x,y,z)=x(x^2+r yz)(y^3-z^3)$ its polynomial is
+\[
+ P_T=3ir^2u^{2(h_0+h_1)}D(z_0,z_1,z_2)D(z_3,z_4,z_5).
+\]
+Indeed for $F=\sum f_jg_j$ take the Jacobian determinant in alternating
+row order $f_1,g_1,f_2,g_2,f_3,g_3$ divided by $6^3$.
+For a plane use the cofactor $\sum_{l=0}^5 x^{5-l}(\lambda y)^l$ for $x-\lambda y$. The binary determinant is
+$6\lambda\sum_{l=0}^4x^{4-l}(\lambda y)^l$.
+For the first two quadrics use $g=x^4+r x^2 yz+r^2 y^2z^2$.
+The determinant of the triple $(x^2-r yz,g,y^3+z^3)$ is $-18r D(x,y,z)$.
+The two final cubics are the sum and difference with factor $i$,
+giving the additional factor $-2i$. Coordinate changes contribute their determinant.
+This proves the formulas including the sign convention for $T$.
+
+Write $[\,\cdot\,]$ for the coefficient of $(x_0\cdots x_5)^4$. The pairing
+is $-\frac16[P P']$ by the residue formula, also normalized by a plane's
+primitive square $21-1/6=125/6$. In the degree-six monomial basis,
+the Hessian up to one common nonzero scalar is
+\[
+ A(P)_{ab}=[P x^{a+b}],\qquad Q=-[P^2]/12.
+\]
+A plane has degree one, a type-three surface degree twelve. As the projection
+subtracts $\deg(Z)H^2/6$ and $c_2=15H^2$, a signed plane count congruent
+to three modulo six suffices for the shift. Every class used here is primitive
+in the Lefschetz sense.
+
+\begin{thm}\label{th:main}
+The flux
+\begin{align*}
+ G_*={}&T_{305412}^{45}-T_{405123}^{24}+T_{045312}^{33}-T_{023145}^{21}+C_{012534}^{005}+C_{021534}^{115}\\
+ &+C_{012534}^{203}-T_{504213}^{33}+C_{012435}^{032}-C_{012534}^{530}+C_{021534}^{555}+C_{031524}^{353}\\
+ &+C_{012435}^{014}+C_{012534}^{503}+C_{031524}^{151}+C_{031524}^{311}-C_{031524}^{533}+C_{031524}^{351}\\
+ &+C_{012534}^{200}+C_{031425}^{530}-C_{031524}^{515}-C_{031425}^{542}-C_{031425}^{522}-C_{031425}^{524}\\
+ &+C_{031524}^{224}-C_{021534}^{222}-C_{012435}^{305}-C_{031524}^{020}-C_{012534}^{332}-C_{031425}^{350}
+\end{align*}
+satisfies \eqref{eq:quant} and \eqref{eq:rank} at charge $447/4$.
+The flux
+\begin{align*}
+ G_b={}&T_{305412}^{45}-T_{405123}^{24}+T_{045312}^{33}-T_{023145}^{21}-T_{504213}^{33}+C_{012435}^{014}\\
+ &+C_{012435}^{032}-C_{012435}^{040}+C_{012435}^{050}+C_{012435}^{145}-C_{012435}^{305}-C_{012435}^{323}\\
+ &+C_{012534}^{005}+C_{012534}^{023}+C_{012534}^{041}+C_{012534}^{043}+C_{012534}^{130}+C_{012534}^{154}\\
+ &+C_{012534}^{203}-C_{012534}^{332}+C_{012534}^{423}+C_{021534}^{115}-C_{021534}^{152}-C_{021534}^{222}\\
+ &+C_{021534}^{335}-C_{021534}^{442}+C_{021534}^{555}-C_{031524}^{020}+C_{031524}^{115}+C_{031524}^{151}\\
+ &+C_{031524}^{154}+C_{031524}^{155}-C_{031524}^{240}-C_{031524}^{313}+C_{031524}^{335}-C_{031524}^{442}\\
+ &-C_{031524}^{533}+C_{031524}^{555}
+\end{align*}
+satisfies \eqref{eq:quant} and \eqref{eq:budget} with $N=0$ and Hessian rank
+exactly 415.
+\end{thm}
+\begin{proof}
+The signed plane counts are $3$ and $9$. Exact multiplication gives
+$[P^2]=-1341,-1305$ respectively. Store coefficients in the basis
+$r^i u^j$, $0\le i<3$, $0\le j<4$, using $r^3=2$ and $u^4=u^2-1$.
+Sum products at complementary exponents. For rank read coefficients at
+$\mathbf 4-a-b$ with out-of-range entries zero, in lexicographic order
+of degree-six monomials. The computations in \texttt{sextic.py} give
+\[
+\begin{array}{rrrrr}
+\toprule
+ p&r&u&\det A(G_*)\bmod p&\rk A(G_b)\bmod p\\\midrule
+109&57&101&88&415\\
+157&62&22&8&415\\
+229&52&140&168&415\\\bottomrule
+\end{array}
+\]
+Each row is a valid specialization since the cubic and cyclotomic fields
+have coprime degrees. Each modular rank is a lower bound. Independently,
+\texttt{jacobian.py} reconstructs the cycle polynomials directly from the
+defining equations modulo 1021.
+
+For the upper bound write $p_a$ for the coefficient of $x^a$ in $P(G_b)$.
+Exact reduction gives $p_a\in\Z[u]$ and
+$p_{\mathbf4-a}=-\overline{p_a}$, checked in \texttt{exact\_rank.py}.
+Conjugation commutes with each embedding of $\Q(u)$, so in each embedding
+$\sum_a|p_a|^2=1305$. A row uses each coefficient at most once.
+By Hadamard every minor $D$ of order 416 has absolute value at most
+$1305^{208}$ in all four embeddings.
+
+Use the largest 170 primes below $10^4$ congruent to 1 modulo 12, with
+product $L>1305^{208}$. For each prime use all four primitive twelfth roots.
+The rank in all 680 reductions is 415 (\texttt{upper.cpp}). It follows
+that $D\in L\Z[u]$, since the defining polynomial splits with distinct
+roots modulo every prime used. A nonzero $D$ would have absolute norm at
+least $L^4$, a contradiction. The computation reduces the trailing matrix
+every 16 columns, keeping entries below $10^4+16\cdot10^8<2^{31}$.
+\end{proof}
+
+This full-rank charge improves the example $587/4$ in \cite[Section 7]{sextic}.
+It gives $Q/m=149/568$ and exceeds $\chi/24=435/4$ by three.
+Thus the unbudgeted numerical inequality
+$Q>m/3$ fails on this smooth fourfold. The sextic has Picard rank one, ruling
+out an elliptic fibration by the pullback of an ample base divisor. The budget
+witness gives $Q/\rk A=87/332$ for partial stabilization. Its 11-dimensional kernel
+does not by itself decide isolation.
+
+\begin{lem}\label{lem:near}
+Consider the 3240 planes obtained by choosing an unordered matching,
+ordering each pair increasingly and choosing its three phases.
+Take the 3240 type-three labels obtained by placing 0 in the first
+triple and ordering the last two entries of each triple increasingly.
+A move adds either a plane difference or a signed type-three class
+from these lists. No sequence of at most two moves from $G_*$ reaches
+the budget, irrespective of rank.
+\end{lem}
+\begin{proof}
+Measure increments in units of $1/6$ of charge and put $g_{ij}=6(C_i,C_j)$,
+$d_i=6(G_*,C_i)$. A plane difference has increment
+$z_{ij}=125+d_i-d_j-g_{ij}$ for $i\ne j$. Its minimum is $-6$.
+The off-diagonal $g_{ij}$ lie in $\{-25,-1,5\}$. Two differences
+with opposite entries cancelling reduce to at most one difference.
+Otherwise their cross term
+$g_{ik}+g_{jl}-g_{il}-g_{jk}$ is at least $-60$.
+The target is an increment at most $-18$, so the two individual
+increments must sum to at most 42 and each must be at most 48.
+There are 6124 such individual differences. Among 71206 unordered
+pairs with repetition passing the sum test, none reaches the target.
+
+A signed type-three move has minimum increment 126. Two such moves,
+excluding cancellation, have minimum 126 for equal signs and 78 for
+opposite signs. Since $|6(T_i,C_j)|\le24$, a mixed pair has increment
+at least $126-6-48$. For reproducibility, \texttt{neighbors.py} evaluates
+the pairings by complementary products at $(p,r,u)=(2113,152,1047)$.
+Six times each pairing is integral. Cauchy--Schwarz in the positive
+primitive Hodge space gives an absolute bound
+$6\sqrt{(447/2)96}<2113/2$ for all entries required, using the
+type-three square 96 from the displayed polynomial. Thus centered
+residues give the exact integers.
+\end{proof}
+The lemma is local to one flux and the specified moves. In particular
+it leaves open larger changes of planes and other integral Hodge classes.
+
+\section{A nonlinear obstruction at corank one}\label{sec:jet}
+\begin{thm}
+There is a shifted-quantized primitive Hodge flux on the same sextic of charge
+$495/4$ with Hessian rank 425 and local critical algebra of length three.
+\end{thm}
+\begin{proof}
+Use
+\begin{align*}
+G_d={}&-T_{504213}^{54}-T_{302415}^{43}-T_{201435}^{21}
+ +T_{012345}^{00}+T_{014523}^{12}+T_{302415}^{21}\\
+ &-C_{051324}^{233}-C_{031524}^{020}+C_{031524}^{230}+C_{031524}^{410}
+ +C_{051324}^{140}+C_{051324}^{320}+C_{051324}^{500}.
+\end{align*}
+The signed plane count is three. The preceding calculation gives
+$[P^2]=-1485$ and rank 425 modulo 109. The file \texttt{kernel.txt} gives
+the 19 nonzero coordinates of a characteristic-zero null vector $v$. Each
+entry lists the twelve integer coefficients in increasing order of $4i+j$.
+The program \texttt{nonlinear.py} checks $Av=0$ exactly and verifies that
+coordinate 2 (starting at zero) survives modulo 109. Use the other 425
+coordinates as a complement with invertible Hessian $A_0$.
+
+Deform the equation by adding the degree-six basis monomials with variable
+coefficients. Normalize $W''=A$ at the origin and put $D_k=(-6)^{k-2}W^{(k)}$.
+To evaluate a monomial of total exponent vector $b$ in $D_k$, replace each
+$b_i\ge6$ successively by $b_i-6$ and multiply by the old $b_i-5$.
+Pair the reduced monomial with $P$ by the socle coefficient, giving zero
+unless it has degree twelve and exponents at most four. Indeed differentiation
+gives $(-1)^k k!$ at pole order $k+1$. Griffiths reduction at pole order $j$
+divides by $6(j-1)$ and differentiates the residual numerator after factoring
+$x_i^5$. A remaining exponent five kills the term. Only pole order three
+in the reduced Fermat basis pairs with a middle Hodge class. These factors
+give the stated normalization.
+
+Exact contraction gives $D_3(v,v,v)=0$. Put $L=D_3(v,v,-)$ on the complement.
+After solving the complementary critical equations, the fourth derivative
+in the kernel coordinate, multiplied by 36, is
+\[
+ D_4(v,v,v,v)-3L^tA_0^{-1}L .
+\]
+This follows by substituting the quadratic term
+$-A_0^{-1}W'''(v,v,-)s^2/2$ in the complementary coordinates.
+The two terms reduce to 0 and 48 respectively at $(109,57,101)$.
+Their difference is 61 modulo 109. Thus the one-variable germ starts in
+degree four, so its derivative has order three. The analytic implicit
+function theorem proves the assertion.
+\end{proof}
+This is an example of higher-order isolation above budget. It leaves one
+quadratically massless direction. Restricting to the straight kernel line
+alone misses the correction from the other fields.
+
+\section{A charge obstruction for double planes}
+Let $S_1$ be the K3 double plane branched over an irreducible sextic with
+$n$ ordinary nodes and no other singularities, $0\le n\le5$. Let $S_2$ be the
+double plane branched over six lines in general position. In each case blow
+up the crossings before taking the cover. The branch divisor is twice the
+anticanonical class. Write $\iota_i$ for the deck involutions, $R_i$ for
+their fixed divisors, and $V_i$ for the integral anti-invariant second
+cohomology. Blow up $S_1\times S_2$ along $Z=R_1\times R_2$ by $b:\widetilde
+X\to S_1\times S_2$, and take the quotient by the lifted diagonal involution
+$\pi:\widetilde X\to Y$. We work in the full local deformation space of $Y$.
+
+Write $U$ for the component of $\pi^*G$ in
+$b^*(V_{1,\R}\otimes V_{2,\R})$, suppressing $b^*$ when convenient.
+Put $Q_U=U^2/4$. A pure tensor-sector flux means $\pi^*G=U$, allowing
+tensors of any matrix rank. All ranks of $U$ below are matrix ranks.
+
+\begin{thm}\label{th:bv}
+For any flux satisfying \eqref{eq:quant}--\eqref{eq:budget}, isolation
+is impossible for $0\le n\le4$. For $n=5$ isolation requires
+$Q\in\{5,6\}$ and $Q_U>4$. If in addition $\pi^*G=U$, it requires
+$\rk U\ge3$. In all these families isolation is equivalent to full
+complex-structure Hessian rank.
+\end{thm}
+
+\paragraph{Geometry.}
+The fixed sets are a genus $10-n$ curve and six rational curves.
+The standard resolved quotient construction \cite{bv} is smooth since locally
+the action in a normal blowup chart negates only the exceptional coordinate.
+The product volume form has a simple zero on the blowup exceptional divisor
+and descends without zeros. There are no invariant lower holomorphic forms.
+The complement of $Z$ upstairs is simply connected by general position.
+The meridian of the branch divisor generates the fundamental group of the
+free quotient and contracts in $Y$. Thus $Y$ is simply connected.
+The blowup contributes $H^2(Z)(-1)$ to middle cohomology, all of type
+$(2,2)$. Taking invariants shows that all of $H^{3,1}$ comes from
+$V_1\otimes V_2$. The dimensions of the two period domains are $19-n$ and
+4. Local Torelli for K3 surfaces restricted to involution-preserving
+deformations identifies the germs with the domains of oriented positive
+planes. Indeed the fixed germ in the K3 deformation space corresponds to
+period lines in the negative eigenspace. An invariant polarization stays
+ample locally. The tensor product of the top lines has an isomorphic top
+differential, so these deformations give all deformations of $Y$ by local
+Torelli and unobstructedness. In particular
+\[
+ m=23-n,\qquad \chi(Y)=\tfrac12(24^2+3(2n-18)12)=36(n-1).
+\]
+The Euler formula follows by adding the exceptional $\mathbb P^1$ over
+each fixed point of the diagonal action in the quotient. The tensor summand
+is primitive since invariant divisor classes pair trivially with anti-invariant
+classes on the respective factors, and the latter restrict trivially to each
+fixed curve. More explicitly, the other summands are the two factor
+top classes, $I_1\otimes I_2$ for the invariant second cohomologies $I_i$,
+and the exceptional contribution. They stay of type $(2,2)$ over this
+whole germ. Thus only $U$ enters the Hodge equations. The divisor space
+upstairs, after taking diagonal invariants, is generated over $\Q$ by the invariant divisors and exceptional
+components. Consequently $U$ descends
+rationally and its descent is primitive for the same Kähler class as $G$.
+The remaining part of $G$ is also primitive. Orthogonality and the
+Hodge--Riemann relations downstairs give $0\le Q_U\le Q$.
+
+\paragraph{Isolation.}
+Use the quadratic form on $V_1$ and half the quadratic form on $V_2$.
+Denote the linear map associated to $U$ by $F:V_{2,\R}\to V_{1,\R}$ and the adjoint
+by $F^\dagger$. The weight-four Hodge condition is exactly that $F$ preserve
+the plane and orthogonal-complement splittings and on the positive planes
+be complex linear. This follows by pairing with a vector of type $(2,0)$
+on the second factor. On the planes $F$ is either zero or an oriented
+similarity. In the zero case the first plane can move in $\ker F^\dagger$,
+which has dimension at least $21-n-6>2$. Otherwise let $\lambda>0$ be the
+squared similarity ratio. The second plane lies in the $\lambda$-eigenspace
+of $F^\dagger F$, and the first plane is its oriented image. Conversely any
+nearby positive plane in this eigenspace works. The eigenvalue is locally
+constant along solutions since it lies in a finite spectrum. The operator
+is diagonalizable with nonnegative spectrum by the two definite blocks.
+If the eigenspace is larger than two, there is a positive-dimensional family.
+If its dimension is two, the linearized conditions give zero tangent space:
+differentiating the eigenplane equation in graph coordinates gives
+$(F^\dagger F-\lambda)\dot P=0$ on the complement, and the image condition
+then fixes the first plane. These equations hold to first order whenever
+the Hodge equations do, by composing the two linearized block conditions.
+Their tangent space is the Hessian kernel. This proves the isolation assertion.
+
+\paragraph{Lattices and the shift.}
+Let $I_i$ be the invariant lattices. They are generated by pullbacks of
+divisors of the rational bases and the branch components upstairs.
+Indeed every invariant integral class is of type $(1,1)$ and its line bundle
+is invariant since $\operatorname{Pic}^0=0$. Rescale the lift of the
+involution to square to one. Twist by ramification components to make all
+stabilizer actions on the fibers trivial, then descend (locally use an
+invariant trivializing section obtained by averaging). For $S_1$ the
+ramification class is pulled back, hence $I_1$ has Gram matrix
+$2\operatorname{diag}(1,-1,\ldots,-1)$ of rank $n+1$. For $S_2$ adjoining
+the halves of the six strict transforms to the pullback lattice increases
+its index by $2^5$: modulo two their exceptional coordinates are the six
+vertex stars of the complete graph on six vertices, with only the all-ones
+relation, also zero in the line coordinate. Thus $|\disc I_2|=2^6$.
+Unimodularity of K3 cohomology identifies the discriminant groups of $I_i$
+and $V_i$, which are elementary 2-groups since twice any vector splits
+integrally into its two eigenspace parts. Hence $|\disc V_1|=2^{n+1}$ and
+$V_2$ has Gram matrix $2B$ with $B$ integral unimodular of signature $(2,4)$.
+Neither $R_i$ is twice an integral class. For $S_1$ use the coefficient 3
+of the line class. For $S_2$ the all-ones exceptional vector of the
+anticanonical class is not a cut of the complete graph. Divisibility in full
+cohomology would imply divisibility in the invariant lattice.
+
+Let $\sigma$ be the lift of $(\iota_1,1)$ to the blowup. It induces
+an automorphism of $Y$, so $\pi^*c_2(Y)$ is fixed. It acts by minus one
+on the tensor summand and by plus one on all other diagonal invariants,
+including the exceptional term by functoriality of the blowup decomposition.
+Thus
+\[
+ W=2U=(1-\sigma^*)\pi^*(G+c_2(Y)/2)\in V_1\otimes V_2.
+\]
+Here the product cohomology is an integral direct summand upstairs and
+the anti-invariant sublattices are primitive. Contracting its product
+component against an integral functional in the second factor shows that
+each column of $W$ belongs to $(1-\iota_1^*)H^2(S_1,\Z)$.
+Indeed a functional on $V_2$ extends integrally, and we take the
+$H^2\otimes H^2$ component before contracting. In particular each column
+pairs evenly with $V_1$.
+
+For $\pi^*G=U$ one has the stronger necessary condition
+\begin{equation}\label{eq:parity}
+ W\equiv R_1\otimes R_2\pmod 2
+ \quad\text{in the full product lattice}.
+\end{equation}
+Indeed, writing $E$ for the exceptional divisor, the double cover tangent
+formula gives $c_2(\widetilde X)=\pi^*c_2(Y)+2E^2$.
+For the blowup of a codimension-two complete intersection in a variety
+with trivial canonical class,
+$c_2(\widetilde X)=b^*(c_2(S_1\times S_2)+[Z])$.
+This follows by expanding the blowup factor
+$(1+E)\prod_{j=1}^2(1+D_j-E)/(1+D_j)$ through degree two
+and using $(D_1-E)(D_2-E)=0$ for the pullbacks of the two defining
+divisors. The product's second Chern class is even. The blowup pullback is
+an integral direct summand and the two eigensublattices are primitive.
+This proves \eqref{eq:parity}. Only necessity is used here.
+
+\paragraph{A determinant inequality.}
+Assume isolation. Let $L_i$ be the saturated rational supports of $W$ in the
+two lattices, of common rank $2\le k\le6$, and let $K_i=L_i^\perp$
+inside $V_i$. Both supports contain the period planes, so $K_i$ are negative
+definite. In the first factor use the original pairing and in the second use
+$B$. Write $A,D$ for the resulting Gram matrices of $L_1,L_2$ and
+$d_1,d_2$ for their absolute determinants. Let $M$ be the coefficient matrix
+of $W$ in their bases. Set $j=\rk_{\mathbb F_2}(M\bmod 2)$.
+By Smith form $2^{k-j}\mid\det M$. The positive eigenvalues of
+$M^t A M D$ have sum $8Q_U$, since $W^2=16Q_U$ with the original
+pairings. Their product is $d_1d_2(\det M)^2$. The arithmetic-geometric
+mean gives
+\[
+ d_1d_2\le4^j(2Q_U/k)^k.
+\]
+The supports are saturated, so the column parities give $j$ independent
+vectors of $L_1/2L_1$ pairing evenly with $V_1$. Their annihilator
+in $\operatorname{Hom}(L_1,\Z)$ modulo two has index $2^j$. Since the
+image of $L_1$ under pairing has index $d_1$ and the kernel on $V_1$
+is $K_1$, we obtain
+\[
+ [V_1:L_1\oplus K_1]\le d_1/2^j,\qquad
+ |\disc K_1|\le 2^{n+1}d_1/4^j.
+\]
+The two powers of four cancel. This is why no assumption about integral
+splitting of a general shifted flux is needed. Unimodularity
+on the second side gives $|\disc K_2|=d_2$. Neither complement contains
+an original K3 root, since a $(1,1)$ class of square $-2$ is effective up
+to sign by Riemann--Roch and cannot be orthogonal to an invariant ample
+class. Thus $-K_1$ is even of minimum at least four and $-K_2$ has minimum
+at least two in the halved form. The classical Hermite constants in
+dimensions one through four \cite{cs} give
+$d_2\ge b_k$ where $(b_2,\ldots,b_6)=(4,4,3,2,1)$, using integrality.
+We obtain the necessary inequality
+\begin{equation}\label{eq:bound}
+ \boxed{|\disc K_1|\le \frac{2^{n+1}}{b_k}(2Q_U/k)^k,\qquad
+ \rk K_1=21-n-k.}
+\end{equation}
+
+\begin{lem}\label{lem:pack}
+In ranks $10,11,12,13,14,15$, the determinants of even positive definite
+integral lattices of minimum at least four exceed respectively
+$363,366,343,320,282,235$.
+\end{lem}
+\begin{proof}
+Here are finite rational certificates using the Poisson method of
+Cohn and Elkies \cite{ce}. For rank $d$ put $\alpha=d/2-1$. Take the
+first decimal in \texttt{cut}$d$ as $t$ and the others as $c_j$, starting
+at zero, all as exact rationals. Form
+\[
+ P_s(X)=\sum_j s^jc_j L_j^\alpha(X)/\binom{j+\alpha}j,\qquad s=\pm1.
+\]
+The function $e^{-\pi t |x|^2}P_+(2\pi t |x|^2)$ has Fourier transform
+$t^{-d/2}e^{-\pi |y|^2/t}P_-(2\pi |y|^2/t)$, by the Laguerre generating
+series and the Gaussian transform. The certificate verifies
+$P_+(0)>0$, $P_+(4\pi t i)<0$ for integral $i\ge2$, and $P_->0$
+on the nonnegative axis. Only even squared lengths occur.
+Poisson summation therefore gives
+$\det(\mathrm{Gram})\ge t^{-d}(P_-(0)/P_+(0))^2$.
+The integer parts of these six rational bounds are the six stated numbers,
+each with positive fractional part.
+
+For reproducibility, \texttt{packing.py} encloses $\pi$ between
+$3.14159265358979323846$ and the next decimal at that precision
+(also obtained by the alternating arctangent series in Machin's formula).
+It checks $2\le i\le100$ coefficientwise with interval bounds,
+then all Taylor coefficients at the lower endpoint for $i=100$ are negative.
+For $P_-$ all Taylor coefficients at 200 are positive. On $[0,200]$
+bisect recursively, translating to each left endpoint and bounding below by
+the constant plus the negative terms evaluated at the right endpoint in
+translated coordinates. The test terminates using rational arithmetic.
+\end{proof}
+
+\paragraph{Applying the bounds.}
+For $n=0,1$ the budget is nonpositive. For the other cases the table
+gives upper bounds from \eqref{eq:bound}, rounded upwards.
+\[
+\begin{array}{c|c|rrrrr}
+\toprule n&Q_U\text{ at most}&k=2&3&4&5&6\\\midrule
+2&1.5&5&2&1&1&1\\
+3&3&36&32&27&20&16\\
+4&4.5&162&216&274&303&365\\
+5&4&256&304&342&336&360\\\bottomrule
+\end{array}
+\]
+Every entry contradicts Lemma~\ref{lem:pack} at the corresponding rank or
+the elementary bound $(2\pi)^d/\Gamma(d/2+2)^2$ for ranks 16 and 17
+(exceeding 44 and 28). For the latter bound the translates of
+$\max(1-|x|^2/2,0)$ sum to at most one by the pairwise squared-distance
+identity for the contributing centers. Integrate over a cell and square.
+
+For $n=5$ the fourth row applies whenever $Q_U\le4$, so the only
+remaining total charges are 5 and 6. Now assume $\pi^*G=U$.
+By \eqref{eq:parity} and primitivity of the lattice inclusions, $j=1$.
+If $k=2$, both
+supports are the period planes and $M^t A M=4Q D^{-1}$ by similarity.
+A nonzero column modulo two is congruent to $R_1$ in the K3 lattice,
+so its norm is $-R_1^2=-(18-2n)$ modulo eight: add it to $R_1$ and square
+the resulting twice-integral vector, using orthogonality and evenness.
+Likewise a nonzero row modulo two has $D$-norm congruent to
+$-R_2^2/2=6$ modulo four. Also $A$ has even entries by the column
+divisibility and even diagonal in rank two. Reduce both binary Gram matrices
+to $(a,h,c)$ with $0\le2h\le a\le c$ and determinant $ac-h^2$.
+We have $d_1\le Q^2$, $4\le d_2\le4Q^2/d_1$.
+The resulting list is empty for 5 and consists only of
+$A=4I_2,D=3I_2$ for 6. To reproduce this enumeration, for a desired
+column norm $l$ loop over $d_1 y^2\le al$ and solve
+$(ax+hy)^2=al-d_1y^2$, then check the cross term and the two congruences
+(\texttt{binary.py}). The surviving $d_1=16$ would give
+$|\disc K_1|\le256$ in rank 14, again impossible. This proves
+Theorem~\ref{th:bv}.
+
+The rank-two exclusion uses the pure-sector parity. For a general
+flux with five nodes, the column divisibility argument does not supply
+the two prescribed norm residues, so this exclusion remains restricted
+to the pure sector.
+
+\section{Hodge classes on the elliptic model}
+Consider the resolved diagonal degree-24 hypersurface
+\[
+ \sum_{i=0}^3 x_i^{24}+y^3+z^2=0\quad\text{in }\mathbb P(1,1,1,1,8,12).
+\]
+This is the Weierstrass example over $\mathbb P^3$ of \cite[Section 5]{bena}
+at a symmetric point, with $m=3878$ and $\chi/24=972$. Lüst and Wiesner
+\cite{lw} study the symmetric family using a nonzero superpotential. Here
+we impose $W=0$. For the Galois issue in weighted examples see also \cite{fg}.
+
+\begin{thm}
+On this resolution there exists an integral primitive $(2,2)$ class orthogonal
+to divisor products whose complex-structure Hessian has rank 3878.
+\end{thm}
+\begin{proof}
+Use the weighted residue description \cite[Theorem 1.2]{tu}. The singular
+stratum of the ambient space meets the hypersurface in one point
+of type $\frac14(1,1,1,1)$. The resolution replaces it by $\mathbb P^3$
+with normal bundle $\mathcal O(-4)$, as follows from the scalar quotient
+cone. Pullback injects rational middle cohomology, adding one middle class:
+the link is a rational homology sphere and the exceptional neighborhood
+retracts to $\mathbb P^3$. This new class and the ambient middle class are
+invariant under the diagonal group. The same resolution works over the
+polynomial deformations near the diagonal point with the pure $y,z$ terms
+fixed. The new class contributes no $(3,1)$ direction.
+
+The ring is $\C[x_0,\ldots,x_3,y]/(x_i^{23},y^2)$, with $y$ of weight eight.
+For the monomial indexed by $b=(b_0,\ldots,b_3,b_4)$ put
+\[
+ a(b)=(b_0+1,\ldots,b_3+1,8(b_4+1),12).
+\]
+The diagonal scaling character of its residue is given by this vector
+modulo 24, including the shift from the volume form. These are distinct
+characters of the product of the four order-24 groups and the groups of
+orders three and two, trivial on the grading subgroup. The sum of least
+positive residues divided by 24 equals the pole order. Thus a degree-48
+monomial belongs to an orbit entirely of type $(2,2)$ precisely when
+\[
+ \sum_j [t a_j(b)]_{24}=72\qquad(t=5,7,11).
+\]
+Together with 1 and their negatives these are all units. Summing the
+character projectors over these orbits gives a rational projector, since
+the group acts on Betti cohomology over $\Q$. Its image is all of type
+$(2,2)$. None of its characters is trivial. The two divisor directions
+are fixed by the diagonal group, so the image pairs trivially with every
+divisor product. This gives primitivity and the usual section and base
+transversality. The smooth Weierstrass model has even $c_2$ \cite{quant}.
+
+There are 3878 degree-24 monomials, 15562 of degree 48 and 5008 surviving
+the orbit test. By differentiating the top residue twice, the matrix of
+the second variation paired with a class in this rational space has entries
+$w_{b+c}$ for degree-24 monomials $b,c$. Out-of-ring sums and excluded
+orbits receive zero. The remaining values are independent coordinates
+over $\C$: the polarization pairs inverse characters perfectly and the
+allowed set is closed under inversion. This description also follows by
+varying the Fermat cover with the last two coordinates raised to powers
+eight and twelve. The first derivatives span all of $H^{3,1}$.
+
+It suffices to show the determinant polynomial is nonzero. A specialization
+of its 5008 variables over $\mathbb F_{1009}$ yields determinant 593.
+The order and values are fixed by \texttt{weighted.py}, which enumerates
+the exponent of $y$ first and then the first three exponents increasingly,
+using Python's \texttt{Random(4242).randrange(1009)} successively.
+The program \texttt{wrank.cpp} performs elimination with row swaps.
+It reduces the trailing matrix every 512 columns, so the intermediate
+entries are bounded by $1008+512\cdot1008^2<2^{31}$. The determinant
+therefore does not vanish identically over $\C$. Rational points of
+the rational Betti space are Zariski dense. Choose one off the determinant
+hypersurface and clear denominators.
+\end{proof}
+
+The specialization tests a polynomial identity. It gives no integral
+period coordinates or estimate for the norm of the rational point after
+clearing denominators. The remaining question is whether the shifted
+lattice contains a class off this hypersurface with $Q\le972$.
+
+\subsection{Integral cycles and their charges}
+Here is a separate construction giving explicit Betti classes. Write $B$
+for the base hyperplane and $Z$ for the zero section on the resolution.
+Set $v=\exp(2\pi i/48)$. For $(i,j,k,l)$ a permutation of $0,1,2,3$
+with $i<j$ and $0\le h<24$, $0\le a<3$, $0\le d<2$, take the surface
+\[
+ S:\quad x_j=v^{2h+1}x_i,\qquad y=v^{8(2a+1)}x_k^8,
+ \qquad z=v^{12(2d+1)}x_l^{12}.
+\]
+It is a plane mapped isomorphically to a base plane and avoids the
+exceptional point before resolution. Define $G_S=S-BZ-4B^2$.
+Since $Z^2=-4BZ$ by adjunction, $B^3 Z=1$, $S B^2=1$ and $SZ=0$,
+$G_S$ pairs trivially with every divisor product. This proves both
+primitivity and transversality. Integrality suffices for the shift here.
+As a check, the normal bundle of $S$ has total Chern class
+$(1+H)(1+8H)(1+12H)/(1+24H)$ for $H=B|_S$, giving $S^2=188$
+and $Q(G_S)=92$.
+
+\begin{thm}
+Number the surfaces in lexicographic order of $(i,j,k,l,h,a,d)$ starting
+at zero. For each list take the sum of the indicated $G_S$.
+The first list gives charge 944, $N=28$ and Hessian rank at least 2336.
+The second gives charge 2120 and Hessian rank 3878.
+\begin{align*}
+ I={}&(557,747,1445,1517,801,485,1258,166,274,1222,690,582,414,366),\\
+ J={}&(880,162,674,1503,598,1272,66,1620,619,57,89,627,1119,1252,\\
+ &\hspace{1em}738,474,774,38,833,35,1239,1572,1156,1200,509,468,1440).
+\end{align*}
+\end{thm}
+\begin{proof}
+For each surface form a polynomial $P_S$ in the weighted ring above.
+For $1\le r\le23$ and $1\le m\le2$ include the monomial
+\[
+ x_i^{r-1}x_j^{23-r}x_k^{8m-1}x_l^{11}y^{2-m}
+ \quad\text{with coefficient}\quad
+ \operatorname{sgn}(i,j,k,l)\,v^{(2h+1)r+8(2a+1)m+12(2d+1)}.
+\]
+For a sum $P$ use brackets for the coefficient of $(x_0x_1x_2x_3)^{22}y$.
+Then
+\[
+ Q=-2[P^2],\qquad A_{bc}=[P x^{b+c}]
+\]
+up to one common nonzero Hessian factor. Here the multi-index includes $y$.
+
+To see the normalization, use the finite degree-96 map from the ordinary
+degree-24 Fermat fourfold given by $y=Y^8$, $z=T^{12}$. Work first
+over the singular weighted hypersurface. Its middle class
+$S-4H^2$ for $H=c_1(\mathcal O(1))$ rational pulls back on the resolution
+to $G_S$. Indeed $4H$ is Cartier, and pulls back to $4B+Z$ by restriction
+off the section and then to the section. Thus $4H^2$ pulls back to
+$4B^2+BZ$. These pullbacks scale pairings by the degree, by the
+projection formula on rational fundamental classes.
+
+On the ordinary cover the inverse image of $S$ is the sum of 96 planes,
+with multiplicity one at their generic points. The pullback of $4H^2$
+subtracts exactly their ambient projections. Apply the plane calculation
+of Section 2 in degree 24 with ordered variables $(x_j,x_i,Y,x_k,T,x_l)$.
+The permutation sign is the one displayed above. Summing over all eighth
+and twelfth roots leaves only the multiples of eight and twelve in the
+two phase exponents. Thus the primitive polynomial upstairs is
+$96Y^7T^{11}P_S(x,Y^8)$. The pairing upstairs is $-1/24$ times the
+ordinary socle coefficient, by the same residue formula. Dividing by
+96 gives $-4[PP']$ downstairs. For the Hessian, the residue numerator
+of the pulled-back top form acquires $96Y^7T^{11}$ by the Jacobian,
+and the two deformations pull back by substitution. Taking the ordinary
+socle therefore gives precisely the stated weighted coefficient. The
+maps to the singular model vary with the polynomial family, so these
+comparisons apply to flatly transported classes. Equivalently, the
+primitive class here is pulled from the singular space and pairs
+trivially with the constant exceptional direction.
+
+The file \texttt{surfaces.py} reduces the charge in
+$\Z[v]/(v^{16}-v^8+1)$, giving $[P^2]=-472,-1060$ respectively.
+At $v=170$ modulo 1009, \texttt{surface\_rank.cpp} finds ranks
+2336 and 3878 by elimination with skipped zero columns. This also gives
+a direct check of full rank independent of rational density.
+\end{proof}
+
+Neither witness settles whether full stabilization can occur for $Q\le972$.
+The first is only a lower bound on the number fixed at quadratic order.
+The second exceeds the physical budget by 1148.
+
+\section{Scope and reproducibility}
+The calculations used exact tests after a heuristic search. For the sextic
+we explored signed sums of type-three cycles with negative pairwise
+intersections and added signed groups of planes, using their intersections
+to prune candidates. We then varied the sums by single type-three
+classes, pairs of such classes, plane differences and triples of planes.
+We kept intermediate classes in either congruence sector and checked
+the signed count again on every final witness. Rank was evaluated on actual coefficients. The final
+witnesses can be checked without repeating the search. The determinant
+bound in Section 4 uses the rational tensor supports and the shift on
+the resolved quotient. No such factorization is assumed for arbitrary
+Calabi--Yau fourfolds. At five nodes, even within the tensor sector,
+it remains necessary to decide realizability of the remaining supports,
+the integral descent condition and the full physical constraints.
+
+The accompanying verification suite runs with \texttt{sh run.sh}. It contains the
+exact coefficients, kernel vector, enumeration, verification programs
+and a reference transcript. The statements concern tree-level
+complex-structure equations. No global extremum, priority claim or
+resolution of the general physical conjecture is asserted.
+
+\clearpage
+\begin{thebibliography}{99}\small
+\bibitem{bena} I. Bena, J. Blåbäck, M. Graña and S. Lüst,
+\emph{The Tadpole Problem}, \arx{2010.10519}.
+\bibitem{bds} C. Birkar, G. Di Cerbo and R. Svaldi,
+\emph{Boundedness of elliptic Calabi--Yau varieties with a rational section},
+\arx{2010.09769}.
+\bibitem{sextic} A. P. Braun, H. Fortin, D. López Garcia and R. Villaflor Loyola,
+\emph{More on $G$-flux and general Hodge cycles on the Fermat sextic},
+JHEP 06 (2024), 046, \arx{2401.00470}.
+\bibitem{physics} A. P. Braun, B. Fraiman, M. Graña, S. Lüst and H. Parra de Freitas,
+\emph{Tadpoles and Gauge Symmetries}, \arx{2304.06751}.
+\bibitem{bv} A. Cattaneo, A. Garbagnati and M. Penegini,
+\emph{Calabi--Yau 4-folds of Borcea--Voisin type from F-theory}, \arx{1706.01689}.
+\bibitem{ce} H. Cohn and N. Elkies, \emph{New upper bounds on sphere packings I},
+Ann. of Math. 157 (2003), 689--714.
+\bibitem{quant} A. Collinucci and R. Savelli,
+\emph{On Flux Quantization in F-Theory}, \arx{1011.6388}.
+\bibitem{cs} J. H. Conway and N. J. A. Sloane,
+\emph{Sphere Packings, Lattices and Groups}, 3rd ed., Springer, 1999.
+\bibitem{fg} H. Fortin and D. López Garcia,
+\emph{Hodge theory and $G_4$ fluxes in weighted projective spaces: Galois action},
+\arx{2606.05530}.
+\bibitem{lw} S. Lüst and M. Wiesner,
+\emph{The tadpole conjecture in the interior of moduli space}, \arx{2211.05128}.
+\bibitem{tu} L. Tu, \emph{Macaulay's theorem and local Torelli for weighted hypersurfaces},
+Compositio Math. 60 (1986), 33--44.
+\bibitem{vill} R. Villaflor Loyola,
+\emph{Periods of complete intersection algebraic cycles},
+\arx{1812.03964}.
+\end{thebibliography}
+\end{document}

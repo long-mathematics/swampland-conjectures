@@ -1,0 +1,42 @@
+Q = 447/4 terms 429
+109 (426, 88)
+157 (426, 8)
+229 (426, 168)
+Q = 435/4 terms 367
+109 (415, 0)
+157 (415, 0)
+229 (415, 0)
+Q = 495/4 terms 197
+109 (425, 0)
+157 (425, 0)
+229 (425, 0)
+defining equations and Jacobians agree mod 1021 for Q = 447/4
+defining equations and Jacobians agree mod 1021 for Q = 435/4
+defining equations and Jacobians agree mod 1021 for Q = 495/4
+omitted index, raw fourth, correction, reduced fourth 2 0 48 61
+10 363 363.77806668555746
+11 366 366.58855500257243
+12 343 343.01816753498764
+13 320 320.34855324895335
+14 282 282.9611665406941
+15 235 235.1222264044437
+1 set()
+2 set()
+3 set()
+4 {((2, 0, 8, 16), (2, 0, 2, 4))}
+5 set()
+6 {((4, 0, 4, 16), (3, 0, 3, 9))}
+3878 15562 5008
+determinant mod 1009 = 593
+split primes 170 product bits 2165
+680 415 415
+3878 15562 5008
+surfaces 1 Q 92 u 170 rank mod 1009 186
+surfaces 14 Q 944 u 170 rank mod 1009 2336
+surfaces 27 Q 2120 u 170 rank mod 1009 3878
+3878 15562 5008
+Five displayed cycle lists agree with the verification programs
+plane differences retained 6124 unordered pairs checked 71206
+two T signs 1 minimum increment times six 126
+two T signs -1 minimum increment times six 78
+maximum absolute T-plane pairing times six 24

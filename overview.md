@@ -35,6 +35,12 @@ The paper proves that the graph of $j$ on any nonempty complex open subset of th
 
 Submitted to Hexagon as `hexagon:2612.03174` under CC BY 4.0. The manuscript is primarily AI-generated and awaits human review.
 
+### Physical tadpole on Calabi–Yau fourfolds
+
+**Research draft** · [Paper](papers/physical-tadpole.pdf) · [TeX](papers/physical-tadpole.tex) · [Audit](PHYSICAL-TADPOLE-AUDIT.md) · [Exact checks](tadpole/)
+
+On the Fermat sextic a shifted primitive Hodge flux has rank **415 of 426** at charge 435/4. A full-rank flux costs 447/4, three units above budget. No correction by at most two plane differences or signed type-three moves reaches budget from that full-rank witness. The resolved double-plane quotients with up to four nodes paired with six lines admit no isolated solution within budget. On the elliptic model over projective three-space, a transverse integral flux has rank at least 2336 of 3878 at charge 944 of 972. The physical conjecture remains open.
+
 ### Numerical tadpole bound in type IIB
 
 **F06 · Disproved for the special-point extension by [Becker et al.](https://arxiv.org/abs/2407.16758v2)** · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv)
