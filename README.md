@@ -27,6 +27,14 @@ When all exact-square pair counts are finite, their upper growth exponent is $\m
 
 The revised paper incorporates the internal audit, including the comparison of tensor conventions and a second proof of connected monodromy. This AI-assisted research draft awaits external mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
 
+### Restricted Pfaffian definability
+
+**The Binyamini–Novikov Conjecture on the Modular $j$-Function** · [PDF](papers/modular-j.pdf) · [TeX](papers/modular-j.tex) · [Proof and citation audit](MODULAR-J-AUDIT.md) · [Symbolic checks](check_modular_j.py)
+
+The paper proves that the graph of $j$ on any nonempty complex open subset of the upper half-plane is not definable in the restricted Pfaffian structure, even with real parameters. [Grimm and Monnee’s Conjecture 2](#f21) allows other sharply o-minimal structures and remains open.
+
+Submitted to Hexagon as `hexagon:2612.03174` under CC BY 4.0. The manuscript is primarily AI-generated and awaits human review.
+
 ### Numerical tadpole bound in type IIB
 
 **F06 · Disproved for the special-point extension by [Becker et al.](https://arxiv.org/abs/2407.16758v2)** · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv)
@@ -326,3 +334,5 @@ The three scores in each row give **importance / research fit / approachability*
 ## Reproducing the work
 
 Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil and `python3 check_hodge_rank.py` for the rank paper. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+
+Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar differential equations and the fractional linear action on the fundamental matrix. The [audit](MODULAR-J-AUDIT.md) covers the proof steps beyond these identities.
