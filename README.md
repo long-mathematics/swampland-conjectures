@@ -1,8 +1,8 @@
 # Swampland conjectures
 
-Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support.
+Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest draft counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)).
 
-**16 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
+**18 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
 ## Research results
 
@@ -16,6 +16,24 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 For any fixed polarized integral variation of even weight, the draft bounds the number of topologically isolated points of the extra Hodge tensor locus carrying a new class of square at most $X$ by $O_\varepsilon(X^\varepsilon)$. A class is new if it does not remain Hodge nearby. The proof uses the monodromy on the smooth locus of each algebraic closure and applies Ax–Schanuel on a finite cover.
 
 When all exact-square pair counts are finite, their upper growth exponent is $\max(0,R/2-1)$, where $R$ is the largest Hodge lattice rank at those isolated points. The same exponent holds for indivisible classes. At rank at least five the draft gives a local-density formula with a power-saving error. The weaker maximality convention requires a separate level hypothesis.
+
+### Rank-two attractors
+
+**Counting Rank-Two Attractors: A Subpolynomial Bound by Charge Discriminant**
+
+**Status:** Research draft; independent review pending. It applies the rank theorem above.  
+**Links:** [PDF](papers/rank-two-attractors.pdf) · [TeX](papers/rank-two-attractors.tex) · [Proof audit](RANK-TWO-AUDIT.md) · [Exact checks](check_rank_two.py) · [Catalog entry F17](#f17)
+
+A Calabi–Yau threefold is a rank-two attractor when $H^{3,0}\oplus H^{0,3}$ is defined over $\mathbb Q$. Its charge discriminant $d$ is the covolume of the integral charge lattice in that plane. The charge plane gives an indivisible Hodge class $e\wedge f$ in $\bigwedge^2H^3$ with square $d^2$, and the counting argument of the rank theorem applies to it. Rational translates of $e\wedge f$ remain decomposable, so the strict dimension inequality works inside the rank-two locus.
+
+| Question | Status and argument |
+| --- | --- |
+| How many rank-two points have discriminant at most $X$? | **Theorems 1–2 · Solved here in the draft.** $O_\varepsilon(X^\varepsilon)$ at points isolated in the rank-two locus, with no hypothesis on the monodromy. If the monodromy has level at least three, the bound holds at every rank-two point outside positive-dimensional strict special subvarieties. |
+| Does this cover the one-parameter families of Candelas, de la Ossa, Elmi and van Straten? | **Corollary 3.** Yes, at every rank-two point of a curve with Zariski-dense symplectic monodromy, including all fourteen hypergeometric families. No comparison hypothesis is used. |
+| Can the level hypothesis be dropped? | **Proposition 4 · No.** For $\mathrm{Sym}^3$ of the universal elliptic curve over $Y(3)$ the rank-two points are the CM points, $d=3\lvert D\rvert/\gcd(3,D)$, and the count grows like $X^{3/2}$. |
+| Are there finitely many? | **Open.** Finiteness follows from a polynomial lower bound for Galois orbits (Corollary 9). [Paper I](https://hexagonmath.org/2612.01933v1) proves it under comparison hypotheses. |
+
+Counting by the entropy of the shortest charge instead of the lattice discriminant remains open, because a long thin charge lattice has a short vector and a large covolume.
 
 ### Earlier counterexample
 
@@ -124,9 +142,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 81 |
+| Unsolved | 80 |
 | Debated | 37 |
-| Partial | 31 |
+| Partial | 32 |
 | Disproved | 6 |
 | Disproved here (draft) | 1 |
 | Challenged | 1 |
@@ -293,7 +311,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="f14"></a>F14 | [Finite-index curve support](https://arxiv.org/abs/2108.08309v1) | **Unsolved** | 9/10/6 | Can one choose one finite index working across all eligible directions for the BPS particle condition? |
 | <a name="f15"></a>F15 | [Moore attractor arithmeticity](https://arxiv.org/abs/2009.12650v2) | **Partial** | 9/10/5 | Which Calabi–Yau attractors admit a number-field model? Shimura cases and conditional higher-dimensional counterexamples constrain a blanket claim. *Some Shimura cases give CM points. The cited negative result assumes Zilber–Pink.* |
 | <a name="f16"></a>F16 | [Special coordinates at attractors](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Unsolved** | 9/10/6 | When do normalized period coordinates at an attractor have algebraic values? |
-| <a name="f17"></a>F17 | [Rank-two attractor finiteness](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Unsolved** | 9/10/6 | When are rank-two points finite outside special subfamilies without fixing the charge discriminant? |
+| <a name="f17"></a>F17 | [Rank-two attractor counting and finiteness](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Partial** | 9/10/6 | When are rank-two points finite outside special subfamilies without fixing the charge discriminant? Our draft counts them: O(X^ε) points of discriminant at most X at level three outside special subvarieties, in particular on every one-parameter family with full symplectic monodromy. *Our draft proves the subpolynomial count unconditionally. The symmetric cube over Y(3) shows the level hypothesis is needed. Finiteness remains conditional.* [Counting theorem](papers/rank-two-attractors.pdf) |
 | <a name="f18"></a>F18 | [Integral charge descent](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Unsolved** | 8/10/7 | Which attractor charge lattices or discriminants survive Galois conjugation of a model? |
 | <a name="f19"></a>F19 | [Connectivity of flux sectors](https://arxiv.org/abs/2612.22035v1) | **Unsolved** | 8/9/5 | When can distinct quantized vacua be joined through open-string field space or controlled topology change? |
 | <a name="f20"></a>F20 | [Isolated Hodge pairs, Grimm–Monnee 1](papers/isolated-hodge.pdf) | **Disproved here (draft)** | 9/10/9 | Our revised draft disproves the Grimm–Monnee subpolynomial pair bound. Six disjoint planes give square-root growth or greater along a sequence. The full lattice gives exponent 1749/2 at L = 288n. |
@@ -365,6 +383,6 @@ The three scores in each row give **importance / research fit / approachability*
 
 ## Reproducing the work
 
-Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil and `python3 check_hodge_rank.py` for the rank paper. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
 
 Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar differential equations and the fractional linear action on the fundamental matrix. The [audit](MODULAR-J-AUDIT.md) covers the proof steps beyond these identities.

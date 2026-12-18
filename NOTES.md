@@ -12,6 +12,14 @@ The [published conjecture, p. 23](https://doi.org/10.1007/JHEP08(2024)039) count
 
 **Follow-up.** A repaired question could count distinct isolated base points carrying a class of norm L. In this example that number is at most one. A second direction is to obtain an explicit pencil over a number field, which the very general choice does not provide. See the [original conditional argument](https://github.com/long-mathematics/swampland-conjectures/blob/5d9f9d7b309220220b765c381a9205823a1f6b4a/NOTES.md#counting-pairs).
 
+## Rank-two attractors
+
+**F17 · Counting solved here in the draft; finiteness open.** [Paper](papers/rank-two-attractors.pdf) · [Audit](RANK-TWO-AUDIT.md) · [Checks](check_rank_two.py)
+
+The [fixed-norm theorem](https://arxiv.org/abs/2112.06995v3) bounds rank-two points one discriminant at a time. The new draft makes the bound uniform. Put $d=\lvert Q(e,f)\rvert$ for a basis of the integral charges in $H^{3,0}\oplus H^{0,3}$. Then $e\wedge f$ is an indivisible Hodge class of square $d^2$ in $\bigwedge^2H^3$, and the [rank theorem](papers/hodge-rank.pdf) counts such classes. At level at least three the number of rank-two points with $d\le X$ outside positive-dimensional strict special subvarieties is $O_\varepsilon(X^\varepsilon)$. On a curve with full symplectic monodromy this covers every rank-two point. Without the level hypothesis the same bound holds for points isolated in the rank-two locus.
+
+**Where it stops.** The symmetric cube of the universal elliptic curve has level one, CM rank-two points with $d=3\lvert D\rvert/\gcd(3,D)$, and $X^{3/2}$ growth. Finiteness needs Galois orbits of size at least a power of $d$, with conjugates of polynomially bounded discriminant. A count by the shortest charge needs a different method, since a single rational charge gives no Hodge class in $\bigwedge^2H^3$.
+
 ## Class S diameter
 
 **D19–D20 · Two statements with different scopes.** Fenati, Montero and Valenzuela [v2, Eqs. (4.8), (4.19)–(4.22)](https://arxiv.org/pdf/2608.28333v2#page=30) infer an O(√g) Weil–Petersson diameter for the genus-g moduli quotient without punctures. Wu [v1, Theorems 1.1 and 1.3, Proposition 8.1](https://arxiv.org/pdf/2610.19707v1#page=3) subsequently gives a lower bound of order √g log g for fixed puncture count, including zero. The ratio grows without bound, so no fixed normalization can reconcile the mathematical estimates. This comparison assumes Wu's estimates. We read the statements and final volume argument, without auditing the entire curvature proof.

@@ -23,6 +23,7 @@ F01	The fixed-norm self-dual theorem controls components and finite fibers.
 F02	Our F20 count treats a Hodge sublocus in a single family. The broader self-dual problem remains open.
 F10	Boundedness up to codimension one is known in elliptic settings with section and bounded index.
 F15	Some Shimura cases give CM points. The cited negative result assumes Zilber–Pink.
+F17	Our draft proves the subpolynomial count unconditionally. The symmetric cube over Y(3) shows the level hypothesis is needed. Finiteness remains conditional.
 L01	The argument above six dimensions uses supersymmetry and classification inputs.
 L03	Different assumptions give different upper bounds. See the research notes.
 L05	Probe-string bounds require hypotheses on the tensor sector.
