@@ -1,6 +1,6 @@
 # Swampland conjectures
 
-Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest draft counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)).
+Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)).
 
 **18 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
@@ -22,7 +22,7 @@ When all exact-square pair counts are finite, their upper growth exponent is $\m
 **Counting Rank-Two Attractors: A Subpolynomial Bound by Charge Discriminant**
 
 **Status:** Research draft; independent review pending. It applies the rank theorem above.  
-**Links:** [PDF](papers/rank-two-attractors.pdf) · [TeX](papers/rank-two-attractors.tex) · [Proof audit](RANK-TWO-AUDIT.md) · [Exact checks](check_rank_two.py) · [Catalog entry F17](#f17)
+**Links:** [Hexagon 2612.04034v1](https://hexagonmath.org/2612.04034v1) · [PDF](papers/rank-two-attractors.pdf) · [TeX](papers/rank-two-attractors.tex) · [Proof audit](RANK-TWO-AUDIT.md) · [Exact checks](check_rank_two.py) · [Catalog entry F17](#f17)
 
 A Calabi–Yau threefold is a rank-two attractor when $H^{3,0}\oplus H^{0,3}$ is defined over $\mathbb Q$. Its charge discriminant $d$ is the covolume of the integral charge lattice in that plane. The charge plane gives an indivisible Hodge class $e\wedge f$ in $\bigwedge^2H^3$ with square $d^2$, and the counting argument of the rank theorem applies to it. Rational translates of $e\wedge f$ remain decomposable, so the strict dimension inequality works inside the rank-two locus.
 
