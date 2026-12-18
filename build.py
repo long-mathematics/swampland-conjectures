@@ -1,4 +1,4 @@
-"""Validate the data and render the private reading copies with the standard library."""
+"""Validate the data and render the reading copies with the standard library."""
 from pathlib import Path
 from collections import Counter
 from html import escape as esc
