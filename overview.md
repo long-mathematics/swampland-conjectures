@@ -4,17 +4,43 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 **16 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
-## Counting Hodge classes in the flux landscape
+## Research results
 
-**A sharp rank theorem for isolated points** · [Paper](papers/hodge-rank.pdf) · [TeX](papers/hodge-rank.tex) · [Proof and citation audit](HODGE-RANK-AUDIT.md) · [Arithmetic checks](check_hodge_rank.py)
+### Counting Hodge classes in the flux landscape
+
+**A sharp rank theorem for isolated points**
+
+**Status:** Research draft; independent review pending.  
+**Links:** [PDF](papers/hodge-rank.pdf) · [TeX](papers/hodge-rank.tex) · [Proof and citation audit](HODGE-RANK-AUDIT.md) · [Arithmetic checks](check_hodge_rank.py)
 
 For any fixed polarized integral variation of even weight, the draft bounds the number of topologically isolated points of the extra Hodge tensor locus carrying a new class of square at most $X$ by $O_\varepsilon(X^\varepsilon)$. A class is new if it does not remain Hodge nearby. The proof uses the monodromy on the smooth locus of each algebraic closure and applies Ax–Schanuel on a finite cover.
 
-When all exact-square pair counts are finite, their upper growth exponent is $\max(0,R/2-1)$, where $R$ is the largest Hodge lattice rank at those isolated points. The same exponent holds for indivisible classes. At rank at least five the draft gives a local-density formula with a power-saving error. The weaker maximality convention requires a separate level hypothesis. Independent review is pending.
+When all exact-square pair counts are finite, their upper growth exponent is $\max(0,R/2-1)$, where $R$ is the largest Hodge lattice rank at those isolated points. The same exponent holds for indivisible classes. At rank at least five the draft gives a local-density formula with a power-saving error. The weaker maximality convention requires a separate level hypothesis.
+
+### Rank-two attractors
+
+**Counting Rank-Two Attractors: A Subpolynomial Bound by Charge Discriminant**
+
+**Status:** Research draft; independent review pending. It applies the rank theorem above.  
+**Links:** [PDF](papers/rank-two-attractors.pdf) · [TeX](papers/rank-two-attractors.tex) · [Proof audit](RANK-TWO-AUDIT.md) · [Exact checks](check_rank_two.py) · [Catalog entry F17](#f17)
+
+A Calabi–Yau threefold is a rank-two attractor when $H^{3,0}\oplus H^{0,3}$ is defined over $\mathbb Q$. Its charge discriminant $d$ is the covolume of the integral charge lattice in that plane. The charge plane gives an indivisible Hodge class $e\wedge f$ in $\bigwedge^2H^3$ with square $d^2$, and the counting argument of the rank theorem applies to it. Rational translates of $e\wedge f$ remain decomposable, so the strict dimension inequality works inside the rank-two locus.
+
+| Question | Status and argument |
+| --- | --- |
+| How many rank-two points have discriminant at most $X$? | **Theorems 1–2 · Solved here in the draft.** $O_\varepsilon(X^\varepsilon)$ at points isolated in the rank-two locus, with no hypothesis on the monodromy. If the monodromy has level at least three, the bound holds at every rank-two point outside positive-dimensional strict special subvarieties. |
+| Does this cover the one-parameter families of Candelas, de la Ossa, Elmi and van Straten? | **Corollary 3.** Yes, at every rank-two point of a curve with Zariski-dense symplectic monodromy, including all fourteen hypergeometric families. No comparison hypothesis is used. |
+| Can the level hypothesis be dropped? | **Proposition 4 · No.** For $\mathrm{Sym}^3$ of the universal elliptic curve over $Y(3)$ the rank-two points are the CM points, $d=3\lvert D\rvert/\gcd(3,D)$, and the count grows like $X^{3/2}$. |
+| Are there finitely many? | **Open.** Finiteness follows from a polynomial lower bound for Galois orbits (Corollary 9). [Paper I](https://hexagonmath.org/2612.01933v1) proves it under comparison hypotheses. |
+
+Counting by the entropy of the shortest charge instead of the lattice discriminant remains open, because a long thin charge lattice has a short vector and a large covolume.
 
 ### Earlier counterexample
 
-**Counting Hodge classes over one isolated point** · [PDF](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Exact checks](verify_hodge.py) · [Verification](VERIFICATION.md) · [Adversarial audit](HODGE-AUDIT.md)
+**Counting Hodge Classes in the Flux Landscape: A Counterexample to Conjecture 1 of Grimm and Monnee**
+
+**Status:** Hexagon preprint, 16 December 2026; external review pending.  
+**Links:** [Hexagon 2612.02809v1](https://hexagonmath.org/2612.02809v1) · [Conjecture 1 (F20)](#f20) · [PDF](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Exact checks](verify_hodge.py) · [Verification](VERIFICATION.md) · [Adversarial audit](HODGE-AUDIT.md)
 
 [Grimm and Monnee, p. 23, equations (4.1)–(4.2)](https://doi.org/10.1007/JHEP08(2024)039) predict that for a polarized variation of even weight and level at least three, the number of pairs $(z,v)$ at self-intersection $L$ grows more slowly than every positive power of $L$. The point $z$ must be isolated in the locus of extra Hodge tensors.
 
@@ -25,25 +51,43 @@ When all exact-square pair counts are finite, their upper growth exponent is $\m
 | Does the count of distinct isolated base points obey a subpolynomial bound? | **Theorem 1 of the [rank paper](papers/hodge-rank.pdf).** Yes for topologically isolated points carrying a new class, even cumulatively up to the given square. |
 | Can the pencil be given explicitly over a number field? | **Open in this project.** The avoidance argument chooses a very general complex direction. The planes in the special fiber are explicit. |
 
-The revised paper incorporates the internal audit, including the comparison of tensor conventions and a second proof of connected monodromy. This AI-assisted research draft awaits external mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
+The revised paper incorporates the internal audit, including the comparison of tensor conventions and a second proof of connected monodromy. The computational checks cover the finite parts of this AI-assisted work. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
 
 ### Restricted Pfaffian definability
 
-**The Binyamini–Novikov Conjecture on the Modular $j$-Function** · [PDF](papers/modular-j.pdf) · [TeX](papers/modular-j.tex) · [Proof and citation audit](MODULAR-J-AUDIT.md) · [Symbolic checks](check_modular_j.py)
+**The Binyamini–Novikov Conjecture on the Modular $j$-Function**
+
+**Status:** Hexagon preprint, 17 December 2026; human review pending.  
+**Links:** [Hexagon 2612.03174v1](https://hexagonmath.org/2612.03174v1) · [Conjecture 2 (F21)](#f21) · [PDF](papers/modular-j.pdf) · [TeX](papers/modular-j.tex) · [Proof and citation audit](MODULAR-J-AUDIT.md) · [Symbolic checks](check_modular_j.py)
 
 The paper proves that the graph of $j$ on any nonempty complex open subset of the upper half-plane is not definable in the restricted Pfaffian structure, even with real parameters. [Grimm and Monnee’s Conjecture 2](#f21) allows other sharply o-minimal structures and remains open.
 
-Submitted to Hexagon as `hexagon:2612.03174` under CC BY 4.0. The manuscript is primarily AI-generated and awaits human review.
+The manuscript is primarily AI-generated and licensed CC BY 4.0.
+
+### Generalized Hodge tadpole conjecture
+
+**The Generalized Tadpole Conjecture of Grimm and Monnee: Sharp Bounds and Counterexamples**
+
+**Status:** Hexagon preprint, 16 December 2026.  
+**Links:** [Hexagon 2612.02826v1](https://hexagonmath.org/2612.02826v1) · [Conjecture 3 (F22)](#f22)
+
+The preprint gives sharp dimension thresholds at fixed Hodge numbers for isolated Hodge pairs and constructs square-one examples on unimodular lattices. In particular, dimension bounds uniform at fixed weight alone cannot suffice. This is distinct from the physical tadpole conjecture for Calabi–Yau fourfolds.
 
 ### Physical tadpole on Calabi–Yau fourfolds
 
-**Research draft** · [Paper](papers/physical-tadpole.pdf) · [TeX](papers/physical-tadpole.tex) · [Audit](PHYSICAL-TADPOLE-AUDIT.md) · [Exact checks](tadpole/)
+**Physical tadpole bounds for Calabi–Yau fourfolds**
 
-On the Fermat sextic a shifted primitive Hodge flux has rank **415 of 426** at charge 435/4. A full-rank flux costs 447/4, three units above budget. No correction by at most two plane differences or signed type-three moves reaches budget from that full-rank witness. The resolved double-plane quotients with up to four nodes paired with six lines admit no isolated solution within budget. On the elliptic model over projective three-space, a transverse integral flux has rank at least 2336 of 3878 at charge 944 of 972. The physical conjecture remains open.
+**Status:** Research draft; the physical conjecture remains open.  
+**Links:** [PDF](papers/physical-tadpole.pdf) · [TeX](papers/physical-tadpole.tex) · [Audit](PHYSICAL-TADPOLE-AUDIT.md) · [Exact checks](tadpole/)
+
+On the Fermat sextic a shifted primitive Hodge flux has rank **415 of 426** at charge 435/4. A full-rank flux costs 447/4, three units above budget. No correction by at most two plane differences or signed type-three moves reaches budget from that full-rank witness. The resolved double-plane quotients with up to four nodes paired with six lines admit no isolated solution within budget. On the elliptic model over projective three-space, a transverse integral flux has rank at least 2336 of 3878 at charge 944 of 972.
 
 ### Numerical tadpole bound in type IIB
 
-**F06 · Disproved for the special-point extension by [Becker et al.](https://arxiv.org/abs/2407.16758v2)** · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv)
+**Sparse flux bounds at the Fermat point**
+
+**Status:** The special-point extension was disproved by [Becker et al.](https://arxiv.org/abs/2407.16758v2); our results cover fluxes with up to five terms.  
+**Links:** [F06](#f06) · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv)
 
 We reproduced 68 massive fields at covering-space charge 20 in the non-geometric $2^6$ model. Our computer-assisted calculation gives a **sharp maximum of $17/5$** at the Fermat point with $\tau=i$ for fluxes using at most five nonzero coefficients in their basis. Exactly five terms tie the record at charge 20. At charge 24 the highest rank is 75, giving $25/8$. Any improvement needs at least six terms and charge at most 26. The unrestricted optimum and the generic questions F04–F05 remain open in this project.
 
@@ -78,6 +122,6 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 ## Reproducing the work
 
-Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil and `python3 check_hodge_rank.py` for the rank paper. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
 
 Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar differential equations and the fractional linear action on the fundamental matrix. The [audit](MODULAR-J-AUDIT.md) covers the proof steps beyond these identities.
