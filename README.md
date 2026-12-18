@@ -27,6 +27,12 @@ When all exact-square pair counts are finite, their upper growth exponent is $\m
 
 The revised paper incorporates the internal audit, including the comparison of tensor conventions and a second proof of connected monodromy. This AI-assisted research draft awaits external mathematical review. The computational checks cover the finite parts. The argument uses [algebraicity in positive period dimension](https://arxiv.org/abs/2107.08838v4) and the [Fermat Hodge calculation](https://arxiv.org/abs/2401.00470v2). It makes no claim about fully stabilized physical vacua.
 
+### Generalized Hodge tadpole conjecture
+
+**[The Generalized Tadpole Conjecture of Grimm and Monnee: Sharp Bounds and Counterexamples](https://hexagonmath.org/2612.02826v1)** · Hexagon preprint, 16 December 2026 · [Conjecture 3 (F22)](#f22)
+
+The preprint gives sharp dimension thresholds at fixed Hodge numbers for isolated Hodge pairs and constructs square-one examples on unimodular lattices. In particular, dimension bounds uniform at fixed weight alone cannot suffice. This is distinct from the physical tadpole conjecture for Calabi–Yau fourfolds.
+
 ### Restricted Pfaffian definability
 
 **The Binyamini–Novikov Conjecture on the Modular $j$-Function** · [PDF](papers/modular-j.pdf) · [TeX](papers/modular-j.tex) · [Proof and citation audit](MODULAR-J-AUDIT.md) · [Symbolic checks](check_modular_j.py)
