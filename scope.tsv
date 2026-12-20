@@ -31,3 +31,4 @@ L05	Probe-string bounds require hypotheses on the tensor sector.
 L06	The physical deduction uses the six-dimensional spectrum bounds.
 A05	The holographic bound applies to a class of superconformal spectra.
 C13	The logarithmic estimate uses the species cutoff and emergent string inputs.
+F23	Zheng v1 claims very general Dwork sextics; assuming its generic surface comparisons, our supported-projector specialization covers the rank-2600 noninvariant summand at every smooth fibre. The possible invariant Hodge line remains open. External proof audit incomplete.

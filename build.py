@@ -12,6 +12,7 @@ sources=json.loads((root/'sources.json').read_text(encoding='utf-8'))
 labels={u:k for k,(t,u) in sources.items()}
 assert len(labels)==len(sources)
 assert all(u=='https://arxiv.org/abs/'+k and re.fullmatch(r'(?:hep-th/\d{7}|\d{4}\.\d{4,5})v\d+',k)
+           or (k.startswith('hx:') and u=='https://hexagonmath.org/'+k[3:] and re.fullmatch(r'\d{4}\.\d{5}v\d+',k[3:]))
            or (k=='Moore' and u.startswith('https://github.com/long-mathematics/')) for u,k in labels.items())
 assert len(set(r[0] for r in rows))==len(set(r[4] for r in rows))==len(rows)
 assert set(labels)=={url for r in rows for url in r[-1].split()}

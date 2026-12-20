@@ -153,3 +153,4 @@
 - [hep-th/0601001v2](https://arxiv.org/abs/hep-th/0601001v2) · The String Landscape, Black Holes and Gravity as the Weakest Force
 - [hep-th/0605264v1](https://arxiv.org/abs/hep-th/0605264v1) · On the Geometry of the String Landscape and the Swampland
 - [hep-th/9807087v3](https://arxiv.org/abs/hep-th/9807087v3) · Arithmetic and Attractors
+- [hx:2612.04681v1](https://hexagonmath.org/2612.04681v1) · Zheng, On the Kimura–O’Sullivan, Hodge and Voisin conjectures for Dwork hypersurfaces

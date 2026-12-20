@@ -6,6 +6,13 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 ## Research results
 
+### Dwork sextic exceptional fibres and attractor projectors
+
+**F23 · Partial (external comparison input; internal deductions).** [Zheng v1](https://hexagonmath.org/2612.04681v1) · [Proof and audit](DWORK-AUDIT.md) · [Independent arithmetic enumerations](check_dwork.py). Generic surface comparisons in §§24.2–24.6, if verified, give a supported projector whose specialization implies algebraicity of all rational Hodge classes in the rank-2600 noninvariant primitive summand at **every** smooth Dwork sextic. The remaining rank-five invariant part has at most one rational Hodge line, not settled at arbitrary exceptional fibres. Fermat itself was known. No full proof certification of the external preprint.
+
+**F17/F18:** the exterior-square source reduces algebraicity of the rank-two projector to the Hodge conjecture on a particular auxiliary fourfold, conditional on the comparison. **F04/F05:** the integral splitting glue is killed by 1296; the physical full stabilization problem is unchanged. **F21/F24:** an unconditional compact-chart invariant marked-flux count is O_K((1+L)^(3/2)), not a global sharp-format or non-Hodge self-dual result. See the audit for precise hypotheses.
+
+
 ### Heterotic positive-cone conjecture: one-sided anomalous charges
 
 **W24 · Disproved here (preprint resubmitted; perturbative-spectrum formulation).** Hexagon **2612.04725**, corrected package received 20 December 2026 at 06:57 UTC; processing and moderation pending at receipt. The earlier 06:36 UTC package was paused and superseded before publication, retaining the identifier. [Submitted source archive](papers/heterotic-positive-cone-source.zip) · [Manuscript](papers/heterotic-positive-cone.pdf) · [TeX](papers/heterotic-positive-cone.tex) · [Technical and priority audit](W24-AUDIT.md) · [Exact checks](check_w24.py) · [Independent algorithm](audit_w24_independent.py) · [Monoid certificate](check_w24_monoid.py) · [Catalog entry W24](#w24)
@@ -194,9 +201,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 77 |
+| Unsolved | 76 |
 | Debated | 37 |
-| Partial | 33 |
+| Partial | 34 |
 | Disproved | 6 |
 | Disproved here (draft) | 3 |
 | Challenged | 1 |
@@ -350,8 +357,8 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="f01"></a>F01 | [Finiteness of flux vacua](https://arxiv.org/abs/2112.06995v3) | **Partial** | 10/10/7 | For bounded tadpole and fixed compactification data, do physically distinct isolated vacua form a finite set after duality? Self-dual Hodge loci give a controlled case. *The fixed-norm self-dual theorem controls components and finite fibers.* |
 | <a name="f02"></a>F02 | [Effective counts for self-dual fluxes](https://arxiv.org/abs/2601.18863v3) | **Partial** | 9/10/8 | Can one compute useful bounds on components and isolated vacua as the allowed norm grows in a specified family? *Our F20 count treats a Hodge sublocus in a single family. The broader self-dual problem remains open.* |
 | <a name="f03"></a>F03 | [Semialgebraicity of self-dual loci](https://arxiv.org/abs/2112.06995v3) | **Disproved here (draft)** | 8/10/6 | The algebraic-bundle question in BGST §1.4 has a negative answer: rank-five weight-four Legendre variation at norm 6; primitive abelian fourfold cohomology at norm 2. Exact finite-monodromy criterion over curves. [Counterexample and curve criterion](papers/self-dual-semialgebraicity.pdf) |
-| <a name="f04"></a>F04 | [Tadpole conjecture, linear cost](https://arxiv.org/abs/2204.05331v2) | **Unsolved** | 10/10/6 | In large families the induced charge Q should grow at least linearly with the number of stabilized moduli under the relevant genericity assumptions. |
-| <a name="f05"></a>F05 | [Tadpole obstruction to full stabilization](https://arxiv.org/abs/2211.05128v1) | **Unsolved** | 10/9/5 | At generic large complex-structure dimension the required F-theory charge is proposed to exceed the asymptotic budget near one quarter per modulus. |
+| <a name="f04"></a>F04 | [Tadpole conjecture, linear cost](https://hexagonmath.org/2612.04681v1) | **Unsolved** | 10/10/6 | In large families the induced charge Q should grow at least linearly with the number of stabilized moduli under the relevant genericity assumptions. |
+| <a name="f05"></a>F05 | [Tadpole obstruction to full stabilization](https://hexagonmath.org/2612.04681v1) | **Unsolved** | 10/9/5 | At generic large complex-structure dimension the required F-theory charge is proposed to exceed the asymptotic budget near one quarter per modulus. |
 | <a name="f06"></a>F06 | [Numerical tadpole bound in type IIB](https://arxiv.org/abs/2407.16758v2) | **Disproved** | 8/10/9 | Extending r/Q < 3/2 to partial stabilization at the non-geometric 2⁶ Fermat point fails. Becker et al. give 68/20. Our exact check gives maximum 17/5 through five nonzero terms at τ = i. [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) |
 | <a name="f07"></a>F07 | [Higher-order stabilization](https://arxiv.org/abs/2407.16758v2) | **Unsolved** | 9/10/7 | How does the tadpole cost change when massless directions are obstructed at higher order? |
 | <a name="f08"></a>F08 | [Massless Minkowski conjecture](https://arxiv.org/abs/2612.19035v1) | **Counterexamples reported** | 9/9/7 | The broad claim that every supersymmetric Minkowski vacuum retains a massless modulus faces non-geometric constructions. The classical geometric scope differs. |
@@ -367,10 +374,10 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="f18"></a>F18 | [Integral charge descent](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Partial** | 8/10/7 | Which attractor charge lattices or discriminants survive Galois conjugation of a model? Our draft shows that the charge discriminant and the whole integral charge lattice survive whenever the charge-plane projector is absolute Hodge. Only the Hodge metric can move, through an ideal class at CM points. *Our draft proves descent of the discriminant and of the integral lattice. It is unconditional for products of singular K3 surfaces with CM elliptic curves and their free quotients, and assumes the absolute Hodge property of the charge plane in general.* [Descent theorem](papers/charge-descent.pdf) |
 | <a name="f19"></a>F19 | [Connectivity of flux sectors](https://arxiv.org/abs/2612.22035v1) | **Unsolved** | 8/9/5 | When can distinct quantized vacua be joined through open-string field space or controlled topology change? |
 | <a name="f20"></a>F20 | [Isolated Hodge pairs, Grimm–Monnee 1](papers/isolated-hodge.pdf) | **Disproved here (draft)** | 9/10/9 | Our revised draft disproves the Grimm–Monnee subpolynomial pair bound. Six disjoint planes give square-root growth or greater along a sequence. The full lattice gives exponent 1749/2 at L = 288n. |
-| <a name="f21"></a>F21 | [Sharp flux complexity, Grimm–Monnee 2](https://arxiv.org/abs/2601.18863v3) | **Unsolved** | 9/10/6 | Self-dual flux loci should admit sharp o-minimal descriptions with format O(h^(3,1)) and degree polynomial in the tadpole limit. |
+| <a name="f21"></a>F21 | [Sharp flux complexity, Grimm–Monnee 2](https://hexagonmath.org/2612.04681v1) | **Unsolved** | 9/10/6 | Self-dual flux loci should admit sharp o-minimal descriptions with format O(h^(3,1)) and degree polynomial in the tadpole limit. |
 | <a name="f22"></a>F22 | [Hodge tadpole, Grimm–Monnee 3](https://arxiv.org/abs/2311.09295v3) | **Unsolved** | 9/10/7 | Above dimension thresholds C₁ and C₂L, every component of the Hodge locus with norm at most L should have positive dimension, with prescribed uniformity. |
-| <a name="f23"></a>F23 | [Hodge conjecture for fourfold fluxes](https://arxiv.org/abs/2311.09295v3) | **Unsolved** | 10/10/4 | Are rational (2,2) flux classes on smooth projective fourfolds represented by rational combinations of algebraic cycles? |
-| <a name="f24"></a>F24 | [Hodge-theoretic Zilber–Pink](https://arxiv.org/abs/2311.09295v3) | **Unsolved** | 10/10/5 | Can one control atypical special subvarieties including isolated points relevant to flux and attractor loci? |
+| <a name="f23"></a>F23 | [Hodge conjecture for fourfold fluxes](https://hexagonmath.org/2612.04681v1) | **Partial** | 10/10/4 | Are rational (2,2) flux classes on smooth projective fourfolds represented by rational combinations of algebraic cycles? *Zheng v1 claims very general Dwork sextics; assuming its generic surface comparisons, our supported-projector specialization covers the rank-2600 noninvariant summand at every smooth fibre. The possible invariant Hodge line remains open. External proof audit incomplete.* |
+| <a name="f24"></a>F24 | [Hodge-theoretic Zilber–Pink](https://hexagonmath.org/2612.04681v1) | **Unsolved** | 10/10/5 | Can one control atypical special subvarieties including isolated points relevant to flux and attractor loci? |
 
 <a name="area-l"></a>
 

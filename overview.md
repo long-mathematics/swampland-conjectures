@@ -6,6 +6,13 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 ## Research results
 
+### Dwork sextic exceptional fibres and attractor projectors
+
+**F23 · Partial (external comparison input; internal deductions).** [Zheng v1](https://hexagonmath.org/2612.04681v1) · [Proof and audit](DWORK-AUDIT.md) · [Independent arithmetic enumerations](check_dwork.py). Generic surface comparisons in §§24.2–24.6, if verified, give a supported projector whose specialization implies algebraicity of all rational Hodge classes in the rank-2600 noninvariant primitive summand at **every** smooth Dwork sextic. The remaining rank-five invariant part has at most one rational Hodge line, not settled at arbitrary exceptional fibres. Fermat itself was known. No full proof certification of the external preprint.
+
+**F17/F18:** the exterior-square source reduces algebraicity of the rank-two projector to the Hodge conjecture on a particular auxiliary fourfold, conditional on the comparison. **F04/F05:** the integral splitting glue is killed by 1296; the physical full stabilization problem is unchanged. **F21/F24:** an unconditional compact-chart invariant marked-flux count is O_K((1+L)^(3/2)), not a global sharp-format or non-Hodge self-dual result. See the audit for precise hypotheses.
+
+
 ### Heterotic positive-cone conjecture: one-sided anomalous charges
 
 **W24 · Disproved here (preprint resubmitted; perturbative-spectrum formulation).** Hexagon **2612.04725**, corrected package received 20 December 2026 at 06:57 UTC; processing and moderation pending at receipt. The earlier 06:36 UTC package was paused and superseded before publication, retaining the identifier. [Submitted source archive](papers/heterotic-positive-cone-source.zip) · [Manuscript](papers/heterotic-positive-cone.pdf) · [TeX](papers/heterotic-positive-cone.tex) · [Technical and priority audit](W24-AUDIT.md) · [Exact checks](check_w24.py) · [Independent algorithm](audit_w24_independent.py) · [Monoid certificate](check_w24_monoid.py) · [Catalog entry W24](#w24)
