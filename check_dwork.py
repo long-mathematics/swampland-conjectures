@@ -41,4 +41,36 @@ def check():
     assert ch==[1,0,15,-70,435]
     assert Fraction(ch[4]*6,24)==Fraction(435,4)
     print("Dwork: both independent enumerations agree; rank 5 + 2600; 1170 pure Tate-type dimensions; chi=2610; Qmax=435/4")
-if __name__=="__main__": check()
+def check_hessian():
+    monomials={}
+    for a in product(range(5),repeat=6):
+        if sum(a)!=6: continue
+        k=tuple((x-a[-1])%6 for x in a)
+        assert k not in monomials
+        monomials[k]=a
+    assert len(monomials)==426
+    counts=Counter()
+    for k,a in monomials.items():
+        b=monomials.get(tuple(-v%6 for v in k))
+        if b is None:
+            counts["unpaired"]+=1
+            continue
+        c=[x+y+2 for x,y in zip(a,b)]
+        r=c[0]%6
+        assert sum(c)==24 and len({x%6 for x in c})==1 and 2<=r<=4
+        counts[4-r]+=1
+    assert counts=={0:141,1:120,2:45,"unpaired":120}
+    # Independent dimensions and coefficient extraction.
+    v=counts_b()
+    assert sum(t[1]*t[3] for t in v.values())==306
+    coeff=[1]
+    for _ in range(6):
+        out=[0]*(len(coeff)+2)
+        for i,c in enumerate(coeff):
+            for j in range(3): out[i+j]+=c
+        coeff=out
+    assert coeff[6]==141
+    print("Invariant flux Hessian ranks: 141 (Fermat), 306 (nonzero smooth parameter)")
+if __name__=="__main__":
+    check()
+    check_hessian()
