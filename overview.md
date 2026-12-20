@@ -14,6 +14,10 @@ Bakker, Grimm, Schnell and Tsimerman's [§1.4 question](https://arxiv.org/abs/21
 
 **Scope:** This does not disprove semialgebraicity of the projection to the base, the original o-minimal definability theorem, or a physical Calabi–Yau flux conjecture. Automated proof and priority audit passed; independent expert review pending.
 
+### Sharp flux complexity: algebraic and modular cases
+
+**F21 · Partial progress; remains unsolved.** [Research note and internal audit](F21-SHARP-FLUX.md). In a fixed polarized integral variation, the bounded marked Hodge locus has cumulative algebraic degree $O_V(L^{N/2}(1+\\log L)^r)$, with $N$ the rank and $r$ the rational Witt index, using the earlier flat-label bound. The same holds when the bounded self-dual locus is complex analytic. For the rank-five symmetric Legendre variation, the projected locus and flat-marked chart descriptions are semialgebraic with polynomial sharp degree, via binary quartics and special modular geodesics. This does **not** establish sharp definability in the algebraic flat bundle for general non-Hodge self-dual components or uniform format over varying families. Independent expert review and definitive priority assessment remain pending.
+
 ### Counting Hodge classes in the flux landscape
 
 **A sharp rank theorem for isolated points**
