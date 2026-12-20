@@ -22,7 +22,7 @@ The [fixed-norm theorem](https://arxiv.org/abs/2112.06995v3) bounds rank-two poi
 
 ## Integral charge descent
 
-**F18 · Answered here in a draft, under an absolute Hodge hypothesis.** [Paper](papers/charge-descent.pdf) · [Checks](check_charge_descent.py)
+**F18 · Answered here in a draft, under an absolute Hodge hypothesis.** Submitted to Hexagon as **2612.04662**; moderation pending. [Paper](papers/charge-descent.pdf) · [Checks](check_charge_descent.py)
 
 Suppose the projector onto the charge plane is absolute Hodge. Then every Galois conjugate is again rank two, and étale transport carries $\Gamma\otimes\mathbb Z_\ell$ onto the conjugate lattice at every prime $\ell$. It multiplies the cup product by a unit, so the charge discriminant $d$ is unchanged. For $b_3\ge4$ a primitive rank-two sublattice of a unimodular alternating lattice is determined up to isometry by $d$, so the whole integral charge lattice survives. The hypothesis is unconditional on products of singular K3 surfaces with CM elliptic curves and on their free quotients, where the projector is algebraic.
 

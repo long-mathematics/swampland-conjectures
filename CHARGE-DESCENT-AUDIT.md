@@ -49,3 +49,9 @@ All entries were checked against OpenAlex, the source PDFs or both. The statemen
 ## Checks
 
 `python3 check_charge_descent.py` runs in exact rational arithmetic. It verifies $d=m\lvert D\rvert$ on 1,176 lattices $S\times E$ over 18 discriminants with $m=1,2,3$. It reproduces the three rows 20/80/80, 23/92/23 and 47/188/423 of the Paper II table. On every charge in a box it checks the identity $\lvert\Delta\rvert\,\lvert D\rvert=(d\cdot\text{form value})^2$ of Proposition 4.
+
+## Submission
+
+Hexagon receipt: submission **2612.04662** (version 2612.04662v1), received 20 December 2026 at 03:55 UTC (19 December, 22:55 Eastern). Hexagon's private preview compiled to 6 pages with pdfLaTeX, and all citations resolved. The source tree is `charge-descent.tex` plus `anc/check_charge_descent.py`, with SHA-256 3d7d832b9f62d8a90e27b4306d9d77b29ff494744d06dfa1dfef03d5371d94ff. Moderator approval and publication are not yet confirmed.
+
+Metadata: contributor Christopher D. Long, CC BY 4.0, primary math.AG, cross-listed math.NT and math.MP, MSC 14J32, 14C30, 14F20 and 11G15. Declarations: primarily AI-generated text, human understanding none, with the provenance statement as in this audit.

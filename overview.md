@@ -1,6 +1,6 @@
 # Swampland conjectures
 
-Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **A new draft shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)).
+Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **A new preprint, Hexagon 2612.04662, shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)).
 
 **19 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
@@ -47,8 +47,8 @@ Counting by the entropy of the shortest charge instead of the lattice discrimina
 
 **Integral Charge Descent for Rank-Two Attractors: the Charge Discriminant is a Galois Invariant**
 
-**Status:** Audited and prepared for Hexagon, 19 December 2026; deposit pending. Independent review pending.  
-**Links:** [PDF](papers/charge-descent.pdf) · [TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
+**Status:** Hexagon submission **2612.04662**, received 19 December 2026 (20 December UTC); moderation pending. Independent review pending.  
+**Links:** [Hexagon 2612.04662v1](https://hexagonmath.org/2612.04662v1) · [PDF](papers/charge-descent.pdf) · [TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
 
 Which integral data of a rank-two attractor survive Galois conjugation of a model? The draft shows that all of them do whenever the projector onto the charge plane is absolute Hodge. The closest precedent is Shimada's theorem that conjugate singular K3 surfaces have transcendental lattices in one genus; no earlier statement of the attractor result was found. Étale transport carries the saturated charge lattice onto that of the conjugate at every prime and changes the cup product only by a unit. What can move is the Hodge metric on the charges.
 
