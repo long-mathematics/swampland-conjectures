@@ -1,0 +1,346 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Tr}{\operatorname{Tr}}
+\title{A heterotic orbifold counterexample to the positive-cone conjecture}
+\author{Christopher D. Long}
+\date{December 20, 2026 (revised after audit)}
+\begin{document}
+\maketitle
+\begin{abstract}
+We exhibit a modular-invariant four-dimensional supersymmetric-at-tree-level
+$E_8\times E_8$ heterotic $T^6/\Z_3$ orbifold with two discrete Wilson lines.
+Its massless chiral matter has nonnegative charge under the unique anomalous
+Abelian direction, yet a non-Abelian-invariant holomorphic polynomial has
+strictly positive charge lying entirely in that direction. This disproves
+the positive-cone conjecture of Aldazabal and Ib\'a\~nez in its perturbative
+massless-spectrum formulation. The perturbatively generated Fayet--Iliopoulos
+term cannot be canceled by massless scalar expectation values in the
+leading D-term. All charged-spectrum counts and the anomaly identity
+are certified by finite integer enumeration. This is not a construction
+of a loop-corrected supersymmetric Minkowski vacuum.
+\end{abstract}
+
+\section{Statement and construction}
+Aldazabal and Ib\'a\~nez \cite[Sec.~2]{AI} conjecture that the monoid
+$M$ of Abelian charge vectors of holomorphic non-Abelian-singlet
+polynomials in the massless chiral multiplets of a perturbative
+$\mathcal N=1$ heterotic compactification is a sublattice of the full
+charge lattice. In particular, $b\in M$ would imply $-b\in M$.
+Their explicit motivation is the existence of a nearby FI-canceling
+D-flat direction in such compactifications, including anomalous
+$U(1)$ factors. We work at the orbifold point and use the chiral
+spectrum prior to the one-loop FI displacement, as in that statement.
+
+\begin{theorem}
+There is a modular-invariant symmetric $E_8\times E_8$ heterotic
+$T^6/\Z_3$ embedding with gauge algebra
+$\mathfrak{su}(2)^6\oplus\mathfrak u(1)^{10}$ and a Cartan direction
+$Y$ along its nonzero mixed gravitational anomaly, such that
+\[
+  6Y\in M,\qquad -6Y\notin M.
+\]
+Here charge vectors are represented in the Abelian subspace of the
+Euclidean gauge Cartan. Every massless chiral field has
+$Y$-charge $0$ or $2$. In particular, $M$ is not a group.
+\end{theorem}
+
+Take a factorizable $A_2^3$ torus with the twist
+$v=(1,1,-2)/3$, at generic invariant geometric moduli away from
+extra momentum/winding gauge enhancements.
+In the conventional Euclidean realization of the gauge lattice
+$L=E_8\oplus E_8$ (roots have squared norm $2$), put
+\begin{align*}
+S_0&=(2,2,-2,2,2,0,2,2;\ 5,0,2,0,-3,-2,2,-2),\\
+S_1&=(-2,2,0,0,0,0,2,0;\ -2,2,2,0,2,-2,2,0),\\
+S_2&=(0,0,2,0,0,2,0,2;\ -2,0,0,2,-2,2,2,-2).
+\end{align*}
+Use gauge shift $V=S_0/3$ and Wilson lines $A_1=S_1/3$,
+$A_2=S_2/3$, $A_3=0$ on the three $A_2$ planes. Each nonzero
+Wilson line is assigned consistently to the two cycles identified
+by the order-three rotation. The usual order-three gauge embedding
+and modular-invariance conditions are those of
+\cite{IMNQ,Giedt,Mirage} (see \cite[Eqs.~(5)--(7)]{Mirage}).
+The $S_i$ belong to $L$, and their Gram matrix is
+\[
+       (S_i\cdot S_j)=\begin{pmatrix}78&0&0\\0&36&0\\0&0&36\end{pmatrix}.
+\]
+In particular, the model satisfies even the stronger representative
+conditions
+\[
+ V^2-v^2=8,\quad A_1^2=A_2^2=4,\quad
+ V\cdot A_1=V\cdot A_2=A_1\cdot A_2=0.
+\]
+Every local shift obeys
+$(V+nA_1+mA_2)^2-v^2=8+4n^2+4m^2\in2\Z$.
+For clarity, relative to the discovery draft we have added the
+lattice root $(0^8;1,0,0,0,-1,0,0,0)$ to $V$; the new
+embedding is checked directly without relying on equivalence of
+all worldsheet phase conventions. The three $S_i$ are independent
+modulo $3$ in integer coordinates. These data obey the standard
+symmetric $\Z_3$ orbifold consistency conditions, with trivial
+discrete torsion. The geometric twist preserves one four-dimensional
+supersymmetry at tree level.
+
+\section{Complete massless-spectrum certificate}
+Let $Y=(1,\ldots,1)\in\mathbb R^{16}$ and write $Q(p)=Y\cdot p$.
+The integer vector $Y$ lies in $L$, and $Y\cdot S_i$ is divisible by $3$ for all $i$, so it also pairs integrally with all shifted matter lattices.
+The Abelian subgroup is obtained by taking the Cartan complement
+of the surviving roots. The following six vectors, divided by $2$,
+are one root from each antipodal surviving pair:
+\[
+\begin{array}{rrrrrrrr|rrrrrrrr}
+0&0&0&0&0&0&0&0&1&-1&-1&1&-1&1&-1&1\\
+0&0&0&0&0&0&0&0&1&-1&-1&1&1&-1&1&-1\\
+0&0&0&0&0&0&0&0&1&1&1&1&-1&-1&-1&-1\\
+0&0&0&2&-2&0&0&0&0&0&0&0&0&0&0&0\\
+0&2&0&0&0&0&-2&0&0&0&0&0&0&0&0&0\\
+1&-1&1&-1&-1&1&-1&1&0&0&0&0&0&0&0&0
+\end{array}
+\]
+They are mutually orthogonal, each perpendicular to $Y$.
+We specify the gauge algebra rather than asserting a particular global
+central quotient.
+
+We use the standard symmetric $\Z_3$ spectrum rules
+\cite[Sec.~2.4, Eqs.~(2.173)--(2.185)]{Giedt}.
+Here the untwisted chiral convention takes $p\cdot V=1/3\pmod 1$.
+The other convention conjugates all chiral representations and reverses
+the FI sign together, without changing the obstruction.
+
+\paragraph{Untwisted.} Enumerate the $480$ roots of $L$.
+In each $E_8$ block these are the permutations of
+$(\pm1,\pm1,0^6)$ and the half-integral vectors
+$(\pm1/2)^8$ with an even number of minus signs.
+Gauge roots have integral products with all three shifts.
+For chiral matter select roots satisfying
+\[
+  p\cdot V=1/3\pmod 1,\qquad p\cdot A_j=0\pmod 1\quad(j=1,2).
+\]
+Each chosen root occurs in three independent complex-plane copies.
+The counts per copy are six states of charge zero and twelve of charge
+two. These include the dimensions of non-Abelian representations.
+
+\paragraph{Twisted.} At each of the $27$ fixed points, the shifted
+gauge momentum is in the coset
+\[
+ p\in L+(S_0+n S_1+mS_2)/3,\qquad n,m\in\{0,1,2\}.
+\]
+Each pair $(n,m)$ is repeated three times since the remaining Wilson
+line is zero. The chiral twisted ground-state weights have $p^2=4/3$.
+Oscillator-excited weights of potential relevance have $p^2=2/3$ or
+$0$. The centralizer and chirality can be checked explicitly.
+Write $g=(\theta,t)$ for the constructing element of a fixed point.
+If $h=(\theta^k,u)$ commutes with $g$, then
+$(1-\theta)u=(1-\theta^k)t$. Since $1-\theta$ is invertible on
+all six real internal coordinates, $h=g^k$. Thus the centralizer
+has no independent translation or additional projection.
+The index of $(1-\theta)$ on each $A_2$ is $3$, giving $27$
+fixed points. With the right-moving twist $v_4=(0,1,1,-2)/3$,
+the even-minus spinor convention with positive external helicity
+gives the three untwisted spinors
+$(1,1,-1,-1)/2$, $(1,-1,1,-1)/2$, $(1,-1,-1,1)/2$,
+each of twist product $1/3$ modulo $1$. The unique twisted
+chiral right-moving spinor at the minimum shifted norm is
+$q=(1,-1,-1,1)/2$, with shifted square $q_{\rm sh}^2=1/3$.
+For every ground-state weight the corrected $g$-projection phase
+in units of $2\pi$ is
+\[
+ p\cdot V_g-q_{\rm sh}\cdot v_4-\tfrac12(V_g^2-v_4^2)
+ =\tfrac12(p^2-q_{\rm sh}^2-P^2+q^2)\in\Z,
+\]
+where $p=P+V_g$, $P\in L$, $V_g=V+nA_1+mA_2$;
+we used $p^2=4/3$, $P^2\in2\Z$, $q^2=1$ and no left
+oscillator. This agrees with \cite[Eqs.~(12)--(14), App.~A]{Mirage}.
+In our strong representative the vacuum phase is itself trivial.
+The conjugate sector supplies CPT partners, not additional independent
+chiral multiplets.
+
+For clarity we give a finite certificate for the twisted count.
+For an eight-coordinate block $s$ of $S_0+nS_1+mS_2$ enumerate
+the integer vectors $z=6p$ in that block. The complete condition for
+$z$ is
+\[
+ z_i\equiv 2s_i+3e\pmod 6\ (i=1,\ldots,8),\quad
+ e\in\{0,1\},\qquad \sum_i(z_i-2s_i)\equiv 0\pmod {12}.
+\]
+Indeed $(z-2s)/3$ is twice a vector of $E_8$, characterized by
+common parity of its entries and sum divisible by $4$.
+To enumerate all vectors with squared norm at most $48$ it suffices
+to take each coordinate in $[-6,6]\cap\Z$ and discard vectors
+exceeding the norm bound. The following table records the minimum
+squared norm in each block and the multiset of sums of coordinates
+among minimizers; an exponent in brackets is a multiplicity.
+The result holds for each of $m=0,1,2$.
+\[
+\begin{array}{c|cc|cc}
+ n & \min z_L^2 & \sum z_L & \min z_R^2 & \sum z_R\\ \hline
+0&16&8^{[1]}&32&(-8)^{[3]},\ 4^{[6]}\\
+1&24&0^{[3]}&24&0^{[3]}\\
+2&32&(-8)^{[3]},\ 4^{[6]}&16&8^{[1]}
+\end{array}
+\]
+The minima sum to $48$, so the twisted states are exactly all pairs
+of minimizers. In particular there are no oscillator-excited weights of
+norm $24$ or $0$ in the $z$ normalization. There are nine ground-state
+weights per fixed point; all have charge zero or two because
+$Q=(\sum z_L+\sum z_R)/6$.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Sector & Copies & Total $Q=0$ & Total $Q=2$\\
+\midrule
+Untwisted, three complex planes &3&18&36\\
+Twisted, $n=0$ &9&27&54\\
+Twisted, $n=1$ &9&81&0\\
+Twisted, $n=2$ &9&27&54\\
+\midrule
+Total gauge-lattice matter weights&&153&144\\
+\bottomrule
+\end{tabular}
+\end{center}
+Geometric moduli and the universal dilaton multiplet carry no linear
+matter charge. The axionic Green--Schwarz shift of the dilaton is not
+a multiplicative charge of a chiral matter polynomial; dilaton
+exponentials are not generators of the monoid in \cite{AI}. At generic torus moduli there are
+no additional charged winding/momentum states.
+
+\section{The non-Abelian singlet and the anomaly}
+For a concrete witness, the two weights
+\[
+\tfrac12(-1,1,1,-1,1,1,1,1;0^8),\quad
+\tfrac12(-1,1,1,1,-1,1,1,1;0^8)
+\]
+are an untwisted doublet for the fourth root in the displayed list
+and singlets for the other five $\mathfrak{su}(2)$ factors.
+They have identical Abelian charge and both have $Q=2$.
+Two independent copies from different complex planes give the
+nonzero epsilon contraction $\epsilon_{ab}X_1^aX_2^b$ with
+$Q=4$. As a polynomial in commuting independent fields this
+does not vanish. No holomorphic polynomial can have negative
+$Q$ since no generator has negative $Q$. This alone disproves
+the conjectured sign symmetry of $M$.
+
+We also certify the stronger pure-anomalous-direction witness.
+In each untwisted or local twisted sector, partition the $Q=2$
+weights into pairs joined by one surviving root. There are six
+such doublet species per untwisted plane, three in each of the
+six positively charged local sectors, and none in the others:
+$24$ distinct species before the common copy factor of three.
+The $Q=0$ weights are non-Abelian singlets. Each charged doublet
+species has three independent copies. For each species $d$ form
+$B_d=\epsilon_{ab}X_{d,1}^aX_{d,2}^b$ using two copies. The Abelian
+charge vector of $B_d$ is the sum of the two weights in that
+species, since the average of those weights is its Abelian
+projection. The exact spectrum sum, with the factor of three,
+is
+\[
+ T=\sum_{p}p=18Y.
+\]
+Charge-zero weights individually contribute to $T$ in other Abelian
+directions but their total is zero: this is also checked directly
+by adding the charged pairs. The $24$ species therefore have
+paired-weight sum $6Y$. The polynomial $B=\prod_d B_d$ is
+nonzero (the polynomial ring is an integral domain), is a
+non-Abelian singlet, and has charge $6Y$, with $Q(B)=96$.
+The opposite charge is impossible. This proves the theorem.
+
+In fact the projection of the entire singlet monoid is exactly
+$Q(M)=4\Z_{\geq 0}$. The $Q=0$ fields are singlets and every
+charged field is a doublet for exactly one factor. Invariance under
+the central element of each $SU(2)$ forces an even number of those
+doublets in each invariant term, and the explicit bilinear has
+charge $4$. Its powers realize every nonnegative multiple of $4$.
+CPT antiparticles do not restore this holomorphic sign symmetry:
+conjugate fields are not generators of the conjectured monoid.
+
+For an independent consistency check the integer enumeration verifies,
+with multiplicities of all chiral matter weights,
+\[
+\sum_p p_i p_j p_k =
+ \frac{1}{12}(\delta_{ij} T_k+\delta_{ik}T_j+\delta_{jk}T_i).
+\]
+Thus all orthogonal Abelian directions have zero mixed gravitational
+anomaly, and the anomaly tensor has precisely the universal factorized
+form. In particular, with $k_Y=2Y^2=32$,
+\[
+ \Tr Q=288,\qquad \Tr Q^3=1152,\qquad
+ \frac{\Tr Q^3}{3k_Y}=\frac{\Tr Q}{24}=12.
+\]
+Each $SU(2)$ has twelve doublets, so the mixed anomaly coefficient
+from $Q=2$ doublets of index $1/2$ is $12$, and the number of doublets
+is even. These checks are stronger than just verifying the cubic
+anomaly in the anomalous direction.
+
+\section{Scope and reproducibility}
+The sign of the leading FI parameter is positive in this convention,
+being proportional to $\Tr Q$ \cite[Eq.~(1.2)]{AI}. The leading
+massless-scalar D-term $\xi_Y+\sum_p Q(p)|\phi_p|^2$ cannot vanish at
+finite positive $\xi_Y$. This is the very obstruction that the original
+positive-cone conjecture was intended to rule out. It is not a claim
+that a stable supersymmetric finite-coupling solution with uncanceled
+FI term exists. Dilaton dynamics, other branches involving massive
+degrees of freedom, nonperturbative physics, and full loop-corrected
+spacetime tadpole cancellation are outside this result. A statement
+restricted by definition to already loop-corrected supersymmetric
+vacua would therefore require separate analysis. We make no assertion
+about other weak-gravity conjectures.
+
+The accompanying \texttt{check\_w24.py} implements the above bounded
+integer enumeration, checks every sector and the pairing into
+representations, sums all Cartan anomaly components, and constructs
+the charge of the polynomial. It requires only the Python standard
+library. In particular, it independently reproduces the cited
+authors' original non-Wilson-line example \cite[Eqs.~(2.5)--(2.6)]{AI}
+with the same chiral convention. The second certificate, \texttt{audit\_w24\_independent.py},
+uses a different algorithm: Weyl reflection closure from a simple-root
+basis for the $480$ roots, and dynamic programming for the exact
+minimum of each shifted block (without an imposed norm cutoff).
+For each coordinate, fix its residue modulo $12$ and choose
+all nearest representatives; minimizing by prefix sum modulo $12$
+then finds all global minimizers. It also verifies the strong
+embedding, right-moving chirality, local projection phases, the
+published benchmark and the full cubic tensor.
+
+\newpage
+\paragraph{Priority.}
+The earlier nearby question of Cleaver, Faraggi, Manno and
+Timirgaziu \cite{Cleaver} concerns the absence of simultaneously
+D-flat and stringently F-flat directions in a different free-fermionic
+model; it does not exclude all D-flat directions.
+The models classified by Giedt \cite{Giedt} are restricted to
+standard-like gauge spectra, whereas our model has no $SU(3)$ factor.
+Type I examples noted in \cite[Sec.~4]{AI} are outside the heterotic
+hypothesis. A targeted title, citation-string and full-text search found
+no published resolution by this obstruction, but does not establish
+exhaustive priority or inequivalence to previously cataloged embeddings.
+Independent specialist review remains desirable.
+
+\begin{thebibliography}{9}
+\bibitem{AI}
+G.~Aldazabal and L.~E.~Ib\'a\~nez, \emph{A note on 4D heterotic string
+vacua, FI-terms and the swampland}, Physics Letters B \textbf{782} (2018), 375--379,
+\href{https://arxiv.org/abs/1804.07322}{arXiv:1804.07322}.
+\bibitem{IMNQ}
+L.~E.~Ib\'a\~nez, J.~Mas, H.-P.~Nilles and F.~Quevedo,
+\emph{Heterotic strings in symmetric and asymmetric orbifold backgrounds},
+Nuclear Physics B \textbf{301} (1988), 157--196,
+\href{https://doi.org/10.1016/0550-3213(88)90166-6}{doi:10.1016/0550-3213(88)90166-6}.
+\bibitem{Giedt}
+J.~Giedt, \emph{Heterotic orbifolds},
+\href{https://arxiv.org/abs/hep-ph/0204315}{arXiv:hep-ph/0204315} (2002).
+\bibitem{Mirage}
+F.~Pl\"oger, S.~Ramos-S\'anchez, M.~Ratz and P.~K.~S.~Vaudrevange,
+\emph{Mirage torsion}, JHEP 04 (2007), 063,
+\href{https://arxiv.org/abs/hep-th/0702176}{arXiv:hep-th/0702176}.
+\bibitem{Cleaver}
+G.~B.~Cleaver, A.~E.~Faraggi, E.~Manno and C.~Timirgaziu,
+\emph{Quasi-realistic heterotic-string models with vanishing one-loop
+cosmological constant and perturbatively broken supersymmetry?},
+\href{https://arxiv.org/abs/0802.0470}{arXiv:0802.0470} (2008).
+\end{thebibliography}
+\end{document}

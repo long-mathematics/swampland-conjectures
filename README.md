@@ -2,9 +2,17 @@
 
 Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **A new preprint, Hexagon 2612.04662, shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)).
 
-**19 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
+**20 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
 ## Research results
+
+### Heterotic positive-cone conjecture: one-sided anomalous charges
+
+**W24 · Disproved here (draft; perturbative-spectrum formulation).** [Manuscript](papers/heterotic-positive-cone.pdf) · [TeX](papers/heterotic-positive-cone.tex) · [Technical and priority audit](W24-AUDIT.md) · [Exact checks](check_w24.py) · [Independent algorithm](audit_w24_independent.py) · [Catalog entry W24](#w24)
+
+An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model with two order-three Wilson lines has gauge algebra $\mathfrak{su}(2)^6\oplus\mathfrak{u}(1)^{10}$. The anomalous generator $Y=(1^{16})$ has 144 positively charged matter weights of charge 2 and no negative matter charges. The non-Abelian-singlet holomorphic charge monoid projects exactly to $4\mathbb Z_{\geq 0}$; a product of 24 independent bilinears has full Abelian vector $6Y$, whose negative is absent. This contradicts [Aldazabal–Ibáñez §2](https://arxiv.org/abs/1804.07322v1) and obstructs leading massless-scalar FI cancellation. Two distinct exact algorithms verify the spectrum, projection and anomalies. The revised shift has Gram matrix diag(78,36,36), clearing the stronger modular-invariance representative conditions.
+
+**Scope:** Tree-level supersymmetric worldsheet model, not a claim of a loop-corrected supersymmetric spacetime vacuum or a disproof of WGC. Priority search found no earlier equivalent obstruction, but forward-citation access and exhaustive embedding equivalence remain incomplete. Publication recommended after specialist review; no external submission made.
 
 ### Graviphoton theta: abelian quotients and rigid double octics
 
@@ -182,11 +190,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 78 |
+| Unsolved | 77 |
 | Debated | 37 |
 | Partial | 33 |
 | Disproved | 6 |
-| Disproved here (draft) | 2 |
+| Disproved here (draft) | 3 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -246,7 +254,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="w21"></a>W21 | [CFT charge convexity](https://arxiv.org/abs/2301.08262v3) | **Disproved** | 8/7/6 | A clockwork construction refutes the proposed superadditivity of the minimum dimension on multiples of an order-one charge in general CFTs. |
 | <a name="w22"></a>W22 | [Restricted large-charge convexity](https://arxiv.org/abs/2301.08262v3) | **Partial** | 7/8/6 | Which charge projections and large-charge regimes restore the sign bound on the constant term in three-dimensional CFTs? *The projected single-charge bound holds under the stated moduli-space hypotheses.* |
 | <a name="w23"></a>W23 | [Black-hole entropy and extremality shifts](https://arxiv.org/abs/2201.08380v2) | **Unsolved** | 8/8/6 | Do consistency conditions on higher-derivative corrections force large extremal black holes toward greater charge-to-mass ratios? |
-| <a name="w24"></a>W24 | [Heterotic massless charge semigroup](https://arxiv.org/abs/1804.07322v1) | **Unsolved** | 7/9/8 | In the proposed 4D heterotic models nonnegative sums of massless charges form a sublattice, allowing Fayet–Iliopoulos cancellation. |
+| <a name="w24"></a>W24 | [Heterotic massless charge semigroup](https://arxiv.org/abs/1804.07322v1) | **Disproved here (draft)** | 7/9/8 | A modular-invariant tree-level supersymmetric heterotic Z3 orbifold has only nonnegative anomalous matter charges and a holomorphic non-Abelian singlet of pure anomalous charge 6Y. Its opposite is absent; the leading massless FI cancellation fails. [Counterexample and audit](W24-AUDIT.md) |
 | <a name="w25"></a>W25 | [Smallest-charge WGC](https://arxiv.org/abs/2201.08380v2) | **Disproved** | 7/8/7 | The primitive charge should have a superextremal particle. In the orbifold example near Eq. (4.31) the odd sector fails while the even sublattice works. |
 | <a name="w26"></a>W26 | [Particle WGC below the black-hole threshold](https://arxiv.org/abs/2312.04619v2) | **Unsolved** | 9/7/4 | A non-black-hole particle should satisfy the bound even if small extremal black holes could already satisfy a mild version. |
 | <a name="w27"></a>W27 | [Scalar scattering version](https://arxiv.org/abs/2004.12476v2) | **Debated** | 7/7/5 | Leading nonrelativistic scalar interactions should dominate their gravitational counterpart in the proposed comparison. |
@@ -426,3 +434,5 @@ The three scores in each row give **importance / research fit / approachability*
 Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 check_charge_descent.py` for the charge-descent draft. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
 
 Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar differential equations and the fractional linear action on the fundamental matrix. The [audit](MODULAR-J-AUDIT.md) covers the proof steps beyond these identities.
+
+Run `python3 check_w24.py` and `python3 audit_w24_independent.py` for the two independent exact W24 spectrum certificates. See [W24-AUDIT.md](W24-AUDIT.md) for physical scope and priority.

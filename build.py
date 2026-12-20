@@ -22,7 +22,7 @@ md=['# Swampland research catalog','', '[Guide and ratings](README.md) · [First
     'Scores run from 1 to 10. Importance rates a resolution, fit measures overlap with our research and approachability rates the first check. Disproved and challenged claims are retained for context.','']
 sections=[]
 out=[]
-notes={'F03':'self-dual-semialgebraicity','F20':'counting-pairs','F17':'rank-two-attractors','F18':'integral-charge-descent','F02':'finite-fibers','F01':'finite-fibers','D19':'class-s-diameter','D20':'class-s-diameter','F06':'tadpole-normalizations','L04':'six-dimensional-bounds'}
+notes={'W24':'heterotic-positive-cone-conjecture','F03':'self-dual-semialgebraicity','F20':'counting-pairs','F17':'rank-two-attractors','F18':'integral-charge-descent','F02':'finite-fibers','F01':'finite-fibers','D19':'class-s-diameter','D20':'class-s-diameter','F06':'tadpole-normalizations','L04':'six-dimensional-bounds'}
 for row in rows:
     ident,area,kind,status,name,imp,fit,app,claim,check,refs=row
     assert all(x.strip() and '|' not in x for x in row)
@@ -89,6 +89,8 @@ for area,k in zip(sections,counts):
         desc=claim
         if status=='Partial':
             desc+=' *'+scope[ident]+'*'
+        if ident=='W24':
+            desc+=' [Counterexample and audit](W24-AUDIT.md)'
         if ident=='F03':
             desc+=' [Counterexample and curve criterion](papers/self-dual-semialgebraicity.pdf)'
         if ident=='F20':

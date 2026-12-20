@@ -1,0 +1,30 @@
+Regression: published example (2.5)--(2.6) reproduced.
+Embedding Gram matrix: ((78, 0, 0), (0, 36, 0), (0, 0, 36))
+Gauge algebra: su(2)^6 + u(1)^10
+Simple roots (doubled):
+(0, 0, 0, 0, 0, 0, 0, 0, 1, -1, -1, 1, -1, 1, -1, 1)
+(0, 0, 0, 0, 0, 0, 0, 0, 1, -1, -1, 1, 1, -1, 1, -1)
+(0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, -1, -1, -1, -1)
+(0, 0, 0, 2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+(0, 2, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+(1, -1, 1, -1, -1, 1, -1, 1, 0, 0, 0, 0, 0, 0, 0, 0)
+Untwisted per complex plane: Counter({2: 12, 0: 6})
+Twisted per fixed point (n1,n2; 6p squared norm; Q):
+0 0 [((48, 0), 3), ((48, 2), 6)]
+0 1 [((48, 0), 3), ((48, 2), 6)]
+0 2 [((48, 0), 3), ((48, 2), 6)]
+1 0 [((48, 0), 9)]
+1 1 [((48, 0), 9)]
+1 2 [((48, 0), 9)]
+2 0 [((48, 0), 3), ((48, 2), 6)]
+2 1 [((48, 0), 3), ((48, 2), 6)]
+2 2 [((48, 0), 3), ((48, 2), 6)]
+All charged-weight multiplicities: [(0, 153), (2, 144)]
+Tr Q = 288, Tr Q^3 = 1152, k_Q = 32
+Full 16-dimensional Cartan cubic universality verified.
+Each SU(2) has 12 Q=2 doublets; all 153 Q=0 weights are H singlets.
+Product of one bilinear for each of the 24 species has charge vector 6Y, Q=96.
+Witness doublet, 6p coordinates: (-3, 3, 3, -3, 3, 3, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0) (-3, 3, 3, 3, -3, 3, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0)
+Dynkin weights under six simple roots: (0, 0, 0, -1, 0, 0) (0, 0, 0, 1, 0, 0)
+Two untwisted planes give two independent copies: epsilon contraction has Q=4.
+ALL EXACT CHECKS PASSED

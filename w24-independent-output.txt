@@ -1,0 +1,18 @@
+Strong embedding Gram [[78, 0, 0], [0, 36, 0], [0, 0, 36]]
+Right movers, untwisted 2q: [(1, 1, -1, -1), (1, -1, 1, -1), (1, -1, -1, 1)] twisted 6q_sh: [(3, -1, -1, -1)]
+U per plane [(Fraction(0, 1), 6), (Fraction(2, 1), 12)]
+Published benchmark reproduced.
+T 0 0 min 16 32 Q counts [(Fraction(0, 1), 3), (Fraction(2, 1), 6)]
+T 0 1 min 16 32 Q counts [(Fraction(0, 1), 3), (Fraction(2, 1), 6)]
+T 0 2 min 16 32 Q counts [(Fraction(0, 1), 3), (Fraction(2, 1), 6)]
+T 1 0 min 24 24 Q counts [(Fraction(0, 1), 9)]
+T 1 1 min 24 24 Q counts [(Fraction(0, 1), 9)]
+T 1 2 min 24 24 Q counts [(Fraction(0, 1), 9)]
+T 2 0 min 32 16 Q counts [(Fraction(0, 1), 3), (Fraction(2, 1), 6)]
+T 2 1 min 32 16 Q counts [(Fraction(0, 1), 3), (Fraction(2, 1), 6)]
+T 2 2 min 32 16 Q counts [(Fraction(0, 1), 3), (Fraction(2, 1), 6)]
+Matter irreps (Q,dim): [((0, 1), 153), ((2, 2), 72)]
+Pure Y bilinear product: (Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1))
+Trace: (Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1), Fraction(18, 1)) cubic tensor PASS
+Projection of singlet monoid = 4*N_0: all charged doublets are odd under their SU(2) center; a bilinear reaches 4.
+INDEPENDENT AUDIT PASSED

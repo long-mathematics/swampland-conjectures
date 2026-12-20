@@ -2,9 +2,17 @@
 
 Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **A new preprint, Hexagon 2612.04662, shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)).
 
-**19 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
+**20 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
 ## Research results
+
+### Heterotic positive-cone conjecture: one-sided anomalous charges
+
+**W24 · Disproved here (draft; perturbative-spectrum formulation).** [Manuscript](papers/heterotic-positive-cone.pdf) · [TeX](papers/heterotic-positive-cone.tex) · [Technical and priority audit](W24-AUDIT.md) · [Exact checks](check_w24.py) · [Independent algorithm](audit_w24_independent.py) · [Catalog entry W24](#w24)
+
+An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model with two order-three Wilson lines has gauge algebra $\mathfrak{su}(2)^6\oplus\mathfrak{u}(1)^{10}$. The anomalous generator $Y=(1^{16})$ has 144 positively charged matter weights of charge 2 and no negative matter charges. The non-Abelian-singlet holomorphic charge monoid projects exactly to $4\mathbb Z_{\geq 0}$; a product of 24 independent bilinears has full Abelian vector $6Y$, whose negative is absent. This contradicts [Aldazabal–Ibáñez §2](https://arxiv.org/abs/1804.07322v1) and obstructs leading massless-scalar FI cancellation. Two distinct exact algorithms verify the spectrum, projection and anomalies. The revised shift has Gram matrix diag(78,36,36), clearing the stronger modular-invariance representative conditions.
+
+**Scope:** Tree-level supersymmetric worldsheet model, not a claim of a loop-corrected supersymmetric spacetime vacuum or a disproof of WGC. Priority search found no earlier equivalent obstruction, but forward-citation access and exhaustive embedding equivalence remain incomplete. Publication recommended after specialist review; no external submission made.
 
 ### Graviphoton theta: abelian quotients and rigid double octics
 
@@ -165,3 +173,5 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 check_charge_descent.py` for the charge-descent draft. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
 
 Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar differential equations and the fractional linear action on the fundamental matrix. The [audit](MODULAR-J-AUDIT.md) covers the proof steps beyond these identities.
+
+Run `python3 check_w24.py` and `python3 audit_w24_independent.py` for the two independent exact W24 spectrum certificates. See [W24-AUDIT.md](W24-AUDIT.md) for physical scope and priority.
