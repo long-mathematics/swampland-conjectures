@@ -1,8 +1,8 @@
 # Swampland conjectures
 
-Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)).
+Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **A new draft shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)).
 
-**18 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
+**19 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
 ## Research results
 
@@ -31,9 +31,27 @@ A Calabi–Yau threefold is a rank-two attractor when $H^{3,0}\oplus H^{0,3}$ is
 | How many rank-two points have discriminant at most $X$? | **Theorems 1–2 · Solved here in the draft.** $O_\varepsilon(X^\varepsilon)$ at points isolated in the rank-two locus, with no hypothesis on the monodromy. If the monodromy has level at least three, the bound holds at every rank-two point outside positive-dimensional strict special subvarieties. |
 | Does this cover the one-parameter families of Candelas, de la Ossa, Elmi and van Straten? | **Corollary 3.** Yes, at every rank-two point of a curve with Zariski-dense symplectic monodromy, including all fourteen hypergeometric families. No comparison hypothesis is used. |
 | Can the level hypothesis be dropped? | **Proposition 4 · No.** For $\mathrm{Sym}^3$ of the universal elliptic curve over $Y(3)$ the rank-two points are the CM points, $d=3\lvert D\rvert/\gcd(3,D)$, and the count grows like $X^{3/2}$. |
-| Are there finitely many? | **Open.** Finiteness follows from a polynomial lower bound for Galois orbits (Corollary 9). [Paper I](https://hexagonmath.org/2612.01933v1) proves it under comparison hypotheses. |
+| Are there finitely many? | **Open.** Finiteness follows from a polynomial lower bound for Galois orbits (Corollary 9). [Paper I](https://hexagonmath.org/2612.01933v1) proves it under comparison hypotheses. Under the absolute Hodge conjecture, conjugates keep the discriminant exactly and orbits have size $O_\varepsilon(d^\varepsilon)$, so finiteness is equivalent to the orbit bound ([charge descent](papers/charge-descent.pdf), Corollary 5). |
 
 Counting by the entropy of the shortest charge instead of the lattice discriminant remains open, because a long thin charge lattice has a short vector and a large covolume.
+
+### Integral charge descent
+
+**Integral Charge Descent for Rank-Two Attractors: the Charge Discriminant is a Galois Invariant**
+
+**Status:** Research draft, 19 December 2026; independent review pending.  
+**Links:** [PDF](papers/charge-descent.pdf) · [TeX](papers/charge-descent.tex) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
+
+Which integral data of a rank-two attractor survive Galois conjugation of a model? The draft shows that all of them do whenever the projector onto the charge plane is absolute Hodge. Étale transport carries the saturated charge lattice onto that of the conjugate at every prime and changes the cup product only by a unit. What can move is the Hodge metric on the charges.
+
+| Question | Status and argument |
+| --- | --- |
+| Is the charge discriminant $d$ a Galois invariant? | **Theorem 1 · Yes, under the absolute Hodge hypothesis.** Every conjugate is again rank two and $d(X^\sigma)=d(X)$. The hypothesis holds unconditionally for products of singular K3 surfaces and CM elliptic curves and for their free quotients, where the projector is algebraic. |
+| Does the integral charge lattice itself survive? | **Lemma 2 and Corollary 3 · Yes.** For $b_3\ge4$ a primitive rank-two charge lattice in $H^3(X,\mathbb Z)$ is determined up to integral symplectic isometry by $d$. |
+| What changes? | **Proposition 4.** At a CM point the entropies of the charges are $\pi d/\sqrt{\lvert D_{\mathcal O}\rvert}$ times the values of the norm form of an ideal class. The order is preserved and only the class moves. This accounts for the least per-charge discriminant rising from 20 to 80 in [Paper II](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) while $d=20$ on both sides. |
+| What does this give for counting? | **Corollary 5.** Under the absolute Hodge conjecture, on families of level at least three, conjugates of rank-two points keep their discriminant. Corollary 9 of the rank-two paper then holds with exponent one, and Galois orbits have size $O_\varepsilon(d^\varepsilon)$. |
+
+The checks verify $d=m\lvert D\rvert$ on 1,176 product lattices with every pair of form classes, reproduce all three rows of the Paper II table and test Proposition 4 charge by charge. A general cube law for the ideal class and the absolute Hodge hypothesis for the hypergeometric families remain open.
 
 ### Earlier counterexample
 
@@ -122,6 +140,6 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 ## Reproducing the work
 
-Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 check_charge_descent.py` for the charge-descent draft. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
 
 Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar differential equations and the fractional linear action on the fundamental matrix. The [audit](MODULAR-J-AUDIT.md) covers the proof steps beyond these identities.

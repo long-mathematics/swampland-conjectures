@@ -1,6 +1,6 @@
 # First research notes
 
-Updated 16 December 2026 · [Catalog](CATALOG.md) · [Priority list](README.md)
+Updated 19 December 2026 · [Catalog](CATALOG.md) · [Priority list](README.md)
 
 ## Counting pairs
 
@@ -19,6 +19,14 @@ The [published conjecture, p. 23](https://doi.org/10.1007/JHEP08(2024)039) count
 The [fixed-norm theorem](https://arxiv.org/abs/2112.06995v3) bounds rank-two points one discriminant at a time. The new draft makes the bound uniform. Put $d=\lvert Q(e,f)\rvert$ for a basis of the integral charges in $H^{3,0}\oplus H^{0,3}$. Then $e\wedge f$ is an indivisible Hodge class of square $d^2$ in $\bigwedge^2H^3$, and the [rank theorem](papers/hodge-rank.pdf) counts such classes. At level at least three the number of rank-two points with $d\le X$ outside positive-dimensional strict special subvarieties is $O_\varepsilon(X^\varepsilon)$. On a curve with full symplectic monodromy this covers every rank-two point. Without the level hypothesis the same bound holds for points isolated in the rank-two locus.
 
 **Where it stops.** The symmetric cube of the universal elliptic curve has level one, CM rank-two points with $d=3\lvert D\rvert/\gcd(3,D)$, and $X^{3/2}$ growth. Finiteness needs Galois orbits of size at least a power of $d$, with conjugates of polynomially bounded discriminant. A count by the shortest charge needs a different method, since a single rational charge gives no Hodge class in $\bigwedge^2H^3$.
+
+## Integral charge descent
+
+**F18 · Answered here in a draft, under an absolute Hodge hypothesis.** [Paper](papers/charge-descent.pdf) · [Checks](check_charge_descent.py)
+
+Suppose the projector onto the charge plane is absolute Hodge. Then every Galois conjugate is again rank two, and étale transport carries $\Gamma\otimes\mathbb Z_\ell$ onto the conjugate lattice at every prime $\ell$. It multiplies the cup product by a unit, so the charge discriminant $d$ is unchanged. For $b_3\ge4$ a primitive rank-two sublattice of a unimodular alternating lattice is determined up to isometry by $d$, so the whole integral charge lattice survives. The hypothesis is unconditional on products of singular K3 surfaces with CM elliptic curves and on their free quotients, where the projector is algebraic.
+
+**What moves.** At a CM point the entropies are $\pi d/\sqrt{\lvert D_{\mathcal O}\rvert}$ times the norm values of an ideal class, and only the class changes. Paper II's least per-charge discriminant, which rises from 20 to 80, is this class moving with $d=20$ fixed. For F17 the conjugate-discriminant hypothesis of Corollary 9 holds with exponent one. Under the absolute Hodge conjecture, orbits have size $O_\varepsilon(d^\varepsilon)$ at level three, so finiteness is equivalent to a polynomial orbit lower bound.
 
 ## Class S diameter
 
