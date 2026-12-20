@@ -47,10 +47,10 @@ Counting by the entropy of the shortest charge instead of the lattice discrimina
 
 **Integral Charge Descent for Rank-Two Attractors: the Charge Discriminant is a Galois Invariant**
 
-**Status:** Research draft, 19 December 2026; independent review pending.  
-**Links:** [PDF](papers/charge-descent.pdf) · [TeX](papers/charge-descent.tex) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
+**Status:** Audited and prepared for Hexagon, 19 December 2026; deposit pending. Independent review pending.  
+**Links:** [PDF](papers/charge-descent.pdf) · [TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
 
-Which integral data of a rank-two attractor survive Galois conjugation of a model? The draft shows that all of them do whenever the projector onto the charge plane is absolute Hodge. Étale transport carries the saturated charge lattice onto that of the conjugate at every prime and changes the cup product only by a unit. What can move is the Hodge metric on the charges.
+Which integral data of a rank-two attractor survive Galois conjugation of a model? The draft shows that all of them do whenever the projector onto the charge plane is absolute Hodge. The closest precedent is Shimada's theorem that conjugate singular K3 surfaces have transcendental lattices in one genus; no earlier statement of the attractor result was found. Étale transport carries the saturated charge lattice onto that of the conjugate at every prime and changes the cup product only by a unit. What can move is the Hodge metric on the charges.
 
 | Question | Status and argument |
 | --- | --- |
