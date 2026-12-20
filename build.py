@@ -22,7 +22,7 @@ md=['# Swampland research catalog','', '[Guide and ratings](README.md) · [First
     'Scores run from 1 to 10. Importance rates a resolution, fit measures overlap with our research and approachability rates the first check. Disproved and challenged claims are retained for context.','']
 sections=[]
 out=[]
-notes={'F20':'counting-pairs','F17':'rank-two-attractors','F02':'finite-fibers','F01':'finite-fibers','D19':'class-s-diameter','D20':'class-s-diameter','F06':'tadpole-normalizations','L04':'six-dimensional-bounds'}
+notes={'F20':'counting-pairs','F17':'rank-two-attractors','F18':'integral-charge-descent','F02':'finite-fibers','F01':'finite-fibers','D19':'class-s-diameter','D20':'class-s-diameter','F06':'tadpole-normalizations','L04':'six-dimensional-bounds'}
 for row in rows:
     ident,area,kind,status,name,imp,fit,app,claim,check,refs=row
     assert all(x.strip() and '|' not in x for x in row)
@@ -93,6 +93,8 @@ for area,k in zip(sections,counts):
             ref='papers/isolated-hodge.pdf'
         if ident=='F17':
             desc+=' [Counting theorem](papers/rank-two-attractors.pdf)'
+        if ident=='F18':
+            desc+=' [Descent theorem](papers/charge-descent.pdf)'
         if ident=='F06':
             desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md)'
         if ident=='D19':

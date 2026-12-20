@@ -1,0 +1,175 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newtheorem*{example}{Example}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Af}{\mathbb A_f}
+\newcommand{\Sp}{\mathrm{Sp}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\tf}{\mathrm{tf}}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\dR}{\mathrm{dR}}
+\title{Integral Charge Descent for Rank-Two Attractors:\\
+the Charge Discriminant is a Galois Invariant}
+\author{Christopher D. Long}
+\date{19 December 2026}
+\hypersetup{pdftitle={Integral Charge Descent for Rank-Two Attractors},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Which integral data of a rank-two Calabi--Yau attractor survive Galois conjugation of a model? Let $\Gamma(X)$ be the lattice of integral charges in $H^{3,0}\oplus H^{0,3}$ and $d(X)$ its covolume under the cup product. Whenever the projector onto the charge plane is an absolute Hodge class, every conjugate $X^\sigma$ is again rank two and $d(X^\sigma)=d(X)$. In fact the pair $(H^3(X,\Z)_\tf,\Gamma(X))$ is determined up to integral symplectic isometry by $b_3$ and $d$, so the whole integral charge lattice and its embedding survive. The hypothesis holds unconditionally for products of singular K3 surfaces with CM elliptic curves and for their free quotients. What can change is archimedean: at a CM point the entropies of the charges are $\pi d/\sqrt{|D_\OO|}$ times the values of the norm form of an ideal class, and only that class moves. This reconciles the invariance of $d$ with the change of the least per-charge discriminant from $20$ to $80$ found in our Paper~II. For rank-two counting the consequence is that conjugates keep their discriminant exactly. Under the absolute Hodge conjecture, on families with level at least three, Galois orbits of rank-two points have size $O_\varepsilon(d^\varepsilon)$, and finiteness becomes equivalent to a polynomial lower bound for these orbits.
+\end{abstract}
+
+\section{The question and the answer}\label{sec:intro}
+Let $X$ be a smooth projective complex threefold with $h^{3,0}=1$. Write $H=H^3(X,\Z)_\tf$ for integral cohomology modulo torsion, with the unimodular alternating cup-product form $Q$. As in~\cite{RT2,LongII} put
+\[
+ P=P(X)=\big(H^{3,0}\oplus H^{0,3}\big)\cap H_\Q,\qquad
+ \Gamma=\Gamma(X)=H\cap\big(H^{3,0}\oplus H^{0,3}\big).
+\]
+We call $X$ \emph{rank two} if $\rank\Gamma=2$, equivalently $P_\C=H^{3,0}\oplus H^{0,3}$. Then $Q|_P$ is nondegenerate, and the \emph{charge discriminant} is $d(X)=|Q(e,f)|$ for a basis $e,f$ of $\Gamma$. Our rank-two paper~\cite{RT2} counts rank-two points by $d$. Paper~II~\cite{LongII} studies Moore's per-charge discriminant on $S\times E$ and shows that its least value is \emph{not} preserved by conjugation. Catalog entry F18 asks which attractor charge lattices or discriminants survive.
+
+For $\sigma\in\operatorname{Aut}(\C)$ let $X^\sigma=X\times_{\C,\sigma}\C$. Let $\pi_P\in\End(H_\Q)$ be the $Q$-orthogonal projector onto $P$. It is a Hodge class in $\End H^3(X)\subset H^6(X\times X,\Q)(3)$.
+
+\begin{theorem}[The discriminant descends]\label{th:main}
+Let $X$ be rank two and suppose $\pi_P$ is absolute Hodge in the sense of Deligne~\cite{DMOS}. Then for every $\sigma\in\operatorname{Aut}(\C)$:
+\begin{enumerate}
+\item $X^\sigma$ is rank two;
+\item for every prime $\ell$, \'etale transport $\tau_\sigma\colon H\otimes\Z_\ell\to H^3(X^\sigma,\Z)_\tf\otimes\Z_\ell$ carries $\Gamma(X)\otimes\Z_\ell$ onto $\Gamma(X^\sigma)\otimes\Z_\ell$ and multiplies $Q$ by a unit of $\Z_\ell$;
+\item $d(X^\sigma)=d(X)$.
+\end{enumerate}
+\end{theorem}
+
+The integral data carry nothing beyond $d$:
+
+\begin{lemma}[Primitive rank-two sublattices]\label{lem:orbit}
+Let $H$ be a unimodular alternating lattice of rank $2n\ge4$ and $\Gamma\subset H$ a primitive rank-two sublattice with $Q|_\Gamma$ nondegenerate, $d=|Q(e,f)|$. Then there is a symplectic basis $e_1,f_1,\dots,e_n,f_n$ of $H$ with $\Gamma=\Z e_1+\Z(df_1+e_2)$. Hence the $\Sp(H)$-orbit of $\Gamma$ is determined by $d$.
+\end{lemma}
+
+\begin{corollary}[The integral charge lattice survives]\label{cor:pair}
+Under the hypotheses of Theorem~\ref{th:main} there is an integral symplectic isometry $H^3(X,\Z)_\tf\to H^3(X^\sigma,\Z)_\tf$ carrying $\Gamma(X)$ onto $\Gamma(X^\sigma)$.
+\end{corollary}
+
+\begin{proof}
+\'Etale comparison gives $b_3(X^\sigma)=b_3(X)$. If $b_3=2$ then $\Gamma=H$ and $d=1$ on both sides. Otherwise apply Lemma~\ref{lem:orbit} on both sides with the common value of $d$ from Theorem~\ref{th:main}.
+\end{proof}
+
+So everything integral survives. The isometry of Corollary~\ref{cor:pair} is abstract, but Theorem~\ref{th:main}(2) gives a canonical adelic one. What does not survive is the Hodge metric on $\Gamma$, equivalently the entropies $S(\gamma)=\pi|Z(\gamma)|^2=\tfrac\pi2Q(C\gamma,\gamma)$ of individual charges. At CM points it has a clean description.
+
+\begin{proposition}[What moves]\label{pr:spectrum}
+Let $X$ be rank two with $\End_{\rm Hdg}(P)=K$ imaginary quadratic. Let $\OO$ be the order of $K$ preserving $\Gamma$, and $\mathfrak a\subset K$ a lattice with multiplier order $\OO$ corresponding to $\Gamma$ (defined below). Then
+\[
+ \{S(\gamma):0\ne\gamma\in\Gamma\}
+ =\frac{\pi d}{\sqrt{|D_\OO|}}\Big\{\frac{N(\lambda)}{N(\mathfrak a)}:0\ne\lambda\in\mathfrak a\Big\},
+\]
+the values of the primitive positive binary form of discriminant $D_\OO$ attached to the class of $\mathfrak a$ in $\Pic(\OO)$, scaled by $\pi d/\sqrt{|D_\OO|}$. If the Hodge endomorphisms of $P$ are also absolute Hodge, then $X^\sigma$ has CM by the same order $\OO$, and only the class $[\mathfrak a]\in\Pic(\OO)/\{\pm1\}$ can change.
+\end{proposition}
+
+In the product case Paper~II computes how the class changes: by the cube of the elliptic class~\cite[Theorem~4.1]{LongII}. Proposition~\ref{pr:spectrum} turns their Moore discriminant into this language: for products $\Delta(\gamma)=(S(\gamma)/\pi)^2$, so the least $|\Delta|$ is $d^2a^2/|D_\OO|$, with $a$ the minimum of the class. In the table of~\cite[\S1]{LongII}, $d=|D|$ in every column, while $a$ runs through $1,2,1$ at $-23$ and $1,2,3$ at $-47$.
+
+\begin{example}
+For $S\times E$ with $S$ a singular K3 surface and $E$ a CM elliptic curve with the same fundamental discriminant $D$, the projector $\pi_P$ is algebraic. The $K$-action on $H^1(E)$ is by endomorphisms. On $T_S$ it is transported from the abelian surface of Shioda and Inose by an algebraic correspondence~\cite[\S6]{Shimada}, and $P$ is cut out inside $T_S\otimes H^1(E)$ by these two actions. Algebraic classes are absolute Hodge, so Theorem~\ref{th:main} and Proposition~\ref{pr:spectrum} hold unconditionally. The same applies on the free quotients of~\cite[\S7]{LongII}, where $P$ is invariant. With $T_S$ of Gram $m\left(\begin{smallmatrix}2a&b\\ b&2c\end{smallmatrix}\right)$ one finds $d=m|D|$ for every pair of form classes on $S$ and $E$. The script \texttt{charge\_descent\_check.py} verifies this exactly on 1,176 lattices, reproduces all three rows of~\cite[\S1]{LongII}, and checks Proposition~\ref{pr:spectrum} on every charge in a box.
+\end{example}
+
+\begin{corollary}[Consequences for rank-two counting]\label{cor:count}
+Let $\mathcal X\to S$ be a smooth projective family of Calabi--Yau threefolds over a number field $k$, with $V=R^3\pi_*\Z_\tf$ satisfying \textup{(L3)} and $\mathcal R\ne S$ in the notation of~\cite{RT2}. Assume that every Hodge class on every power of every fiber is absolute Hodge. This is implied by the Hodge conjecture. Then:
+\begin{enumerate}
+\item $\mathcal R\setminus E\subset S(\overline{\Q})$, the group $\operatorname{Gal}(\overline\Q/k)$ preserves $\mathcal R\setminus E$, and $d(\sigma z)=d(z)$;
+\item $[k(z):k]\le\#\{s\in\mathcal R\setminus E:d(s)=d(z)\}\ll_{V,\varepsilon}d(z)^\varepsilon$ for $z\in\mathcal R\setminus E$;
+\item $\mathcal R\setminus E$ is finite if and only if there is $\delta>0$ with $[k(z):k]\ge d(z)^\delta$ for all but finitely many $z\in\mathcal R\setminus E$.
+\end{enumerate}
+\end{corollary}
+
+Of the three open inputs listed after~\cite[Corollary~9]{RT2}, the second, polynomial control of conjugate discriminants, holds with exponent $A=1$ wherever rank two is Galois stable in the sense of Theorem~\ref{th:main}. Under the absolute Hodge conjecture the first input also follows, and only the orbit lower bound remains. By part~(2) that lower bound is equivalent to finiteness.
+
+\section{Proof of Theorem~\ref{th:main}}
+Write $H'=H^3(X^\sigma,\Z)_\tf$ and $Q'$ for its form. The scheme isomorphism $X^\sigma\to X$ over $\operatorname{Spec}\sigma$ induces isomorphisms of $\ell$-adic cohomology. Composing with Artin's comparison $H^3(X,\Z)\otimes\Z_\ell\cong H^3_\et(X,\Z_\ell)$ on both sides, and passing to quotients by torsion, gives a $\Z_\ell$-linear isomorphism
+\[
+ \tau_\sigma\colon H\otimes\Z_\ell\to H'\otimes\Z_\ell .
+\]
+Comparison and transport are compatible with cup products. On $H^6$ both sides are free of rank one, and $\tau_\sigma$ is an isomorphism between them. With the Betti orientations this is multiplication by some $u_\ell\in\Z_\ell^\times$. Hence
+\begin{equation}\label{eq:unit}
+ Q'(\tau_\sigma x,\tau_\sigma y)=u_\ell\,Q(x,y)\qquad(x,y\in H\otimes\Z_\ell).
+\end{equation}
+The exact value of $u_\ell$, a power of the cyclotomic character up to sign, is not needed.
+
+\emph{Rank two.} Since $\pi_P$ is absolute Hodge, there is a rational Hodge endomorphism $\pi'$ of $H'_\Q$ whose $\ell$-adic realization is $\tau_\sigma\pi_P\tau_\sigma^{-1}$ for all $\ell$, and whose de Rham realization is $\sigma_\dR\pi_P\sigma_\dR^{-1}$. Here $\sigma_\dR\colon H^3_\dR(X)\to H^3_\dR(X^\sigma)$ is base change of algebraic de Rham cohomology. The relations $\pi_P^2=\pi_P$ and $\rank\pi_P=2$ transport, and $H'_\Q\to H'\otimes\Q_\ell$ is injective. So $\pi'$ is an idempotent of rank two, and $P'=\operatorname{im}\pi'$ is a rational sub-Hodge structure of dimension two. Algebraic de Rham base change respects the Hodge filtration, so $\sigma_\dR F^3H^3_\dR(X)=F^3H^3_\dR(X^\sigma)=H^{3,0}(X^\sigma)$. Since $\pi_P$ is the identity on $H^{3,0}(X)\subset P_\C$, $\pi'$ is the identity on $H^{3,0}(X^\sigma)$, and $H^{3,0}(X^\sigma)\subset P'_\C$. As $P'$ is rational, $P'_\C$ is stable under complex conjugation and contains $H^{0,3}(X^\sigma)$. By dimension $P'_\C=H^{3,0}(X^\sigma)\oplus H^{0,3}(X^\sigma)$, so $X^\sigma$ is rank two with plane $P'$.
+
+\emph{The lattices.} Because $\Gamma$ is saturated in $H$, the quotient $H/\Gamma$ is torsion free. Hence $\Gamma\otimes\Z_\ell=(P\otimes\Q_\ell)\cap(H\otimes\Z_\ell)$. The same holds for $\Gamma'=\Gamma(X^\sigma)$. Since $\pi'\otimes\Q_\ell=\tau_\sigma\pi_P\tau_\sigma^{-1}$, $\tau_\sigma(P\otimes\Q_\ell)=P'\otimes\Q_\ell$. Also $\tau_\sigma(H\otimes\Z_\ell)=H'\otimes\Z_\ell$, so $\tau_\sigma(\Gamma\otimes\Z_\ell)=\Gamma'\otimes\Z_\ell$. Together with~\eqref{eq:unit} this proves~(2).
+
+\emph{The discriminant.} For a basis $e,f$ of $\Gamma$ the ideal of $\Z_\ell$ generated by $Q(\Gamma\otimes\Z_\ell,\Gamma\otimes\Z_\ell)$ is $d\Z_\ell$, since $Q(e,e)=Q(f,f)=0$. By~(2) and~\eqref{eq:unit} the corresponding ideal for $\Gamma'$ is $u_\ell d\Z_\ell=d\Z_\ell$. It is also $d'\Z_\ell$ with $d'=d(X^\sigma)$. Thus $v_\ell(d')=v_\ell(d)$ for every $\ell$, and $d'=d$ since both are positive integers.\qed
+
+\begin{remark}
+Only the integral étale lattice and the transported plane enter. No comparison of Hodge metrics is used, and none would be true: the metric is where conjugates differ (Proposition~\ref{pr:spectrum}). Without the absolute Hodge hypothesis the argument still shows the following. If $\tau_\sigma(P\otimes\Af)$ is the adelic completion of the extreme plane of $X^\sigma$, then the discriminants agree.
+\end{remark}
+
+\section{Proof of Lemma~\ref{lem:orbit}}
+Let $e,f$ be a basis of $\Gamma$ with $Q(e,f)=d>0$. Since $\Gamma$ is primitive, $e$ is primitive in $H$, and $\Sp(H)$ is transitive on primitive vectors, so we may take $e=e_1$ for a symplectic basis. Write $H_1=\langle e_1,f_1\rangle^\perp$, which is unimodular of rank $2n-2\ge2$. Then
+\[
+ f=ae_1+df_1+ch_0,\qquad h_0\in H_1\ \text{primitive},\ c\ge0 .
+\]
+An element $xe_1+y(df_1+ch_0)$ is divisible by $k$ only if $k\mid x$, $k\mid yd$ and $k\mid yc$. So primitivity of $\Gamma$ is equivalent to $\gcd(c,d)=1$. If $c=0$ this forces $d=1$. Using $\Sp(H_1)$, which fixes $e_1,f_1$ and is transitive on primitive vectors of $H_1$, we may take $h_0=e_2$. For $u\in H_1$ and $\lambda\in\Z$ define
+\[
+ \varphi_u(e_1)=e_1,\quad \varphi_u(f_1)=f_1+u+\lambda e_1,\quad \varphi_u(h)=h+Q(u,h)e_1\ (h\in H_1).
+\]
+A direct check gives $Q(\varphi_uf_1,\varphi_uh)=Q(u,h)+Q(u,h)Q(f_1,e_1)=0$, and the other pairings are unchanged, so $\varphi_u\in\Sp(H)$. Taking $u=f_2$,
+\[
+ \varphi_u(f)=a'e_1+df_1+(ce_2+df_2),
+\]
+and $ce_2+df_2$ is primitive in $H_1$ because $\gcd(c,d)=1$. Moving it to $e_2$ by $\Sp(H_1)$ and replacing $f$ by $f-a'e_1$ gives $\Gamma=\Z e_1+\Z(df_1+e_2)$. This lattice is primitive with discriminant $d$.\qed
+
+\section{Proof of Proposition~\ref{pr:spectrum}}
+Since $K$ acts on $P$ by Hodge endomorphisms, $P$ is a one-dimensional $K$-vector space and $H^{3,0}$ is the eigenline for one embedding $K\subset\C$. Choose a generator $\Omega\in P\otimes_\Q K$ of this eigenline and write $\bar\Omega$ for its conjugate under $\operatorname{Gal}(K/\Q)$. Then $\lambda\mapsto\gamma_\lambda=\lambda\Omega+\bar\lambda\bar\Omega$ is a $\Q$-linear isomorphism $K\to P$, and $\alpha\gamma_\lambda=\gamma_{\alpha\lambda}$ for $\alpha\in K$. Put $\mathfrak a=\{\lambda:\gamma_\lambda\in\Gamma\}$. Its multiplier order is $\OO$, and rescaling $\Omega$ by $K^\times$ changes $\mathfrak a$ by a principal factor. Swapping the roles of $\Omega$ and $\bar\Omega$ inverts the class.
+
+Let $c_0=|Q(\Omega,\bar\Omega)|$. With the sign fixed by $Q(Cx,x)>0$,
+\[
+ Q(\gamma_\lambda,\gamma_\mu)=\pm c_0\cdot 2\operatorname{Im}(\lambda\bar\mu),\qquad
+ Q(C\gamma_\lambda,\gamma_\lambda)=2c_0|\lambda|^2 .
+\]
+For a basis of $\mathfrak a$, $|\operatorname{Im}(\lambda\bar\mu)|$ is the covolume $N(\mathfrak a)\sqrt{|D_\OO|}/2$. Hence $d=c_0N(\mathfrak a)\sqrt{|D_\OO|}$ and
+\[
+ S(\gamma_\lambda)=\tfrac\pi2Q(C\gamma_\lambda,\gamma_\lambda)=\frac{\pi d}{\sqrt{|D_\OO|}}\cdot\frac{N(\lambda)}{N(\mathfrak a)} .
+\]
+The function $N(\lambda)/N(\mathfrak a)$ on $\mathfrak a$ is the primitive form of discriminant $D_\OO$ attached to $[\mathfrak a]$. Its values do not change under inversion of the class.
+
+For the last assertion, transport the $K$-action as in the proof of Theorem~\ref{th:main}. It becomes a rational Hodge action on $P'$, so $X^\sigma$ has CM by $K$. The order of $\Gamma'$ is $\{x\in K:x\Gamma'\subset\Gamma'\}$. By Theorem~\ref{th:main}(2) its completion at every $\ell$ equals that of $\OO$. An order is determined by its completions, so it is $\OO$. Thus $d$ and $D_\OO$ agree on both sides, and by the formula the entropy spectra differ only through $[\mathfrak a]$.\qed
+
+\section{Proof of Corollary~\ref{cor:count}}
+Let $z\in\mathcal R\setminus E$ and $w_z=e\wedge f\in\bigwedge^2V_z$. By~\cite[\S6, ``Other counts'']{RT2}, $z$ is an isolated point of the Hodge locus of $w_z$. Since $w_z$ is absolute Hodge, Voisin's theorem~\cite{Voisin} shows that this component, the point $z$, is defined over $\overline\Q$, and that its conjugates are components of the Hodge loci of the conjugate classes. Special subvarieties are components of loci of Hodge tensors on powers of fibers. By the same theorem their conjugates are special subvarieties of the same dimension, so $E$ is Galois stable. Theorem~\ref{th:main} applies at $z$, since $\pi_{P_z}$ is a Hodge class on $X_z\times X_z$. It gives $\sigma z\in\mathcal R$ and $d(\sigma z)=d(z)$, using $X_{\sigma z}=X_z^\sigma$ for $\sigma\in\operatorname{Gal}(\overline\Q/k)$. This proves~(1).
+
+The $[k(z):k]$ conjugates of $z$ are distinct points of $\mathcal R\setminus E$ with discriminant $d(z)$. Theorem~2 of~\cite{RT2} bounds the number of such points by $O_\varepsilon(d(z)^\varepsilon)$, giving~(2). In~(3), ``if'' is~\cite[Corollary~9]{RT2} with $A=1$, legitimate by~(1). ``Only if'' is vacuous for a finite set.\qed
+
+\section{Remarks}
+\paragraph{The cube in general.} In the product case the class $[\mathfrak a]$ changes by $c^3$, where $c$ is the class by which $\sigma$ moves elliptic period lattices~\cite[Theorem~4.1]{LongII}. For an arbitrary CM rank-two point, $P$ is a weight-three CM structure of type $(3,0)+(0,3)$. The reflex norm of this type is the cube of the elliptic one. So the main theorem of complex multiplication for absolute Hodge CM motives should give the same cube law for every CM rank-two attractor satisfying the hypotheses of Proposition~\ref{pr:spectrum}. We have not written out that argument, and we claim no general cube law here.
+
+\paragraph{Shortest charges.} Proposition~\ref{pr:spectrum} makes the obstruction in~\cite[\S6]{RT2} explicit at CM points. The shortest charge has entropy $S_{\min}=\pi d\,a/\sqrt{|D_\OO|}$, where $a\le\sqrt{|D_\OO|/3}$ is the minimum of the class. A long thin lattice means large $|D_\OO|$ with small $a$. Counting by $S_{\min}$ therefore amounts to bounding the CM discriminant polynomially in $S_{\min}$, a height statement of Andr\'e--Oort type. This explains why the Hodge-class method of~\cite{RT2} does not reach it.
+
+\paragraph{Scope.} Charges are integral Betti classes modulo torsion, as in~\cite{RT2,LongII}. Theorem~\ref{th:main} and Lemma~\ref{lem:orbit} are unconditional apart from the stated absolute Hodge hypothesis. That hypothesis is known in the product and quotient examples, and is open for the hypergeometric one-parameter families. This note was drafted with AI assistance (Claude) and has not been independently reviewed.
+
+\begingroup\small\raggedright
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{DMOS} P. Deligne, J.~S. Milne, A. Ogus and K.-Y. Shih, \emph{Hodge Cycles, Motives, and Shimura Varieties}, Lecture Notes in Math.\ 900, Springer, 1982. Chapter I (Deligne, Hodge cycles on abelian varieties), \S2.
+\bibitem{RT2} C.~D. Long, \href{https://hexagonmath.org/2612.04034v1}{Counting rank-two attractors: a subpolynomial bound by charge discriminant}, Hexagon 2612.04034v1 (2026). Numbering: Theorems~1--2, Corollary~9, \S6.
+\bibitem{LongII} C.~D. Long, \href{https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89}{Galois conjugation and charge discriminants of Calabi--Yau attractors}, Hexagon 2612.01942v1, under review (2026). Numbering: Theorem~4.1 (cube law), \S1 table, \S\S6--7.
+\bibitem{Shimada} I. Shimada, \href{https://arxiv.org/abs/math/0611208v2}{Transcendental lattices and supersingular reduction lattices of a singular K3 surface}, arXiv:math/0611208v2; Trans.\ Amer.\ Math.\ Soc.\ 361 (2009), 909--949.
+\bibitem{Voisin} C. Voisin, Hodge loci and absolute Hodge classes, Compositio Math.\ 143 (2007), 945--958.
+\end{thebibliography}
+\endgroup
+\end{document}

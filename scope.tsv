@@ -24,6 +24,7 @@ F02	Our F20 count treats a Hodge sublocus in a single family. The broader self-d
 F10	Boundedness up to codimension one is known in elliptic settings with section and bounded index.
 F15	Some Shimura cases give CM points. The cited negative result assumes Zilber–Pink.
 F17	Our draft proves the subpolynomial count unconditionally. The symmetric cube over Y(3) shows the level hypothesis is needed. Finiteness remains conditional.
+F18	Our draft proves descent of the discriminant and of the integral lattice. It is unconditional for products of singular K3 surfaces with CM elliptic curves and their free quotients, and assumes the absolute Hodge property of the charge plane in general.
 L01	The argument above six dimensions uses supersymmetry and classification inputs.
 L03	Different assumptions give different upper bounds. See the research notes.
 L05	Probe-string bounds require hypotheses on the tensor sector.
