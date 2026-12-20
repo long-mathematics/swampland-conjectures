@@ -7,15 +7,16 @@
 \newcommand{\Tr}{\operatorname{Tr}}
 \title{A heterotic orbifold counterexample to the positive-cone conjecture}
 \author{Christopher D. Long}
-\date{December 20, 2026 (revised after audit)}
+\date{December 20, 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We exhibit a modular-invariant four-dimensional supersymmetric-at-tree-level
+We exhibit a modular-invariant four-dimensional tree-level supersymmetric
 $E_8\times E_8$ heterotic $T^6/\Z_3$ orbifold with two discrete Wilson lines.
 Its massless chiral matter has nonnegative charge under the unique anomalous
 Abelian direction, yet a non-Abelian-invariant holomorphic polynomial has
-strictly positive charge lying entirely in that direction. This disproves
+strictly positive charge lying entirely in that direction. In fact the
+projected charge monoid is exactly $4\Z_{\geq 0}$. This disproves
 the positive-cone conjecture of Aldazabal and Ib\'a\~nez in its perturbative
 massless-spectrum formulation. The perturbatively generated Fayet--Iliopoulos
 term cannot be canceled by massless scalar expectation values in the
@@ -32,7 +33,7 @@ $\mathcal N=1$ heterotic compactification is a sublattice of the full
 charge lattice. In particular, $b\in M$ would imply $-b\in M$.
 Their explicit motivation is the existence of a nearby FI-canceling
 D-flat direction in such compactifications, including anomalous
-$U(1)$ factors. We work at the orbifold point and use the chiral
+$U(1)$ factors. The perturbative FI mechanism goes back to \cite{DSW}. We work at the orbifold point and use the chiral
 spectrum prior to the one-loop FI displacement, as in that statement.
 
 \begin{theorem}
@@ -266,7 +267,9 @@ with multiplicities of all chiral matter weights,
 \]
 Thus all orthogonal Abelian directions have zero mixed gravitational
 anomaly, and the anomaly tensor has precisely the universal factorized
-form. In particular, with $k_Y=2Y^2=32$,
+form \cite[Eqs.~(25)--(26)]{KN}. Here and throughout, the anomalous
+Abelian direction refers to the four-dimensional spectrum; local
+fixed-point anomalies need not select the same generator \cite{Gmeiner}. In particular, with $k_Y=2Y^2=32$,
 \[
  \Tr Q=288,\qquad \Tr Q^3=1152,\qquad
  \frac{\Tr Q^3}{3k_Y}=\frac{\Tr Q}{24}=12.
@@ -278,7 +281,7 @@ anomaly in the anomalous direction.
 
 \section{Scope and reproducibility}
 The sign of the leading FI parameter is positive in this convention,
-being proportional to $\Tr Q$ \cite[Eq.~(1.2)]{AI}. The leading
+being proportional to $\Tr Q$ \cite[Eq.~(1.2)]{AI}; see also \cite{DSW,KN}. The leading
 massless-scalar D-term $\xi_Y+\sum_p Q(p)|\phi_p|^2$ cannot vanish at
 finite positive $\xi_Y$. This is the very obstruction that the original
 positive-cone conjecture was intended to rule out. It is not a claim
@@ -304,9 +307,9 @@ For each coordinate, fix its residue modulo $12$ and choose
 all nearest representatives; minimizing by prefix sum modulo $12$
 then finds all global minimizers. It also verifies the strong
 embedding, right-moving chirality, local projection phases, the
-published benchmark and the full cubic tensor.
+published benchmark and the full cubic tensor. Both certificates are
+available as ancillary files and in the \href{https://github.com/long-mathematics/swampland-conjectures}{project repository}.
 
-\newpage
 \paragraph{Priority.}
 The earlier nearby question of Cleaver, Faraggi, Manno and
 Timirgaziu \cite{Cleaver} concerns the absence of simultaneously
@@ -324,7 +327,12 @@ Independent specialist review remains desirable.
 \bibitem{AI}
 G.~Aldazabal and L.~E.~Ib\'a\~nez, \emph{A note on 4D heterotic string
 vacua, FI-terms and the swampland}, Physics Letters B \textbf{782} (2018), 375--379,
+\href{https://doi.org/10.1016/j.physletb.2018.05.061}{doi:10.1016/j.physletb.2018.05.061},
 \href{https://arxiv.org/abs/1804.07322}{arXiv:1804.07322}.
+\bibitem{DSW}
+M.~Dine, N.~Seiberg and E.~Witten, \emph{Fayet--Iliopoulos terms in string theory},
+Nuclear Physics B \textbf{289} (1987), 589--598,
+\href{https://doi.org/10.1016/0550-3213(87)90395-6}{doi:10.1016/0550-3213(87)90395-6}.
 \bibitem{IMNQ}
 L.~E.~Ib\'a\~nez, J.~Mas, H.-P.~Nilles and F.~Quevedo,
 \emph{Heterotic strings in symmetric and asymmetric orbifold backgrounds},
@@ -337,10 +345,21 @@ J.~Giedt, \emph{Heterotic orbifolds},
 F.~Pl\"oger, S.~Ramos-S\'anchez, M.~Ratz and P.~K.~S.~Vaudrevange,
 \emph{Mirage torsion}, JHEP 04 (2007), 063,
 \href{https://arxiv.org/abs/hep-th/0702176}{arXiv:hep-th/0702176}.
+\bibitem{KN}
+T.~Kobayashi and H.~Nakano, \emph{\textquotedblleft Anomalous\textquotedblright{} $U(1)$ symmetry in orbifold string models},
+Nuclear Physics B \textbf{496} (1997), 103--131,
+\href{https://arxiv.org/abs/hep-th/9612066}{arXiv:hep-th/9612066}.
+\bibitem{Gmeiner}
+F.~Gmeiner, S.~Groot Nibbelink, H.~P.~Nilles, M.~Olechowski and M.~G.~A.~Walter,
+\emph{Localized anomalies in heterotic orbifolds},
+Nuclear Physics B \textbf{648} (2003), 35--68,
+\href{https://arxiv.org/abs/hep-th/0208146}{arXiv:hep-th/0208146}.
 \bibitem{Cleaver}
 G.~B.~Cleaver, A.~E.~Faraggi, E.~Manno and C.~Timirgaziu,
 \emph{Quasi-realistic heterotic-string models with vanishing one-loop
 cosmological constant and perturbatively broken supersymmetry?},
-\href{https://arxiv.org/abs/0802.0470}{arXiv:0802.0470} (2008).
+Physical Review D \textbf{78} (2008), 046009,
+\href{https://doi.org/10.1103/PhysRevD.78.046009}{doi:10.1103/PhysRevD.78.046009},
+\href{https://arxiv.org/abs/0802.0470}{arXiv:0802.0470}.
 \end{thebibliography}
 \end{document}

@@ -157,4 +157,46 @@ objection and obtained the exact projected monoid. Recommend asking a
 heterotic-orbifold specialist (ideally the original conjecture authors)
 to check the strong embedding and the one-loop interpretation before
 formal journal submission. This is not external peer review. 
-No Hexagon/arXiv/journal submission has been made.
+## 7. Final submission audit and deposit
+
+On 20 December 2026 both independently implemented Python checks and the
+repository validation suite passed again. The final five-page manuscript
+uses a standalone 10-point article with one-inch margins. All eight
+bibliographic records were checked, with the following foundational
+references added or expanded:
+
+- Dine–Seiberg–Witten, *Fayet–Iliopoulos terms in string theory*,
+  NPB 289 (1987), 589–598,
+  [DOI](https://doi.org/10.1016/0550-3213(87)90395-6), for the FI mechanism.
+- Kobayashi–Nakano, *“Anomalous” U(1) symmetry in orbifold string models*,
+  NPB 496 (1997), 103–131, [arXiv](https://arxiv.org/abs/hep-th/9612066),
+  Eqs. (25)–(26), for Green–Schwarz universality.
+- Gmeiner et al., *Localized anomalies in heterotic orbifolds*,
+  NPB 648 (2003), 35–68, [arXiv](https://arxiv.org/abs/hep-th/0208146),
+  distinguishing local and global anomalies.
+- The Cleaver et al. journal record was confirmed as PRD 78 (2008),
+  046009, [DOI](https://doi.org/10.1103/PhysRevD.78.046009). Its absence
+  of simultaneous D-flat and stringent F-flat directions is not our
+  all-D-flat leading-FI obstruction.
+
+Repeated targeted priority searches did not identify an earlier resolution;
+the limitations of Section 5 still apply. The locally rendered five-page
+PDF was inspected and Hexagon's private pdfLaTeX preview compiled
+successfully. The uploaded ZIP contains the main TeX file, both exact
+scripts and their recorded outputs in the permitted anc/ directory.
+
+**Submission:** Hexagon **2612.04725**, received 20 Dec 2026, 06:36 UTC.
+Status at receipt: submitted, queued for processing and moderation
+(not yet published). Contributor Christopher D. Long; CC BY 4.0;
+primarily AI-generated text; human understanding: no parts; math-ph;
+MSC2020 81T30. No external specialist review claimed.
+
+[Exact uploaded source ZIP](papers/heterotic-positive-cone-source.zip):
+SHA-256 `582bee02819ac51a6a041f09b9dc6baf32a5f38aa04ac1695d63afe93d980c1f`.
+Hexagon receipt's **source-package** SHA-256 (server package, distinct
+from the uploaded ZIP hash):
+`665a7c884a4f963fa5759cf171d25ec6254fa4f723c80c4aff8fadf50965ace6`.
+
+A Hexagon deposit is not a referee report. The scientific recommendation
+remains publication as a tightly scoped preprint, with specialist review
+before formal journal submission.

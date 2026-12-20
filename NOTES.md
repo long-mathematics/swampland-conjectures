@@ -4,7 +4,7 @@ Updated 20 December 2026 · [Catalog](CATALOG.md) · [Priority list](README.md)
 
 ## Heterotic positive-cone conjecture
 
-**W24 · Disproved here (draft, perturbative massless spectra).** [Paper](papers/heterotic-positive-cone.pdf) · [Audit](W24-AUDIT.md) · [Exact checks](check_w24.py) · [Independent computation](audit_w24_independent.py).
+**W24 · Disproved here (preprint submitted, perturbative massless spectra).** Hexagon **2612.04725**, received 20 December 2026; processing and moderation pending at submission. CC BY 4.0; primarily AI-generated; human understanding: no parts. [Submitted source archive](papers/heterotic-positive-cone-source.zip) · [Paper](papers/heterotic-positive-cone.pdf) · [Audit](W24-AUDIT.md) · [Exact checks](check_w24.py) · [Independent computation](audit_w24_independent.py).
 
 A modular-invariant symmetric heterotic Z3 orbifold with two discrete Wilson lines has 72 anomalously charged doublets, all with Q=2, and no negatively charged massless chiral fields. The non-Abelian invariant charge monoid maps onto the nonnegative multiples of 4 under the anomalous charge; the pure anomalous charge vector 6Y occurs and -6Y does not. This rules out the conjectured sublattice in the original pre-FI massless-spectrum setting. A one-loop corrected supersymmetric spacetime vacuum is not asserted. Independent algorithm and priority checks are recorded in the audit; external expert review is pending.
 
