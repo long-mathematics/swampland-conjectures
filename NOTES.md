@@ -50,7 +50,7 @@ For a constant rank-three variation of type (2,2) with identity polarization on 
 
 ## Self-dual semialgebraicity
 
-**F03 · Disproved here in the draft.** [Paper](papers/self-dual-semialgebraicity.pdf) · [Source](papers/self-dual-semialgebraicity.tex) · [Audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py)
+**F03 · Disproved here in the draft.** Submitted to Hexagon as **2612.04655**; processing and moderation pending. [Paper](papers/self-dual-semialgebraicity.pdf) · [Source](papers/self-dual-semialgebraicity.tex) · [Audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py)
 
 A semialgebraic arc of a horizontal section in the algebraic bundle over a curve forces finite monodromy by Nash algebraicity and analytic continuation. The rank-five symmetric fourth Legendre variation has an infinite-orbit class of norm 6 self-dual on a real interval. The primitive fourth cohomology of a product of four Legendre elliptic curves has such a class of norm 2. Conversely on curves, if all non-isolated self-dual pairs have finite monodromy, their locus is a finite union of algebraic multisections and isolated points.
 
