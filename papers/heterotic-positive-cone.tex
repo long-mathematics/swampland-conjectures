@@ -16,12 +16,11 @@ $E_8\times E_8$ heterotic $T^6/\Z_3$ orbifold with two discrete Wilson lines.
 Its massless chiral matter has nonnegative charge under the unique anomalous
 Abelian direction, yet a non-Abelian-invariant holomorphic polynomial has
 strictly positive charge lying entirely in that direction. In fact the
-projected charge monoid is exactly $4\Z_{\geq 0}$. This disproves
+projected charge monoid is exactly $4\Z_{\geq 0}$. We determine the entire monoid as $\Z^9\oplus\Z_{\geq0}$ and its pure anomalous charges as $8\Z_{\geq0}$. This disproves
 the positive-cone conjecture of Aldazabal and Ib\'a\~nez in its perturbative
 massless-spectrum formulation. The perturbatively generated Fayet--Iliopoulos
 term cannot be canceled by massless scalar expectation values in the
-leading D-term. All charged-spectrum counts and the anomaly identity
-are certified by finite integer enumeration. This is not a construction
+leading D-term. We prove a general anomaly-free projection criterion, applying in particular to self-dual matter with two copies of each species, and distinguish this holomorphic obstruction from physical weak-gravity bounds. The spectrum, anomaly identity and charge lattice are certified by finite integer enumeration. This is not a construction
 of a loop-corrected supersymmetric Minkowski vacuum.
 \end{abstract}
 
@@ -42,7 +41,7 @@ $T^6/\Z_3$ embedding with gauge algebra
 $\mathfrak{su}(2)^6\oplus\mathfrak u(1)^{10}$ and a Cartan direction
 $Y$ along its nonzero mixed gravitational anomaly, such that
 \[
-  6Y\in M,\qquad -6Y\notin M.
+  Y/2\in M,\qquad -Y/2\notin M.
 \]
 Here charge vectors are represented in the Abelian subspace of the
 Euclidean gauge Cartan. Every massless chiral field has
@@ -248,7 +247,7 @@ by adding the charged pairs. The $24$ species therefore have
 paired-weight sum $6Y$. The polynomial $B=\prod_d B_d$ is
 nonzero (the polynomial ring is an integral domain), is a
 non-Abelian singlet, and has charge $6Y$, with $Q(B)=96$.
-The opposite charge is impossible. This proves the theorem.
+The opposite charge is impossible. The next section supplies the smaller witness $Y/2$.
 
 In fact the projection of the entire singlet monoid is exactly
 $Q(M)=4\Z_{\geq 0}$. The $Q=0$ fields are singlets and every
@@ -279,6 +278,195 @@ from $Q=2$ doublets of index $1/2$ is $12$, and the number of doublets
 is even. These checks are stronger than just verifying the cubic
 anomaly in the anomalous direction.
 
+\section{The entire charge monoid}
+
+Let $L_0$ be the integer span of the $Q=0$ matter-weight
+vectors (in physical Euclidean units); its generators are already
+non-Abelian singlets. The following strengthens the positive-cone failure.
+
+\begin{theorem}
+For the model above, $L_0$ has rank nine, and if $b$ is the
+charge vector of any charged doublet bilinear then
+\[
+ M=L_0+\Z_{\geq0}b\cong\Z^9\oplus\Z_{\geq0},
+ \qquad Q(b)=4,\qquad M\cap\mathbb RY=\Z_{\geq0}(Y/2).
+\]
+Writing $\pi$ for orthogonal projection within the Abelian Cartan
+onto $Y^\perp$, the image $\pi(M)$ is a rank-nine lattice containing
+$L_0$ with index two. The real cone of $M$ is precisely the half-space
+$Q\geq0$ in the Abelian Cartan.
+\end{theorem}
+
+\begin{proof}
+The spectrum without the common factor of three consists of 51
+distinct neutral singlet weights and 24 charged doublet species, four
+for each factor. The 51 weights sum to zero, so the monoid they
+generate equals their integer span: the negative of each weight is
+the sum of all the others. They are orthogonal to the six gauge
+roots and to $Y$; an exact integer row reduction gives rank nine.
+
+For each factor, any two of its four species (including two distinct
+copies of a single species) can be contracted with epsilon. This
+gives ten bilinear charge vectors for each factor, hence 60 total.
+Every invariant monomial has even degree in the doublets for each
+factor, by the center of that $SU(2)$. Its Abelian charge can
+therefore be written as a sum of these bilinear charges and neutral
+weights: pair up its fields for each factor, replacing the pairs
+by nonzero epsilon contractions using the independent copies as
+necessary. Conversely all those generators occur and their products
+are nonzero. This argument concerns charge vectors, not an assertion
+that every original invariant polynomial equals such a product.
+
+In the integer units $z=6p$, the ancillary script
+\texttt{check\_w24\_monoid.py} performs Euclidean row reduction of
+the neutral generators, using only unimodular row operations.
+Membership of each of the 59 differences of bilinear charge vectors
+from a fixed one is tested by successive exact integer division
+in the row-echelon basis. Both independently enumerated spectra
+give the same 51 neutral weights and 60 bilinear charges, and every
+difference belongs to $6L_0$. Thus $M=L_0+\Z_{\geq0}b$; the
+sum is direct because $Q(b)=4$ and $Q(L_0)=0$.
+
+For an explicit smaller pure-anomalous witness, the following four
+rows in $6p$ units are respectively two bilinear charge vectors
+and two neutral singlet weights:
+\[
+\begin{array}{rrrrrrrr|rrrrrrrr}
+1&1&-1&1&1&3&1&1&1&3&1&3&3&-1&1&5\\
+2&2&-2&2&2&6&2&2&5&3&-1&-3&3&1&-1&1\\
+0&0&0&0&0&0&0&0&-3&-3&3&3&-3&3&3&-3\\
+0&0&6&0&0&-6&0&0&0&0&0&0&0&0&0&0
+\end{array}
+\]
+They sum to $3Y$ in integer units, that is $Y/2$ in physical
+units. Each row is verified to be in the stated set of generators.
+A pure anomalous vector of $Q=4$ would be $Y/4$, which in $6p$ units
+has half-integral coordinates, whereas all the generators have
+integer coordinates. More generally a pure anomalous charge $4n$
+requires $n$ even; powers of the displayed product realize all
+$8\Z_{\geq0}$. Finally, $2b-Y/2\in L_0$ since $Y/2\in M$ and
+$Q(Y/2)=8$. Thus $2\pi(b)\in L_0$, while $\pi(b)\notin L_0$
+by the same half-integrality in $6p$ units. Projection gives
+$L_0+\Z\pi(b)$ and the asserted index. Since $L_0$ spans the
+nine-dimensional kernel and $Y/2\in M$, the cone is the asserted
+half-space.
+\end{proof}
+
+\section{Anomaly-free projection: a class theorem and a limitation}
+
+Let $H$ be a connected semisimple group and let the finite chiral
+matter representation be a direct sum of species $R_i$ with
+$m_i$ independent copies and a common Abelian charge $q_i$ per
+species. Let $\pi$ restrict charges to any rational Abelian
+subspace on which the mixed gravitational charge trace vanishes.
+In particular, for the standard universal Green--Schwarz setting
+this can be the anomaly-free subspace.
+
+\begin{theorem}
+Suppose that for every species there is some nonconstant
+$H$-invariant homogeneous polynomial using only its $m_i$ copies.
+Then the projection of the holomorphic $H$-singlet charge monoid
+onto the trace-zero subspace is a lattice.
+\end{theorem}
+\begin{proof}
+If the polynomial for species $i$ has degree $e_i>0$, then
+$e_i\pi(q_i)$ belongs to the projected monoid $P$.
+The trace condition is $\sum_i m_i\dim(R_i)\pi(q_i)=0$.
+Multiply this relation by a common multiple of the $e_i$.
+It gives a zero relation with strictly positive integral
+coefficients among the vectors $e_i\pi(q_i)$. Hence the negative of
+each of these vectors belongs to $P$. For any $u\in P$, write
+$u=\sum_i a_i\pi(q_i)$ with $a_i\geq0$ integers (take an
+Abelian-weight component and a monomial therein). For a common
+multiple $e$ of the $e_i$, $-eu\in P$, so
+$-u=(e-1)u-eu\in P$. The projected charge set is additive
+and discrete in the rational charge lattice, hence is a lattice.
+\end{proof}
+This includes purely Abelian matter; all real-type representations
+via a quadratic invariant; self-dual representations with at least
+two copies via their invariant pairing; and arbitrary irreducibles
+with at least $\dim R_i$ copies via their determinant (semisimplicity
+makes the determinant character trivial). In particular, for
+factorizable symmetric $\Z_3$ gauge-shift orbifolds with at most
+two independent Wilson lines and non-Abelian gauge algebra a
+product of $A_1$ factors, the independent copies and self-duality
+satisfy the criterion. This uses the usual untwisted multiplicity
+three and fixed-point multiplicity at least three; no extra
+discrete projections are assumed. The conclusion need not have
+full rank if some anomaly-free directions have no charged matter.
+For an arbitrary spectrum the projected monoid of all matter
+charges, without the $H$-singlet condition, is automatically a group
+by the trace relation. It is imposing non-Abelian invariance
+that is difficult.
+
+Anomaly cancellation alone does not prove the proposed general
+anomaly-free positive-cone statement. As a field-theoretic example
+take $SU(5)\times U(1)$ chiral matter
+$\mathbf{10}_1\oplus\overline{\mathbf5}_{-3}\oplus\mathbf1_5$.
+The $SU(5)^3$ anomaly cancels; the $SU(5)^2U(1)$ anomaly is
+$3/2-3/2=0$, while the mixed gravitational and cubic Abelian
+anomalies are $10-15+5=0$ and $10-135+125=0$.
+The classical invariant ring on
+$\mathbf{10}\oplus\overline{\mathbf5}$ is constant
+(the well-known one-family $SU(5)$ example \cite{ADS,SS}).
+Indeed the open set of rank-four bivectors is a single
+$SL_5$ orbit. In a decomposition into its four-dimensional
+symplectic support and a complementary line, the stabilizer contains
+$Sp_4$ and arbitrary shears from that line into the support.
+It acts transitively on covectors nonzero on the support:
+$Sp_4$ adjusts the restricted nonzero covector and the shears
+adjust its value on the line. Hence the pair has a dense orbit and
+every polynomial invariant is constant. The singlet thus generates
+the monoid $5\Z_{\geq0}$ even though its $U(1)$ is anomaly-free.
+We do not have a heterotic realization of this entire spectrum;
+related hidden-sector one-family constructions have other matter
+at the orbifold point \cite{HKK}. The unrestricted heterotic
+anomaly-free projection conjecture remains open.
+
+\section{Weak-gravity and dilaton implications}
+
+The one-sided holomorphic monoid is not a one-sided physical
+charge spectrum: CPT gives antiparticles, which are not additional
+holomorphic chiral variables. Therefore sign reversal of physical
+multiparticle charges need not supply an FI-canceling scalar.
+Moreover the anomalous vector couples to the shifting axion and
+is massive by the Green--Schwarz/St\"uckelberg mechanism.
+
+There is an explicit standard perturbative massive tower in this
+example. Put $E=\{p:p\cdot r=0\text{ for every surviving root }r\}$
+and $E_0=E\cap Y^\perp$. The rank-nine lattice
+$\Gamma=3(L\cap E_0)$ has integral products with $V,A_1,A_2$,
+so each $p\in\Gamma$ is an allowed untwisted pure gauge momentum
+with zero physical torus momentum and winding (choose the integral
+torus momenta canceling the Wilson-line shifts). For $p\ne0$,
+choose left oscillator number zero and a right NS spacetime
+fermion at level $1/2$ with $p^2/2-1$ noncompact right-moving
+bosonic oscillators at integral levels (e.g. level one).
+These light-cone states have trivial internal twist and satisfy
+GSO and level matching, with tree-level string-frame mass
+\[
+ \frac{\alpha'M^2}{4}=\frac{p^2}{2}-1.
+\]
+This is a concrete infinite lattice of perturbative charge
+eigenstates in the anomaly-free Cartan. The corresponding
+tree-level sublattice WGC for commuting-shift heterotic orbifolds
+is already established in \cite[Sec.~3.2]{HRR}; we do not claim
+priority for that general theorem or control radiative corrections,
+the fully shifted background, or the complete minimal mass at
+every charge. In particular no ordinary WGC violation follows.
+
+Along the matter origin, in the leading four-dimensional
+Einstein-frame action \cite[Sec.~2.2]{BD}, $s=\operatorname{Re}S$,
+$K=-\log(S+\bar S)$, $f_Y=k_Y S$ and $D_Y\propto s^{-1}$.
+Thus $V_D=C s^{-3}$ with $C>0$, and the canonically normalized
+dilaton $\varphi=(M_{\mathrm{Pl}}/\sqrt2)\log s$ gives
+$M_{\mathrm{Pl}}|\partial_\varphi V_D|/V_D=3\sqrt2$.
+At this order there is no finite-dilaton stationary point on that
+trajectory. This does not stabilize the other moduli or
+establish an all-orders potential/no-go theorem; the weak-coupling
+limit and the absence of an FI-canceling massless-scalar direction
+are consistent with, not proofs of, the distance and de Sitter conjectures.
+
 \section{Scope and reproducibility}
 The sign of the leading FI parameter is positive in this convention,
 being proportional to $\Tr Q$ \cite[Eq.~(1.2)]{AI}; see also \cite{DSW,KN}. The leading
@@ -290,8 +478,7 @@ FI term exists. Dilaton dynamics, other branches involving massive
 degrees of freedom, nonperturbative physics, and full loop-corrected
 spacetime tadpole cancellation are outside this result. A statement
 restricted by definition to already loop-corrected supersymmetric
-vacua would therefore require separate analysis. We make no assertion
-about other weak-gravity conjectures.
+vacua would therefore require separate analysis. The weak-gravity and runaway observations above are restricted to the stated perturbative or leading-potential regimes.
 
 The accompanying \texttt{check\_w24.py} implements the above bounded
 integer enumeration, checks every sector and the pairing into
@@ -307,7 +494,7 @@ For each coordinate, fix its residue modulo $12$ and choose
 all nearest representatives; minimizing by prefix sum modulo $12$
 then finds all global minimizers. It also verifies the strong
 embedding, right-moving chirality, local projection phases, the
-published benchmark and the full cubic tensor. Both certificates are
+published benchmark and the full cubic tensor. The third, \texttt{check\_w24\_monoid.py}, reconstructs both enumerations and independently verifies the integral-lattice claim by unimodular reductions and the six-field witness. All three certificates are
 available as ancillary files and in the \href{https://github.com/long-mathematics/swampland-conjectures}{project repository}.
 
 \paragraph{Priority.}
@@ -323,7 +510,7 @@ no published resolution by this obstruction, but does not establish
 exhaustive priority or inequivalence to previously cataloged embeddings.
 Independent specialist review remains desirable.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{AI}
 G.~Aldazabal and L.~E.~Ib\'a\~nez, \emph{A note on 4D heterotic string
 vacua, FI-terms and the swampland}, Physics Letters B \textbf{782} (2018), 375--379,
@@ -361,5 +548,25 @@ cosmological constant and perturbatively broken supersymmetry?},
 Physical Review D \textbf{78} (2008), 046009,
 \href{https://doi.org/10.1103/PhysRevD.78.046009}{doi:10.1103/PhysRevD.78.046009},
 \href{https://arxiv.org/abs/0802.0470}{arXiv:0802.0470}.
+\bibitem{ADS}
+I.~Affleck, M.~Dine and N.~Seiberg, \emph{Dynamical supersymmetry breaking
+in chiral theories}, Physics Letters B \textbf{137} (1984), 187--192,
+\href{https://doi.org/10.1016/0370-2693(84)90227-2}{doi:10.1016/0370-2693(84)90227-2}.
+\bibitem{SS}
+Y.~Shadmi and Y.~Shirman, \emph{Dynamical supersymmetry breaking},
+\href{https://arxiv.org/abs/hep-th/9907225}{arXiv:hep-th/9907225}.
+\bibitem{HKK}
+J.-H.~Huh, J.~E.~Kim and B.~Kyae, \emph{$SU(5)_{\mathrm{flip}}\times SU(5)'$
+from $\mathbf{Z}_{12-I}$}, Physical Review D \textbf{80} (2009), 115012,
+\href{https://doi.org/10.1103/PhysRevD.80.115012}{doi:10.1103/PhysRevD.80.115012},
+\href{https://arxiv.org/abs/0904.1108}{arXiv:0904.1108}.
+\bibitem{HRR}
+B.~Heidenreich, M.~Reece and T.~Rudelius, \emph{Evidence for a sublattice
+weak gravity conjecture}, JHEP 08 (2017), 025,
+\href{https://doi.org/10.1007/JHEP08(2017)025}{doi:10.1007/JHEP08(2017)025},
+\href{https://arxiv.org/abs/1606.08437}{arXiv:1606.08437}.
+\bibitem{BD}
+Q.~Bonnefoy and E.~Dudas, \emph{Axions and anomalous $U(1)$'s},
+\href{https://arxiv.org/abs/1809.08256}{arXiv:1809.08256} (2018).
 \end{thebibliography}
 \end{document}
