@@ -6,6 +6,12 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 ## Research results
 
+### Graviphoton theta and rigid double octics
+
+**G21 · Open (class-wide geometric verification).** [Research note and priority audit](GRAVIPHOTON-NOTE.md) · [Exact quadratic-field certificates](check_graviphoton.py) · [Catalog entry G21](#g21)
+
+Every rigid double octic in the eight-plane classification has real graviphoton modular invariant. The 2026 classification sequel ([Prop. 2.3](https://arxiv.org/abs/2602.19413v1)) already proves the requisite conjugation equivalences for the two imaginary-quadratic arrangements; the note independently verifies these and gives explicit rational double-cover equations. Birational invariance uses the **integral** period lattice via degree-one pushforward. A rational map of nonsquare degree to the conjugate gives a finite CM test for a possible counterexample. No general resolution or priority claim is made, and no publication is submitted.
+
 ### Self-dual loci need not be semialgebraic
 
 **F03 · Disproved here (draft).** Hexagon submission **2612.04655**, received 19 December 2026 (20 December UTC); processing and moderation pending. [PDF](papers/self-dual-semialgebraicity.pdf) · [TeX](papers/self-dual-semialgebraicity.tex) · [Proof and priority audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py) · [Catalog entry F03](#f03)
