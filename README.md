@@ -6,6 +6,14 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 ## Research results
 
+### Self-dual loci need not be semialgebraic
+
+**F03 · Disproved here (draft).** [PDF](papers/self-dual-semialgebraicity.pdf) · [TeX](papers/self-dual-semialgebraicity.tex) · [Proof and priority audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py) · [Catalog entry F03](#f03)
+
+Bakker, Grimm, Schnell and Tsimerman's [§1.4 question](https://arxiv.org/abs/2112.06995v3) has a negative answer in the algebraic flat bundle: the weight-four rank-five symmetric Legendre variation has a non-semialgebraic self-dual locus at norm 6. Primitive fourth cohomology of the product of four Legendre elliptic curves gives a geometric counterexample at norm 2. Over an algebraic curve, the fixed-norm self-dual locus is semialgebraic exactly when every non-isolated pair has finite monodromy orbit. The proof combines the Nash function characterization and horizontal continuation with the fixed-part theorem and regular Riemann–Hilbert.
+
+**Scope:** This does not disprove semialgebraicity of the projection to the base, the original o-minimal definability theorem, or a physical Calabi–Yau flux conjecture. Automated proof and priority audit passed; independent expert review pending.
+
 ### Counting Hodge classes in the flux landscape
 
 **A sharp rank theorem for isolated points**
@@ -160,11 +168,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 79 |
+| Unsolved | 78 |
 | Debated | 37 |
 | Partial | 33 |
 | Disproved | 6 |
-| Disproved here (draft) | 1 |
+| Disproved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -315,7 +323,7 @@ The three scores in each row give **importance / research fit / approachability*
 | --- | --- | --- | --- | --- |
 | <a name="f01"></a>F01 | [Finiteness of flux vacua](https://arxiv.org/abs/2112.06995v3) | **Partial** | 10/10/7 | For bounded tadpole and fixed compactification data, do physically distinct isolated vacua form a finite set after duality? Self-dual Hodge loci give a controlled case. *The fixed-norm self-dual theorem controls components and finite fibers.* |
 | <a name="f02"></a>F02 | [Effective counts for self-dual fluxes](https://arxiv.org/abs/2601.18863v3) | **Partial** | 9/10/8 | Can one compute useful bounds on components and isolated vacua as the allowed norm grows in a specified family? *Our F20 count treats a Hodge sublocus in a single family. The broader self-dual problem remains open.* |
-| <a name="f03"></a>F03 | [Semialgebraicity of self-dual loci](https://arxiv.org/abs/2112.06995v3) | **Unsolved** | 8/10/6 | When can the definable self-dual locus of §1.4 be described semialgebraically in the algebraic bundle? |
+| <a name="f03"></a>F03 | [Semialgebraicity of self-dual loci](https://arxiv.org/abs/2112.06995v3) | **Disproved here (draft)** | 8/10/6 | The algebraic-bundle question in BGST §1.4 has a negative answer: rank-five weight-four Legendre variation at norm 6; primitive abelian fourfold cohomology at norm 2. Exact finite-monodromy criterion over curves. [Counterexample and curve criterion](papers/self-dual-semialgebraicity.pdf) |
 | <a name="f04"></a>F04 | [Tadpole conjecture, linear cost](https://arxiv.org/abs/2204.05331v2) | **Unsolved** | 10/10/6 | In large families the induced charge Q should grow at least linearly with the number of stabilized moduli under the relevant genericity assumptions. |
 | <a name="f05"></a>F05 | [Tadpole obstruction to full stabilization](https://arxiv.org/abs/2211.05128v1) | **Unsolved** | 10/9/5 | At generic large complex-structure dimension the required F-theory charge is proposed to exceed the asymptotic budget near one quarter per modulus. |
 | <a name="f06"></a>F06 | [Numerical tadpole bound in type IIB](https://arxiv.org/abs/2407.16758v2) | **Disproved** | 8/10/9 | Extending r/Q < 3/2 to partial stabilization at the non-geometric 2⁶ Fermat point fails. Becker et al. give 68/20. Our exact check gives maximum 17/5 through five nonzero terms at τ = i. [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) |

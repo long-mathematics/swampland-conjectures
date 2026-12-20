@@ -44,9 +44,17 @@ Equivalently, a thick subset of ambient diameter O(√g) can occupy at most exp(
 
 ## Finite fibers
 
-**F01–F03.** [Bakker, Grimm, Schnell and Tsimerman, Theorem 1.1](https://arxiv.org/pdf/2112.06995v3#page=3) consider a polarized integral variation of even weight on a nonsingular complex algebraic variety. For fixed positive integer q, integral classes fixed by the Weil operator with self-pairing q form a closed definable real-analytic locus proper with finite fibers over the base. Definability gives finitely many components and thus finitely many isolated pairs. A fixed finite norm budget permits a finite union. No effective uniform count follows just by taking this union.
+**F01–F02 (background also used for F03).** [Bakker, Grimm, Schnell and Tsimerman, Theorem 1.1](https://arxiv.org/pdf/2112.06995v3#page=3) consider a polarized integral variation of even weight on a nonsingular complex algebraic variety. For fixed positive integer q, integral classes fixed by the Weil operator with self-pairing q form a closed definable real-analytic locus proper with finite fibers over the base. Definability gives finitely many components and thus finitely many isolated pairs. A fixed finite norm budget permits a finite union. No effective uniform count follows just by taking this union.
 
 For a constant rank-three variation of type (2,2) with identity polarization on an affine line, q = 1 gives six copies of the base. Every fiber has six elements, while the total locus has infinitely many points and zero isolated points. This example tests the quantifiers in F01. Its level does not qualify for F20. For a physical application check flux quantization shifts, the sign of the pairing and any additional potential terms.
+
+## Self-dual semialgebraicity
+
+**F03 · Disproved here in the draft.** [Paper](papers/self-dual-semialgebraicity.pdf) · [Source](papers/self-dual-semialgebraicity.tex) · [Audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py)
+
+A semialgebraic arc of a horizontal section in the algebraic bundle over a curve forces finite monodromy by Nash algebraicity and analytic continuation. The rank-five symmetric fourth Legendre variation has an infinite-orbit class of norm 6 self-dual on a real interval. The primitive fourth cohomology of a product of four Legendre elliptic curves has such a class of norm 2. Conversely on curves, if all non-isolated self-dual pairs have finite monodromy, their locus is a finite union of algebraic multisections and isolated points.
+
+**Where it stops.** The bundle question is distinct from the quotient locus in BGST Proposition 5.3, from semialgebraicity of the projection to the base, and from sharp definability in Grimm and Monnee Conjecture 2. No physical Calabi–Yau tadpole counterexample is claimed.
 
 ## Tadpole normalizations
 

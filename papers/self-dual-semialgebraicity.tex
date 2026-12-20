@@ -1,0 +1,157 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\V}{\mathbb V}
+\newcommand{\Hh}{\mathbb H}
+\title{Self-Dual Loci Need Not Be Semialgebraic}
+\author{Christopher D. Long}
+\date{19 December 2026}
+\hypersetup{pdftitle={Self-Dual Loci Need Not Be Semialgebraic},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Bakker, Grimm, Schnell and Tsimerman ask whether the fixed-norm locus of integral self-dual classes in the algebraic flat bundle of a polarized integral variation of Hodge structure is semialgebraic. We give a negative answer using the symmetric fourth tensor power of the Legendre elliptic variation, at self-intersection six. In the primitive fourth cohomology of a smooth projective family of abelian fourfolds, we obtain a counterexample at self-intersection two. The obstruction is that a semialgebraic arc of a horizontal section over an algebraic curve forces finite monodromy of that section. We also characterize semialgebraicity on algebraic curves: it is equivalent to finite monodromy at every non-isolated self-dual pair.
+\end{abstract}
+
+\section{The question and results}
+Let $X$ be a smooth connected complex algebraic variety, $\Hh_{\Z}$ a polarized integral variation of even weight, $Q$ its polarization, and $E$ the algebraic vector bundle with regular flat connection associated to the local system by the regular-singular Riemann--Hilbert correspondence. Write $C_x$ for the Weil operator and put, for $q\in\Z_{>0}$,
+\[
+ S_q=\{(x,v)\in E:v\in\Hh_{\Z,x},\ C_xv=v,\ Q_x(v,v)=q\}.
+\]
+For Hodge classes the corresponding locus is algebraic by Cattani, Deligne and Kaplan~\cite{CDK}. Bakker, Grimm, Schnell and Tsimerman~\cite[Theorem~1.1]{BGST} show that $S_q$ is closed, real analytic and definable in $\R_{\mathrm{an},\exp}$, with proper finite-fiber projection to $X$. In \cite[\S1.4]{BGST} they ask whether $S_q$ is semialgebraic in the algebraic structure of $E$. This differs from the semialgebraic universal locus in their arithmetic quotient, established in \cite[Proposition~5.3]{BGST}. We answer the question about $E$ in the negative.
+
+\begin{theorem}\label{thm:counter}
+There is a rank-five polarized integral variation of weight four over $X=\mathbb P^1_\C\setminus\{0,1,\infty\}$ for which $S_6$ is not semialgebraic, even locally at certain points. The variation is a rational direct summand, with its induced integral lattice, of primitive fourth cohomology of a smooth projective family of abelian fourfolds. In that primitive cohomology the locus $S_2$ is likewise not semialgebraic.
+\end{theorem}
+\begin{theorem}\label{thm:criterion}
+For a polarized integral variation of even weight on a smooth connected complex algebraic curve, the following are equivalent:
+\begin{enumerate}
+\item $S_q$ is semialgebraic in the algebraic vector bundle.
+\item Every non-isolated point $(x,v)\in S_q$ has finite monodromy orbit.
+\item $S_q$ is a union of finitely many algebraic multisections, finite over $X$, and a finite set of isolated points.
+\end{enumerate}
+The multisections in (3) are the images of finite \'{e}tale covers parametrizing the corresponding class orbits.
+\end{theorem}
+
+\section{A monodromy obstruction}
+\begin{lemma}\label{lem:arc}
+Let $X$ be a smooth connected complex algebraic curve and let $E$ carry an algebraic flat connection. If the graph of a local holomorphic horizontal section contains a nonconstant semialgebraic arc in the algebraic bundle $E$, its value has finite monodromy orbit.
+\end{lemma}
+\begin{proof}
+Choose a nonconstant real-analytic semialgebraic subarc by semialgebraic stratification~\cite[Ch.~2]{BCR}. Shrink around a point on it to a Zariski-open set with an algebraic frame of $E$, and take a rational function $t$ of $X$ as a local complex parameter, avoiding its finitely many critical points and poles. Since the projection of a graph is injective, the base arc is nonconstant. After further shrinking and if necessary replacing $t$ by $it$, the real coordinate $r=\operatorname{Re}t$ parametrizes the subarc with nonzero derivative. Real and imaginary parts of the base coordinate $t(r)$ and of the complex frame coordinates $a_j(r)$ of the graph are analytic semialgebraic functions: reparametrization and projection preserve semialgebraicity. By the Nash characterization~\cite[Proposition~8.1.8]{BCR} each satisfies a nonzero polynomial over $\R(r)$. Upon complexifying the germs, $t(r)$ and all $a_j(r)$ are algebraic over $\C(r)$.
+
+The field $\C(r,t(r))$ has transcendence degree one. As $t(r)$ is nonconstant, $r$ is algebraic over $\C(t)$. Hence the frame coordinates are algebraic over $\C(t)$ and in particular satisfy nonzero polynomial equations over $\C(X)$. These identities hold as holomorphic germs by the identity theorem. Choose the base point away from the finite set of removed points, poles, and zeros of leading coefficients. Analytically continuing the horizontal section along any loop in this punctured curve preserves its equations, so there are finitely many possible coordinate tuples at this point. Inclusion of the punctured curve into $X$ surjects on fundamental groups, giving finiteness for the original monodromy. Parallel transport to another point of the local graph bijects the respective orbits.
+\end{proof}
+
+\begin{lemma}\label{lem:local}
+At a point $(x,v)\in S_q$ there is a semialgebraic coordinate neighborhood in which every integral class belongs to the graph of the local horizontal extension of $v$.
+\end{lemma}
+\begin{proof}
+In a simply connected analytic neighborhood use a holomorphic flat frame that identifies the integral local system with a constant lattice. An open product neighborhood of $(x,v)$ in this trivialization contains no other lattice section. In an algebraic chart choose a sufficiently small semialgebraic Euclidean neighborhood inside it. There is no assertion that the flat trivialization is semialgebraic.
+\end{proof}
+
+\section{The Legendre counterexample}
+Let $f:\mathcal E\to X$ be the smooth projective Legendre family
+\[
+ E_\lambda:\quad y^2=x(x-1)(x-\lambda),\qquad
+ X=\mathbb P^1\setminus\{0,1,\infty\}.
+\]
+Set $\V_{\Z}=R^1f_*\Z$, with alternating unimodular polarization $B$ (sign chosen so that $B(u,C_\lambda u)>0$ on nonzero real $u$). Define
+\[
+ \Hh_{\Z}=(\V_{\Z}^{\otimes4})^{\mathfrak S_4},\qquad
+ Q=B^{\otimes4}|_{\Hh}.
+\]
+The invariants permute tensor positions without signs. The invariant lattice is saturated: it is the common kernel of permutation-minus-identity maps of free abelian groups. It has the five integral basis tensors given by summing words with exactly $k$ copies of the second basis vector, $0\le k\le4$. Its rationalization is the symmetric fourth-power representation. The tensor Hodge metric is positive definite, and restriction to the invariant subspace proves nondegeneracy and polarization of this weight-four Hodge subvariation.
+
+On the interval $I=(0,1)$ complex conjugation of the real elliptic fibers induces an integral, locally constant involution $\sigma$ of $\V_{\Z}|_I$. It is anti-symplectic and exchanges $H^{1,0}$ with $H^{0,1}$. Thus $\sigma C_\lambda=-C_\lambda\sigma$, and the two conjugation eigenspaces are rational lines. They have integral generators $e,f$ with $|B(e,f)|=1$. Indeed, the cycles lifting the segments $[0,\lambda]$ and $[\lambda,1]$ to the two sheets of the double cover of $\mathbb P^1$ are, respectively, fixed and reversed by conjugation: on the former $y$ is real, on the latter it is imaginary. They intersect transversely once at the common ramification point (in a square-root parameter the lifts run along perpendicular lines). Hence they have intersection $\pm1$ and form a homology basis. The dual cohomology generators give $e,f$, extended by parallel transport along $I$.
+
+Since $C_\lambda$ exchanges these real eigenspaces and $C_\lambda^2=-1$ in weight one, some nonzero real $a=a(\lambda)$ satisfies
+\[
+ C_\lambda e=af,\qquad C_\lambda f=-a^{-1}e.
+\]
+Let $v$ be the sum of the six distinct words with two $e$'s and two $f$'s in $\V_\Z^{\otimes4}$. The operator $C_\lambda^{\otimes4}$ sends a summand to its complementary word with coefficient $a^2(-a^{-1})^2=1$. Each word pairs nontrivially only with its complement, with value $B(e,f)^2B(f,e)^2=1$. Consequently
+\[
+ v\in\Hh_\Z,\qquad C_\lambda^{\otimes4}v=v,\qquad Q(v,v)=6
+ \quad(\lambda\in I).
+\]
+The section $v$ is horizontal on $I$ and extends locally as a holomorphic horizontal section.
+
+The two local monodromies of the Legendre family about $0$ and $1$ on homology, in suitable choices of basis and loops, are
+\[
+ \begin{pmatrix}1&2\\0&1\end{pmatrix},
+ \qquad
+ \begin{pmatrix}1&0\\-2&1\end{pmatrix};
+\]
+see the computation in~\cite[pp.~20--21]{CMSP}. On cohomology take the inverse transposes. Their powers are Zariski dense in the two opposite unipotent one-parameter subgroups, which generate $\mathrm{SL}_2$. Thus the monodromy is Zariski dense in $\mathrm{SL}_2$, as is every finite-index subgroup, by connectedness. Only the matrices and density are used here, not an identification with a particular congruence subgroup.
+
+The representation $\Hh_\C\simeq\operatorname{Sym}^4(\C^2)$ has no nonzero vector invariant under $\mathrm{SL}_2$: the diagonal torus fixes only the line spanned by $e^2f^2$ in a basis, and a nontrivial upper unipotent does not fix this monomial. If the orbit of $v$ were finite, its stabilizer would be finite index and hence dense, contradicting $v\ne0$.
+
+Suppose $S_6$ were semialgebraic in a neighborhood of $(\lambda_0,v(\lambda_0))$ for some $\lambda_0\in I$. By Lemma~\ref{lem:local} restrict to a smaller semialgebraic neighborhood containing only its own local lattice section; intersect with the inverse image of a sufficiently short real interval about $\lambda_0$. This gives a semialgebraic arc of that horizontal graph. Lemma~\ref{lem:arc} contradicts the infinite orbit of $v$.
+
+For the geometric refinement, consider the primitive integral fourth cohomology of the family $\mathcal E^{\times_X4}\to X$ of abelian fourfolds, polarized by the sum of the pullbacks of the relative zero-section divisor classes. By K\"unneth, the summand $\V_\Z^{\otimes4}$ embeds integrally in fourth cohomology; it is primitive because cupping with the divisor class on any factor annihilates its degree-one class. The intersection pairing restricts to $B^{\otimes4}$: reordering four pairs of degree-one factors contributes the sign $(-1)^6=1$. In weight four this is the primitive polarization. The symmetric invariant subspace is a rational Hodge direct summand (by the averaging projector, or the polarization). Put
+\[
+ w=e\otimes e\otimes f\otimes f+f\otimes f\otimes e\otimes e .
+\]
+This integral primitive class has $Cw=w$ on $I$ and $Q(w,w)=2$. Its image under the equivariant symmetric multiplication map to $\operatorname{Sym}^4(\V_\Q)$ is $2e^2f^2\ne0$. Finite orbit of $w$ in primitive cohomology would give finite orbit of its image, again impossible. The same two lemmas therefore give non-semialgebraicity of $S_2$ in this primitive bundle. This proves Theorem~\ref{thm:counter}.
+
+\section{The criterion on curves}
+We now prove Theorem~\ref{thm:criterion}.
+
+\paragraph{(1) implies (2).}
+Near a non-isolated point restrict to the semialgebraic neighborhood of Lemma~\ref{lem:local}. Semialgebraic curve selection~\cite[\S2.5]{BCR} applied after deleting the point supplies a nonconstant semialgebraic arc in its local horizontal graph. Lemma~\ref{lem:arc} gives (2).
+
+\paragraph{(2) implies (3).}
+Let $(x,v)\in S_q$ have finite monodromy orbit. Its stabilizer defines a connected finite covering $Y\to X$, algebraic and finite \'{e}tale by Riemann existence~\cite[Exp.~XII, \S5]{SGA1}. On $Y$ the class extends to a global flat integral section. Schmid's fixed-part theorem~\cite[Theorem~7.22]{Schmid} says that the Hodge components of a global flat section of a polarized variation over such a compactifiable base are flat. Therefore $Cv=v$ and $Q(v,v)=q$ hold everywhere on $Y$, the second by flatness of $Q$. The section is algebraic by full faithfulness of the regular-singular Riemann--Hilbert correspondence~\cite{Deligne}, applied to the local-system morphism from the constant rank-one system sending $1$ to $v$. Its graph in $Y\times_X E$ is closed, and $Y\times_X E\to E$ is finite, so its image is a closed algebraic multisection. It is finite over $X$ (the image is proper over $X$ by descent along the finite surjection from $Y$ and has finite fibers). Analytically its sheets are disjoint graphs of distinct flat sections.
+
+Distinct orbits give disjoint such images. Only finitely many eligible orbits occur, since each meets any fixed fiber in a nonempty subset of the finite fiber of $S_q$. Delete these finitely many algebraic images from $S_q$. By (2) every remaining point is isolated in $S_q$. The remainder is definable by \cite[Theorem~1.1]{BGST}, hence is finite, since a discrete definable set in an o-minimal structure is finite. This proves (3).
+
+\paragraph{(3) implies (1).}
+Algebraic subsets of a complex algebraic variety and finite sets of points are semialgebraic over $\R$, allowing real parameters.
+
+\begin{corollary}
+If the connected algebraic monodromy group of a variation over a curve has no nonzero invariant vector, then $S_q$ is semialgebraic if and only if it is finite.
+\end{corollary}
+\begin{proof}
+Finite orbit under monodromy implies that the identity component of its Zariski closure fixes the vector. For $q>0$ this is impossible under the hypothesis. Theorem~\ref{thm:criterion} then gives the assertion.
+\end{proof}
+
+\paragraph{Scope.}
+The negative answer concerns the locus in the algebraic bundle, as posed in \cite[\S1.4]{BGST}; it does not assert non-semialgebraicity of its projection to $X$. Nor does it contradict the original $\R_{\mathrm{an},\exp}$-definability theorem, or the conjecture of Grimm and Monnee~\cite[Conjecture~2]{GM} of sharp definability in a possibly larger structure. The curve criterion is stated for algebraic curves only; the abelian fourfold example imposes no claim about admissible fluxes on Calabi--Yau fourfolds.
+
+\paragraph{Priority and provenance.}
+Targeted searches of the literature and preprint repositories found the question in the published paper but no earlier resolution. ChatGPT developed the proofs, prepared the manuscript, checked the tensor identities and performed an automated proof and citation audit under the contributor's direction. No human review or formal verification has been performed.
+
+\begin{thebibliography}{9}
+\bibitem{BGST} B. Bakker, T. W. Grimm, C. Schnell and J. Tsimerman,
+Finiteness for self-dual classes in integral variations of Hodge structure,
+\emph{\'Epijournal de G\'eom\'etrie Alg\'ebrique}, special volume in honour of Claire Voisin (2023), epiga:9626.
+\href{https://doi.org/10.46298/epiga.2023.specialvolumeinhonourofclairevoisin.9626}{publisher version}; \href{https://arxiv.org/abs/2112.06995v3}{arXiv:2112.06995v3}.
+\bibitem{BCR} J. Bochnak, M. Coste and M.-F. Roy, \emph{Real Algebraic Geometry}, Ergebnisse der Mathematik und ihrer Grenzgebiete (3), vol.~36, Springer, 1998.
+\href{https://doi.org/10.1007/978-3-662-03718-8}{doi:10.1007/978-3-662-03718-8}.
+\bibitem{CMSP} J. Carlson, S. M\"uller-Stach and C. Peters, \emph{Period Mappings and Period Domains}, 2nd ed., Cambridge Studies in Advanced Mathematics, vol.~168, Cambridge University Press, 2017.
+\href{https://doi.org/10.1017/9781316995846}{doi:10.1017/9781316995846}.
+\bibitem{CDK} E. Cattani, P. Deligne and A. Kaplan, On the locus of Hodge classes, \emph{J. Amer. Math. Soc.} \textbf{8} (1995), 483--506.
+\href{https://doi.org/10.1090/S0894-0347-1995-1273413-2}{doi:10.1090/S0894-0347-1995-1273413-2}.
+\bibitem{Deligne} P. Deligne, \emph{\'Equations diff\'erentielles \`a points singuliers r\'eguliers}, Lecture Notes in Mathematics, vol.~163, Springer, 1970.
+\href{https://doi.org/10.1007/BFb0061194}{doi:10.1007/BFb0061194}.
+\bibitem{GM} T. W. Grimm and J. Monnee, Finiteness theorems and counting conjectures for the flux landscape, \emph{JHEP} \textbf{08} (2024), 039.
+\href{https://doi.org/10.1007/JHEP08(2024)039}{doi:10.1007/JHEP08(2024)039}.
+\bibitem{SGA1} A. Grothendieck et al., \emph{Rev\^etements \'etales et groupe fondamental (SGA 1)}, Lecture Notes in Mathematics, vol.~224, Springer, 1971.
+\href{https://arxiv.org/abs/math/0206203}{arXiv:math/0206203}.
+\bibitem{Schmid} W. Schmid, Variation of Hodge structure: the singularities of the period mapping,
+\emph{Invent. Math.} \textbf{22} (1973), 211--319.
+\href{https://doi.org/10.1007/BF01389674}{doi:10.1007/BF01389674}.
+\end{thebibliography}
+\end{document}

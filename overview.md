@@ -6,6 +6,14 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 ## Research results
 
+### Self-dual loci need not be semialgebraic
+
+**F03 · Disproved here (draft).** [PDF](papers/self-dual-semialgebraicity.pdf) · [TeX](papers/self-dual-semialgebraicity.tex) · [Proof and priority audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py) · [Catalog entry F03](#f03)
+
+Bakker, Grimm, Schnell and Tsimerman's [§1.4 question](https://arxiv.org/abs/2112.06995v3) has a negative answer in the algebraic flat bundle: the weight-four rank-five symmetric Legendre variation has a non-semialgebraic self-dual locus at norm 6. Primitive fourth cohomology of the product of four Legendre elliptic curves gives a geometric counterexample at norm 2. Over an algebraic curve, the fixed-norm self-dual locus is semialgebraic exactly when every non-isolated pair has finite monodromy orbit. The proof combines the Nash function characterization and horizontal continuation with the fixed-part theorem and regular Riemann–Hilbert.
+
+**Scope:** This does not disprove semialgebraicity of the projection to the base, the original o-minimal definability theorem, or a physical Calabi–Yau flux conjecture. Automated proof and priority audit passed; independent expert review pending.
+
 ### Counting Hodge classes in the flux landscape
 
 **A sharp rank theorem for isolated points**
