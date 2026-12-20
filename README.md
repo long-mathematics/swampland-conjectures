@@ -6,11 +6,15 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 ## Research results
 
-### Graviphoton theta and rigid double octics
+### Graviphoton theta: abelian quotients and rigid double octics
 
-**G21 · Open (class-wide geometric verification).** [Research note and priority audit](GRAVIPHOTON-NOTE.md) · [Exact quadratic-field certificates](check_graviphoton.py) · [Catalog entry G21](#g21)
+**G21 · Open (substantial class theorem).** [New proof and audit](GRAVIPHOTON-ABELIAN.md) · [Exact finite certificate](check_abelian_quotients.py) · [Earlier double-octic note](GRAVIPHOTON-NOTE.md) · [Catalog entry G21](#g21)
 
-Every rigid double octic in the eight-plane classification has real graviphoton modular invariant. The 2026 classification sequel ([Prop. 2.3](https://arxiv.org/abs/2602.19413v1)) already proves the requisite conjugation equivalences for the two imaginary-quadratic arrangements; the note independently verifies these and gives explicit rational double-cover equations. Birational invariance uses the **integral** period lattice via degree-one pushforward. A rational map of nonsquare degree to the conjugate gives a finite CM test for a possible counterexample. No general resolution or priority claim is made, and no publication is submitted.
+**Class theorem.** If a volume-preserving finite action on an abelian threefold has abelian linear image and its quotient admits a rigid smooth projective Calabi–Yau crepant resolution, the quotient is isomorphic to its complex conjugate. Thus its graviphoton modular invariant is real. The proof treats integral cyclotomic lattice gluing and affine translations, including non-isolated singularities; its fourth-root affine certificate exhausts eight lattices and 128 normalized cocycles. A separate corollary of [Gleißner–Kotonski's classification](https://arxiv.org/abs/2204.01414v1) covers all eight type III₀ quotients, including nonabelian examples.
+
+Every rigid double octic in the eight-plane classification also has real graviphoton modular invariant. The 2026 sequel ([Prop. 2.3](https://arxiv.org/abs/2602.19413v1)) already proves conjugation equivalences for the two imaginary-quadratic arrangements; our [quadratic-field certificates](check_graviphoton.py) independently verify these. Birational invariance uses the **integral** period lattice via degree-one pushforward. A nonsquare-degree rational map to the conjugate gives a finite CM test for a possible counterexample.
+
+**Boundary:** The class theorem has an internal proof and exact computational audit; independent expert review and priority verification remain pending. Arbitrary rigid threefolds and the general quantum-gravity claim are open. No Hexagon submission has been made.
 
 ### Self-dual loci need not be semialgebraic
 
