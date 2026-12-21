@@ -25,6 +25,12 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 
 **Audit:** Three exact scripts and recorded outputs, seven-page corrected manuscript, 13 bibliography entries checked; targeted priority search found no earlier equivalent obstruction but is not exhaustive. CC BY 4.0; primarily AI-generated; human understanding: no parts. External specialist review remains desirable. Submission is not publication or peer review.
 
+### Confined monopoles and lattice WGC failure in heterotic orbifolds
+
+**W17 · Proved here for perturbative heterotic Z3 orbifolds (research note).** [Note and proof](W17-HETEROTIC.md) · [Exact lattice checks](check_w17.py) · [Catalog entry W17](#w17)
+
+Etheredge, Heidenreich, Pittman, Rauch, Reece and Rudelius propose that the lattice WGC fails only alongside fractionally charged confined monopoles, with superextremal particles at every site dual to the confined-monopole superlattice $M$. For every symmetric $T^6/\mathbb Z_3$ heterotic orbifold with discrete Wilson lines, their $M$ is the projected Narain lattice $\Lambda+\sum\mathbb ZW_i$, and its dual is the Wilson-line-neutral lattice $\Lambda_W$. At tree level every site of $\Lambda_W$, small charges included, carries a strictly superextremal untwisted state at every value of the torus moduli. Lattice WGC failures therefore lie outside $M^\vee$. In the W24 model $M/\Gamma^*\cong(\mathbb Z/3)^5$, and $\Lambda_W$ has index 243 and coarseness 3 in the charge lattice. The proof uses the Heidenreich–Reece–Rudelius extremality criterion and the EHPRRR identification of $M$. It does not construct the monopoles, other orbifold groups or the non-Abelian refinement. Internal audit only.
+
 ### Graviphoton theta: abelian quotients and rigid double octics
 
 **G21 · Open (substantial class theorem).** [New proof and audit](GRAVIPHOTON-ABELIAN.md) · [Exact finite certificate](check_abelian_quotients.py) · [Earlier double-octic note](GRAVIPHOTON-NOTE.md) · [Catalog entry G21](#g21)
@@ -80,8 +86,8 @@ Counting by the entropy of the shortest charge instead of the lattice discrimina
 
 **Integral Charge Descent for Rank-Two Attractors: the Charge Discriminant is a Galois Invariant**
 
-**Status:** Hexagon **2612.04662v1** is published (20 December 2026 UTC). Version 2 was submitted on 20 December 2026 (21 December UTC); PDF compilation succeeded and moderator review is pending. The revised repository manuscript clarifies the additional absolute-Hodge hypothesis (AT) for the CM cube law and adds conditional shortest-charge counting consequences. Independent mathematical review pending.  
-**Links:** [Hexagon record](https://hexagonmath.org/2612.04662) · [Published v1](https://hexagonmath.org/2612.04662v1) · [Revised PDF](papers/charge-descent.pdf) · [Revised TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
+**Status:** Hexagon submission **2612.04662**, received 19 December 2026 (20 December UTC); moderation pending. Independent review pending.  
+**Links:** [Hexagon 2612.04662v1](https://hexagonmath.org/2612.04662v1) · [PDF](papers/charge-descent.pdf) · [TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
 
 Which integral data of a rank-two attractor survive Galois conjugation of a model? The draft shows that all of them do whenever the projector onto the charge plane is absolute Hodge. The closest precedent is Shimada's theorem that conjugate singular K3 surfaces have transcendental lattices in one genus; no earlier statement of the attractor result was found. Étale transport carries the saturated charge lattice onto that of the conjugate at every prime and changes the cup product only by a unit. What can move is the Hodge metric on the charges.
 
@@ -215,9 +221,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 76 |
+| Unsolved | 75 |
 | Debated | 37 |
-| Partial | 34 |
+| Partial | 35 |
 | Disproved | 6 |
 | Disproved here (draft) | 3 |
 | Challenged | 1 |
@@ -272,7 +278,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="w14"></a>W14 | [Scalar WGC](https://arxiv.org/abs/1906.02206v2) | **Debated** | 8/7/5 | For a light scalar, some particle has sufficiently strong scalar coupling relative to gravity. |
 | <a name="w15"></a>W15 | [Strong scalar WGC](https://arxiv.org/abs/1903.08878v2) | **Debated** | 7/6/6 | A pointwise inequality relates the second through fourth derivatives of a single canonical scalar potential. |
 | <a name="w16"></a>W16 | [Non-Abelian WGC](https://arxiv.org/abs/2603.04494v1) | **Unsolved** | 8/8/5 | Superextremal representations populate the appropriate weight lattice or a finite-index subset. |
-| <a name="w17"></a>W17 | [Confined monopole explanation](https://arxiv.org/abs/2603.04494v1) | **Unsolved** | 8/9/8 | Failure of the lattice WGC is proposed to accompany confined fractional monopoles. Center quotients may control the non-Abelian deficit. |
+| <a name="w17"></a>W17 | [Confined monopole explanation](https://arxiv.org/abs/2603.04494v1) | **Partial** | 8/9/8 | Failure of the lattice WGC is proposed to accompany confined fractional monopoles, with superextremal particles at every site dual to the confined-monopole superlattice. Center quotients may control the non-Abelian deficit. Our note proves the lattice prediction at tree level for every heterotic T6/Z3 orbifold with discrete Wilson lines, at every site and every modulus; in W24 the monopole classes form (Z/3)^5. *Our note proves the lattice prediction at tree level for heterotic T6/Z3 orbifolds with discrete Wilson lines, using the HRR extremality criterion and the EHPRRR monopole superlattice; the general and non-Abelian forms are open.* |
 | <a name="w18"></a>W18 | [Minimal WGC under circle reduction](https://arxiv.org/abs/1509.06374v2) | **Debated** | 8/7/5 | A physical lower radius for circle reduction may let a finite particle spectrum satisfy the reduction test. |
 | <a name="w19"></a>W19 | [Asymptotic tower WGC](https://arxiv.org/abs/2208.00009v2) | **Unsolved** | 9/8/5 | At weak gauge coupling a superextremal tower should emerge. Decompactification can change the relevant dimension. |
 | <a name="w20"></a>W20 | [AdS weak gravity](https://arxiv.org/abs/2201.08380v2) | **Debated** | 9/6/4 | A charged operator spectrum should permit the appropriate AdS discharge channel. Flat-space mass inequalities have inequivalent translations. |

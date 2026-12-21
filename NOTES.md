@@ -12,6 +12,10 @@ The modular-invariant symmetric heterotic Z3 orbifold with two discrete Wilson l
 
 **Other directions.** The neutral lattice admits an explicit perturbative massive charge tower; this is compatible with the known tree-level sublattice WGC, not a new finite-coupling WGC proof. At the origin the leading FI potential scales as $s^{-3}$ with dilaton $s$, giving a runaway rather than a finite dilaton stationary point along this trajectory. No all-loop supersymmetric vacuum or general WGC violation is asserted. [Exploratory scan](scan_w24_followup.py) ([output](w24-scan-output.txt)) found a candidate that still requires full projection, embedding and inequivalence checks. Independent mathematical and computational checks and priority search are recorded in the audit; external expert review is pending.
 
+## Confined monopoles (W17)
+
+**W17 · Proved for perturbative heterotic Z3 orbifolds.** [Note](W17-HETEROTIC.md). By Lemma 1 the invariant Narain sublattice is $\Lambda_W=M^*$. A state with gauge momentum $P\in\Lambda_W$, zero internal momentum and winding, $N_L=0$, a right-moving vector weight compensating $P\cdot V$ and $N_R=P^2/2-1$ noncompact oscillators survives every projection and has $\alpha'm^2/4=P^2/2-1<P^2/2$. Failures, which are moduli-dependent and finite in number at fixed moduli, sit in $\Gamma\setminus\Lambda_W$. W24 data: $[\Gamma:\Lambda_W]=243$, $M/\Gamma^*=(\mathbb Z/3)^5$.
+
 ## Counting pairs
 
 **F20 · Disproved here in the revised draft. External review pending.** [Proof](papers/isolated-hodge.pdf) · [TeX](papers/isolated-hodge.tex) · [Checks](verify_hodge.py) · [Verification scope](VERIFICATION.md)
