@@ -10,7 +10,7 @@ Research note, 21 December 2026. AI-generated; internal audit only, no external 
 4. *No classical trap found.* For the 12 one-plane classes of W24, which generate all 27, a fivebrane-like tube spreads without a barrier in a lattice computation.
 5. *Duality.* The second Narain frame is the same orbifold conformal field theory.
 
-Item 4 is numerical and classical. It counts **against** long-lived confining tubes in the classical large-volume regime at the orbifold point. It does not disprove W17. The open question is now whether anything traps the tube at string size or away from this regime.
+Item 4 is numerical and classical. It counts **against** long-lived confining tubes in the classical large-volume regime at the orbifold point. It does not disprove W17. **Update:** [W17-STABILITY.md](W17-STABILITY.md) covers the two-plane classes and states a conditional counterexample to the strong form. The open question is now whether anything traps the tube at string size or away from this regime.
 
 ## 1. Smooth cores and tubes
 

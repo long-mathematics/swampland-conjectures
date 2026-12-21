@@ -7,6 +7,7 @@
  *
  *   gcc -O3 -march=native -ffast-math -o tube w17_tube_lattice.c -lm
  *   ./tube N N_T r0 noise mode sweeps EPS seed [K EPS2]
+ * Set VONLY=1 in the environment for the classes with trivial Wilson character.
  * mode 0: minimise inside radius r0.  mode 1: then release.
  * mode 2: release for K sweeps with EPS, then continue with EPS2.
  */
@@ -19,7 +20,7 @@ static inline Q mul(Q x,Q y){Q r={x.a*y.a-x.b*y.b-x.c*y.c-x.d*y.d, x.a*y.b+x.b*y
 static inline Q dg(Q x){Q r={x.a,-x.b,-x.c,-x.d};return r;}
 static inline Q nrm(Q x){double n=1/sqrt(x.a*x.a+x.b*x.b+x.c*x.c+x.d*x.d);Q r={x.a*n,x.b*n,x.c*n,x.d*n};return r;}
 static inline void add(Q*s,Q x,double w){s->a+=w*x.a;s->b+=w*x.b;s->c+=w*x.c;s->d+=w*x.d;}
-int NT,N;double cen;Q*U,*W,*W2;double V0,wT,wM,wR;
+int NT,N;double cen;Q*U,*W,*W2;double V0,wT,wM,wR;static int VONLY=0; /* 1: trivial Wilson character, equal local phases */
 #define SITE(x,y,p,q) ((((x)*NT+(y))*N+(p))*N+(q))
 static const int DX[5]={1,0,0,0,0},DY[5]={0,1,0,0,0},DP[5]={0,0,1,0,-1},DQ[5]={0,0,0,1,-1};
 static inline int md(int a){a%=N;return a<0?a+N:a;}
@@ -52,18 +53,18 @@ void rot(Q*A,Q*B){ // B = T A
  for(int x=0;x<NT;x++)for(int y=0;y<NT;y++)for(int p=0;p<N;p++)for(int q=0;q<N;q++){int p1=md(-q),q1=md(p-q);
   for(int m=0;m<5;m++){int mm=m<2?m:2+(m-1)%3;Q u=A[5*SITE(x,y,p,q)+m];
    int xx=x,yy=y;(void)xx;(void)yy;
-   double l0=2*M_PI*p1/N,l1=2*M_PI*(p1+DP[mm])/N;
+   double l0=2*M_PI*p1/N,l1=2*M_PI*(p1+DP[mm])/N;if(VONLY)l0=l1=2*M_PI/3;
    B[5*SITE(x,y,p1,q1)+mm]=mul(mul(ph(l0),u),ph(-l1));}}}
 double sym(int apply){size_t n=(size_t)NT*NT*N*N*5;rot(U,W);double d=0;for(size_t i=0;i<n;i++){d=fmax(d,fabs(U[i].a-W[i].a)+fabs(U[i].b-W[i].b)+fabs(U[i].c-W[i].c)+fabs(U[i].d-W[i].d));}
  if(apply){rot(W,W2);for(size_t i=0;i<n;i++){Q s=U[i];add(&s,W[i],1);add(&s,W2[i],1);U[i]=nrm(s);}}return d;}
-void init(double r0,double eps){double th[3]={-2*M_PI/3/N,-2*M_PI/3/N,4*M_PI/3/N};
+void init(double r0,double eps){double th[3]={-2*M_PI/3/N,-2*M_PI/3/N,4*M_PI/3/N};if(VONLY)th[0]=th[1]=th[2]=0;
  for(int x=0;x<NT;x++)for(int y=0;y<NT;y++)for(int p=0;p<N;p++)for(int q=0;q<N;q++){
   for(int m=0;m<2;m++){double X=x-cen,Y=y-cen,X1=X+DX[m],Y1=Y+DY[m];double t=X*Y1-X1*Y,c=X*X1+Y*Y1;double dphi=atan2(t,c);
    double xm=(X+X1)/2,ym=(Y+Y1)/2,r2=xm*xm+ym*ym;double f=r2<r0*r0?r2/(r0*r0):1;L(x,y,p,q,m)=ph(f*dphi);}
   for(int m=2;m<5;m++)L(x,y,p,q,m)=ph(th[m-2]);
   if(eps>0&&in(x,y,r0-0.5))for(int m=0;m<5;m++){int x1=x+DX[m],y1=y+DY[m];if(x1>=NT||y1>=NT||!in(x1,y1,r0-0.5))continue;Q z={1,eps*(drand48()-.5),eps*(drand48()-.5),eps*(drand48()-.5)};L(x,y,p,q,m)=nrm(mul(nrm(z),L(x,y,p,q,m)));}}
  if(eps>0)sym(1);}
-int main(int c,char**v){N=atoi(v[1]);NT=atoi(v[2]);double r0=atof(v[3]),eps=atof(v[4]);int mode=atoi(v[5]);int ns=atoi(v[6]);cen=(NT-1)/2.0;
+int main(int c,char**v){VONLY=getenv("VONLY")!=NULL;N=atoi(v[1]);NT=atoi(v[2]);double r0=atof(v[3]),eps=atof(v[4]);int mode=atoi(v[5]);int ns=atoi(v[6]);cen=(NT-1)/2.0;
  size_t n=(size_t)NT*NT*N*N*5;U=malloc(n*sizeof(Q));W=malloc(n*sizeof(Q));W2=malloc(n*sizeof(Q));V0=sqrt(3)/2;wT=4*V0;wM=4*V0*2/3;wR=4*V0*.5*16/3;srand48(c>8?atoi(v[8]):7);EPS=c>7?atof(v[7]):1;build();
  init(r0,0);double r,z;double E=energy(&r,&z);double A=N*N*sqrt(3)/2;printf("N=%d NT=%d A=%.1f abelian solenoid r0=%.1f E=%.4f (continuum uniform A/S=%.4f) symdev=%.1e\n",N,NT,A,r0,E,A/(M_PI*r0*r0),sym(0));
  init(r0,eps);

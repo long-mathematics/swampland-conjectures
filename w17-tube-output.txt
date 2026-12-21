@@ -87,3 +87,37 @@ switch to eps=0.0: E=2.0222 rms=2.63 emax=0.446
   sweep 300 E=0.6847 rms=6.52 emax=0.004
   sweep 375 E=0.4276 rms=8.89 emax=0.001
   sweep 450 E=0.3479 rms=10.52 emax=0.000
+
+## N=12 NT=24 r0=4.0 noise 0.7 mode 2 seed 31, EPS2=0 (stopped at sweep 300)
+N=12 NT=24 A=124.7 abelian solenoid r0=4.0 E=2.4871 (continuum uniform A/S=2.4810) symdev=7.2e-16
+min in disc r0=4.0: sweeps=1550 E=2.0940 rms=2.05 emax=0.920
+released 0 sweeps at eps=-1: E=2.0940 rms=2.05 emax=0.920
+switch to eps=0.0: E=2.0164 rms=2.11 emax=0.810
+  sweep 10 E=1.7962 rms=2.04 emax=0.860
+  sweep 30 E=1.6400 rms=2.30 emax=0.585
+  sweep 75 E=1.0752 rms=3.39 emax=0.086
+  sweep 150 E=0.4776 rms=6.10 emax=0.002
+  sweep 225 E=0.4350 rms=6.73 emax=0.001
+  sweep 300 E=0.4331 rms=6.78 emax=0.001
+
+## same, seed 32
+N=12 NT=24 A=124.7 abelian solenoid r0=4.0 E=2.4871 (continuum uniform A/S=2.4810) symdev=7.2e-16
+min in disc r0=4.0: sweeps=1600 E=2.0940 rms=2.05 emax=0.921
+released 0 sweeps at eps=-1: E=2.0940 rms=2.05 emax=0.921
+switch to eps=0.0: E=2.0163 rms=2.11 emax=0.810
+  sweep 10 E=1.7963 rms=2.04 emax=0.861
+  sweep 30 E=1.6402 rms=2.30 emax=0.586
+  sweep 75 E=1.0756 rms=3.39 emax=0.086
+  sweep 150 E=0.4776 rms=6.10 emax=0.002
+  sweep 225 E=0.4350 rms=6.73 emax=0.001
+  sweep 300 E=0.4331 rms=6.78 emax=0.001
+
+## Trivial Wilson character (VONLY=1), N=18 NT=30 r0=4.05: relaxes to spread flux, no compact tube formed
+N=18 NT=30 A=280.6 abelian solenoid r0=4.0 E=5.4369 (continuum uniform A/S=5.4452) symdev=3.2e-16
+min in disc r0=4.0: sweeps=150 E=5.1466 rms=2.91 emax=0.028
+released 0 sweeps at eps=-1: E=5.1466 rms=2.91 emax=0.028
+switch to eps=0.0: E=4.9663 rms=2.95 emax=0.025
+  sweep 10 E=2.3918 rms=3.20 emax=0.018
+  sweep 30 E=1.2292 rms=4.36 emax=0.005
+  sweep 75 E=0.6601 rms=6.72 emax=0.001
+  sweep 150 E=0.5672 rms=8.50 emax=0.000
