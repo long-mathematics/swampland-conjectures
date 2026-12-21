@@ -74,7 +74,7 @@ A Calabi–Yau threefold is a rank-two attractor when $H^{3,0}\oplus H^{0,3}$ is
 | Can the level hypothesis be dropped? | **Proposition 4 · No.** For $\mathrm{Sym}^3$ of the universal elliptic curve over $Y(3)$ the rank-two points are the CM points, $d=3\lvert D\rvert/\gcd(3,D)$, and the count grows like $X^{3/2}$. |
 | Are there finitely many? | **Open.** Finiteness follows from a polynomial lower bound for Galois orbits (Corollary 9). [Paper I](https://hexagonmath.org/2612.01933v1) proves it under comparison hypotheses. Under the absolute Hodge conjecture, conjugates keep the discriminant exactly and orbits have size $O_\varepsilon(d^\varepsilon)$, so finiteness is equivalent to the orbit bound ([charge descent](papers/charge-descent.pdf), Corollary 5). |
 
-Counting by the entropy of the shortest charge instead of the lattice discriminant remains open, because a long thin charge lattice has a short vector and a large covolume.
+Counting by the entropy of the shortest charge instead of the lattice discriminant is open in general, because a long thin charge lattice has a short vector and a large covolume. At CM points it now reduces to the discriminant count, conditionally: see the [cube law](#cube-law-for-cm-rank-two-attractors) below.
 
 ### Integral charge descent
 
@@ -92,7 +92,21 @@ Which integral data of a rank-two attractor survive Galois conjugation of a mode
 | What changes? | **Proposition 4.** At a CM point the entropies of the charges are $\pi d/\sqrt{\lvert D_{\mathcal O}\rvert}$ times the values of the norm form of an ideal class. The order is preserved and only the class moves. This accounts for the least per-charge discriminant rising from 20 to 80 in [Paper II](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) while $d=20$ on both sides. |
 | What does this give for counting? | **Corollary 5.** Under the absolute Hodge conjecture, on families of level at least three, conjugates of rank-two points keep their discriminant. Corollary 9 of the rank-two paper then holds with exponent one, and Galois orbits have size $O_\varepsilon(d^\varepsilon)$. |
 
-The checks verify $d=m\lvert D\rvert$ on 1,176 product lattices with every pair of form classes, reproduce all three rows of the Paper II table and test Proposition 4 charge by charge. A general cube law for the ideal class and the absolute Hodge hypothesis for the hypergeometric families remain open.
+The checks verify $d=m\lvert D\rvert$ on 1,176 product lattices with every pair of form classes, reproduce all three rows of the Paper II table and test Proposition 4 charge by charge. The ideal class obeys the cube law below under an abelian-type hypothesis. The absolute Hodge hypothesis for the hypergeometric families remains open.
+
+### Cube law for CM rank-two attractors
+
+**F18 follow-up · Proved here under an abelian-type hypothesis (research note).** [Note, proof and audit](CUBE-LAW.md) · [Catalog entry F18](#f18)
+
+Let a rank-two attractor $X$ over $\overline{\mathbb Q}$ have CM by an order $\mathcal O$ of $K$. Assume the charge-plane projector and the $K$-action are absolute Hodge, and add hypothesis **(AT)**: the Hodge isomorphism of $P$ with the $(3,0)+(0,3)$ piece of $H^3(F^3)$, for a CM elliptic curve $F$, is absolute Hodge. Then every $\sigma$ fixing $K$ satisfies $[\Gamma(X^\sigma)]=c(\sigma)^{-3}[\Gamma(X)]$ in $\mathrm{Pic}(\mathcal O)$, with $c(\sigma)$ the Artin class. The transport is in fact $t^{-3}$ up to a rational $K$-linear map. (AT) holds under the Hodge conjecture, for products of singular K3 surfaces with CM elliptic curves and their free quotients (recovering Paper II, Theorem 4.1), and for algebraic pieces of Fermat-type varieties. The hypotheses of Proposition 4 alone do not suffice for the argument, because Deligne's main theorem of complex multiplication covers motives of abelian type. The charge-descent remark is corrected accordingly.
+
+| Consequence | Statement |
+| --- | --- |
+| Field of moduli | Any field of definition $k\supseteq K$ has $[k:K]\ge\lvert\mathrm{Pic}(\mathcal O)^3\rvert$. Over $\mathbb Q$ the exponent of $\mathrm{Pic}(\mathcal O)$ divides 3, matching Schütt's classification of weight-four CM newforms with rational coefficients. |
+| Shortest charges (F17) | On families of level at least three, at CM rank-two points outside special subvarieties, assuming absolute Hodge for fibre powers times abelian varieties: $\lvert D_{\mathcal O}\rvert\ll_\varepsilon d^\varepsilon$ and $d\ll_\varepsilon S_{\min}^{1+\varepsilon}$, so the count by shortest charge is $O(Y^\varepsilon)$. Ineffective through Siegel; uses Ellenberg–Venkatesh 3-torsion bounds. |
+| Graviphoton (G21) | A rigid CY of abelian type with CM by $\mathcal O$, where $\mathrm{Pic}(\mathcal O)^3$ is not 2-torsion, has a conjugate with non-real graviphoton invariant. No such CY is known. |
+
+Finiteness of rank-two points, non-CM points and (AT) for the hypergeometric families remain open. Internal audit only; independent review pending.
 
 ### Earlier counterexample
 
