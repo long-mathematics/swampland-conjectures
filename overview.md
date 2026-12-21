@@ -25,6 +25,12 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 
 **Audit:** Three exact scripts and recorded outputs, seven-page corrected manuscript, 13 bibliography entries checked; targeted priority search found no earlier equivalent obstruction but is not exhaustive. CC BY 4.0; primarily AI-generated; human understanding: no parts. External specialist review remains desirable. Submission is not publication or peer review.
 
+### Confined monopoles and lattice WGC failure in heterotic orbifolds
+
+**W17 · Proved here for perturbative heterotic Z3 orbifolds (research note).** [Note and proof](W17-HETEROTIC.md) · [Exact lattice checks](check_w17.py) · [Catalog entry W17](#w17)
+
+Etheredge, Heidenreich, Pittman, Rauch, Reece and Rudelius propose that the lattice WGC fails only alongside fractionally charged confined monopoles, with superextremal particles at every site dual to the confined-monopole superlattice $M$. For every symmetric $T^6/\mathbb Z_3$ heterotic orbifold with discrete Wilson lines, their $M$ is the projected Narain lattice $\Lambda+\sum\mathbb ZW_i$, and its dual is the Wilson-line-neutral lattice $\Lambda_W$. At tree level every site of $\Lambda_W$, small charges included, carries a strictly superextremal untwisted state at every value of the torus moduli. Lattice WGC failures therefore lie outside $M^\vee$. In the W24 model $M/\Gamma^*\cong(\mathbb Z/3)^5$, and $\Lambda_W$ has index 243 and coarseness 3 in the charge lattice. The proof uses the Heidenreich–Reece–Rudelius extremality criterion and the EHPRRR identification of $M$. It does not construct the monopoles, other orbifold groups or the non-Abelian refinement. Internal audit only.
+
 ### Graviphoton theta: abelian quotients and rigid double octics
 
 **G21 · Open (substantial class theorem).** [New proof and audit](GRAVIPHOTON-ABELIAN.md) · [Exact finite certificate](check_abelian_quotients.py) · [Earlier double-octic note](GRAVIPHOTON-NOTE.md) · [Catalog entry G21](#g21)
