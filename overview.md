@@ -1,6 +1,8 @@
-# Swampland conjectures
+# Swampland conjectures — detailed results
 
-Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **Our first result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **Our latest preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **A new preprint, Hexagon 2612.04662, shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)). **In heterotic orbifolds**, an explicit model disproves the massless-spectrum positive-cone conjecture ([W24](#w24)), and we give a conditional counterexample to a strong form of the confined-monopole proposal ([W17](#w17)).
+[Project home](README.md) · [Full catalog](CATALOG.md)
+
+Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **An early result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **A preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **Hexagon 2612.04662 shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)). **In heterotic orbifolds**, an explicit model disproves the massless-spectrum positive-cone conjecture ([W24](#w24)), and we give a conditional counterexample to a strong form of the confined-monopole proposal ([W17](#w17)).
 
 **21 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
@@ -40,7 +42,9 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 
 [Etheredge et al.](https://arxiv.org/abs/2502.14951) and [Reece–Rudelius](https://arxiv.org/abs/2603.04494) propose that failures of the lattice weak gravity conjecture come with fractionally charged monopoles confined by flux tubes, and that superextremal particles fill the dual of the confined-monopole lattice. We test this in heterotic orbifolds.
 
-**Where it stands.** The electric half holds at tree level. The magnetic half depends on the reading. If every failure must come with a *long-lived* flux tube, two orbifold models give a counterexample that is conditional on a simulation and on the open points below. The published papers do not state the proposal that sharply.
+**Paper I: Sublattice Weak Gravity Bounds in Abelian Heterotic Orbifolds.** [Hexagon 2612.05687](https://hexagonmath.org/2612.05687), received December 21, 2026 at 23:19 UTC; private compilation passed, moderation pending at receipt. CC BY 4.0, primarily AI-generated, human understanding: no parts. [PDF](papers/heterotic-sublattice.pdf) · [TeX](papers/heterotic-sublattice.tex) · [Source package](papers/heterotic-sublattice-hexagon.zip) · [Proof and priority audit](W17-PAPER-AUDIT.md). The explicit character-distance theorem bounds the Wilson-neutral lattice in all 17 point-group types; the exceptional order-36 root has a short Narain-orbit construction. Every primitive twisted coset of all nine cyclic types is strictly populated, including small charges. For prime orders 3 and 7 an enlarged lattice has index p^(2r) under the stated modular congruences. Internal publication-level audit passed, external specialist review pending.
+
+**Where it stands.** The perturbative electric spectrum bound holds at tree level in the stated class. The magnetic half depends on the reading. If every failure must come with a *long-lived* flux tube, two orbifold models give a counterexample that is conditional on a simulation and on the open points below. The published papers do not state the proposal that sharply.
 
 | Result | Status |
 | --- | --- |
@@ -63,6 +67,7 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 5. [Fivebrane inflow and the cap obstruction](W17-INFLOW.md) · [checks](check_w17_inflow.py), [independent audit](audit_w17_inflow.py)
 6. [Smooth endpoints and tube instability](W17-ENDPOINTS.md) · [checks](check_w17_endpoints.py), [simulation](w17_tube_lattice.c), [output](w17-tube-output.txt)
 7. [Stability and the strong form](W17-STABILITY.md) · [checks](check_w17_stability.py)
+8. [Local differential data and analytic virial test](W17-PHYSICAL-NEXT.md): the flat torsion class on a five-dimensional lens-space link determines its flat character uniquely; fractional ALE instanton charge alone cannot exclude a mobile integer-charge fivebrane. Classical stationary tubes on the flat-internal branch have vanishing external curvature. The full microscopic problem remains open.
 
 ### Graviphoton theta: abelian quotients and rigid double octics
 

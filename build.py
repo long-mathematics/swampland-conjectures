@@ -19,7 +19,7 @@ assert set(labels)=={url for r in rows for url in r[-1].split()}
 states=['Open','Debated','Partial','Disproved','Disproved here (draft)','Challenged',
         'Counterexamples reported','Contradicted in preprint']
 counts=Counter()
-md=['# Swampland research catalog','', '[Guide and ratings](README.md) · [First investigations](NOTES.md) · [Source titles](SOURCES.md)','',
+md=['# Swampland research catalog','', '[Project home](README.md) · [Guide and ratings](GUIDE.md) · [Detailed results](RESULTS.md) · [First investigations](NOTES.md) · [Source titles](SOURCES.md)','',
     'Scores run from 1 to 10. Importance rates a resolution, fit measures overlap with our research and approachability rates the first check. Disproved and challenged claims are retained for context.','']
 sections=[]
 out=[]
@@ -111,4 +111,7 @@ for key,items in [('relations',edges),('counts',totals),('register',register)]:
     assert overview.count('@@'+key)==1
     overview=overview.replace('@@'+key,'\n'.join(items))
 assert len(re.findall(r'<a name="[a-z]\d\d"></a>',overview))==len(rows)
-write('README.md',overview)
+write('RESULTS.md',overview)
+homepage=(root/'README.template.md').read_text(encoding='utf-8')
+assert homepage.count('@@counts')==1
+write('README.md',homepage.replace('@@counts','\n'.join(totals)))
