@@ -11,11 +11,11 @@ Checks:
   * V, W1, W2 have order 3 modulo Lambda and are independent there.
   * Lambda.V, Lambda.W1, Lambda.W2 lie in Z/3.
   * The 4d charge lattice Gamma = Lambda + Z V + Z W1 + Z W2 has index 27 over Lambda.
-  * The projected Narain lattice M = Lambda + Z W1 + Z W2 (EHPRRR's confined
-    monopole superlattice) has dual M* = Lambda_W = {P in Lambda : P.W1, P.W2 in Z}.
+  * The projected Narain lattice M = Lambda + Z W1 + Z W2 (candidate
+    magnetic superlattice) has dual M* = Lambda_W = {P in Lambda : P.W1, P.W2 in Z}.
   * [Lambda : Lambda_W] = 9, [Lambda : Gamma*] = 27, and M / Gamma* = (Z/3)^5.
   * Every root P (P^2 = 2) of Lambda_W has P.V in {0, 1/3, 2/3}, each class realized,
-    and the massless untwisted spectrum of check_w24.py is exactly the roots of Lambda_W.
+    and the roots reproduce the untwisted gauge and matter weights of check_w24.py.
 """
 from fractions import Fraction
 from itertools import product, combinations
@@ -133,7 +133,7 @@ def main():
     assert len(gauge)==12 and len(matter)==18
     print("Lambda unimodular; V, W1, W2 independent of order 3 mod Lambda")
     print("[Gamma:Lambda]=27, [M:Lambda]=9, [Lambda:Lambda_W]=9, [Lambda:Gamma*]=27")
-    print("M* = Lambda_W (dual pair), M/Gamma* = (Z/3)^5: 243 fractional monopole classes")
+    print("M* = Lambda_W (dual pair), M/Gamma* = (Z/3)^5: 243 candidate magnetic classes")
     print("Roots of Lambda_W: 12 gauge bosons, 18 untwisted matter weights with P.V=1/3 (+ conjugates)")
     print("ALL W17 LATTICE CHECKS PASSED")
 
