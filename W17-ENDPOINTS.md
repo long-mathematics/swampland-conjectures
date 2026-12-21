@@ -1,16 +1,16 @@
-# W17: smooth endpoints exist, but the flux tubes spread
+# W17 — Classical gauge configurations and flux spreading
 
 Research note, 21 December 2026. AI-generated; internal audit only, no external review. [Exact checks](check_w17_endpoints.py) · [Lattice code](w17_tube_lattice.c) and [output](w17-tube-output.txt) · Responds to [W17-INFLOW.md](W17-INFLOW.md) · Builds on [W17-FLUX-TUBES.md](W17-FLUX-TUBES.md).
 
 **Results, at the orbifold point.**
 
-1. *Endpoints.* Every $m\in\Lambda$ has a smooth finite-energy monopole core and tube made of gauge fields alone. No fivebrane is needed, so the torsion shift and localized fivebrane anomaly do not arise. This holds for every symmetric orbifold with commuting gauge shifts, including composite point groups.
+1. *Classical fields.* Every $m\in\Lambda$ admits smooth trial fields matching a monopole exterior with a compensating tube, for commuting gauge shifts. This construction does not produce a dynamical endpoint or impose all heterotic field equations.
 2. *The cap test is not an existence test.* It also rejects ordinary unconfined Dirac monopoles.
 3. *No tension floor.* In this sector the infimum of the tube tension is zero: the flux can spread.
 4. *No classical trap found.* For the 12 one-plane classes of W24, which generate all 27, a fivebrane-like tube spreads without a barrier in a lattice computation.
 5. *Duality.* The second Narain frame is the same orbifold conformal field theory.
 
-Item 4 is numerical and classical. It counts **against** long-lived confining tubes in the classical large-volume regime at the orbifold point. It does not disprove W17. **Update:** [W17-STABILITY.md](W17-STABILITY.md) covers the two-plane classes and states a conditional counterexample to the strong form. The open question is now whether anything traps the tube at string size or away from this regime.
+Item 4 is numerical and classical. It counts **against** long-lived confining tubes in the classical large-volume regime at the orbifold point. It does not disprove W17. **Update:** [W17-STABILITY.md](W17-STABILITY.md) covers the two-plane classes and tests the long-lived tube proposal. The open question is now whether anything traps the tube at string size or away from this regime.
 
 ## 1. Smooth cores and tubes
 
@@ -95,7 +95,7 @@ This closes the perturbative frame matching. The Fricke map used in Theorem 5 of
 | Composite point groups | Theorem 1 already covers them; stability untested |
 | **Metastability of the tube** | **New principal problem. Classical evidence is negative for the tested classes** |
 
-In W24 the anomalous photon is massive, so flux with $m\cdot Y\ne0$ stops spreading at radius $1/m_Y$ and is carried by fundamental strings ([W24-RANK-REDUCTION §1](W24-RANK-REDUCTION.md)). This does not rescue the tubes in general. 24 of the 26 classes contain a root with $m\cdot Y=0$, and the other two contain longer vectors with $m\cdot Y=0$, because $(Y/2)\cdot m$ takes the value 1 on $\Gamma^\vee$.
+In W24 the anomalous photon is massive, so flux with $m\cdot Y\ne0$ stops spreading at radius $1/m_Y$ and is carried by fundamental strings ([W24-RANK-REDUCTION §1](W24-RANK-REDUCTION.md)). This does not rescue the tubes in general. [Paper II](W17-II-AUDIT.md) identifies $(1,2,0)$ and $(2,1,0)$ as the two exceptions in twist and Wilson coordinates. Both have a Wilson component. Of the 26 nonzero classes, 24 contain a root with $m\cdot Y=0$, and the other two contain longer vectors with $m\cdot Y=0$, because $(Y/2)\cdot m$ takes the value 1 on $\Gamma^\vee$.
 
 Three ways forward:
 

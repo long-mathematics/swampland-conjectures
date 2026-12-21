@@ -1,4 +1,4 @@
-# W17: a conditional counterexample to its strong form
+# W17 — Testing the long-lived tube proposal
 
 Research note, 21 December 2026. AI-generated; internal audit only, no external review. [Exact checks](check_w17_stability.py) · [Simulation output](w17-tube-output.txt) · Builds on [W17-ENDPOINTS.md](W17-ENDPOINTS.md).
 
@@ -7,11 +7,11 @@ Research note, 21 December 2026. AI-generated; internal audit only, no external 
 **Result.** In the Reece–Rudelius $T^4/\mathbb Z_3$ model and in W24, at large radius:
 
 1. The lattice WGC fails at explicit charges $q$, given the HRR extremality criterion. *(proved)*
-2. Every $m\in\Lambda$ with $m\cdot q\notin\mathbb Z$ has a tube described by one and the same $SU(2)$ problem in four dimensions. *(proved)*
-3. In that problem the compact tube spreads into diffuse flux. *(numerical, classical)*
+2. Each Wilson-charged class has a root representative admitting the same four-dimensional $SU(2)$ truncation. This is an existence statement about representatives.
+3. In that problem selected compact configurations spread into diffuse flux. *(numerical, classical)*
 4. There is no trap at string size on the instanton branch, at leading order in the separation. *(argument from supersymmetry and symmetry)*
 
-The strong form therefore fails there **if** the numerical result holds and the remaining exits in §5 are closed. The main exit is the tensor branch. This is not an unconditional disproof, and the lattice statement $M^\vee\subseteq\Gamma_{\rm ext}$ is untouched.
+**Paper II correction.** This is evidence about selected configurations. A consistent truncation does not exhaust all fields, windings or metastable minima. Neither the strong form nor the lattice statement $M^\vee\subseteq\Gamma_{\rm ext}$ has been disproved. See the [audit](W17-II-AUDIT.md).
 
 ## 1. Where the lattice WGC fails
 
@@ -36,18 +36,18 @@ The two thresholds multiply to $\frac49$, as the duality $T\to-1/(3T)$ requires.
 
 The Reece–Rudelius model is the cleaner example. It is a supersymmetric six-dimensional vacuum without W24's uncancelled FI term, and $q$ is charged only under an unbroken $SU(3)$. Reece and Rudelius already found this violation at large radius. The threshold and Theorem 1 are what is added.
 
-## 2. One four-dimensional problem for all relevant tubes
+## 2. A four-dimensional sector for root representatives
 
 **Theorem 2.** Let $m\in\Lambda$ have a nontrivial Wilson character $\chi$, and let its class contain a root $\alpha$. For every $\mathbb Z_3$-invariant metric, $SU(2)_\alpha$ fields pulled back along a suitable holomorphic projection $T^{2k}\to\mathbb C/\mathbb Z[\omega]$ form a consistent truncation. Up to an overall factor it is the problem of W17-ENDPOINTS §3: $SU(2)$ on $\mathbb R^2\times(T^2/\mathbb Z_3)$ with local phases $0,\frac13,\frac23$.
 
-*Proof.* After conjugating the complex structure on some planes, the twist is multiplication by $\omega$ and the lattice is a free $\mathbb Z[\omega]$-module $N$. The character factors through $N/(1-\omega)N=\mathbb F_3^k$ as a nonzero linear form. $SL_k(\mathbb Z[\omega])\to SL_k(\mathbb F_3)$ is onto, so this form lifts to a primitive $\mathbb Z[\omega]$-linear map $\ell:N\to\mathbb Z[\omega]$. It induces an equivariant holomorphic projection onto $\mathbb C/\mathbb Z[\omega]$. An invariant metric is Hermitian, so $\ell$ is a Riemannian submersion onto a hexagonal torus of some area $\mathcal A_{\rm eff}$, with flat parallel fibres. The $\alpha$-holonomy depends only on $\ell$. Translation along the fibres is a symmetry of the energy, so fibre-constant fields are a consistent truncation. At the fixed points the phase is affine and nonconstant in $\ell$ mod 3. The energy is $V/\mathcal A_{\rm eff}$ times the four-dimensional one, which is scale invariant once $\mathbb R^2$ is rescaled with the plane. ∎
+*Proof.* After conjugating the complex structure on some planes, the twist is multiplication by $\omega$ and the lattice is a free $\mathbb Z[\omega]$-module $N$. The character factors through $N/(1-\omega)N=\mathbb F_3^k$ as a nonzero linear form. $SL_k(\mathbb Z[\omega])\to SL_k(\mathbb F_3)$ is onto, so this form lifts to a primitive $\mathbb Z[\omega]$-linear map $\ell:N\to\mathbb Z[\omega]$. It induces an equivariant holomorphic projection onto $\mathbb C/\mathbb Z[\omega]$. An invariant metric is Hermitian, so $\ell$ is a Riemannian submersion onto a hexagonal torus of some area $\mathcal A_{\rm eff}$, with flat parallel fibres. The $\alpha$-holonomy depends only on $\ell$. The Yang–Mills equation on the cover preserves pullback fields because the projection is linear with parallel horizontal distribution and the root subalgebra closes under brackets. The equation then descends equivariantly. At the fixed points the phase is affine and nonconstant in $\ell$ mod 3. The energy is $V/\mathcal A_{\rm eff}$ times the four-dimensional one, which is scale invariant once $\mathbb R^2$ is rescaled with the plane. ∎
 
 For factorized planes $1/\mathcal A_{\rm eff}=\sum1/\mathcal A_i$ over the planes with a nontrivial character (unit coefficients). No new simulation is needed for classes involving two planes.
 
 - **W24:** 24 of the 26 nonzero classes are covered. The other two have trivial Wilson character and pair *integrally* with every winding charge, so they are irrelevant to these violations.
 - **Reece–Rudelius:** all six classes with nontrivial Wilson character contain a root and are covered. The other two are irrelevant for the same reason.
 
-So **every** $m\in\Lambda$ that pairs fractionally with a violating charge of §1 is covered.
+The two pure-twist classes and the two classes without a $Y$-neutral root are **different pairs**. In the coordinate order of Paper II, the latter are $(1,2,0)$ and $(2,1,0)$, both Wilson-charged. Only 22 of 24 Wilson-charged classes have a neutral root. This distinction matters when imposing the anomalous-photon constraint. No reduction for arbitrary longer representatives follows.
 
 ## 3. The simulation
 
@@ -73,7 +73,7 @@ for a suitable relative orientation. The zero-size pair is not a local minimum.
 
 The strong form could still survive in these models through any of the following.
 
-1. **The tensor branch.** At zero size an $E_8$ instanton can leave the wall as a bulk fivebrane. A bulk pair would not spread. The candidate tensor class $(a_1-a_2)/2$ of [W17-INFLOW §4](W17-INFLOW.md) is nonzero on every nontrivial W24 source, and at every fixed point of the Reece–Rudelius model. If that class is the physical one, this branch is closed. **The effective C-field shift is therefore decisive**: it determines whether the tubes can escape the instability.
+1. **The tensor branch.** An ordinary compact internal membrane network cannot remove the candidate tensor obstruction for any nonzero character under the hypotheses of [Paper II](papers/heterotic-fivebranes.pdf). Additional wall endpoints, a different effective class or localized sectors require a separate analysis. The existence and stability of a separated pair are open.
 2. **Another local minimum** not reached by the simulation.
 3. **Monopoles in $\Lambda'$.** These have good descriptions only in the dual frame. At leading order their tubes have $\kappa^2T=3\,\mathrm{Im}\,T$ at $\mathrm{Re}\,T=0$. At the two thresholds above this is 6.46 and 8.30, already beyond the conical limit $2\pi$. The formula is extrapolated there, so this is an indication and not a proof.
 4. **Weaker readings of W17.** If "confined" does not require a long-lived tube, or if only the lattice inclusion is asserted, these models are not counterexamples.
