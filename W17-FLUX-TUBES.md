@@ -23,6 +23,8 @@ So the Dirac condition and the integral Bianchi identity are the same condition 
 
 ## 2. The proposed confined monopole
 
+See the [inflow and endpoint audit](W17-INFLOW.md) for the smooth fivebrane tests, conditional fixed-point obstruction and proof that a smooth cap preserving the product and the specified linking bundle is impossible. The field-theory pair calculation there requires a core regulator.
+
 **Inputs.**
 1. The integral Bianchi identity including torsion, $a+[\mathrm{NS5}]=\lambda(TX)$ ([Witten, hep-th/9907041, (2.11)](https://arxiv.org/abs/hep-th/9907041), extended by fivebrane sources). It is used only on the smooth space $S^2\times X^\circ$.
 2. The heterotic fivebrane exists, with the standard tension.
