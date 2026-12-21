@@ -41,3 +41,7 @@ python3 audit_w24_followup.py
 Both use only the standard library and must run without optimization. The full doubled-flux table is in [papers/w24-resolution-flux.txt](papers/w24-resolution-flux.txt). The source archive includes these scripts and their two prior helper modules. Compile the TeX twice with pdflatex. The audit does not depend on numerical tolerances.
 
 **Remaining open questions:** coupled corrected Strominger and D-flat solution, controlled interpolation from the original orbifold, actual smooth charged cohomology, the unrestricted anomaly-free heterotic positive-cone conjecture, physical WGC under stabilization, and the W17 confined-monopole identification.
+
+## Submission record
+
+Hexagon **2612.05677**, received 21 December 2026 at 22:52 UTC. The private compile preview succeeded; final processing and moderator review were queued at receipt. The submitted archive is [papers/w24-resolution-hexagon.zip](papers/w24-resolution-hexagon.zip). CC BY 4.0; primarily AI-generated; human understanding: no parts. Receipt records source-package SHA-256 `e1382758ac0d0601f70de0f91854422818aa5de18ddfd025f656ac918d779f19` (Hexagon package digest, not the raw ZIP digest).
