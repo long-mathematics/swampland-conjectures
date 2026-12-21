@@ -36,11 +36,13 @@ This includes sufficiently localized fields for which compact cutoff dilations c
 
 The argument does **not** exclude nonflat-internal stationary tubes: when E_ext=E_int>0 the second derivative along scaling is 8 E_ext>0. It does not include the higher derivative string action, tensor branch, gravity, or localized orbifold terms. The numerical spreading evidence remains separate from a proof of absence of all local minima. For the related compact-domain Yang–Mills stability literature see [Stern, arXiv:0808.0667](https://arxiv.org/abs/0808.0667); its general compact homogeneous space hypotheses do not prove the required equivariant noncompact assertion here.
 
-## 4. Remaining steps
+## 4. What Paper II settles and what remains
 
-1. Identify the actual shifted differential C-field cocycle, including localized sectors, for both local links. Derive the associated M2 boundary charge group and anomaly inflow.
-2. Determine whether the specific clutching tube can reach a mobile fivebrane branch, rather than inferring this from the background fractional instanton invariant.
-3. Exploit the virial constraint for a genuinely nonflat-internal stationary field, or construct a stable counterexample; establish control over string-scale corrections.
-4. Transport and classify *all* magnetic charges and possible defects in the dual frame. The electric sublattice and smooth representatives do not suffice to establish physical confinement or its failure.
+[Paper II](papers/heterotic-fivebranes.pdf) constructs a bounded-action family approaching the gauge small-instanton limit. Its [audit](W17-II-AUDIT.md) distinguishes the smooth transition anomaly from the interacting theory at the singularities.
 
-**Status:** W17 remains Partial. The topology and scaling identities are exact under their stated hypotheses; the effective C-field and admissible microscopic objects remain unknown.
+1. **Wall insertions.** For a single balanced W24 fibre with the unmodified wall imbalance, six signed unit intervals to a wall are necessary and sufficient for the cohomological boundary equation in the ordinary equivariant network model. Determine which ends the order-three gauge background admits and compute their local anomaly. Check the effective differential C-field, including any shifts that depend on gauge holonomy.
+2. **Tensor branch.** Determine whether the concentrating gauge configuration can release a mobile fivebrane. Track each wall separately through the transition and check charge conservation at the fixed loci.
+3. **Tension and stability.** Establish finite excess energy relative to the backreacted vacuum for a string and its monopole endpoint. Apply the virial constraint to nonflat internal fields and test stability against spreading and string-scale corrections.
+4. **Magnetic lattice.** Classify the allowed defects in both duality frames and compare their charges with the electric bounds.
+
+**Status.** Physical W17 remains open.
