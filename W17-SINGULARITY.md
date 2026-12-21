@@ -23,27 +23,27 @@ If $K$ is the compact core after removing open cone neighborhoods, a compact fou
 Use the Borel space $\mathcal X=A\times_G EG\simeq BS$ of the global quotient orbifold. Define the flat equivariant complex line $\mathcal L_\chi$ on $A$ by the character of $S$ (quotient $\mathbb R^6\times\mathbb C$ by the translation action and lift the twist). Choose the sign convention $c_1^G(\mathcal L_\chi)=\beta\chi$, and use the opposite character for the cancelling source. Its $p$-th power is equivariantly trivial. At each fixed point the line's isotropy weight is the residue $k_n=p\chi(g_n)\pmod p$.
 
 **Theorem 1.** For the $\mathbb Z_3$ twist of weights $(1,1,1)$, and the $\mathbb Z_7$ twist $(1,2,4)$ (up to the usual choice of generator and conjugation), there is a smooth equivariant transverse section of $\mathcal L_\chi$ for every $\chi$. Its zero locus $D\subset A$ is compact, an oriented smooth four-manifold (possibly disconnected or empty for the trivial class), and
-$
+$$
 i_!^G(1)=c_1^G(\mathcal L_\chi).
-$
+$$
 
 *Proof.* At a fixed point with $k_n=0$, prescribe a nonzero local equivariant section. At one with $k_n\ne0$, prescribe the equivariant linear coordinate $z_j$, or its complex conjugate, mapping the tangent representation onto the line; this is surjective over the reals provided $k_n\in\{\pm a_j\}$. For the two listed twists this set is every nonzero residue. Use a linearizing chart and equivariant trivialization (a flat local trivialization is available), choosing disjoint neighborhoods. Extend these local sections by invariant bump functions, then perturb away from smaller neighborhoods. On the remaining free locus equivariant sections are sections of a line bundle on a smooth manifold, so ordinary relative transversality applies; compactness permits a transverse extension without disturbing the prescribed neighborhoods. The section zero locus with orientation defined by the complex normal is smooth; the equivariant Thom class of the normal bundle, which is equivariantly $\mathcal L_\chi|_D$, proves the identity (apply the ordinary Thom construction to finite-dimensional approximations of the Borel space). In particular $D$ meets exactly the fixed points where $k_n\ne0$. No assertion of holomorphicity is made. ∎
 
 The standard spin structure of the flat torus admits a $G$-lift: the linear rotation has a lift to Spin(6) of order $p$, since $p$ is odd. The equivariant line $\mathcal L_\chi^{(p+1)/2}$ squares to $\mathcal L_\chi$, so the oriented normal two-plane admits an equivariant spin structure. The stable splitting $TA|_D=TD\oplus \mathcal L_\chi|_D$ then gives an equivariant spin structure on $D$. A product with an oriented spin string worldsheet has the corresponding spin data. This removes an elementary spin obstruction but does not calculate fivebrane anomalies.
 
 For $m\in\Lambda$, set $\chi_m(g)=m\cdot\rho(g)\bmod1$ as in the flux-tube note. The torus Chern class on $S^2\times\mathcal X$ is $c=m u+c_0$ with $u$ the positive generator of $H^2(S^2)$. For the level-one quadratic gauge class $a=\tfrac12(c,c)$ (at the odd-prime part for the Spin(32) global form), subtract the background:
-$
+$$
 \Delta a=u\smile\beta\chi_m .
-$
+$$
 The calculation is now on the entire Borel orbifold, not just the punctured space. Künneth, or restriction in degree two, proves vanishing iff $\chi_m=0$, equivalently $m\in\Gamma^\vee$ in the conventions of W17. This is a relative identity; the background itself must satisfy its own anomaly condition. Applying Theorem 1 to $-\chi_m$ gives the signed source $ \{x\}\times [D/G]$ with equivariant Gysin class $-u\smile\beta\chi_m$ in degree four. This is exactly the additional integral Bianchi class; it includes the local restrictions at the fixed points. It is a mathematical source identity, not a new proof of the full heterotic Bianchi law on stacks.
 
 ### Bare volume and explicit factorized Z3 representatives
 
 For a smooth invariant metric the compact cover has finite four-volume and $\mathrm{Vol}([D/G])=\mathrm{Vol}(D)/p$. Thus the geometric string tension term for a putative ordinary quotient fivebrane at constant coupling is
-$
+$$
 T_{\mathrm{bare}}=T_5\,\mathrm{Vol}([D/G]),\qquad
 T_5=\frac{1}{(2\pi)^5g_s^2(\alpha')^3}.
-$
+$$
 The formula uses the flat-space leading NS5 tension; unknown localized degrees of freedom, backreaction and long-range fields are not bounded by it.
 
 For the factorized scalar Z3 orbifold let $D_{i,f}$ be the quotient of the torus divisor on plane $i$ at fixed-point coordinate $f\in\mathbb F_3$. Its invariant divisor line has local weight 1 on the fixed points with coordinate $f$ (normal action is multiplication by $\omega$), zero otherwise. Differences of such divisors on the same plane have trivial ordinary Chern class on the cover. The difference is a torsion equivariant class: its norm under the degree-three covering transfer vanishes because the restricted class vanishes, or use the restriction/transfer for the subgroup $N\subset S$. By the Bockstein sequence and $H^1(BS,\mathbb R)=0$, this is a character class, uniquely identified by the isotropy weights. The three local residues $k_f=a+bf$ sum to 0 mod 3, so choose integers $n_f\equiv k_f$ with $\sum n_f=0$, and take the signed divisor $\sum n_f D_{i,f}$. Conversely, all such triples are affine functions. Minimum $\sum |n_f|$ is 0 for the trivial character, 2 for the six nonconstant characters and 4 for the two nonzero constants. Each component is a smooth spin torus on the cover with equivariantly spin normal bundle (trivial normal line with the odd-order action). At intersecting components on different planes this is a sum of sources, not a claim of mutually supersymmetric branes.
@@ -59,25 +59,25 @@ For each fixed point extend the restriction of $\mathcal L_\chi$ to the glued lo
 The resolved $X$ is simply connected: van Kampen kills the stabilizer loops $g_n$ since the local resolution pieces are simply connected (for Z3 they retract to $\mathbb P^2$; in the smooth toric case the rays of a full-dimensional smooth cone span the integral lattice and kill the torus loops). These loops normally generate $S$: $g_0=\theta$, $g_n g_0^{-1}=n$ with representatives of $N/(1-\theta)N$, and killing $\theta$ already kills $(1-\theta)N$. Therefore $H^2(X,\mathbb Z)$ is torsion-free by the universal coefficient theorem. The character lifts no longer have finite order. This is a fundamental difference between the orbifold and the blowup, not a reason to infer finite physical tension in the blowdown.
 
 For Z3 write $E_f=\mathbb P^2$ for the 27 exceptional divisors and also their degree-two classes. $E_f|_{E_f}=-3h_f$, and $E_f|_{E_{f'}}=0$ for $f\ne f'$. The kernel of $H^2(X)\to H^2(U)$ is generated by $E_f$ via excision and the normal Thom isomorphism. If $d|_{E_f}=\ell_f h_f$, with $\ell_f\bmod3=k_f$, then $3d$ lies in this kernel and restriction to each $E_f$ fixes its coefficient:
-$
+$$
 3d=-\sum_f\ell_f E_f.
-$
+$$
 Every choice of integral $\ell_f$ with these residues is realized by changing the lift by exceptional classes. The fractional exceptional combination is therefore integral for precisely these chosen lifts; it is not a fractional number of fivebranes. A nonzero mixed class on the blowup can couple to continuous axions. Gauge Stückelberg masses and the energetic fate of the resulting strings must be examined in the resolved theory, not assumed from the orbifold torsion.
 
 ## 5. W24: an explicit globally Bianchi-compatible Cartan bundle
 
 Use the existing W24 embedding $S_0=3V,S_1=3W_1,S_2=3W_2$ in the even unimodular $E_8\oplus E_8=\Lambda$, and $Y=(1^{16})$; see [check_w24.py](check_w24.py). Label the 27 fixed points $f=(n_1,n_2,n_3)\in\mathbb F_3^3$, with no third-plane Wilson line. At each point choose $X_f=3P\in\Lambda$, with $P\in\Lambda+(S_0+n_1S_1+n_2S_2)/3$, from the massless twisted momenta in the checker. The new exact selector chooses all three $Y$-neutral momenta for each $n_1=0,2$ and each $n_2$; for $n_1=1$ it chooses the lexicographically first triple of distinct neutral momenta summing to zero for each $n_2$. Assign the three to $n_3=0,1,2$. It proves
-$
+$$
 X_f\equiv S_0+n_1S_1+n_2S_2\pmod{3\Lambda},
 \quad X_f^2=12,\quad X_f\cdot Y=0,\quad
 \sum_f X_f=0,\quad \mathrm{rank}_{\mathbb Q}\{X_f\}=9.
-$
+$$
 Every $X_f$ is also orthogonal to the six surviving simple roots.
 
 Apply the integral gluing to the components of the Cartan flat torus bundle; equivalently work with its $\Lambda$-valued degree-two Chern class. The resulting $c\in H^2(X,\Lambda)$ extends the original flat class on $U$, has $c|_{E_f}=X_f h_f$, and is characterized rationally by
-$
+$$
 c=-\tfrac13\sum_f X_f E_f .
-$
+$$
 Its congruences ensure integrality, not merely real flux quantization. In the original convention write $a=\tfrac12(c,c)$, $\lambda=p_1(TX)/2$. The integral equality $a=\lambda$ follows in two steps:
 
 1. On $U$, $c=S_0 t_0+S_1 t_1+S_2 t_2$ with $3t_i=0$. The Gram matrix is $\operatorname{diag}(78,36,36)$, hence $a=0$ integrally. The flat complex tangent representation is three copies of character $t_0$, with trivial determinant, and $\lambda=-c_2(TU)=-3t_0^2=0$. Thus the difference vanishes integrally on $U$, not only in real cohomology.
@@ -98,4 +98,4 @@ For a magnetic clutching $m\in\Lambda$ on this background the mixed class on $S^
 - The complementary Narain-lattice statements of the earlier note are separate from full orbifold duality (including shift, projection, background and moduli). Its best-frame bound must be read conditional on the stated duality action and HRR extremality criterion. No physical all-moduli result is asserted.
 - Prior work: [Etheredge et al. 2502.14951](https://arxiv.org/abs/2502.14951), [Reece–Rudelius 2603.04494](https://arxiv.org/abs/2603.04494), and [Heidenreich–Reece–Rudelius 1606.08437](https://arxiv.org/abs/1606.08437) give the WGC context; the last supplies the inherited spectral criterion. [Groot Nibbelink–Trapletti–Walter, hep-th/0701227](https://arxiv.org/abs/hep-th/0701227) and [Groot Nibbelink et al., 0802.2809](https://arxiv.org/abs/0802.2809) already give local Z3 blowup line bundles, compact Wilson-line gluing, anomaly matching, and symmetry breaking on blowup. The local norm-12 condition and general mechanism of model-dependent axion shifts are NOT novel. [Becker–Becker–Krause, hep-th/0510066](https://arxiv.org/abs/hep-th/0510066) discuss wrapped fivebrane strings in heterotic M-theory. The specific equivariant representation of the mixed monopole obstruction for every character and the explicit W24 flux certificate are the contributions here; targeted search did not identify their prior appearance, but priority is not exhaustive.
 
-**Next target.** Calculate local NS5 worldvolume orbifold/anomaly data for the tangent/normal weights in Theorem 1, including any required additional F1 or small-instanton sectors, and construct a controlled background with endpoint and finite *total* tension. The crepant resolution certificate is useful input, not a substitute for that problem.
+**Follow-up.** [Inflow and endpoint audit](W17-INFLOW.md) gives smooth characteristic-number tests, a conditional torsion calculation at the fixed points, an obstruction to a smooth product cap and a regulated pair-energy theorem. Localized string sectors and the microscopic core remain open.
