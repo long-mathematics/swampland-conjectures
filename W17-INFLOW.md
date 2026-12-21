@@ -2,7 +2,7 @@
 
 21 December 2026. Internal derivation and reproducible checks, without external review. [Geometry and flux conventions](W17-SINGULARITY.md) · [Exact certificate](check_w17_inflow.py) · [Independent computation](audit_w17_inflow.py) · [Magnetic reduction](W17-MAGNETIC.md)
 
-**Status.** The W24 resolution passes several necessary smooth fivebrane tests for all 27 characters of the original gauge lattice. The same characters encounter a local torsion issue on the orbifold. A frozen smooth product cap is impossible for a single tube of nonzero class. A regulated four-dimensional model has linear pair energy and finite endpoint excess. Physical W17 remains open, even for W24. The smooth resolution, the orbifold and the four-dimensional model have different hypotheses.
+**Status.** The W24 resolution passes several necessary smooth fivebrane tests for all 27 characters of the original gauge lattice. The same characters encounter a local torsion issue on the orbifold. A frozen smooth product cap is impossible for a single tube of nonzero class. A regulated four-dimensional model has linear pair energy and finite endpoint excess. Physical W17 remains open, even for W24. **Update:** [W17-ENDPOINTS.md](W17-ENDPOINTS.md) gives smooth gauge-field endpoints that need no fivebrane, shows that the cap test also rejects unconfined Dirac monopoles, and finds that the orbifold-point tube spreads classically. The smooth resolution, the orbifold and the four-dimensional model have different hypotheses.
 
 ## 1. Which charges and which flux?
 
