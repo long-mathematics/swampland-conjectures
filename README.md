@@ -6,6 +6,13 @@ Which low-energy theories can arise from quantum gravity? We track the proposed 
 
 ## Research results
 
+
+### Six-dimensional anomaly certificates
+
+**L04 · Partial (exact arithmetic obstruction).** [Proof and scope](L04-ANOMALY-CERTIFICATES.md) · [Exact checks](check_l04.py) · [Catalog entry L04](#l04).
+
+The Hamada–Loges anomaly extremizer at T=3003 has an explicit 11-dimensional integral block embedding. In this embedding a gauge-neutral primitive heterotic-type null-charge candidate exists exactly from 134 repetitions onward. Even existential numerical coverage of every simple gauge factor by a separate unitarity-compatible null probe does not improve 3003. An explicit candidate with level one on three E8 factors requires central charge 24, exceeding 20; if realized as a suitable BPS string, it excludes 136 or more repetitions of this block (conditional T<=1485 for this family only). No actual BPS realization is proved. Global BPS-cone and little-string constraints are the remaining obstacle; no general improvement to T<=193 is claimed. Independent specialist review and exhaustive priority checking remain pending.
+
 ### Dwork sextic exceptional fibres and attractor projectors
 
 **F23 · Partial (external comparison input; internal deductions).** [Zheng v1](https://hexagonmath.org/2612.04681v1) · [Proof and audit](DWORK-AUDIT.md) · [Independent arithmetic enumerations](check_dwork.py). Generic surface comparisons in §§24.2–24.6, if verified, give a supported projector whose specialization implies algebraicity of all rational Hodge classes in the rank-2600 noninvariant primitive summand at **every** smooth Dwork sextic. The remaining rank-five invariant part has at most one rational Hodge line, not settled at arbitrary exceptional fibres. Fermat itself was known. No full proof certification of the external preprint.
@@ -86,8 +93,8 @@ Counting by the entropy of the shortest charge instead of the lattice discrimina
 
 **Integral Charge Descent for Rank-Two Attractors: the Charge Discriminant is a Galois Invariant**
 
-**Status:** Hexagon submission **2612.04662**, received 19 December 2026 (20 December UTC); moderation pending. Independent review pending.  
-**Links:** [Hexagon 2612.04662v1](https://hexagonmath.org/2612.04662v1) · [PDF](papers/charge-descent.pdf) · [TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
+**Status:** Hexagon **2612.04662v1** is published (20 December 2026 UTC). Version 2 was submitted on 20 December 2026 (21 December UTC); PDF compilation succeeded and moderator review was pending at the last check. The repository revision clarifies the additional absolute-Hodge hypothesis (AT) for the CM cube law and adds conditional shortest-charge counting consequences. Independent mathematical review pending.  
+**Links:** [Hexagon record](https://hexagonmath.org/2612.04662) · [Published v1](https://hexagonmath.org/2612.04662v1) · [Revised PDF](papers/charge-descent.pdf) · [Revised TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
 
 Which integral data of a rank-two attractor survive Galois conjugation of a model? The draft shows that all of them do whenever the projector onto the charge plane is absolute Hodge. The closest precedent is Shimada's theorem that conjugate singular K3 surfaces have transcendental lattices in one genus; no earlier statement of the attractor result was found. Étale transport carries the saturated charge lattice onto that of the conjugate at every prime and changes the cup product only by a unit. What can move is the Hodge metric on the charges.
 
@@ -221,9 +228,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 75 |
+| Unsolved | 74 |
 | Debated | 37 |
-| Partial | 35 |
+| Partial | 36 |
 | Disproved | 6 |
 | Disproved here (draft) | 3 |
 | Challenged | 1 |
@@ -408,7 +415,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="l01"></a>L01 | [String lamppost principle](https://arxiv.org/abs/2303.13585v2) | **Partial** | 10/8/3 | Every consistent quantum gravity should have a string or M-theory realization. Arguments above six dimensions use supersymmetry and classification inputs. *The argument above six dimensions uses supersymmetry and classification inputs.* |
 | <a name="l02"></a>L02 | [Six-dimensional string universality](https://arxiv.org/abs/2411.19155v3) | **Unsolved** | 10/9/5 | Every consistent 6D theory with eight supercharges should have a string construction. |
 | <a name="l03"></a>L03 | [Sharp 6D tensor and rank caps](https://arxiv.org/abs/2507.06295v1) | **Partial** | 9/9/7 | A tensor-branch argument gives T ≤ 193 and gauge rank ≤ 480. Which inputs suffice for sharp bounds? *Different assumptions give different upper bounds. See the research notes.* |
-| <a name="l04"></a>L04 | [Six-dimensional anomaly certificates](https://arxiv.org/abs/2411.19155v3) | **Unsolved** | 8/10/8 | How much can the weaker tensor cap be improved by adding explicit probe-string constraints to the anomaly optimization? |
+| <a name="l04"></a>L04 | [Six-dimensional anomaly certificates](https://arxiv.org/abs/2411.19155v3) | **Partial** | 8/10/8 | How much can the weaker tensor cap be improved by adding explicit probe-string constraints to the anomaly optimization? *Our explicit T=3003 anomaly embedding admits neutral and factor-covering numerical null probes; the sharp neutral threshold is 134 blocks. A candidate with three level-one E8 factors would violate unitarity if realized as a BPS string. The general physical cap remains open. [Proof and exact checks](L04-ANOMALY-CERTIFICATES.md)* |
 | <a name="l05"></a>L05 | [Abelian rank and charge bounds](https://arxiv.org/abs/1110.5916v3) | **Partial** | 8/9/6 | What are the sharp allowed Abelian ranks and primitive charges in 6D, including exceptional tensor sectors? *Probe-string bounds require hypotheses on the tensor sector.* |
 | <a name="l06"></a>L06 | [Hodge bounds for elliptic threefolds](https://arxiv.org/abs/2507.06295v1) | **Partial** | 9/9/5 | Can one establish the proposed h^(1,1) ≤ 491 for the relevant elliptic threefolds from geometry with explicit assumptions? *The physical deduction uses the six-dimensional spectrum bounds.* |
 | <a name="l07"></a>L07 | [Rational worldsheet realizations](https://arxiv.org/abs/2603.17713v2) | **Unsolved** | 8/8/5 | Which allowed 6D spectra admit a rational worldsheet description with consistent current algebra extensions? |
@@ -462,7 +469,7 @@ The three scores in each row give **importance / research fit / approachability*
 
 ## Reproducing the work
 
-Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 check_charge_descent.py` for the charge-descent draft. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 check_charge_descent.py` for the charge-descent draft and `python3 check_l04.py` for the L04 certificates. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
 
 Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar differential equations and the fractional linear action on the fundamental matrix. The [audit](MODULAR-J-AUDIT.md) covers the proof steps beyond these identities.
 
