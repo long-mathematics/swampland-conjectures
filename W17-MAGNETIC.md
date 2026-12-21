@@ -2,7 +2,7 @@
 
 Research note, 21 December 2026. AI-generated; internal audit only, external specialist review pending. [Spectral bounds for Abelian orbifolds](W17-ABELIAN.md) · [Exact checks](check_w17_extensions.py) · [W24](W24-AUDIT.md).
 
-**Status:** the electric-spectrum and lattice statements below are proved for the stated conventional prime cyclic embeddings. The physical magnetic transport and inherited extremality hypotheses are essential and are NOT proved here. W17 remains partial.
+**Status:** the electric-spectrum and lattice statements below are proved for the stated conventional prime cyclic embeddings. The physical magnetic transport and inherited extremality hypotheses are essential and are NOT proved here. **Update:** [W17-FLUX-TUBES.md](W17-FLUX-TUBES.md) replaces the transport hypothesis by a direct construction from the integral Bianchi identity, and [W24-RANK-REDUCTION.md](W24-RANK-REDUCTION.md) carries out the rank-15 analysis. The general conjecture W17 remains partial.
 
 ## 1. Correction to the original magnetic interpretation
 
@@ -75,6 +75,6 @@ The two auxiliary magnetic quotients intersect trivially since Gamma_0+Gamma_1=G
 
 ## 6. Outstanding physics, checks and priority
 
-The chief missing input is a physical interface for each auxiliary vacuum: common Cartan matching, charge transport, finite-tension dynamical flux tubes and the heterotic Bianchi identity / bundle topology / NS5-brane accounting. The cobordism conjecture by itself does not imply all of those requirements. Small instanton transitions in [Choi–Kobayashi, Transitions of orbifold vacua](https://doi.org/10.1007/JHEP07(2019)111) and [2502.18453](https://arxiv.org/abs/2502.18453) on Narain shift orbifolds give concrete leads, not a proof of the required four-dimensional interfaces.
+*Superseded for prime cyclic orbifolds by [W17-FLUX-TUBES.md](W17-FLUX-TUBES.md), which needs no interface.* Within the transport approach, the chief missing input is a physical interface for each auxiliary vacuum: common Cartan matching, charge transport, finite-tension dynamical flux tubes and the heterotic Bianchi identity / bundle topology / NS5-brane accounting. The cobordism conjecture by itself does not imply all of those requirements. Small instanton transitions in [Choi–Kobayashi, Transitions of orbifold vacua](https://doi.org/10.1007/JHEP07(2019)111) and [2502.18453](https://arxiv.org/abs/2502.18453) on Narain shift orbifolds give concrete leads, not a proof of the required four-dimensional interfaces.
 
 The finite character and right-moving ground-state checks, the small-radius rational witness and the W24 gluing/dual indices are reproducible in check_w17_extensions.py. The lattice proof, mass matching and projection hypotheses are provided above. Neither these tests nor the internal proof audit substitute for external specialist review. HRR already established a broad sLWGC; Etheredge et al. and Reece–Rudelius originated the confinement relation and the one-vacuum mechanism. The potential new contributions are the specific small-radius obstruction, the stronger twisted cosets and complementary-gauge-lattice reduction. Preliminary priority search, not exhaustive. W17 is Partial; a general non-Abelian or finite-coupling resolution has not been claimed.
