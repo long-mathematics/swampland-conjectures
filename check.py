@@ -3,10 +3,14 @@ from fractions import Fraction
 from build import counts, root, rows, md
 from check_dwork import check as check_dwork, check_hessian
 from check_l04 import check as check_l04
+from check_w17_paper import main as check_w17_paper
+from audit_w17_paper_independent import main as audit_w17_paper
 from verify_hodge import check_six_planes, check_residues, check_planes, check_norms
 
 check_dwork()
 check_l04()
+check_w17_paper()
+audit_w17_paper()
 check_hessian()
 check_six_planes()
 check_residues()

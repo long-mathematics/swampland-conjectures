@@ -1,0 +1,28 @@
+Z3 [1, 3]
+Z4 [1, 4]
+Z6-I [1, 5, 6]
+Z6-II [1, 6]
+Z7 [1, 7]
+Z8-I [1, 7, 8]
+Z8-II [1, 6, 8]
+Z12-I [1, 7, 12]
+Z12-II [1, 6, 10, 12]
+Z2xZ2 [1, 4]
+Z2xZ4 [1, 6, 8]
+Z2xZ6-I [1, 6, 10, 12]
+Z2xZ6-II [1, 7, 12]
+Z3xZ3 [1, 7, 9]
+Z3xZ6 [1, 7, 15, 18]
+Z4xZ4 [1, 7, 16]
+Z6xZ6 [1, 7, 19, 34, 36]
+Z3 all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+Z4 all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+Z6-I all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+Z6-II all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+Z7 all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+Z8-I all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+Z8-II all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+Z12-I all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+Z12-II all primitive sectors: nonzero twist, gap 1/N, NS ground and matching
+ALL W17 PAPER CHECKS PASSED
+INDEPENDENT W17 AUDIT PASSED (17 distances and all primitive NS sectors)

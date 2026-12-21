@@ -2,6 +2,8 @@
 
 Research note, 21 December 2026. AI-generated; internal mathematical/computational checks, not independent expert review. [Original Z3 note (corrected)](W17-HETEROTIC.md) · [Two-vacuum magnetic reduction](W17-MAGNETIC.md) · [Exact checks](check_w17_extensions.py).
 
+**Paper I update:** [Sublattice Weak Gravity Bounds in Abelian Heterotic Orbifolds](papers/heterotic-sublattice.pdf) ([Hexagon 2612.05687](https://hexagonmath.org/2612.05687), submitted) extends the strict primitive-sector construction to all nine cyclic types, including small charges. See the [audit](W17-PAPER-AUDIT.md) and [remaining physical questions](W17-PHYSICAL-NEXT.md).
+
 **Scope.** This note proves perturbative one-string mass inequalities, not the existence of confined monopoles. The comparison with physical black-hole extremality is conditional on the inherited tree-level Heidenreich–Reece–Rudelius (HRR) criterion [1606.08437, §3.2](https://arxiv.org/abs/1606.08437). We work with conventional symmetric geometric orbifolds with commuting gauge shifts, compatible discrete Wilson lines and no additional projection beyond the conventional GSO and space-group projections. The preserved gauge directions are the full rank-16 perturbative Cartan; the common fixed space in the toroidal internal directions is zero. Moduli are compatible toroidal orbifold metric and B-field moduli, not blow-ups or arbitrary deformations. Gauge enhancement, anomalous U(1) masses, Higgsing, loop corrections, infrared running, and possible scalar tadpoles must be dealt with before making a physical WGC assertion.
 
 ## 1. Narain duality and compensation

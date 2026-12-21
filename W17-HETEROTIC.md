@@ -2,6 +2,8 @@
 
 Research note, 20 December 2026; scope corrected and results extended 21 December 2026. AI-generated; internal audit only. [Exact original checks](check_w17.py) · [Abelian spectral extension](W17-ABELIAN.md) · [Two-vacuum magnetic theorem](W17-MAGNETIC.md) · [New checks](check_w17_extensions.py) · [Catalog](CATALOG.md).
 
+**Paper I update:** [Sublattice Weak Gravity Bounds in Abelian Heterotic Orbifolds](papers/heterotic-sublattice.pdf) ([Hexagon 2612.05687](https://hexagonmath.org/2612.05687), submitted) extends the strict primitive-sector construction to all nine cyclic types, including small charges. See the [audit](W17-PAPER-AUDIT.md) and [remaining physical questions](W17-PHYSICAL-NEXT.md).
+
 **Correction to PR #12.** The original note identified the projected parent Narain lattice M with the physical confined-monopole superlattice too quickly. The electric-spectrum theorem and lattice index computations survive, but neither magnetic realization nor physical extremality in a rank-reduced vacuum follows from those computations. W17 remains Partial. The new notes extend the spectral bounds to all 17 conventional Abelian point-group types, strengthen the prime cyclic Z3 and Z7 bounds using twisted sectors, and give a two-vacuum conditional magnetic theorem. In W24 the original 243-class candidate quotient is correct algebraically; the new sufficient conditional quotient has 81 classes.
 
 ## 1. Precise original result
@@ -53,4 +55,4 @@ This is rank-16 perturbative charge-lattice data. The original uniform sublattic
 - Conditional: W17 for conventional Z3 and Z7 using the stronger electric lattice and monopole transport from two auxiliary vacua, assuming the inherited HRR extremality criterion.
 - Open: physical interfaces preserving the Cartan identification and transporting magnetic charges into finite-tension confining flux tubes, effects of rank reduction and loop corrections, and the general quantum-gravity conjecture.
 
-These are research notes, not an externally reviewed or submitted manuscript. Priority is preliminary; HRR already proved broad perturbative sLWGC statements and the later papers originated the confined-monopole proposal. 
+These are research notes, not an externally reviewed or submitted manuscript. Priority is preliminary; HRR already proved broad perturbative sLWGC statements and the later papers originated the confined-monopole proposal.
