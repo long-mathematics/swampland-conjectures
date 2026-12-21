@@ -1,0 +1,508 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\newcommand{\rk}{\operatorname{rank}}
+\title{Crepant resolution and gauge rank reduction of a heterotic positive-cone counterexample}
+\author{Christopher D. Long}
+\date{December 21, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the compact crepant resolution of the explicit heterotic
+$T^6/\Z_3$ positive-cone counterexample of \cite{long}. We give 27
+exceptional Cartan flux vectors with the prescribed local shifts, squared
+norm 12, vanishing sum, and rank nine. A relative-cohomology argument
+upgrades the local Bianchi identities to an equality of integral
+characteristic classes on the compact threefold, without a torsion-free
+hypothesis in degree four. At equal exceptional volumes the associated
+line bundles admit zero-slope Hermitian Yang--Mills connections. The
+internal axion shifts have rank nine; the universal Green--Schwarz
+coupling is nonzero on their remaining Abelian kernel, with coefficient
+24 in integral characteristic-class conventions. An independent
+Dirac-index computation gives the index-weighted trace $18(1^{16})$,
+as at the orbifold point. Separately, we prove a covering-radius
+criterion for a perturbative charge--mass inequality under projection.
+For the orbifold with its anomalous direction projected out, every
+nonzero site of an index-81 electric sublattice satisfies the strict
+tree-level inequality, including small charges. These statements concern
+specified backgrounds and leading effective couplings. They do not
+establish a stabilized vacuum, an all-orders smooth compactification, or
+physical black-hole extremality after blowup.
+\end{abstract}
+
+\section{Introduction and scope}
+The positive-cone proposal of Aldazabal and Ib\'a\~nez \cite{ai} concerns
+gauge-invariant holomorphic matter polynomials at a perturbative
+supersymmetric heterotic orbifold point. The counterexample in \cite{long}
+has an uncancelled one-loop Fayet--Iliopoulos term in its anomalous
+Abelian direction. It is natural to ask which properties of this
+construction survive on a compact resolution. There are two different
+questions: the consistency of a specified smooth Cartan bundle, and
+the effect of removing the anomalous direction from the \emph{orbifold}
+charge lattice. We address both, without identifying their particle
+spectra.
+
+The construction of Abelian gauge backgrounds on resolved
+$\mathbb C^3/\Z_3$ and compact resolved $T^6/\Z_3$ with Wilson lines is
+well established \cite{local,compact}. The generalized Green--Schwarz
+mechanism and corrected slope equations were developed in
+\cite{bhw,multiple}; our rank computations use these mechanisms.
+Our contribution is the explicit compact extension of the embedding of
+\cite{long}, an integral relative argument that detects any residual
+Bianchi class, a computation of both types of axionic couplings in
+this model, and a quantitative spectral projection result.
+The latter uses the level-one heterotic mass comparison of
+\cite{hrr}, with the covering radius providing a sufficient
+condition. General weak-gravity statements need not survive
+Higgsing \cite{saraswat}.
+
+\section{The embedding}
+Write $\Lambda=E_8\oplus E_8$ with roots of square 2, and use the
+standard even unimodular Euclidean realization. In each block,
+coordinates are either all integral or all half-integral, with even
+integral sum. Let the torus be the product of three elliptic curves
+with Eisenstein lattices. The order-three action has twist
+$v=(1,1,-2)/3$. Set
+\begin{align*}
+ S_0&=(2,2,-2,2,2,0,2,2;\ 5,0,2,0,-3,-2,2,-2),\\
+ S_1&=(-2,2,0,0,0,0,2,0;\ -2,2,2,0,2,-2,2,0),\\
+ S_2&=(0,0,2,0,0,2,0,2;\ -2,0,0,2,-2,2,2,-2),\\
+ Y&=(1^{16}).
+\end{align*}
+Use $V=S_0/3$, $W_1=S_1/3$, $W_2=S_2/3$ and zero
+third-plane Wilson line; the same Wilson line is assigned to the two
+cycles of a given plane. The Gram matrix is $\operatorname{diag}(78,36,36)$.
+The classes of $S_0,S_1,S_2$ in $\Lambda/3\Lambda$ are independent
+(Appendix~\ref{sec:cert}). These data satisfy the conventional
+symmetric orbifold shift conditions including local level matching.
+At generic compatible orbifold moduli the gauge roots are
+\[
+ \mathcal R=\{r\in\Lambda:r^2=2,\; r\cdot S_i=0\bmod 3,\ i=0,1,2\}.
+\]
+They are six orthogonal root pairs, perpendicular to $Y$. The
+massless chiral weight trace is $18Y$, and every chiral field has
+$Y$-charge 0 or 2 \cite{long}. The gauge algebra before anomalous
+vector masses is $\mathfrak{su}(2)^6\oplus\mathfrak u(1)^{10}$. We work
+at vanishing matter expectation values unless stated otherwise.
+
+\section{Integral extension to the crepant resolution}
+Let $X$ resolve the coarse quotient of the torus. Its isolated
+singularities have local model $\mathbb C^3/\Z_3$, with the generator
+acting by the same cube root of unity on all three coordinates. The
+resolution replaces each singularity by a plane $E_f\simeq\mathbb P^2$
+with normal line $\mathcal O(-3)$, indexed by
+$f=(i,j,k)\in\F_3^3$. We use $E_f$ also for the divisor class and
+write $h_f$ for the hyperplane class on the plane. In particular
+$E_f|_{E_f}=-3h_f$ and $E_f^3=9$; distinct exceptional planes are
+disjoint. The compact resolution is projective and crepant: it is
+obtained by blowing up the isolated quotient cones, and locally the
+total space of $\mathcal O(-3)$ is the canonical bundle of
+$\mathbb P^2$. The invariant holomorphic three-form extends without
+zeros. Put $U=X\setminus\bigcup_f E_f$.
+
+Use $a=\tfrac12(c,c)=a_1+a_2$ for the integral instanton class
+of a torus reduction with cocharacter-valued Chern class
+$c\in H^2(X;\Lambda)$, and $\lambda=p_1(TX)/2=-c_2(TX)$.
+These signs correspond to the degree-four quadratic forms on the
+gauge and tangent groups in the Bianchi equality $a=\lambda$ in
+the absence of background fivebranes.
+
+\begin{lemma}[Integral extension and detection]\label{lem:glue}
+Suppose a flat Cartan bundle on $U$ has finite-order characteristic
+class $c_0$ killed by three. At the link of $E_f$ let its
+class have residue $s_f\in\Lambda/3\Lambda$ (use the link
+generator given by restriction of $h_f$). For every choice
+$X_f\in\Lambda$ lifting $s_f$, there is a torus bundle on $X$ with
+class $c$ restricting to $c_0$ on $U$ and to $X_fh_f$ on $E_f$.
+It satisfies $3c=-\sum_f X_f E_f$ integrally.
+If $a(c_0)=\lambda(TU)$ integrally and every $X_f^2=12$, then
+$a(c)=\lambda(TX)$ integrally.
+\end{lemma}
+\begin{proof}
+The punctured disk bundle of $\mathcal O(-3)$ retracts to the
+circle bundle over $\mathbb P^2$ of Euler class $-3h_f$.
+The Gysin sequence gives $H^2(\text{link};\Z)\simeq\Z/3$ with
+the specified generator. Choose the local torus bundle with Chern
+class $X_fh_f$ and use an isomorphism on the overlap to glue to the
+flat bundle on $U$. Classification of torus bundles by cocharacter
+cohomology ensures the overlap isomorphism. This argument concerns
+topological bundles, with no assertion of a flat HYM connection on
+the open set. Since $3c$ vanishes on $U$, the relative Thom sequence
+expresses it as a sum of exceptional divisor classes with coefficients
+in $\Lambda$. Restriction to each $E_f$ gives the coefficient
+$-X_f$. This proves the integral relation, including any torsion.
+
+For the degree-four claim put $\Delta=a-\lambda$.
+By assumption $\Delta|_U=0$. The relative group
+\[H^4(X,U;\Z)\simeq\bigoplus_f H^2(E_f;\Z)\]
+by excision and
+the normal Thom isomorphism. Hence
+$\Delta=\sum_f b_f\,\iota_{f!}h_f$ for integers $b_f$,
+where $\iota_f:E_f\hookrightarrow X$ is inclusion.
+Its restriction to $E_f$ is $-3b_fh_f^2$.
+The tangent exact sequence on $E_f$ gives
+$c_2(TX)|_{E_f}=(3-9)h_f^2$, so
+$\lambda|_{E_f}=6h_f^2=a|_{E_f}$.
+Thus all $b_f=0$. No assumption that $H^4(X;\Z)$ is torsion-free is needed.
+\end{proof}
+
+For the specified embedding, the flat bundle on $U$ has class
+$c_0=S_0t_0+S_1t_1+S_2t_2$, with each $t_i$ a character
+Bockstein killed by three. Indeed the flat representation factors
+through the three order-three characters given by rotation and the
+two Wilson coordinates. The local residues are
+$S_0+iS_1+jS_2$. In the chosen convention a character of weight
+one on the local scalar quotient corresponds to the restriction of
+$\mathcal O(1)$: on the unit sphere a linear functional on the
+tautological vector is equivariant of weight one. This identifies
+the dual tautological line with the associated weight-one line. Simultaneous reversal of the character convention
+replaces all $X_f$ by $-X_f$ and preserves the existence and rank
+statements. The holomorphic tangent bundle on $U$ is three copies of the
+rotation character line with trivial determinant. Therefore
+$\lambda|_U=-3t_0^2=0$. The Gram matrix gives
+$a(c_0)=39t_0^2+18t_1^2+18t_2^2=0$ integrally.
+
+\begin{theorem}[Balanced compact resolution]\label{thm:bundle}
+For this embedding there are 27 local lifts $X_f$ such that
+\[
+ X_f^2=12,\quad X_f\cdot Y=0,\quad
+ \sum_f X_f=0,\quad
+ \rk_{\Q}\{X_f\}=9,\quad
+ X_f\cdot r=0\quad(r\in\mathcal R).
+\]
+The resulting bundle satisfies the global integral Bianchi equality.
+For a K\"ahler class with equal exceptional volumes it admits
+a Cartan Hermitian Yang--Mills connection.
+Its root centralizer is precisely $\mathcal R$.
+\end{theorem}
+\begin{proof}
+An explicit certificate is in Appendix~\ref{sec:cert}. Apply
+Lemma~\ref{lem:glue}. Since $3c=-\sum_f X_f E_f$, the rational image of
+each line class is of type $(1,1)$. The integral $(1,1)$ theorem
+gives holomorphic line bundles for components in a cocharacter basis.
+To choose $J$, pull back an ample class from the quotient and subtract
+a sufficiently small common positive multiple of $\sum_f E_f$.
+The result is K\"ahler by the relative ampleness of the negative
+exceptional divisor of the blowup. Its restriction to each plane is
+the same positive multiple of $h_f$. Thus $\int_X J^2c=0$ from
+the balanced sum of vectors. Each line bundle has slope zero and
+admits a Hermitian connection with zero trace curvature, by solving
+the scalar Laplace equation (or the line-bundle case of the
+Hermitian Yang--Mills correspondence). A Ricci-flat metric exists
+in this K\"ahler class by the Calabi--Yau theorem \cite{yau}. The
+torus connections give the desired gauge connection on that
+fixed metric. Any root orthogonal to all $X_f$ pairs with all
+$S_0+iS_1+jS_2$ to a multiple of three, so belongs to
+$\mathcal R$; the converse is certified.
+\end{proof}
+The bundle satisfies the integral topological condition for the
+Bianchi identity, and its curvature meets the leading gauge
+supersymmetry equation. The pointwise coupled Bianchi equation,
+metric and dilaton corrections, corrected slope conditions,
+and a physical blowdown path are separate issues.
+
+\section{The two axion couplings}
+\subsection{Internal axions on the smooth resolution}
+In the standard leading heterotic reduction of the gauge-invariant
+three-form, the axion-shift map of a Cartan direction $m$ is
+proportional to $(m,c)\in H^2(X;\R)$ \cite{bhw,compact}.
+The kernel of this map equals the kernel of the matrix
+$(m\cdot X_f)_f$, since the exceptional classes are independent
+by restriction to their planes. Theorem~\ref{thm:bundle} gives
+rank nine and kernel the span of the six unbroken root directions
+and $Y$. In the Abelian centralizer the kernel is exactly $\R Y$.
+
+\subsection{Universal two-form and index check}
+The local norms from the certificate are
+\[
+ \|X_f^{(1)}\|^2=4+2i,\qquad
+ \|X_f^{(2)}\|^2=8-2i,\qquad
+ \sum_{\ell=1}^8 X_{f,\ell}=4(1-i),
+ \qquad i=0,1,2 .
+\]
+Superscripts denote the two $E_8$ blocks; the sum on the other block
+is the negative. Let $b=(Y^{(1)},c^{(1)})$ and
+$t=(a_1-a_2)/2$. Then $b|_{E_f}=4(1-i)h_f$ and
+$t|_{E_f}=(i-1)h_f^2$.
+
+\begin{theorem}[Full leading Abelian Stückelberg rank]\label{thm:gs}
+In the smooth background of Theorem~\ref{thm:bundle}, the universal
+Green--Schwarz term evaluated along $Y$ has coefficient
+$24$ up to overall orientation in the integral characteristic-class
+normalization below. Together with the internal axion shifts it has
+rank ten on the ten-dimensional Abelian centralizer. Thus the
+kernel of these leading mass couplings is the rank-six non-Abelian
+Cartan. This conclusion assumes a nondegenerate positive axion
+kinetic metric and the standard reduction, with matter expectation
+values held at zero.
+\end{theorem}
+\begin{proof}
+Normalize the ten-dimensional anomaly factor as
+$(\lambda-a_1-a_2)\mathcal Y_8$, with Green--Schwarz term
+$-2\pi\int B\wedge\mathcal Y_8$. In the conventions of
+\cite[eqs.~(2.5)--(2.8)]{tz}, its gauge-dependent part is
+\[
+ \mathcal Y_8^{\rm gauge}=
+ -\frac{p_1(T)}{24}(a_1+a_2)
+ +\frac{a_1^2-a_1a_2+a_2^2}{6}.
+\]
+Here curvatures denote characteristic classes in integral units;
+the purely gravitational terms cannot contribute to the external
+gauge two-form. If $F_Y$ is that external form, the mixed terms in
+$a_1,a_2$ are $F_Y b$ and $-F_Y b$, respectively, since the
+total pairing $(Y,c)$ is zero. The mixed part of $\mathcal Y_8$
+of external degree two and internal degree six therefore is
+$F_Ybt$. The coefficient is
+\[
+ \int_X bt=-\frac13\sum_f 4(1-i)(i-1)
+           =\frac{72}{3}=24 ,
+\]
+using $3b=-\sum_f 4(1-i)E_f$ and restriction of $t$.
+The internal shifts vanish on $Y$ whereas this coupling does not.
+The combined axion matrix therefore has rank ten on the Abelian
+centralizer. A positive definite axion metric gives the same rank
+for the corresponding Stückelberg mass form. Changes of axion
+basis cannot change this rank. The conclusion is about the
+specified effective terms, not their eigenvalues or the existence
+of a vacuum at a given finite coupling.
+\end{proof}
+
+As a cross-check, let $r$ run over the $480$ roots of $\Lambda$,
+$d_r=(r,c)$ and $\ell_f=r\cdot X_f$. The holomorphic Dirac index
+of the root line bundle is
+\[
+ I(r)=\int_X\left(\frac{d_r^3}{6}+\frac{d_r c_2(TX)}{12}\right)
+      =-\frac{1}{18}\sum_f\ell_f^3+\frac{1}{6}\sum_f\ell_f .
+\]
+The last sum vanishes, but retaining it makes the normalization
+transparent. Direct enumeration and an independent Weyl-group
+computation give
+\[
+ I(r)\in\Z,\qquad
+ \frac12\sum_r r I(r)=18Y.
+\]
+The factor $1/2$ counts a pair $(r,-r)$ only once because
+$I(-r)=-I(r)$. This is an index-weighted trace, in the sign
+convention for chiral indices shown, equal to the orbifold
+trace. It is not a count of individual holomorphic fields on
+$X$: vectorlike pairs are invisible to the index. In particular
+we do not deduce a smooth analogue of the original positive-cone
+counterexample from this trace. The nonzero universal coupling
+also means that the vanishing classical slopes alone do not
+solve the corrected D-flat equations.
+
+\section{Projection of the orbifold electric spectrum}
+This section returns to the \emph{orbifold}, not the smooth
+background. Define
+\[
+ M=\Lambda+\Z W_1+\Z W_2,\quad L=M^\vee,\quad
+ \Gamma=M+\Z V,\quad E=L+\Z V ,
+\]
+where the dual uses the Euclidean pairing (so $L\subset\Lambda$).
+Independence of the three residues and unimodularity give
+$[M:\Lambda]=[\Lambda:L]=9$, $[\Gamma:M]=3$ and
+$[E:L]=3$; hence $[\Gamma:E]=81$. The Gram congruences show
+$3V\in L$. Thus $E$ is a full-rank sublattice of $\Gamma$.
+All gauge charges lie in $\Gamma$: ordinary gauge momenta are
+in $M$ from the winding shifts, and each twisted sector adds
+its twist shift to a Wilson coset.
+
+\begin{proposition}[Strict perturbative spectral bound]\label{prop:spec}
+In the conventional symmetric orbifold, with standard GSO and
+space-group projection and no additional torsion phases, every
+nonzero point $P$ of $E$ has a perturbative state obeying
+\[
+ \frac{\alpha'm^2}{4}\le
+ \begin{cases}
+ P^2/2-1,&P\in L,\\
+ \max(0,P^2/2-2/3),&P\in E\setminus L .
+ \end{cases}
+\]
+These states have no invariant internal momentum in the twisted case.
+\end{proposition}
+\begin{proof}
+For $P\in L\setminus\{0\}$, take zero winding and choose integral
+torus-momentum labels to cancel $P\cdot W_i$, giving zero internal
+physical momenta. With left oscillator number zero the mass is
+$P^2/2-1\ge0$ in the stated units. In the right NS sector, a
+single GSO-allowed transverse fermion excitation at level $1/2$
+has one of the three order-three phases, according as it is
+spacetime, internal, or conjugate internal. Choose the phase
+canceling the gauge shift and add $P^2/2-1$ units of neutral
+right-moving integer-level spacetime oscillator number. This
+solves both level matching and the orbifold projection.
+
+For $P\in E\setminus L$ one has $P\in L\pm V$. The corresponding
+fixed point with zero Wilson shift contains this gauge coset.
+The left vacuum offset is $2/3$ because the three complex
+twists each have fractional part $1/3$ (or $2/3$). The right NS
+integer odd-sum weight may be chosen with shifted squared
+norm $1/3$ (for $v=(0,1,1,-2)/3$ use $r=(0,0,0,1)$;
+use the conjugate sector for $-v$). Its mass offset is then
+$1/6+1/3-1/2=0$. The difference
+$P^2/2-2/3$ is a multiple of $1/3$ by level matching of
+the local shift and integrality of $3P$ products. Twisted bosonic
+oscillators of frequency $1/3$ on both sides allow nonnegative
+levels $\max(0,2/3-P^2/2)$ on the left and
+$\max(0,P^2/2-2/3)$ on the right. This includes the small-charge
+case. The constructing element $g$ has centralizer generated by
+$g$ itself, since each allowed rotation fixes the commutation
+translation uniquely when $1-\theta$ is invertible. Its standard
+projection is worldsheet translation, already enforced by level
+matching. These are the standard symmetric orbifold spectral
+rules \cite{giedt,compact,hrr}. This proves the stated bound.
+\end{proof}
+
+\begin{lemma}[Projection criterion]\label{lem:proj}
+Let $E$ be a full lattice in a Euclidean charge space, $B$ an
+$E$-rational subspace (spanned by its intersection with $E$), and
+$\pi$ the orthogonal projection onto $B^\perp$. Suppose that for
+every nonzero $P\in E$ there is a state with a dimensionless
+nonnegative mass parameter $s(P)\le\max(0,P^2/2-c)$,
+where $c>0$. If the covering radius $\mu$ of $E\cap B$ in $B$
+satisfies $\mu^2<2c$, then every nonzero $q\in\pi(E)$ has a
+lift with $s(P)<q^2/2$. Moreover $E\cap B^\perp$ has finite index
+in $\pi(E)$ if $B^\perp$ is also $E$-rational.
+\end{lemma}
+\begin{proof}
+Choose a lift and subtract an element of $E\cap B$ to minimize
+its component in $B$. A nearest lattice point exists and
+$P=q+b$ with $b^2\le\mu^2$. If $q\ne0$, then $P\ne0$, and
+$\max(0,q^2/2+\mu^2/2-c)<q^2/2$. The projection is
+a lattice because the kernel is rational, and a full lattice
+$E\cap B^\perp$ is a sublattice of it by identity of projection.
+\end{proof}
+The extra rationality in the finite-index assertion matters for
+a general Euclidean lattice. In our application the pairing
+takes rational values on the lattice, so the orthogonal
+complement of a rational subspace is rational.
+
+\begin{theorem}[Projected orbifold inequality]\label{thm:proj}
+Let $\pi$ project along $\R Y$. Every nonzero $q\in\pi(E)$
+admits a perturbative lift with
+\[
+ \alpha'm^2/4<q^2/2.
+\]
+The index $[\pi(\Gamma):\pi(E)]$ is $81$. On untwisted lifts
+the deficit is at least $1/2$; on massive twisted lifts it is at
+least $1/6$. The massless case also has a uniform positive
+deficit, for example $1/144$.
+\end{theorem}
+\begin{proof}
+One has $Y/2\in L$ since its Wilson pairings are integral;
+it also pairs integrally with $V$. Since
+$\Gamma\subset(1/3)\Lambda$, its intersection with the $Y$ line
+is contained in $\Z Y/6$. The point $Y/6\notin\Gamma$:
+the 27 combinations of shifts modulo $\Lambda$ can be checked
+using the two-block coordinate criterion of Section 2
+(Appendix~\ref{sec:cert}). Thus all three lattices $L,E,\Gamma$
+intersect the line in exactly $\Z Y/2$. This generator has
+length 2 and covering radius 1. Every nonzero $q$ has a lift
+with $|Y\cdot P|\le4$, so the extra contribution
+$(Y\cdot P)^2/32$ to $P^2/2$ is at most $1/2$.
+Proposition~\ref{prop:spec} and Lemma~\ref{lem:proj} with
+$c=2/3$ prove the bounds on massive states. If the lift is
+massless then $q\ne0$ implies $q^2/2>0$.
+All entries of $6P$ are integers, and a nonzero $q$ has two
+different components whose difference is at least $1/6$.
+Cauchy--Schwarz gives $q^2/2\ge1/144$.
+The projection has the same kernel on both lattices, so the
+index equals $[\Gamma:E]=81$.
+\end{proof}
+The inequality uses the tree-level string mass and the Euclidean
+Cartan metric. The anomalous coupling at the orbifold is along
+$Y$; the leading one-loop FI term cannot be cancelled by its
+massless scalars because all such charges are nonnegative
+\cite{long}. For example, at fixed dilaton in the isolated
+$Y$ D-term with positive FI parameter, zero positively charged
+expectation values minimize that contribution. Neutral
+expectation values could separately Higgs other directions.
+The rank-15 projection in Theorem~\ref{thm:proj} is the charge
+comparison after removing only the anomalous direction.
+Its index is relative to the indicated projected lattice.
+No claim is made that these lifts remain light after a finite
+resolution, that a stationary four-dimensional vacuum exists,
+or that a black hole with the projected charge has extremality
+threshold $q^2/2$ in the actual potential. If the
+Heidenreich--Reece--Rudelius comparison \cite{hrr} holds after
+projection, the mass bound is sufficient for superextremality
+in that comparison. None of this supplies a nonperturbative
+monopole or flux tube.
+
+\section{Conclusion}
+The original obstruction to massless FI cancellation coexists
+with an explicit compact resolution whose background
+characteristic classes agree integrally and whose classical slopes
+vanish. The smooth internal and universal axionic couplings
+have combined rank ten, whereas the separate orbifold projection
+removes only the anomalous direction and retains a uniform
+perturbative spectral bound on an index-81 sublattice. These
+results delimit the classical, perturbative statements. Full
+corrected supersymmetry conditions, a path through controlled
+vacua, the smooth charged spectrum beyond its indices, and
+physical weak gravity in a stabilized vacuum remain outside
+the claims.
+
+\appendix
+\section{Exact certificate}\label{sec:cert}
+The following rules specify the vectors without numerical tolerances.
+Represent $X_f$ by $w=2X_f$. For each $(i,j)$ set
+$s=S_0+iS_1+jS_2$. Form all integers $w\in\Z^{16}$ with
+$w^2=48$, $\sum w_\ell=0$, and $(w-2s)/3\in 2\Lambda$,
+using the parity and sum conditions blockwise (hence $|w_\ell|\le6$).
+For $i=0$ or $2$ there are three candidates, all used.
+For $i=1$ there are nine, and we take the lexicographically first
+increasing triple with componentwise sum zero. Assign the
+ordered three to $k=0,1,2$. The checks independently count
+these candidates by coordinate residues and by a minimum-norm
+dynamic program on each $E_8$ block. Both block minima sum to 48.
+The resulting determinants/ranks, block norms, centralizer,
+and index contractions are verified exactly by the supplied
+Python scripts. The $480$ roots are generated by the standard
+integral/half-integral description in one checker and by the
+Weyl reflections in the other. The complete vector table
+and literal independent computations are included in the
+source archive. In particular the membership tests for the
+three shift classes and for $Y/6$ exhaust all $27$ residue
+combinations using the block lattice criterion, or the
+equivalent pairings against an integral root basis.
+This audit is computational and mathematical within the
+project; external expert review remains pending.
+
+\begin{thebibliography}{99}
+\bibitem{long} C. D. Long, \emph{A heterotic orbifold counterexample to
+the positive-cone conjecture}, \href{https://hexagonmath.org/2612.04725v2}{Hexagon 2612.04725v2} (2026).
+\bibitem{ai} G. Aldazabal and L. E. Ib\'a\~nez, \emph{A note on 4D heterotic string vacua, FI-terms and the swampland}, Phys. Lett. B \textbf{782} (2018), 375--379, \href{https://arxiv.org/abs/1804.07322}{arXiv:1804.07322}.
+\bibitem{local} S. Groot Nibbelink, M. Trapletti and M. G. A. Walter,
+\emph{Resolutions of $\mathbb C^n/\mathbb Z_n$ orbifolds, their U(1) bundles, and applications to string model building}, JHEP \textbf{03} (2007), 035,
+\href{https://arxiv.org/abs/hep-th/0701227}{hep-th/0701227}.
+\bibitem{compact} S. Groot Nibbelink, D. Klevers, F. Pl\"oger, M. Trapletti and P. K. S. Vaudrevange,
+\emph{Compact heterotic orbifolds in blow-up}, JHEP \textbf{04} (2008), 060,
+\href{https://arxiv.org/abs/0802.2809}{arXiv:0802.2809}.
+\bibitem{bhw} R. Blumenhagen, G. Honecker and T. Weigand,
+\emph{Loop-corrected compactifications of the heterotic string with line bundles}, JHEP \textbf{06} (2005), 020,
+\href{https://arxiv.org/abs/hep-th/0504232}{hep-th/0504232}.
+\bibitem{multiple} S. Groot Nibbelink, H. P. Nilles and M. Trapletti,
+\emph{Multiple anomalous U(1)s in heterotic blow-ups}, Phys. Lett. B \textbf{652} (2007), 124--127,
+\href{https://arxiv.org/abs/hep-th/0703211}{hep-th/0703211}.
+\bibitem{hrr} B. Heidenreich, M. Reece and T. Rudelius,
+\emph{Evidence for a sublattice weak gravity conjecture}, JHEP \textbf{08} (2017), 025,
+\href{https://arxiv.org/abs/1606.08437}{arXiv:1606.08437}.
+\bibitem{saraswat} P. Saraswat, \emph{Weak gravity conjecture and effective field theory}, Phys. Rev. D \textbf{95} (2017), 025013,
+\href{https://arxiv.org/abs/1608.06951}{arXiv:1608.06951}.
+\bibitem{tz} Y. Tachikawa and H. Y. Zhang, \emph{On a $\mathbb Z_3$-valued discrete topological term in 10d heterotic string theories},
+SciPost Phys. \textbf{17} (2024), 077,
+\href{https://arxiv.org/abs/2403.08861}{arXiv:2403.08861}.
+\bibitem{giedt} J. Giedt, \emph{Spectra in standard-like $\Z_3$ orbifold models}, Ann. Phys. \textbf{297} (2002), 67--126, \href{https://arxiv.org/abs/hep-th/0108244}{hep-th/0108244}; see the review \href{https://arxiv.org/abs/hep-ph/0204315}{hep-ph/0204315} for conventions.
+\bibitem{yau} S.-T. Yau, \emph{On the Ricci curvature of a compact K\"ahler manifold and the complex Monge--Amp\`ere equation, I}, Comm. Pure Appl. Math. \textbf{31} (1978), 339--411.
+\end{thebibliography}
+\end{document}
+
