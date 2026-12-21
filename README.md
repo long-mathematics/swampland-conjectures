@@ -80,8 +80,8 @@ Counting by the entropy of the shortest charge instead of the lattice discrimina
 
 **Integral Charge Descent for Rank-Two Attractors: the Charge Discriminant is a Galois Invariant**
 
-**Status:** Hexagon submission **2612.04662**, received 19 December 2026 (20 December UTC); moderation pending. Independent review pending.  
-**Links:** [Hexagon 2612.04662v1](https://hexagonmath.org/2612.04662v1) · [PDF](papers/charge-descent.pdf) · [TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
+**Status:** Hexagon **2612.04662v1** is published (20 December 2026 UTC). Version 2 was submitted on 20 December 2026 (21 December UTC); PDF compilation succeeded and moderator review is pending. The revised repository manuscript clarifies the additional absolute-Hodge hypothesis (AT) for the CM cube law and adds conditional shortest-charge counting consequences. Independent mathematical review pending.  
+**Links:** [Hexagon record](https://hexagonmath.org/2612.04662) · [Published v1](https://hexagonmath.org/2612.04662v1) · [Revised PDF](papers/charge-descent.pdf) · [Revised TeX](papers/charge-descent.tex) · [Proof, priority and citation audit](CHARGE-DESCENT-AUDIT.md) · [Exact checks](check_charge_descent.py) · [Catalog entry F18](#f18)
 
 Which integral data of a rank-two attractor survive Galois conjugation of a model? The draft shows that all of them do whenever the projector onto the charge plane is absolute Hodge. The closest precedent is Shimada's theorem that conjugate singular K3 surfaces have transcendental lattices in one genus; no earlier statement of the attractor result was found. Étale transport carries the saturated charge lattice onto that of the conjugate at every prime and changes the cup product only by a unit. What can move is the Hodge metric on the charges.
 
