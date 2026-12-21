@@ -1,0 +1,601 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\title{Wrapped Fivebranes and Local Anomaly Matching\\in Heterotic Orbifolds}
+\author{Christopher D. Long}
+\date{Paper II \quad Research draft \quad December 21, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study whether a heterotic magnetic flux tube can pass through a small
+instanton to a separated fivebrane. We construct equivariant families
+concentrating on two oppositely oriented fibres. On one compact resolved
+threefold, torus fibres alone account for precisely nine of 27 gauge
+characters. A difference of two exceptional planes completes the group,
+with zero integrated tensor tadpole on every component. We compute
+the rank-one E-string anomaly difference on these surfaces and its
+contributions from individual resolution caps. A balanced fibre still
+has six nonzero local residues under the unmodified wall prescription,
+even after any common shift. The smooth anomaly identities and a finite
+trial energy for a reduced tensor action leave open the microscopic
+spectrum at the singularities and the existence of a confining string.
+\end{abstract}
+
+\section{The question and its scope}
+The magnetic proposal of \cite{conf,rr} relates missing superextremal
+charges to confined monopoles. Paper I \cite{one} concerns perturbative
+electric masses. Here we test a possible magnetic mechanism in the
+six-dimensional example of Reece and Rudelius (RR) and the
+four-dimensional example of \cite{res} (W24). The latter name labels
+the model, not a conjecture assumed in the proof.
+
+There are three separate tests. Can smooth gauge curvature concentrate
+with the required boundary winding? Can one represent the resulting
+mixed Bianchi charge by wrapped components with no integrated tensor
+source? At a fixed locus, what must replace the smooth anomaly and
+tensor data? We answer the first question for selected root windings,
+the second for a specified resolution and subgroup, and give necessary
+matching data for the third. We do not assume continuity of the
+spectrum through blowdown. In particular, the two constructions of
+sources below need not describe the same state along a path in moduli.
+
+Let $B=\C/\Z[\omega]$, $\omega=\exp(2\pi i/3)$, and $G=\langle\omega\rangle$.
+Use weights $(1,-1)$ on $B^2$ for RR and $(1,1,1)$ on $B^3$ for W24.
+Identify $B^G$ with $\F_3$ by the translation label modulo $1-\omega$.
+The gauge lattice is $\Lambda=E_8\oplus E_8$, each block integral or
+uniformly half-integral with even sum, roots of square two. Write $S$
+for three times the shifts. RR has twist and Wilson numerators
+$(1,-1,0^6)$ and $(0,0,1,1,2,0,0,0)$ in the first block, the Wilson
+line on the first plane. W24 has
+\[
+\begin{aligned}
+ S_0&=(2,2,-2,2,2,0,2,2\,|\,5,0,2,0,-3,-2,2,-2),\\
+ S_1&=(-2,2,0,0,0,0,2,0\,|\,-2,2,2,0,2,-2,2,0),\\
+ S_2&=(0,0,2,0,0,2,0,2\,|\,-2,0,0,2,-2,2,2,-2).
+\end{aligned}
+\]
+The character of $m$ has coordinates $(a,b,c')= (m\cdot S_s)_s\bmod3$,
+giving local weight $a+bi+c'j$ at $f=(i,j,k)$. Drop the last coordinate
+and term for RR. These characters distinguish gauge-lattice windings
+modulo the common kernel. They need not classify physical magnetic
+objects, particularly after gauge rank reduction.
+
+\section{A gauge family up to the small-instanton limit}
+\begin{proposition}
+Every character with nonzero Wilson part has a root representative
+$\alpha$ in both examples. For such a representative there are smooth
+equivariant gauge fields on the external transverse disk times the
+torus, with outer pure gauge of coroot winding $\alpha$. In the limit
+their instanton currents concentrate with opposite unit multiplicities
+upstairs on two internal fibres at the disk centre. Their classical
+actions per longitudinal volume remain bounded.
+\end{proposition}
+\begin{proof}
+Enumerate in each block the 112 signed pairs of coordinate units
+and the 128 half-sign vectors with an even number of minus signs.
+Reduction against the displayed shifts gives all 27 characters in
+W24 and all six Wilson-charged characters in RR. Imposing
+$\alpha\cdot Y=0$, $Y=(1^{16})$, removes precisely $(1,2,0),(2,1,0)$
+in W24. Two enumeration methods are specified at the end.
+
+Choose the primitive projection $\ell$ with coefficients $(b,c',0)$
+lifted to $0,\pm1$ (just $b$ on the first factor for RR).
+The flat root line is pulled back from $B$ with weights $a+r$ at
+$r\in B^G$. Indeed invariant translation characters factor through
+the lattice modulo $1-\omega$, and the action at the origin fixes
+the remaining lift. Denote the points of weight $\pm1$ by $f_\pm$.
+The line downstairs on the covering elliptic curve with its $G$ action
+is equivariantly $\OO(f_+-f_-)$. This degree-zero line has an invariant
+flat unitary connection, by averaging a flat metric in logarithmic
+coordinates. The canonical divisor sections give the stated weights
+by their simple zeros. These weights determine the flat character.
+Multiply the positive divisor section by the metric dual of the
+negative divisor section. The resulting smooth section $s$ has local
+degrees $+1,-1$. In parallel frames one can arrange $s=w,\bar w$
+respectively near the zeros by adjusting nowhere-zero invariant factors
+on small disks (take a logarithm there). Use orthonormal normal
+coordinates for a flat product metric adapted to $\ell$.
+
+With $z$ the external coordinate, replace $s$ by its pullback times
+a radial cutoff equal to one near zero and zero near the outer circle.
+Away from the two zero fibres set
+\[
+ g=\frac{1}{\sqrt{|z|^2+|s|^2}}
+ \begin{pmatrix}z&s\\-\bar s&\bar z\end{pmatrix}\in SU(2)_\alpha .
+\]
+Conjugation acts on the upper off-diagonal by the root line. Thus
+$g$ is an equivariant gauge transformation there, with the required
+boundary value. On the normal three-spheres it has opposite degrees,
+of absolute value one. Use $g^{-1}dg$ in flat frames, multiplying
+near each zero by $r^2/(r^2+\rho^2)$ for normal radius $r$, interpolated
+smoothly to one on a fixed annulus. The numerator of the Maurer--Cartan
+form becomes smooth after multiplication by $r^2$. The inner fields
+are the ordinary unit instanton and anti-instanton \cite{bpst}, since
+the normal maps are orthogonal in these coordinates. The root
+embedding has index one by the coroot norm. Annular curvature is
+$O(\rho^2)$ and the inner action densities are proportional to
+$\rho^4/(r^2+\rho^2)^4$. Rescaling proves weak convergence and yields
+one unit action times each fibre volume, divided by three for integration
+on the quotient.
+\end{proof}
+
+At fixed positive size these connections can be interpolated affinely
+with a smooth Cartan extension of the same boundary data on the same
+bundle. This gives no energy monotonicity. The Cartan transverse flux
+alone can spread with action proportional to inverse area in classical
+massless Yang--Mills theory. Neither observation proves a lifetime or
+excludes another local minimum. In particular, changing $\alpha$ to a
+longer neutral vector changes the boundary problem. The construction
+does not exhibit a stationary solution of the coupled heterotic system
+or an M5 separated from an end-of-the-world brane.
+
+\section{Integral sources on the W24 resolution}
+Let $X$ be the crepant resolution of $B^3/G$ replacing each cone by
+$E_f=\mathbb P^2$ with normal $\OO(-3)$. We use the Cartan extension
+of \cite{res}. For reproducibility, list in lexicographic order
+\[
+ X_f\in S_0+iS_1+jS_2+3\Lambda,\quad X_f^2=12,\quad X_f\cdot Y=0 .
+\]
+For $i=0,2$ take the three entries in order of $k=0,1,2$. For $i=1$
+take the lexicographically first increasing triple summing to zero.
+Use ordinary integers $0,1,2$ when taking norms or differences.
+The block half-norms are $2+i,4-i$. This finite recipe can also be
+checked by listing $2X_f$ in $[-6,6]^{16}$ subject to the block parity,
+congruence and norm constraints. Write $c=(c_1,c_2)$ for the two
+blocks of Cartan flux, $a_s=(c_s,c_s)/2$ for $s=1,2$, and $h$ for
+the hyperplane class. Then
+\[
+ 3c=-\sum X_f E_f,\qquad c|_{E_f}=X_fh,\qquad
+ a_1+a_2=p_1(TX)/2,\qquad t=\frac{a_1-a_2}{2}
+ =\sum_f\frac{i-1}{9} E_f^2
+\]
+with the last equality rational. The first relation follows by
+trivializing the cubed bundle on the complement and restricting to
+the planes. For the integral Bianchi equality we use \cite{res}.
+The wall imbalance $t$ is the smooth tensor test up to orientation
+in the absence of extra bulk sources \cite{mrw}. For a unit transverse
+flux $m$ the mixed term in the sum of the wall half-norms is $(m,c)$,
+so the required cancelling class is
+\[
+ d(m)=-(m,c)=\tfrac13\sum l_f E_f,\qquad l_f=m\cdot X_f .
+\]
+This is a test of the sum. It does not distribute sources between walls.
+
+For a primitive Eisenstein row lifting $v\ne0$ in $\F_3^3$, let
+$D_{v,r}$ be the proper transform of the quotient of the fibre over
+$r\in B^G$. Use one lift per direction when taking differences. Let
+$F_v$ be a generic fibre class for the induced map to $B/G$. Then
+\[
+ 3D_{v,r}=F_v-\sum_{v\cdot f=r}E_f .
+\]
+Indeed the local base parameter is the cube of a linear form. On the
+resolution this has exceptional order one and proper-transform order
+three. The intersection with each incident plane is a line $C_f$
+of self-intersection $-3$ on the surface. Thus
+\[
+ \int_{E_f}t=i-1,\qquad \int_{D_{v,r}}t=-\tfrac13\sum_{v\cdot f=r}(i-1).
+\]
+Call a direction balanced if $v$ is not parallel to $(1,0,0)$.
+Each balanced plane contains three sites of each $i$.
+
+\begin{theorem}
+Exactly the nine characters with $c'=0$ have some gauge lift $m$
+for which $d(m)$ is an integral signed sum of the above torus fibre
+divisors. Balanced fibres suffice for these nine. Allowing also
+$E_{102}-E_{110}$ gives all 27. Each component in these constructions
+has zero integrated $t$ and the lifts have zero coordinate sum in
+each gauge block.
+\end{theorem}
+\begin{proof}
+Define the profile of a divisor by restriction $-l_fh$ on $E_f$.
+A fibre contributes minus its plane indicator (a generic fibre gives
+zero). The functional $L(l)=\sum_f(1-j)l_f$ is divisible by nine
+on all such profiles, since $j$ is constant or uniformly distributed
+on any affine plane. On $d(m)$ the selector gives
+\[
+ L(l)=3m\cdot T,\qquad
+ T=(0,0,-1,0,0,2,0,-1\,|\,1,0,0,-1,1,-1,-1,1)
+ \equiv S_2\pmod{3\Lambda}.
+\]
+Here $3T=\sum_f(1-j)X_f$, so $c'=0$ is necessary.
+
+Put $P_{v,u}=D_{v,-1-u}-D_{v,1-u}$. Its profile is the centred
+residue of $v\cdot f+u$ in $\{-1,0,1\}$. Write $P_v=P_{v,0}$,
+$P'_v=P_{v,1}$ and $R_v=P_v+P'_v$. Take the following lifts, displayed
+doubled, in order of the three coordinate characters:
+\[
+\begin{aligned}
+ 2m_0&=(-2,0,0,0,2,0,0,0\,|\,0,0,0,-2,0,2,0,0),\\
+ 2m_1&=(-2,0,0,0,0,0,2,0\,|\,0,0,0,0,0,0,0,0),\\
+ 2m_2&=(-1,-1,-1,1,1,-1,1,1\,|\,0,0,0,-2,2,0,0,0).
+\end{aligned}
+\]
+The divisor identities are
+\[
+\begin{aligned}
+ d(m_0)&=-P_{201}-2P'_{201},\\
+ d(m_1)&=R_{001}-R_{101},\\
+ d(m_2)&=-P_{110}+R_{111}-R_{201}+E_{102}-E_{110}.
+\end{aligned}
+\]
+For an explicit finite verification, at each of the 27 triples take
+the centred residues on the right and add $3$ at $102$, subtract $3$
+at $110$ in the last row. The three answers are
+$(2m_s)\cdot(2X_f)/4$, as checked independently by plane inversion
+below. After multiplying by three both sides are exceptional, hence
+equal by restriction. There is no residual three-torsion in $H^2(X;\Z)$.
+Indeed the smooth locus has fundamental group the space group
+(the covering affine space with a discrete set removed is simply
+connected). Gluing the simply connected caps kills all elements
+$(n,\omega)$ since every such rotation has a fixed point, with
+conjugates covering all lifts of the links. These elements generate
+the space group. Apply universal coefficients. Taking integer
+combinations now proves the assertion.
+\end{proof}
+
+The surfaces are smooth and individually complex with the complex
+orientation. Negative signs require reversed sources. We can test
+separate components on distinct external sheets, without assuming
+a common supersymmetry. On each compact connected oriented surface
+of real dimension four the top integral cohomology is $\Z$.
+Consequently no ordinary degree-four torsion survives there, and a
+smooth closed representative with zero integral has a smooth primitive.
+This statement uses a contractible external sheet. It does not settle
+the quantization of a self-dual field. The surfaces need not be spin:
+adjunction gives $N_{D/X}=K_D$ and $w_2(TD)=w_2(K_D)$, so the
+combined tangent and normal spin condition holds.
+
+\section{The transition polynomial and localization}
+Use the anomaly sign for one positive brane. Denote the tangent bundle
+of its six-manifold by $T$ and its rank-four normal bundle inside the
+wall by $N$. The separated brane adds a trivial normal line. Put
+$e=e(N)$ and use the first wall. In the normalization of
+\cite[eqs.~(1.1)--(1.4)]{ost} put
+\[
+ J=\tfrac14(p_1(T)+p_1(N))-\tfrac12(c_1+U,c_1+U),\qquad
+ L_8=\tfrac1{48}\left(p_2(N)+p_2(T)-\tfrac14(p_1(N)-p_1(T))^2\right).
+\]
+Here $U$ is an external Cartan two-form and the instanton convention
+is $\mathrm{Tr}F^2/4=-a_1$ internally. The rank-one E-string including
+the centre-of-mass hypermultiplet has polynomial
+$p_2(N)/6+eJ/2+J^2/2-L_8$. The single free M5 has
+$p_2(N)/24-L_8$ \cite{fhmm,hmm}. Their difference is the familiar
+tensor-branch Green--Schwarz square
+\[
+ \Delta_8=\tfrac12(J+e/2)^2
+\]
+since $p_2(N)=e^2$. This smooth identity is an input. We compute its
+pushforward with the local fluxes kept separate.
+
+Let $p=p_1(T\Sigma)$ for the external sheet, $x$ the Euler class of
+the external normal plane, $k_D=c_1(K_D)$ and $N$ the sum of this
+plane and $K_D$. Set
+\[
+ Z=(p+x^2)/4-(U,U)/2,\qquad M=-(c_1,U)+x k_D/2 .
+\]
+The internal degree-four part of $J$ is $-t$ by the Bianchi equality,
+so $J+e/2=Z+M-t$. The variables are formal characteristic classes.
+
+\begin{proposition}
+The transition anomaly integrated over a fibre is the sum over its
+nine incident points of
+\[
+ \Delta_{4,f}=\frac{i-1}{3}Z
+       -\frac{1}{6}\left((X_f^{(1)},U)-x/2\right)^2 .
+\]
+On an exceptional plane the answer is
+\[
+ \Delta_{4,E_f}=-(i-1)Z
+       +\tfrac12\left((X_f^{(1)},U)+3x/2\right)^2 ,
+\]
+where $X_f^{(1)}$ denotes the first block. In particular, cancelling
+the integrated tadpole does not remove the normal-rotation term.
+\end{proposition}
+\begin{proof}
+The integral is $-Z\int_D t+\frac12\int_D M^2$.
+On a fibre $k_D=-\sum C_f/3$ rationally by adjunction and the fibre
+relation, since the restriction of $F_v$ is trivial.
+Also $c_1|_D=-\sum X_f^{(1)} C_f/3$. The nine curves are disjoint
+with square $-3$. The formula on the plane follows from $k_E=-3h$.
+This computation localizes the intersection products using exceptional
+Thom forms. It assigns no canonical local counterterm scheme to a
+singular quantum theory.
+\end{proof}
+
+For instance with $U=0$ the difference on a balanced fibre is
+$-3x^2/8$, whereas a neutral plane contributes $9x^2/8$.
+These are the terms to be matched by the tensor coupling in the smooth
+description. For RR, if one uses a smooth K3 resolution and a Cartan
+extension, the central proper transform of the invariant elliptic
+fibre is rational (the quotient is $B/G$). Adjunction gives degree
+$-2$. With $U$ now in the first wall and $n=\int_D c_1$, the same
+square integrates to $Z(- (n,U)-x)$ in degree six, since only internal
+degree two contributes. This conditional formula does not select a
+K3 bundle.
+
+\subsection{Separated tensor versus invariant modes}
+To distinguish this square from the intrinsic gravitational anomaly,
+allow an external rank-three normal bundle of Pontryagin class $q$
+($q=x^2$ on restriction). Write $A=3\sigma(D)$ and $B_D=K_D^2$.
+Expanding the free M5 polynomial gives
+\[
+ I_4^{\rm sep}=-\frac{A+B_D}{96}p+\frac{3B_D-A}{96}q .
+\]
+Indeed the two second Pontryagin terms integrate to $qB_D$ and $pA$,
+and the squared difference gives $2(p-q)(A-B_D)$ before its factor.
+For a fibre the quotient of a four-torus has Euler number
+$(0+2\cdot9)/3=6$ and resolving the nine points gives 15.
+The invariant first cohomology and holomorphic two-forms vanish,
+as is seen by pullback away from the points and extension upstairs.
+The surface is Kähler, hence $b_2=13$, $b_+=1$ and $\sigma=-11$.
+Thus $(A,B_D)=(-33,-3)$, versus $(3,9)$ for a plane. We obtain
+\[
+ I_4^{\rm sep}(D)=9p/24+q/4,\qquad I_4^{\rm sep}(E)=-3p/24+q/4 .
+\]
+Smooth inflow has the opposite sign. Signed pairs of the same type
+cancel these integrated polynomials as formal differences, without
+implying local cancellation on separated sheets.
+
+For comparison project just the free covering tensor multiplet with
+the geometric lift preserving the adjunction twist. Invariant real
+two-forms have signature $(1,3)$ (the $(1,1)$ space). The chiral
+two-form contributes $-\sigma p/24$ from reduction onto harmonic
+two-forms. The two internal spin weights combined with the normal
+line give Dolbeault complexes with coefficients $\OO,K_D$:
+the formal $K_D^{1/2}$ of the spinor combines with $K_D^{\pm1/2}$.
+Their summed index is two both smoothly and on projection. Upstairs
+the weights on $(0,s)$ are $-s$ with multiplicities $1,2,1$,
+and $K$ adds two. The symplectic reality factor $1/2$ times this
+index times $[\widehat A(T\Sigma)(2+q/4)]_4$ gives $-2p/24+q/4$.
+The projected answer is $q/4$. Each added negative direction from
+a $-3$ curve therefore accounts for $p/24$ in the difference.
+
+One can localize the projected index itself. For $z=\omega,\omega^2$,
+the isolated-point signature and holomorphic Lefschetz factors
+\cite{as,ab} are respectively
+\[
+ \left(\frac{1+z}{1-z}\right)^2=-\frac13,\qquad
+ \frac{1+z^2}{(1-z)^2}=\frac13 .
+\]
+The identity contributions on the torus vanish. Averaging over the
+group gives $-2/9$ and $2/9$ per point. Thus the external gravitational
+terms cancel locally in this index prescription, leaving $q/36$ per
+point. The smooth answer also admits a symmetric cap assignment:
+$k_D^2$ contributes $-1/3$ per curve and $p_1(TD)$ contributes
+$-11/3$ per cap with flat exterior and identical cap connections.
+The latter follows by summing the nine identical integrals. This gives
+$p/24+q/36$ per cap, again differing by $p/24$.
+
+This is a comparison of zero-mode indices. It predicts a deficit
+if smooth inflow is retained and only invariant modes are kept.
+It does not compute the full orbifold inflow or establish the
+existence of nine localized chiral bosons.
+
+\section{A torsion test at the actual fixed sets}
+Work at the prime three in Borel cohomology. The distinction between a
+smooth effective field and its proposed extension matters here.
+For an isolated unit source let $\pi:S(\R\oplus N)\to W$ be the
+link sphere bundle over the worldvolume and $u$ the Gysin image of
+the north section. The south restriction of $u$ vanishes,
+$\pi_!u=1$, and $u^2=u\,\pi^*e(N)$ by self-intersection. A unit class
+with south value $b$ is $\mathcal G=u+\pi^* b$ by the Gysin sequence.
+Consequently the characteristic-class version of the smooth
+pushforward of \cite{mon} gives
+\[
+ \tfrac12\pi_!(\mathcal G^2)=b+e(N)/2=b
+\]
+for the physical product normal with a trivial external two-plane
+(no external rotation probe). In particular the self-term in this
+prescription cannot repair a three-primary residue. We assume a unit
+link, a fixed side value and continuation of the smooth formula to
+the quotient for this test. A torsion shift of the self-dual theory
+\cite[eq.~(2.12)]{mon}, fractional sources and extra fixed-set sectors
+are separate data.
+
+\begin{proposition}
+Suppose the side class is the wall imbalance $t$ up to overall sign
+and there are no membrane boundaries. On each balanced W24 fibre
+any additive correction depending only on the local oriented tangent
+and normal representations still leaves six nonzero restrictions.
+\end{proposition}
+\begin{proof}
+With $y$ the degree-two character generator of $H^*(BG;\Z)$, the
+half-norms give $t_f=(i-1)y^2$ in $H^4(BG;\Z)=\Z/3$.
+Every fixed point on the fibre has two tangent weights one and one
+internal normal weight one, so such a correction is constant on the
+nine points. Each residue occurs three times, and translation preserves
+that distribution.
+\end{proof}
+For a fixed-$i$ fibre the unshifted test vanishes only at $i=1$.
+Exceptional planes have no finite-size counterpart in the collapsed
+space. The preceding result allows corrections that distinguish
+gauge holonomies to evade the conclusion.
+
+In RR the local numerator has half-norm $1+3i^2$ in the first wall
+and zero in the second, giving $2y^2$ everywhere. The fixed locus on
+the brane has four external dimensions. A locally finite collection
+of ordinary two-dimensional membrane ends cannot fill this locus
+while preserving all its translations. Formally a codimension-two
+Gysin image can supply $y^2$ by pushing a degree-two class through
+a weight $\pm1$ normal. A physical localized sector providing that
+class would require a separate construction. In W24 a fixed string
+has real codimension four on the brane, and the equivariant Euler
+class of its internal normal is $y^2$. Point sources internally thus
+have the right degree. This tests neither their availability nor their
+global charge conservation.
+
+
+\subsection{Can the compensating ends be joined?}
+There is a further obstruction even allowing formal point charges.
+Let $A$ denote the covering internal torus. Work with oriented
+equivariant sources $j_s:D_s\to A$, allowing signs through the
+Gysin orientations. Suppose their total degree-two dual
+$d_G=\sum j_{s!}1$ restricts to $w_f y$ with
+$w_f=a+bi+c'j$ (or $a+bi$ in RR), up to an overall sign. Suppose
+the signed tensor equations require end classes $z_s=-j_s^*t_G$
+in degree four, with one ambient class $t_G$. Assume ordinary compact
+charge-conserving membrane networks with no other ends, in the sense
+that their projected boundary satisfies $\sum j_{s!}z_s=0$ in
+$H_G^6(A;\Z_{(3)})$. This last condition follows for smooth oriented
+equivariant bordisms of the end cycles mapping to $A$ by Gysin
+bordism invariance (apply Stokes in relative cohomology on finite
+free approximations to $EG$). Internal projection forgets external
+positions and the interval. There is no assumption here that every
+microscopic junction admits such a bordism.
+
+\begin{theorem}
+Under these assumptions no nonzero W24 character is possible for
+$t_G|_f=(i-1+\delta)y^2$ with any common $\delta\in\F_3$.
+With the unshifted RR value the same cohomological incompatibility
+holds for every nonzero RR character.
+\end{theorem}
+\begin{proof}
+The projection formula forces $d_G t_G=0$. Restrict to a fixed point.
+The coefficient of $y^3$ must vanish since $y^3$ has order three.
+In W24 this requires $w_f=0$ on two entire distinct $i$ planes.
+Varying $j$ kills $c'$, then the two values of $i$ kill $a,b$.
+In RR the coefficient of $t_G$ is a unit everywhere.
+\end{proof}
+
+In W24 the condition can be seen without equivariant integration.
+The fixed strings inside a fibre correspond to internal points.
+An invariant union of oriented intervals with a finite $G$ action has
+free orbits of intervals, contributing multiples of three at a fixed
+site, or invariant intervals, on which an order-three action is
+trivial. Such intervals stay over one fixed site. The same conservation
+holds at junctions if the edges carry ordinary conserved integral
+charges. Thus balancing the sum of all endpoint numbers does not suffice.
+For example on a balanced fibre the six nonzero residues lift to three
+$+1$ and three $-1$, yet no such internal network joins them without
+further charges. Wall ends, noncompact charge escape, fractional
+junctions or a different tensor equation are outside the theorem.
+If walls supply the only missing charge, their total projected class
+must compensate the product, with orientation fixed by the boundary
+convention. For a general site-dependent ambient residue the same
+argument requires its support to lie in the zero set of $w$.
+Admitting all characters by this mechanism would require vanishing
+at every site, as the constant character already shows.
+
+Conversely, suppose arbitrary signed unit ends are allowed on one wall
+and ask only for the boundary equation on a single balanced fibre
+with $\delta=0$. Six vertical intervals to the wall suffice and are
+minimal in total absolute wall multiplicity for ordinary such networks.
+Indeed choose the six centred representatives of the compensating
+residues. The equivariant point Gysin classes have these restrictions
+since both tangent weights are one. Their sum has ordinary degree zero,
+as does the flat tensor class. These two checks detect equality:
+by excision the relative group for the nine fixed disks is $\Z_{(3)}^9$
+in degree four by Thom, and the free quotient complement has zero
+absolute top cohomology. The relations from its degree-three classes
+are three times all zero-sum tuples. This follows from the oriented
+boundary sequence and the degree-three sphere covers of the links.
+Thus residues and total degree determine the class. Each vertical
+interval supplies one required end, and each nonzero site needs at
+least one unit reaching the wall by the same fixed-site conservation
+argument. This construction leaves six wall insertions whose
+microscopic admissibility and anomaly are unknown.
+
+\section{Energy in a controlled degeneration}
+Choose exceptional Thom representatives for $t$, supported in caps
+shrinking like $\epsilon$ with metric $\epsilon^2 g_0$ in fixed cap
+coordinates. Assume exact conical collars from radius $\epsilon$
+to a fixed $R$ and fixed exterior geometry. These are test metrics.
+On a balanced fibre solve $dH=t|_D$ in real forms. Stokes forces period
+$h_f=-(i-1)/3$ on its oriented link $S^3/G$ in every collar.
+The fractional magnitude also follows from the ambient link:
+$H^3(S^5/G;\R/\Z)\to H^4(S^5/G;\Z)$ is a Bockstein isomorphism
+onto $\Z/3$, and the coordinate $S^3/G$ represents a generator
+of $H_3$ by the lens-space cellular filtration. The real period
+uses the specified smooth representative and lift.
+
+\begin{proposition}
+On a collar with cross-section volume $Vr^3$ the least integral of
+$\sqrt{1+|H|^2}-1$ for a closed three-form of period $h_f$ is
+\[
+ \int_\epsilon^R\left(\sqrt{(Vr^3)^2+h_f^2}-Vr^3\right)dr .
+\]
+There are smooth global trial fields with uniformly bounded such
+energy on the balanced fibre. The quadratic energy diverges at least
+as $\epsilon^{-2}$ when a period is nonzero.
+\end{proposition}
+\begin{proof}
+Discard radial components and use convexity on the tangential density
+on each link. Equality holds for the radial pullback of the unit-integral
+link volume form times $h_f$. The integrand is bounded by $|h_f|$.
+Cauchy--Schwarz gives the quadratic lower bound
+$\int_\epsilon^R h_f^2/(Vr^3)\,dr$.
+On each unscaled cap a primitive exists by vanishing of absolute top
+cohomology. Its boundary germ differs from the prescribed one by an
+exact form by equality of periods. Cut off a primitive of the
+difference to match the germs. Scaling the cap gives $L^1$ cost
+$O(\epsilon)$ for a three-form in four dimensions. On the fixed
+connected exterior the boundary data extend to a closed form by the
+pair sequence, since the oriented periods sum to zero. Match collars
+as before and use $\sqrt{1+s^2}-1\le |s|$.
+\end{proof}
+
+This reduced functional models the magnetic determinant of the M5
+Hamiltonian \cite{bst} in unit tension conventions. For purely internal
+spatial $H$, its five-dimensional dual is a simple two-form containing
+the spatial string direction, hence the determinant is $1+|H|^2$.
+The estimate imposes neither differential quantization nor the full
+self-dual dynamics. There is a competing bulk effect. For a closed
+four-form with fixed nonzero period on a shrinking plane, pairing
+with its compactly supported Thom two-form in six dimensions and
+applying Cauchy--Schwarz gives squared $L^2$ norm at least
+$C\epsilon^{-2}$, since the squared norm of the test form scales as
+$\epsilon^2$. This applies at 18 planes for the class $t$ in this
+unwarped model. It is a background estimate, not a lower bound on
+the tension relative to that background.
+
+\section{What would decide confinement?}
+A microscopic completion must specify the differential tensor equation
+at the mixed tangent and normal quotient, and the wall or fixed-set
+states that carry any missing boundary class. Their anomaly must be
+computed with the same gauge lift and compared with the smooth
+transition terms, including possible changes in inflow. The rank-one
+smooth polynomial does not supply those states. One must also control
+backreaction, finite excess energy for a terminating monopole, the
+physical magnetic charge group and stability against spreading or
+decay. No proof or counterexample to physical confinement follows
+from these tests alone.
+
+\paragraph{Reproduction and status.}
+The accompanying \texttt{check\_w17\_ii.py} uses direct root and shell
+enumeration. The separate \texttt{audit\_w17\_ii.py} uses Weyl closure,
+block minimization and rational plane averages. For the latter,
+distinct directions give orthogonal centred functions because their
+fibres intersect uniformly. For coefficients $a,b$ of $P_v,P'_v$
+the three means are $(b,a-b,-a)$. The twelve balanced directions
+span the 24-dimensional space with zero sums on each $i$ slice.
+The scripts also test the obstruction and polynomial arithmetic.
+The draft and checks are AI-generated, with internal verification only.
+
+\begin{thebibliography}{99}
+\bibitem{conf} M. Etheredge et al., \emph{Confined monopoles and failure of the Lattice Weak Gravity Conjecture}, \arx{2502.14951}.
+\bibitem{rr} M. Reece and T. Rudelius, \emph{Nonabelian lattice weak gravity conjecture and monopole confinement}, \arx{2603.04494}.
+\bibitem{one} C. D. Long, \emph{Sublattice Weak Gravity Bounds in Abelian Heterotic Orbifolds}, \href{https://hexagonmath.org/2612.05687}{Hexagon 2612.05687}.
+\bibitem{res} C. D. Long, \emph{Crepant resolution and gauge rank reduction of a heterotic positive-cone counterexample}, \href{https://hexagonmath.org/2612.05677}{Hexagon 2612.05677}.
+\bibitem{bpst} A. A. Belavin, A. M. Polyakov, A. S. Schwarz and Yu. S. Tyupkin, \emph{Pseudoparticle solutions of the Yang--Mills equations}, Phys. Lett. B 59 (1975), 85--87.
+\bibitem{mrw} L. Martucci, N. Risso and T. Weigand, \emph{Quantum Gravity Bounds on N=1 Effective Theories in Four Dimensions}, \arx{2210.10797}.
+\bibitem{ost} K. Ohmori, H. Shimizu and Y. Tachikawa, \emph{Anomaly polynomial of E-string theories}, \arx{1404.3887}.
+\bibitem{fhmm} D. Freed, J. A. Harvey, R. Minasian and G. Moore, \emph{Gravitational anomaly cancellation for M-theory fivebranes}, \arx{hep-th/9803205}.
+\bibitem{hmm} J. A. Harvey, R. Minasian and G. Moore, \emph{Non-abelian tensor-multiplet anomalies}, \arx{hep-th/9808060}.
+\bibitem{mon} S. Monnier, \emph{Global gravitational anomaly cancellation for five-branes}, \arx{1310.2250}.
+\bibitem{as} M. F. Atiyah and I. M. Singer, \emph{The index of elliptic operators III}, Ann. of Math. 87 (1968), 546--604.
+\bibitem{ab} M. F. Atiyah and R. Bott, \emph{A Lefschetz fixed point formula for elliptic complexes II. Applications}, Ann. of Math. 88 (1968), 451--491.
+\bibitem{zhang} H. Y. Zhang, \emph{Perturbative anomaly inflow on orbifolds}, JHEP 12 (2026), 194, \arx{2608.23326}.
+\bibitem{bst} E. Bergshoeff, D. Sorokin and P. K. Townsend, \emph{The M5-brane Hamiltonian}, \arx{hep-th/9805065}.
+\end{thebibliography}
+\end{document}

@@ -2,7 +2,7 @@
 
 [Project home](README.md) · [Full catalog](CATALOG.md)
 
-Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **An early result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **A preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **Hexagon 2612.04662 shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)). **In heterotic orbifolds**, an explicit model disproves the massless-spectrum positive-cone conjecture ([W24](#w24)), and we give a conditional counterexample to a strong form of the confined-monopole proposal ([W17](#w17)).
+Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **An early result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **A preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **Hexagon 2612.04662 shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)). **In heterotic orbifolds**, an explicit model disproves the massless-spectrum positive-cone conjecture ([W24](#w24)), and we test a fivebrane mechanism for confined monopoles ([W17](#w17)).
 
 **21 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
@@ -38,25 +38,27 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 
 ### Confined monopoles and lattice WGC failure in heterotic orbifolds
 
-**W17 · Partial (electric theorem; conditional counterexample to the strong form).** [Main note: stability and the strong form](W17-STABILITY.md) · [All W17 notes](#w17-notes) · [Catalog entry W17](#w17)
+**W17 · Partial (electric theorem and magnetic tests).** [Paper II draft](papers/heterotic-fivebranes.pdf) · [Audit](W17-II-AUDIT.md) · [All W17 notes](#w17-notes) · [Catalog entry W17](#w17)
 
 [Etheredge et al.](https://arxiv.org/abs/2502.14951) and [Reece–Rudelius](https://arxiv.org/abs/2603.04494) propose that failures of the lattice weak gravity conjecture come with fractionally charged monopoles confined by flux tubes, and that superextremal particles fill the dual of the confined-monopole lattice. We test this in heterotic orbifolds.
 
 **Paper I: Sublattice Weak Gravity Bounds in Abelian Heterotic Orbifolds.** [Hexagon 2612.05687](https://hexagonmath.org/2612.05687), received December 21, 2026 at 23:19 UTC; private compilation passed, moderation pending at receipt. CC BY 4.0, primarily AI-generated, human understanding: no parts. [PDF](papers/heterotic-sublattice.pdf) · [TeX](papers/heterotic-sublattice.tex) · [Source package](papers/heterotic-sublattice-hexagon.zip) · [Proof and priority audit](W17-PAPER-AUDIT.md). The explicit character-distance theorem bounds the Wilson-neutral lattice in all 17 point-group types; the exceptional order-36 root has a short Narain-orbit construction. Every primitive twisted coset of all nine cyclic types is strictly populated, including small charges. For prime orders 3 and 7 an enlarged lattice has index p^(2r) under the stated modular congruences. Internal publication-level audit passed, external specialist review pending.
 
-**Where it stands.** The perturbative electric spectrum bound holds at tree level in the stated class. The magnetic half depends on the reading. If every failure must come with a *long-lived* flux tube, two orbifold models give a counterexample that is conditional on a simulation and on the open points below. The published papers do not state the proposal that sharply.
+**Paper II · Wrapped Fivebranes and Local Anomaly Matching in Heterotic Orbifolds.** [PDF](papers/heterotic-fivebranes.pdf) · [TeX](papers/heterotic-fivebranes.tex) · [Audit and limitations](W17-II-AUDIT.md). On the chosen W24 resolution, balanced torus fibres realize nine of 27 gauge characters. Two exceptional planes with opposite orientations supply a third generator. Each wrapped component passes the integrated tensor test. At the orbifold, an ordinary compact membrane network with no wall ends cannot cancel the unmodified ambient tensor class for any nonzero character. The physical tensor equation and wall spectrum remain open.
+
+**Where it stands.** The perturbative electric bound holds at tree level in the stated class. Numerical spreading of selected classical tubes puts pressure on a stronger reading requiring longevity. It does not classify all tubes or disprove physical confinement.
 
 | Result | Status |
 | --- | --- |
 | Tree-level mass bound on the Wilson-line-neutral lattice for all 17 conventional Abelian point groups, strict at every nonzero site for six of them ([note](W17-ABELIAN.md)) | Proved, reading the bound as extremality via Heidenreich–Reece–Rudelius (HRR) |
 | W24 at rank 15, after the anomalous $U(1)$ becomes massive: every nonzero site of the projected uniform lattice is strictly superextremal ([note](W24-RANK-REDUCTION.md)) | Proved at tree level, given HRR |
 | Explicit charges violate the lattice WGC at large radius: $t>(4+2\sqrt3)/3$ in the Reece–Rudelius $T^4/\mathbb Z_3$ model and $t>(5+\sqrt{21})/3$ in W24, at zero $B$-field ([note](W17-STABILITY.md)) | Proved, given HRR |
-| Every gauge-lattice monopole has a smooth core and flux tube with no fivebrane, and the tube tension has infimum zero at the orbifold point ([note](W17-ENDPOINTS.md)) | Proved in classical gauge theory |
-| Every gauge-lattice tube relevant to those violations reduces to one four-dimensional $SU(2)$ problem ([note](W17-STABILITY.md)) | Proved |
-| In that problem a compact tube spreads into diffuse flux | Numerical, classical |
-| No string-size trap while the tube remains a gauge instanton | Leading-order argument |
+| Smooth Cartan fields can model a monopole exterior with compensating flux of arbitrarily low tension ([note](W17-ENDPOINTS.md)) | Classical massless gauge sector only |
+| Each Wilson-charged class in the two examples has a root representative admitting a four-dimensional $SU(2)$ truncation ([note](W17-STABILITY.md)) | Two W24 classes lack a $Y$-neutral root |
+| Selected compact initial configurations spread in the simulation | Numerical, classical |
+| A small gauge instanton can concentrate on a fibre with bounded classical action | Explicit trial family in Paper II |
 
-**Open.** A zero-size instanton may leave the wall as a fivebrane, which would not spread. Whether it can depends on the effective C-field at the orbifold singularity. Other stable tubes and monopoles in the dual frame are not excluded, and the general conjecture is untouched. All checks are internal, with no external expert review.
+**Open.** Determine the effective differential C-field and the localized inflow, including any membrane ends on a wall. Prove or exclude a finite-tension, stable tube with a physical monopole endpoint and identify its charge in both frames. All checks are internal.
 
 <a name="w17-notes"></a>**Notes, in order.** Later notes correct earlier ones.
 
@@ -68,6 +70,7 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 6. [Smooth endpoints and tube instability](W17-ENDPOINTS.md) · [checks](check_w17_endpoints.py), [simulation](w17_tube_lattice.c), [output](w17-tube-output.txt)
 7. [Stability and the strong form](W17-STABILITY.md) · [checks](check_w17_stability.py)
 8. [Local differential data and analytic virial test](W17-PHYSICAL-NEXT.md): the flat torsion class on a five-dimensional lens-space link determines its flat character uniquely; fractional ALE instanton charge alone cannot exclude a mobile integer-charge fivebrane. Classical stationary tubes on the flat-internal branch have vanishing external curvature. The full microscopic problem remains open.
+9. [Paper II](papers/heterotic-fivebranes.pdf) · [Proof audit](W17-II-AUDIT.md) · [Direct checks](check_w17_ii.py) · [Independent calculation](audit_w17_ii.py)
 
 ### Graviphoton theta: abelian quotients and rigid double octics
 
@@ -245,4 +248,4 @@ Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar
 
 Run `python3 check_w24.py` and `python3 audit_w24_independent.py` for the two independent exact W24 spectrum certificates; `python3 check_w24_monoid.py` verifies the exact charge monoid using both algorithms. See [W24-AUDIT.md](W24-AUDIT.md) for physical scope and priority.
 
-For W17, run `check_w17.py`, `check_w17_extensions.py`, `check_w17_w24_physical.py`, `check_w17_resolution.py`, `check_w17_inflow.py`, `audit_w17_inflow.py`, `check_w17_endpoints.py` and `check_w17_stability.py`, each with `python3`. The tube simulation is [w17_tube_lattice.c](w17_tube_lattice.c). Its header gives the build command and options, and [w17-tube-output.txt](w17-tube-output.txt) records the quoted runs.
+For W17, run `check_w17.py`, `check_w17_extensions.py`, `check_w17_w24_physical.py`, `check_w17_resolution.py`, `check_w17_inflow.py`, `audit_w17_inflow.py`, `check_w17_endpoints.py` `check_w17_stability.py`, `check_w17_ii.py` and `audit_w17_ii.py`, each with `python3`. The tube simulation is [w17_tube_lattice.c](w17_tube_lattice.c). Its header gives the build command and options, and [w17-tube-output.txt](w17-tube-output.txt) records the quoted runs.

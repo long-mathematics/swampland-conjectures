@@ -1,0 +1,5 @@
+W24 character basis, 81 local equalities, mod-9 obstruction and both exceptional corrections verified
+All 78 W24 common-shift tests and 8 RR unshifted tests obstruct internal-only networks
+All W24 and RR Wilson characters have roots. Two W24 classes lack Y-neutral roots.
+All 27 slice profiles and 162 smooth transition polynomial evaluations passed
+Independent Weyl/DP reconstruction, plane inversion, root-lattice obstruction and anomaly checks passed
