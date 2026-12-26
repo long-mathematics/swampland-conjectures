@@ -2,7 +2,7 @@
 
 26 December 2026 · Christopher D. Long · [PDF](../papers/graviphoton-kummer.pdf) · [TeX](../papers/graviphoton-kummer.tex) · [Submitted ZIP](../papers/graviphoton-kummer-source.zip) · [Programs and logs](g21-iii/)
 
-**Submission.** Hexagon received [2612.08270](https://hexagonmath.org/2612.08270) at 08:23 UTC on 26 December 2026. The private pdfLaTeX preview succeeded. At receipt the submission was queued for processing. Moderator approval and public posting are separate steps. The public link can be unavailable in the meantime.
+**Submission.** Hexagon received [2612.08270](https://hexagonmath.org/2612.08270) at 08:23 UTC on 26 December 2026. The private pdfLaTeX preview succeeded. Hexagon subsequently confirmed that the submitted PDF compiled successfully and reported **ready for moderator review**. Moderator approval and public posting were pending at that check. The public link can be unavailable in the meantime.
 
 - Primary subject math.AG, cross-list math.MP, MSC 14J32 and 14C30. The complete submission uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - The submission declares predominantly AI-generated text and no parts checked and understood by a human. ChatGPT generated the proof, manuscript and programs. Separate AI reviews covered geometry, topology and periods, and priority. These checks found no blocking gap. External expert review remains outstanding.
