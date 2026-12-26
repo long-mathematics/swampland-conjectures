@@ -1,0 +1,565 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tikz}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\e}{\mathfrak e_8}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Db}{\overline D}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\setlength{\emergencystretch}{2em}
+\title{Long-lived confined monopoles\\in a heterotic Wilson-line vacuum}
+\author{W17 research note \quad $\cdot$ \quad long-mathematics}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Failures of the lattice weak gravity conjecture have been proposed to
+come with fractional monopoles confined by flux tubes. We test this in
+a smooth five-dimensional heterotic vacuum with eight supercharges,
+built from the gauge data of the Reece--Rudelius $T^4/\Z_3$ model by
+letting the rotation also shift a circle. At large volume the missing
+charges are strings wound on a torsion cycle. Their confining tube is a
+fivebrane at one fixed point of a two-torus and an antifivebrane at
+another. Each brane is pinned by the twist. For a suitable circle
+holonomy the instanton size mode is gapped on both walls, and no smooth
+$E_8$ field has the energy of a single brane at any size. The pair is
+then a classical local minimum with finite-energy endpoints, and its
+decay is exponentially slow at weak coupling and large volume. At the
+undeformed holonomies the same holds on the second wall in the
+eleven-dimensional regime. The argument is semiclassical. It does not
+settle the orbifold points or the general conjecture.
+\end{abstract}
+
+\section{What has to be shown}
+
+Etheredge et al.~\cite{E} observed that failures of the lattice weak
+gravity conjecture (LWGC) come with confined monopoles, whose magnetic
+charges violate Dirac quantization. Reece and Rudelius (RR)~\cite{RR}
+extended this to heterotic orbifolds with discrete Wilson lines. They
+propose a Gukov--Witten vortex as the flux tube and leave its tension
+and dynamics open.
+
+The right target is a \emph{long-lived} tube. A tube on which a monopole
+can end can also break by producing such monopoles, so it is never
+absolutely stable. This is the meaning used in~\cite{E}. Topology cannot
+help either: here the Aharonov--Bohm phase of the tube lies in the
+connected unbroken gauge group, and spread-out flux carries the same
+phase at arbitrarily small tension~\cite{end}. What is needed is a local
+minimum of the energy with a finite endpoint and a slow decay.
+
+Earlier notes~\cite{end,stab} found none at the orbifold points of RR and
+of a four-dimensional model (W24). There a wrapped fivebrane on an $E_8$
+wall can grow into an instanton at no cost, and a brane--antibrane pair
+then spreads. That free size mode is a property of the holonomies at the
+brane. We remove it.
+
+We use three inputs. (H1) The tree-level extremality criterion of
+Heidenreich, Reece and Rudelius~\cite{HRR}. (H2) The standard low-energy
+theory of one $E_8\times E_8$ fivebrane, recalled in
+Section~\ref{size}. (H3) Semiclassical decay rates. Table~\ref{status}
+separates what follows from what does not.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{p{.57\textwidth}p{.35\textwidth}}
+\toprule
+Step & Status\\
+\midrule
+LWGC fails at the wound charges, passes at the unwound ones & proved, given H1\\
+Tube class, phase and absence of a worldvolume obstruction & proved\\
+Branes pinned, size mode gapped, no smooth field of equal energy & proved, given H2\\
+Pair is a classical local minimum at large volume & derived, given H2\\
+Sign of the size energy in Yang--Mills theory & lattice test, agrees on two of three torus sizes\\
+Finite-energy endpoint & proved for the classical fields\\
+Exponentially long life & scaling argument, coefficient not computed\\
+RR orbifold itself & supporting evidence only\\
+W24, other moduli, general conjecture & open\\
+\bottomrule
+\end{tabular}
+\caption{What is established in this note.}\label{status}
+\end{table}
+
+\section{The vacuum and its missing charges}
+
+Let $\omega=e^{2\pi i/3}$, let $T_1=\C/2\pi R\,\Z[\omega]$ and let $T_2$ be a
+hexagonal torus of area $A_2$. Put
+\[
+ X=(T_1\times T_2\times\R)/\langle g\rangle,\qquad
+ g:(z_1,z_2,s)\mapsto(\omega z_1,\bar\omega z_2,s+\ell).
+\]
+The action is free, so $X$ is a smooth flat five-manifold, of volume
+$A_1A_2\ell$ with $A_1=2\sqrt3\,\pi^2R^2$. Its holonomy lies in $SU(2)$.
+Compactification leaves five dimensions and eight supercharges. The gauge
+bundle is flat. In the first $E_8$, with root lattice $\Lambda$, the
+holonomies are
+\[
+ v=V+a\ \text{ along } g,\qquad
+ W\ \text{ along both generators of } T_1,
+\]
+\[
+ V=\tfrac13(1,-1,0^6),\qquad W=\tfrac13(0,0,1,1,2,0,0,0),\qquad a\in\R^8 .
+\]
+The second $E_8$ has trivial holonomy. These are the RR data at $a=0$.
+Modular invariance holds since $V^2=\frac29$, $3W^2=2$ and $V\cdot W=0$,
+and the shift by $\ell$ does not affect level matching. The vector $a$
+is a modulus, the Wilson line on the circle. As $\ell\to0$ the theory
+becomes the six-dimensional $T^4/\Z_3$ orbifold on a large dual circle,
+with a twist by its quantum $\Z_3$ symmetry.
+
+One has $H_1(X;\Z)=\Z\oplus\F_3\oplus\F_3$. A string has a winding number
+on the circle and a torsion class. Let $s\in\F_3$ be the component from
+$T_1$. Its gauge charge $P$ lies in $\Lambda+sW$, plus a vector of the
+second $E_8$ lattice. We consider strings with no circle winding, and
+write $p_5$ for the circle momentum.
+
+\begin{prop}\label{charges}
+Assume H1. If $s=0$, $P\ne0$, $R^2>\alpha'/3$ and $B=0$, there is a
+strictly superextremal string. For $P=0$ the bound is saturated by
+Kaluza--Klein gravitons. If $s\ne0$, every string of charge $P$ satisfies
+\[
+ \frac{\alpha'm^2}4\ \ge\ \frac{p_5^2}2+\frac{P^2}4-\frac12+\frac{R^2}{4\alpha'},
+\]
+so the charge is subextremal whenever $P^2<R^2/\alpha'-2$. At fixed large
+$R$ only finitely many such $P$ fail.
+\end{prop}
+\begin{proof}
+Momenta are in units $\sqrt{2/\alpha'}$. Without circle winding $p_5$ is the
+same on both sides, so the criterion reads $\alpha'm^2/4\le(P^2+p_5^2)/2$. Let $p_l,p_r$ be the
+$T_1\times T_2$ momenta. Level matching gives
+\[
+ \frac{\alpha'm^2}4=\frac{P^2+p_5^2+p_l^2}2+N_l-1
+ =\frac{p_5^2+p_r^2}2+N_r ,\qquad N_l,N_r\in\Z_{\ge0}.
+\]
+For $s\ne0$ the winding on $T_1$ has length at least $2\pi R$, so
+$p_l^2+p_r^2\ge R^2/\alpha'$. Average the two expressions. For $s=0$ take
+no winding, $N_l=0$ and $N_r=P^2/2-1$, with a nonzero $T_1$ momentum of
+physical length at most $2/(\sqrt3R)$. Its orbit under $g$ contains every
+eigenvalue, so an invariant state exists. The excess is
+$\frac12p_l^2-1\le\alpha'/3R^2-1<0$. For large $P$ and $s\ne0$ take one unit of winding
+and the momentum that nearly cancels it in $p_l$. Then $p_l^2=O(\alpha'/R^2)$,
+and level matching allows $N_l=0$ once $P^2\ge2R^2/\alpha'+O(1)$.
+\end{proof}
+
+So the unwound charges form a sublattice of index three on which the
+bound holds, and the failures grow with $R$. Since a charge in
+$\Lambda\pm W$ forces winding, this failure does not rely on weak
+coupling. Charges with circle winding are discussed in Section~\ref{limits}.
+
+\section{The flux tube}
+
+The rotation $z_1\mapsto\omega z_1$ fixes three points of $T_1$, namely
+$z_f=\frac f3(1+2\omega)\,2\pi R$ for $f\in\F_3$. Each gives a closed flat
+three-manifold in $X$,
+\[
+ D_f=(\{z_f\}\times T_2\times\R)/\langle g\rangle,\qquad
+ \operatorname{vol}D_f=A_2\ell .
+\]
+Its normal bundle in $X$ is a flat line with holonomy $\omega$ along $g$.
+
+\begin{prop}\label{tube}
+{\rm(1)} For $f\ne f'$ the class $[D_f]-[D_{f'}]\in H_3(X;\Z)$ has order
+three. It is dual to $c_1$ of a flat line bundle whose holonomy on both
+generators of $T_1$ is the same primitive cube root of unity.\\
+{\rm(2)} Let $m\in\Lambda$ with $m\cdot W\notin\Z$. A sphere $S^2$ in the
+noncompact space carrying flux $m$ satisfies the integral Bianchi
+identity only if it is pierced by a source of class $\pm([D_f]-[D_{f'}])$,
+either a fivebrane or a core of $E_8$ gauge field with the same class. A
+string of torsion class $s$ and charge $P$ acquires the phase
+$e^{2\pi i\,m\cdot W s}$ around that source, up to phases of the circle
+winding.\\
+{\rm(3)} A fivebrane on $D_f$ has no obstruction from the background
+three-form, and no induced membrane charge.
+\end{prop}
+\begin{proof}
+(1) The divisor $z_f-z_{f'}$ on $T_1$ has degree zero and is a nonzero
+three-torsion point. Its line bundle is flat with the stated holonomy,
+invariant under rotation, and descends to $X$ with a section vanishing on
+$D_f-D_{f'}$. A flat line bundle has torsion $c_1$ given by its holonomy
+on torsion classes. (2) The bundle has characteristic vector
+$c=m\,[S^2]+c_0$ with $c_0$ flat. Its degree-four class $\frac12(c,c)$
+exceeds the vacuum value by $[S^2]\cup(m,c_0)=[S^2]\cup c_1(L_m)$, where
+$L_m$ is flat with holonomy $e^{2\pi i m\cdot W}$ on both generators. The
+class of the source must cancel this. The phase is the linking pairing.
+(3) The three-form field strength on the brane is sourced by a class in
+$H^4(D_f\times\R^3;\Z)=0$. The gauge bundles and $TX$ restricted to $D_f$
+are pulled back from the circle, so their Chern--Simons invariants on
+$D_f$ vanish.
+\end{proof}
+
+Part (3) is where the smooth quotient helps. At the fixed points of the
+six-dimensional orbifold the corresponding class does not vanish
+\cite{two}.
+
+The tube is thus a brane on $D_f$ and an antibrane on $D_{f'}$, extended
+along two noncompact spatial dimensions. A further circle turns it into a
+string in four dimensions. With $2\kappa_{10}^2T_5=(2\pi)^2\alpha'$ its
+tension is $T=2T_5A_2\ell$ up to relative corrections of order $\alpha'/R^2$, and
+\begin{equation}
+ \kappa_5^2T=\frac{(2\pi)^2\alpha'}{A_1}=\frac{2\alpha'}{\sqrt3R^2}.
+ \label{tension}
+\end{equation}
+For $\ell<\pi R$ this is lighter than a single brane on the homologous
+torus (shortest cycle of $T_1$)${}\times T_2$.
+
+\section{Why the tube does not spread}\label{size}
+
+A single fivebrane has a position in the four transverse directions, here
+$x\in\R^2$ and $z_1$, and a position $y$ in the interval of length $\pi\rho$
+between the walls. After wrapping, $y$ has a periodic partner $\sigma$. At a wall it can
+dissolve into an $E_8$ instanton \cite{W,GH,SW}. The instanton moduli,
+apart from the center, form the cone $\mathcal N\subset\e\otimes\C$ of
+minimal nilpotent elements. A point $Z\in\mathcal N$ describes an instanton
+of size $r$ with $|Z|\propto r^2$. The rotation of $z_1$ acts on $Z$ by the
+same phase, since $Z$ is the highest component of an $SU(2)_R$ triplet and
+$SU(2)_R$ is a factor of the transverse $SO(4)$.
+
+On $D_f$ all these fields are sections twisted by the normal rotation and
+by the gauge holonomy at that fibre, which is $v_f=v+fW$ on the first
+wall and $0$ on the second. For a wall with holonomy $u$ let
+\[
+ \delta(u)=\min_{\beta}\ \dist\big(\beta\cdot u\pm\tfrac13,\ \Z\big),
+ \qquad \beta\in\{\text{roots}\}\cup\{0\}.
+\]
+
+\begin{thm}\label{gap}
+Assume H2 and wrap one fivebrane on $D_f$.\\
+{\rm(1)} The brane is pinned: fluctuations of $z_1$ have mass at least the
+smaller of $2\pi/3\ell$ and the lowest nonzero frequency of $T_2$.\\
+{\rm(2)} At a wall with holonomy $u$ there is a massless size mode if and only if
+$\delta(u)=0$. Otherwise a small instanton of constant size $r$ costs at least
+$c\,\lambda\,r^2\,T_5A_2\ell$ more than the brane, where $c>0$ is universal and
+$\lambda$ is the smaller of $(2\pi\delta/\ell)^2$ and the lowest nonzero
+eigenvalue of the Laplacian on $T_2$.
+\end{thm}
+\begin{proof}
+(1) A twisted section satisfies $z_1(s+\ell)=\omega z_1(s)$ when constant
+along $T_2$. (2) A zero mode is a constant $Z\in\mathcal N$ with
+$\omega\,\mathrm{Ad}(e^{2\pi iu})Z=Z$, or with $\bar\omega$ for the other
+orientation. The operator $\mathrm{Ad}$ is diagonal on root vectors. If an
+eigenspace is nonzero it contains a root vector, which is minimal
+nilpotent. Cartan elements have eigenvalue one and never satisfy the
+equation. Suppose $\delta>0$ and let the instanton moduli $\phi$ vary over
+$D_f$. Then $Z(\phi)$ is a section of a flat bundle whose twist has all
+eigenphases at distance at least $\delta$ from integers. Expanding in
+eigenmodes, $\int|dZ|^2\ge\lambda\int|Z|^2$. Since $|Z|$ is quadratic in the
+distance $r$ from the apex, $|dZ|\le C r|d\phi|$. The energy excess, a constant
+times $T_5\int|d\phi|^2$, is therefore at least a constant times
+$T_5\lambda\int r^4/\max r^2$.
+\end{proof}
+
+\paragraph{Check in type I.} For gauge group $\mathrm{Spin}(32)/\Z_2$ the
+criterion follows from open strings. The type I five-brane has gauge group
+$Sp(1)$, whose holonomy $\pm\alpha$ along $g$ is free. The scalars of the 5--9 strings
+are a doublet of $SU(2)_R$, so the normal rotation gives them phase
+$\pm\frac16$. One with phase $+\frac16$ and $Sp(1)$ charge $\pm$ is massless
+if $\pm\alpha+\epsilon u_j\equiv-\frac16$ for some sign $\epsilon$. The $Sp(1)$ potential vanishes away from the
+origin only if fields of both charges condense in orthogonal gauge
+directions. That needs $\epsilon u_j+\epsilon'u_k\equiv-\frac13$ with $j\ne k$, which is
+$\beta\cdot u\equiv-\frac13$ for the root $\beta=\epsilon e_j+\epsilon'e_k$.
+
+The gap has a stronger consequence, valid at every size.
+
+\begin{thm}\label{none}
+Suppose $\delta(v+fW)>0$ for all three $f$ on the first wall. Then no smooth
+$E_8$ field on the first wall, equal to the vacuum at infinity in $x$ and with
+charge $q=\pm1$ on $\R^2\times T_1$, has energy equal to $T_5A_2\ell$. The
+same holds on the second wall for any $a$.
+\end{thm}
+\begin{proof}
+The Bogomolny bound is $E\ge|q|\,T_5A_2\ell$. Equality forces $F$ to be
+self-dual or anti-self-dual on $\R^2\times T_1$ and to vanish in all other
+components. In a gauge with $A_s=A_{z_2}=0$ on the cover, $A$ is then
+independent of $s$ and $z_2$, and it is carried to itself by $z_1\mapsto\omega z_1$ and a
+gauge transformation $\gamma$. Applying this three times, $A$ commutes with
+a covariantly constant element conjugate to $e^{2\pi i\cdot3v}$. It reduces
+to the centralizer $K$ of that element, which is connected. A root $\beta$ of $K$ has
+$3\beta\cdot v\in\Z$. The gap excludes $\beta\cdot v\equiv\pm\frac13$, so
+$\beta\cdot v\in\Z$. The gaps at $f=1,2$ then exclude $\beta\cdot W\notin\Z$.
+Hence $e^{2\pi iv}$ and $e^{2\pi iW}$ are central in $K$.
+
+The Abelian part of $F$ is a square-integrable harmonic two-form on
+$\R^2\times T_1$, hence zero. At the fixed points $\gamma$ is a cube root of a central element. Such
+roots form finitely many conjugacy classes in $K$, so $\gamma$ is constant along $x$ up to
+conjugation, and it is central at infinity. It is therefore trivial in the
+adjoint group. The adjoint $K$-bundle descends to $\R^2\times(T_1/\Z_3)$,
+topologically $\R^2\times S^2$, trivialized at infinity. Its 't Hooft class
+has no component on $S^2$, so its instanton number is an integer $q'$ and
+$q=3q'$. This contradicts $q=\pm1$. On the second wall $v=W=0$ and $K=E_8$.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{3}{c}{Massless size modes} & \\
+Holonomy & $f=0$ & $f=1$ & $f=2$ & Smallest $\delta$\\
+\midrule
+wall 1, $a=0$ & 57 & 84 & 84 & 0\\
+wall 1, $v$ as in \eqref{v} & 0 & 0 & 0 & 1/15\\
+wall 2 & 0 & 0 & 0 & 1/3\\
+\bottomrule
+\end{tabular}
+\caption{Number of root vectors solving the zero-mode equation for one orientation.}
+\label{modes}
+\end{table}
+
+The gap is positive on an open dense set of $a$. An exact example is
+\begin{equation}
+ v=\tfrac1{10}(-11,-9,-13,7,3,1,9,1),\label{v}
+\end{equation}
+for which $\beta\cdot v\in\frac15\Z$ for every root and all three gaps equal
+$\frac1{15}$. The surviving algebra is
+$\mathfrak{so}(10)\oplus\mathfrak{su}(3)\oplus\mathfrak u(1)$ from the first
+$E_8$. Table~\ref{modes} also shows the source of the earlier negative result.
+At $a=0$ the first wall has free size modes at every fibre.
+
+\paragraph{Lattice test.} The sign of the size energy can be tested without
+H2. We extended the lattice code of~\cite{end} by the circle direction, for the
+$SU(2)$ of one root and with the twisted boundary condition. The action is
+over-improved, which favours spreading. On a torus of side 18 lattice units the
+peak energy density of the pair after 50, 100 and 200 sweeps is $1.9$, $1.4$ and
+$0.6$ without a gap. With a circle holonomy that adds phase $t=\frac16$ to this root, and $\ell=3$, it is $2.3$, $2.9$ and $5.6$. The first
+run ends as uniform flux. The second collapses towards zero size until the
+instantons drop below the lattice spacing and are lost, a known artifact. At
+side 24 the total energy reaches $2.01$ before this happens, where two branes
+have energy $2$. At side 12 both runs spread. There the smallest lattice
+instanton with its twist energy costs about as much as Abelian flux of the same width, so that
+size does not test the trap. With $r$ read from the peak density, the twist
+energy on the two larger tori is $0.7$ to $0.9$ of the expected
+$(\pi t/\ell)^2r^2$ per brane.
+
+\section{The pair}
+
+Massless exchange between parallel branes of opposite charge gives, per
+unit worldvolume of the cover,
+\begin{equation}
+ U=-2(2\kappa^2)T_5^2\,G,\label{U}
+\end{equation}
+where $-\nabla^2G=\delta$ in the transverse space. Gravity and the form
+field contribute equally. For equal charges they cancel.
+
+\begin{thm}[Weak coupling]\label{weak}
+Fix the ratios $R:\ell:\sqrt{A_2}$ and a modulus $a$ with positive gaps on the
+first wall. For $R^2/\alpha'$ large the pair $D_f\cup\Db_{f'}$ at a common
+point $x$ is a classical local minimum of the energy, up to translations
+and the compact moduli $y,\sigma$ of the two branes.
+\end{thm}
+\begin{proof}
+At leading order the branes are independent and individually supersymmetric.
+By Theorem~\ref{gap} their massless modes are $x$, $y$ and $\sigma$, and the
+other modes have mass squared of order $1/R^2$. The interval and
+the periodic scalar are compact, and there is no Higgs branch at either end.
+The vacuum has no other modes that couple linearly except bulk moduli,
+treated below. Interactions are suppressed by $\alpha'/R^2$, so their
+effect on the gapped modes, of order $\alpha'/R^4$, cannot change a sign.
+In the relative position $x$ the function $G$ has its strict maximum at $x=0$,
+as the heat kernel shows, so $U$ binds the pair. At large $|x|$ the
+attraction grows logarithmically, because each brane alone is a vortex of
+the $B$-field period on $T_1$.
+\end{proof}
+
+The tube also sources the dilaton and the volume of $T_1$. In codimension
+two these run logarithmically, by a relative amount
+$(4\pi\alpha'/A_1)\log(r/R)$. The static description is therefore valid
+up to lengths
+\[
+ L\ll R\,\exp\!\Big(\frac{A_1}{4\pi\alpha'}\Big)
+ =R\,\exp\!\Big(\frac{\sqrt3\,\pi}2\frac{R^2}{\alpha'}\Big).
+\]
+This agrees with the capacity theorem of~\cite{cap}, which forbids an
+infinitely long tube of this type with bounded dilaton.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=.92,every node/.style={font=\small}]
+ \draw[thick] (0,0) ellipse (1.75 and 1.15);
+ \fill (-1.0,-.25) circle (2.6pt) node[below=3pt]{$D_f$};
+ \draw[thick,fill=white] (1.0,-.25) circle (2.6pt) node[below=3pt]{$\Db_{f'}$};
+ \fill[gray] (0,.62) circle (1.6pt) node[right=1pt,gray]{$z_{f''}$};
+ \draw[dashed] (-.88,-.25)--(.88,-.25);
+ \node at (0,-1.65){$T_1/\Z_3$: pinned at fixed points};
+ \begin{scope}[xshift=4.9cm,yshift=-1.05cm]
+  \draw[->] (0,0)--(5.3,0) node[right]{$y$};
+  \draw[very thick] (0,-.1)--(0,2.2);
+  \node[left] at (0,1.9){$V$};
+  \draw[thick,domain=0:4.8,samples=80] plot (\x,{.35+.75*(1-cos(\x*75))});
+  \draw[very thick] (4.8,-.1)--(4.8,2.2);
+  \node[below] at (0,-.05){wall 1};
+  \node[below] at (4.8,-.05){wall 2};
+  \fill (4.8,.35) circle (2.4pt);
+  \node[below] at (0,-.5){free size modes};
+  \node[below] at (4.8,-.5){no size modes};
+ \end{scope}
+\end{tikzpicture}
+\caption{Left: the two branes sit at different fixed points and cannot move
+towards each other. Right: the common position of the pair on the interval, schematic, in the
+regime of Theorem~\ref{strong}.}\label{fig}
+\end{figure}
+
+\begin{thm}[Eleven dimensions, RR holonomies]\label{strong}
+Let $a=0$ and let $R,\ell,\sqrt{A_2},\rho$ be large in eleven-dimensional
+Planck units. To leading order the potential for the interval positions is
+\[
+ V(y_1,y_2)=-C\big[g(y_1-y_2)+g(y_1+y_2)\big],\qquad C>0,
+\]
+with $g$ even, of period $2\pi\rho$, and strictly decreasing on
+$[0,\pi\rho]$. It has exactly two local minima: both branes on wall 1, or
+both on wall 2. At wall 2 the pair is a classical local minimum in the
+sense of Theorem~\ref{weak}, with $y_1,y_2$ also fixed.
+\end{thm}
+\begin{proof}
+Use the double cover of the interval. The reflection preserves the charge
+of a fivebrane parallel to the walls, so each brane attracts the other and its
+image, and is neutral to its own image. This gives $V$ with
+$g(y)=\int_0^\infty K_t^{\R^2}(0)\,K_t^{T_1}(z_f-z_{f'})\,K_t^{S^1}(y)\,dt$,
+after subtraction of a constant. The circle heat kernel is strictly
+decreasing up to the antipode. Hence $V\ge-2Cg(0)$, with equality exactly when $y_1=y_2$
+and $y_1+y_2\in\{0,2\pi\rho\}$. At any critical point $g'(y_1-y_2)=g'(y_1+y_2)=0$, and the remaining ones
+are a saddle and maxima. Wall 2 has trivial holonomy, so Theorems~\ref{gap}
+and~\ref{none} apply there. The mutual attraction also pulls the pinned coordinates
+towards each other. Its size relative to the twist mass squared is $0.13\,(l_{11}/R)^3$
+for $\ell=\rho=R$, so pinning wins.
+\end{proof}
+
+At wall 1 with $a=0$ the size modes are free and the earlier spreading
+applies. In the eleven-dimensional regime the failure at wound charges
+persists, since they still require a membrane stretched along $T_1$. We do
+not claim the bound at the unwound charges there, where H1 is untested.
+
+\section{Monopoles, linear potential, lifetime}
+
+\begin{prop}\label{end}
+Let $m\in\Lambda$ with $m\cdot W\notin\Z$. There is a classical configuration
+in which the tube of Section 3 ends and flux $m$ spreads out from the end.
+The core of the end has finite energy, per unit length in five dimensions.
+\end{prop}
+\begin{proof}
+Surround the end by a sphere $S^2$ pierced once by the tube. Near the
+puncture bring the two branes to the first wall and replace them by smooth
+small instantons, at finite cost. The resulting bundle on $S^2\times X$ has flux $m$ away
+from the puncture. Its degree-four class is that of the vacuum by
+Proposition~\ref{tube}. Bundles with group $E_8$ over a
+complex of dimension at most 15 are classified by this class. The bundle
+is therefore the pullback of the vacuum bundle and extends over the ball. Smooth fields on
+a compact region have finite energy.
+\end{proof}
+
+These are the confined monopoles. Reduce on a further circle of radius $R'$.
+A monopole of core mass $M$ and its antiparticle at distance $L$ then have
+energy $2\pi R'T\,L+2M$, up to small corrections, in the range of $L$ above.
+Their phases $e^{2\pi im\cdot P}$ are trivial exactly on the unwound charges.
+So on strings without circle winding the dual of the confined magnetic
+lattice is the superextremal sublattice of Proposition~\ref{charges}. This is
+the inclusion proposed in~\cite[Eq.~(55)]{RR}, now with a physical carrier.
+
+\paragraph{Lifetime.} To decay, the tube must open a hole, by producing
+these monopoles, by growing an instanton over the barrier, or by joining
+the branes. In the leading classical system, $E_8$ Yang--Mills theory with
+fivebranes on flat space, all lengths can be rescaled, and every Euclidean
+action scales as (length)${}^6$. For a fixed shape,
+\[
+ S_{\rm bounce}=\frac{s}{g_s^2}\Big(\frac{R^2}{\alpha'}\Big)^3
+ \quad\text{or}\quad s'\Big(\frac R{l_{11}}\Big)^6
+\]
+in the two regimes, with $s,s'>0$ because the starting point is a local
+minimum. The lifetime is exponentially long at weak coupling and large
+volume. We have not computed $s$ or $s'$.
+
+\section{Consequences and limits}\label{limits}
+
+\paragraph{Tension against violation.} The lightest wound string has mass
+$m_W=R/\alpha'$ at large $R$. By \eqref{tension}
+$\kappa_5^2T\cdot\alpha'm_W^2=2/\sqrt3$, so tubes become light in Planck units
+as the violation grows. RR estimated a tension that does not vanish in this limit, for a
+vortex wrapping all of $T^4$, and asked whether light tubes can occur. The
+wrapped fivebrane is a lighter candidate. The photon lost to the twist has
+mass $m_\gamma=2\pi/3\ell$. Including the brane on the homologous torus for
+$\ell>\pi R$,
+\[
+ \frac{m_W\,\kappa_5^2T}{m_\gamma}=\min\Big(\frac{\sqrt3\,\ell}{\pi R},\sqrt3\Big)
+ \le\sqrt3<\frac{16}7 .
+\]
+For comparison, the analogous product with the mass splitting in the circle
+example of~\cite[Sec.~3.3]{E} is at most $2(D-2)/(D-3)$, which is $16/7$ at
+$D=10$. Here the splitting itself is zero, since only finitely many sites fail at fixed $R$. This is a counterexample to the suggestion
+in~\cite{stab} that long-lived tubes require a nonzero splitting.
+
+\paragraph{The RR orbifold.} We do not prove that the tube survives $\ell\to0$.
+Two facts support it. First, the brane on a single fibre is supersymmetric,
+with tension fixed by its volume. Second, after a small resolution of $T^4/\Z_3$ the
+fibre becomes a rational curve with normal bundle $\mathcal O(-2)$, which
+is rigid. On a wall with trivial bundle its size modes would be sections of
+$\mathcal O(-2)\otimes\e$, and there are none. The unresolved issue is the
+state of the fivebrane at the fixed points.
+
+\paragraph{W24.} The same count gives a different answer in the
+four-dimensional $T^6/\Z_3$ model. On each of the 39 fibres, both walls have between 9 and 30 free
+size modes. This mechanism then gives no trap at either wall, and the
+earlier evidence against long-lived tubes there stands.
+
+\paragraph{Other charges.} Charges with circle winding and $p_R^2>p_L^2$ can fail by a
+relative amount of order $\alpha'/R^2$, when $P\cdot W\notin\Z$ forces a small
+momentum on $T_1$. The tubes here do not detect them. At small $R$ the
+momentum-type failures are large. We expect the same construction in the
+T-dual frame, but have not checked its gaps. Intermediate radii are not
+controlled.
+
+\paragraph{What to check first.} Theorem~\ref{gap}(2) and
+Theorem~\ref{weak} rest on the low-energy theory of one fivebrane wrapped
+on a flat three-manifold with a normal twist. Twisted $E_8$ fivebranes on
+three-tori can have extra vacua \cite{KS}. Here the holonomies on $D_f$
+commute and lie in one torus, so we do not expect any, but an independent
+derivation would be the most useful test.
+
+\paragraph{Relation to earlier work.} That minimal monopole charges are
+multiples of the Dirac unit in such models goes back to Wen and
+Witten~\cite{WW}. Branes on torsion cycles as Aharonov--Bohm strings are
+standard, see~\cite{BG} and Polchinski's discussion of when such strings can
+spread~\cite{P}. Long-lived confining tubes were already found in other
+string vacua in~\cite{E}, including tubes from wrapped fivebranes. New here, as far as a limited search shows, are the
+identification of a tube in the Wilson-line class of~\cite{RR}, the pinning
+and gap criterion, and Theorem~\ref{none}.
+
+\paragraph{Provenance.} AI-generated research draft. The repository contains
+two scripts that test the lattice data, homology and potential by different
+methods, \texttt{check\_w17\_torsion.py} and
+\texttt{audit\_w17\_torsion.py}. The first also searches the spectrum at
+sample charges. They do not verify H1--H3. No external review is implied.
+
+\raggedright
+\begin{thebibliography}{99}\small\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+\bibitem{E} M.~Etheredge, B.~Heidenreich, N.~Pittman, S.~Rauch, M.~Reece and
+T.~Rudelius, \emph{Confined monopoles and failure of the Lattice Weak Gravity
+Conjecture}, JHEP 10 (2025) 186, \arx{2502.14951}.
+\bibitem{RR} M.~Reece and T.~Rudelius, \emph{Nonabelian Lattice Weak Gravity
+Conjecture and monopole confinement}, JHEP 11 (2026) 222, \arx{2603.04494}.
+\bibitem{HRR} B.~Heidenreich, M.~Reece and T.~Rudelius, \emph{Evidence for a
+sublattice weak gravity conjecture}, JHEP 08 (2017) 025, \arx{1606.08437}.
+\bibitem{WW} X.-G.~Wen and E.~Witten, \emph{Electric and magnetic charges in
+superstring models}, Nucl. Phys. B 261 (1985) 651--677.
+\bibitem{BG} M.~Berasaluce-Gonz\'alez et al., \emph{Non-Abelian discrete gauge
+symmetries in 4d string models}, \arx{1206.2383}.
+\bibitem{P} J.~Polchinski, \emph{Open heterotic strings}, \arx{hep-th/0510033}.
+\bibitem{W} E.~Witten, \emph{Small instantons in string theory},
+\arx{hep-th/9511030}.
+\bibitem{GH} O.~Ganor and A.~Hanany, \emph{Small $E_8$ instantons and
+tensionless non-critical strings}, \arx{hep-th/9602120}.
+\bibitem{SW} N.~Seiberg and E.~Witten, \emph{Comments on string dynamics in
+six dimensions}, \arx{hep-th/9603003}.
+\bibitem{KS} A.~Keurentjes and S.~Sethi, \emph{Twisting $E_8$ five-branes},
+\arx{hep-th/0205162}.
+\bibitem{two} Long Mathematics, \emph{Wrapped fivebranes and local anomaly
+matching in heterotic orbifolds}, research draft (2026),
+\href{https://github.com/long-mathematics/swampland-conjectures}{repository}.
+\bibitem{cap} Long Mathematics, \emph{A capacity obstruction to static
+heterotic flux tubes}, research note (2026), same repository.
+\bibitem{end} Long Mathematics, W17 endpoint note, same repository.
+\bibitem{stab} Long Mathematics, W17 stability note, same repository.
+\end{thebibliography}
+\end{document}

@@ -2,6 +2,8 @@
 
 Research note, 21 December 2026. AI-generated; internal audit only, no external review. [Exact checks](check_w17_stability.py) · [Simulation output](w17-tube-output.txt) · Builds on [W17-ENDPOINTS.md](W17-ENDPOINTS.md).
 
+> **Update, 26 December.** The [torsion fivebrane note](papers/w17-torsion-fivebranes.pdf) finds a long-lived tube in a smooth relative of the Reece–Rudelius model whose splitting is zero. Proposition 3 below needs a massless size mode, which depends on the holonomies at the brane. The suggestion in §6 is therefore withdrawn. The results for W24 stand. [Audit](W17-TORSION-AUDIT.md).
+
 **Strong form tested.** *Whenever the lattice WGC fails at a charge $q$, there is a long-lived flux tube ending on a fractional monopole $m$ with $m\cdot q\notin\mathbb Z$.* The published papers present a pattern and do not state it this sharply.
 
 **Result.** In the Reece–Rudelius $T^4/\mathbb Z_3$ model and in W24, at large radius:
@@ -81,6 +83,6 @@ The strong form could still survive in these models through any of the following
 
 ## 6. What this suggests
 
-In these vacua the WGC deficit is finite at each radius and the sublattice splitting $m_{\rm split}$ vanishes, as Reece and Rudelius note. The examples with robust tubes in [2502.14951](https://arxiv.org/abs/2502.14951) have $m_{\rm split}>0$. A natural corrected statement is that long-lived confining tubes accompany **nonzero splitting**, meaning violations at arbitrarily large charge, and not isolated violations. This is a proposal, not a result.
+In these vacua the WGC deficit is finite at each radius and the sublattice splitting $m_{\rm split}$ vanishes, as Reece and Rudelius note. The examples with robust tubes in [2502.14951](https://arxiv.org/abs/2502.14951) have $m_{\rm split}>0$. A natural corrected statement is that long-lived confining tubes accompany **nonzero splitting**, meaning violations at arbitrarily large charge, and not isolated violations. This is a proposal, not a result. *It is contradicted by the example in the update above.*
 
 Next steps: determine the effective C-field on $\mathbb C^3/\mathbb Z_3$ and $\mathbb C^2/\mathbb Z_3$, and replace the simulation by a proof that the four-dimensional problem has no compact local minimum.

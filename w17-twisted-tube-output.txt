@@ -1,0 +1,190 @@
+# Output of w17_twisted_tube.c, quoted in papers/w17-torsion-fivebranes.tex and W17-TORSION-AUDIT.md
+# Control runs with t0=0 use w17_tube_lattice.c (mode 1, EPS=-1) for N=18, 24.
+
+## N=12 ell=2 control
+pair formed in disc r0=4.0 after 1650 sweeps: E=2.0940 rms=2.05
+release: N=12 NT=22 Ns=3 ell=2.00 t0=0.0000 delta=0.0000 eps=-1 rho=8.5 uniform flux E=0.549
+  sweep 0 E=2.0940 twist part=0.0000 rms=2.05 core=0.920
+  sweep 10 E=1.8939 twist part=0.0005 rms=1.95 core=0.914
+  sweep 30 E=1.7687 twist part=0.0004 rms=2.12 core=0.750
+  sweep 50 E=1.6508 twist part=0.0005 rms=2.34 core=0.516
+  sweep 100 E=1.2599 twist part=0.0006 rms=3.11 core=0.136
+  sweep 150 E=0.8702 twist part=0.0005 rms=4.16 core=0.027
+  sweep 200 E=0.6691 twist part=0.0002 rms=5.11 core=0.006
+
+## N=12 ell=2 delta=1/6, box too small
+pair formed in disc r0=4.0 after 1650 sweeps: E=2.0940 rms=2.05
+release: N=12 NT=22 Ns=3 ell=2.00 t0=0.1667 delta=0.1667 eps=-1 rho=8.5 uniform flux E=0.549
+  sweep 0 E=6.0369 twist part=3.9429 rms=2.07 core=0.923
+  sweep 10 E=2.6162 twist part=0.7029 rms=2.03 core=0.735
+  sweep 30 E=2.3085 twist part=0.5391 rms=2.28 core=0.637
+  sweep 50 E=2.2401 twist part=0.5428 rms=2.53 core=0.524
+  sweep 100 E=2.0593 twist part=0.5950 rms=3.04 core=0.234
+  sweep 150 E=1.5647 twist part=0.5260 rms=3.73 core=0.053
+  sweep 200 E=0.8224 twist part=0.1762 rms=4.93 core=0.008
+
+## N=12 ell=1 delta=1/6, box too small
+pair formed in disc r0=4.0 after 1650 sweeps: E=2.0940 rms=2.05
+release: N=12 NT=22 Ns=2 ell=1.00 t0=0.1667 delta=0.1667 eps=-1 rho=8.5 uniform flux E=0.549
+  sweep 0 E=17.6662 twist part=15.5722 rms=2.08 core=0.931
+  sweep 10 E=4.6494 twist part=2.4310 rms=1.96 core=0.395
+  sweep 30 E=3.6185 twist part=1.8183 rms=2.40 core=0.228
+  sweep 50 E=2.8278 twist part=1.4075 rms=2.91 core=0.187
+  sweep 100 E=0.7664 twist part=0.1227 rms=4.90 core=0.007
+  sweep 150 E=0.5896 twist part=0.0175 rms=5.56 core=0.002
+  sweep 200 E=0.5682 twist part=0.0026 rms=5.81 core=0.002
+  sweep 250 E=0.5654 twist part=0.0004 rms=5.89 core=0.002
+  sweep 300 E=0.5650 twist part=0.0001 rms=5.91 core=0.002
+  sweep 350 E=0.5650 twist part=0.0000 rms=5.92 core=0.002
+  sweep 400 E=0.5650 twist part=0.0000 rms=5.92 core=0.002
+  sweep 450 E=0.5650 twist part=0.0000 rms=5.92 core=0.002
+  sweep 500 E=0.5650 twist part=0.0000 rms=5.92 core=0.002
+  sweep 550 E=0.5650 twist part=0.0000 rms=5.92 core=0.002
+  sweep 600 E=0.5650 twist part=0.0000 rms=5.92 core=0.002
+  sweep 650 E=0.5650 twist part=0.0000 rms=5.92 core=0.002
+  sweep 700 E=0.5650 twist part=0.0000 rms=5.92 core=0.002
+
+## N=18 control
+N=18 NT=24 A=280.6 abelian solenoid r0=5.0 E=3.5012 (continuum uniform A/S=3.5726) symdev=7.5e-16
+  disc sweep 50 E=3.3046 rms=3.64 emax=0.012
+  disc sweep 100 E=3.3044 rms=3.64 emax=0.012
+  disc sweep 150 E=3.3043 rms=3.64 emax=0.012
+  disc sweep 200 E=3.3041 rms=3.64 emax=0.012
+  disc sweep 250 E=3.3035 rms=3.64 emax=0.012
+  disc sweep 300 E=3.3021 rms=3.64 emax=0.012
+  disc sweep 350 E=3.2985 rms=3.64 emax=0.012
+  disc sweep 400 E=3.2899 rms=3.64 emax=0.012
+  disc sweep 450 E=3.2693 rms=3.64 emax=0.012
+  disc sweep 500 E=3.2236 rms=3.62 emax=0.012
+  disc sweep 550 E=3.1341 rms=3.60 emax=0.013
+  disc sweep 600 E=2.9923 rms=3.55 emax=0.018
+  disc sweep 650 E=2.8153 rms=3.46 emax=0.030
+  disc sweep 700 E=2.6283 rms=3.32 emax=0.055
+  disc sweep 750 E=2.4536 rms=3.13 emax=0.106
+  disc sweep 800 E=2.3166 rms=2.90 emax=0.201
+  disc sweep 850 E=2.2281 rms=2.66 emax=0.353
+  disc sweep 900 E=2.1785 rms=2.45 emax=0.558
+  disc sweep 950 E=2.1526 rms=2.27 emax=0.795
+  disc sweep 1000 E=2.1395 rms=2.14 emax=1.038
+  disc sweep 1050 E=2.1328 rms=2.05 emax=1.266
+  disc sweep 1100 E=2.1294 rms=1.98 emax=1.467
+  disc sweep 1150 E=2.1276 rms=1.92 emax=1.638
+  disc sweep 1200 E=2.1266 rms=1.89 emax=1.779
+  disc sweep 1250 E=2.1260 rms=1.86 emax=1.894
+  disc sweep 1300 E=2.1257 rms=1.84 emax=1.987
+  disc sweep 1350 E=2.1255 rms=1.82 emax=2.062
+  disc sweep 1400 E=2.1254 rms=1.81 emax=2.123
+  disc sweep 1450 E=2.1254 rms=1.80 emax=2.171
+  disc sweep 1500 E=2.1253 rms=1.79 emax=2.210
+  disc sweep 1550 E=2.1253 rms=1.78 emax=2.241
+  disc sweep 1600 E=2.1253 rms=1.78 emax=2.267
+min in disc r0=5.0: sweeps=1600 E=2.1253 rms=1.78 emax=2.267
+release rho=9.5 sweep=1 E=2.1114 rms=1.74 emax=2.267
+release rho=9.5 sweep=2 E=2.1048 rms=1.72 emax=2.267
+release rho=9.5 sweep=3 E=2.1004 rms=1.72 emax=2.268
+release rho=9.5 sweep=4 E=2.0969 rms=1.72 emax=2.268
+release rho=9.5 sweep=5 E=2.0941 rms=1.71 emax=2.268
+release rho=9.5 sweep=6 E=2.0916 rms=1.71 emax=2.269
+release rho=9.5 sweep=7 E=2.0894 rms=1.71 emax=2.269
+release rho=9.5 sweep=8 E=2.0874 rms=1.71 emax=2.269
+release rho=9.5 sweep=9 E=2.0857 rms=1.72 emax=2.268
+release rho=9.5 sweep=10 E=2.0839 rms=1.72 emax=2.268
+release rho=9.5 sweep=21 E=2.0719 rms=1.74 emax=2.234
+release rho=9.5 sweep=51 E=2.0532 rms=1.85 emax=1.945
+release rho=9.5 sweep=100 E=2.0256 rms=2.05 emax=1.384
+release rho=9.5 sweep=200 E=1.9553 rms=2.49 emax=0.637
+release rho=9.5 sweep=300 E=1.8426 rms=3.06 emax=0.259
+release rho=9.5 sweep=400 E=1.6437 rms=3.85 emax=0.083
+release rho=9.5 sweep=500 E=1.3653 rms=4.89 emax=0.020
+release rho=9.5 sweep=600 E=1.1518 rms=5.84 emax=0.005
+release rho=9.5 sweep=700 E=1.0560 rms=6.35 emax=0.002
+release rho=9.5 sweep=800 E=1.0179 rms=6.56 emax=0.001
+release rho=9.5 sweep=900 E=1.0019 rms=6.64 emax=0.001
+release rho=9.5 sweep=1000 E=0.9949 rms=6.68 emax=0.001
+
+## N=18 ell=3 delta=1/6
+pair formed in disc r0=5.0 after 1600 sweeps: E=2.1253 rms=1.78
+release: N=18 NT=24 Ns=2 ell=3.00 t0=0.1667 delta=0.1667 eps=-1 rho=9.5 uniform flux E=0.990
+  sweep 0 E=8.1951 twist part=6.0698 rms=2.37 core=2.274
+  sweep 10 E=2.6981 twist part=0.5928 rms=2.11 core=2.035
+  sweep 30 E=2.2944 twist part=0.2253 rms=2.02 core=2.151
+  sweep 50 E=2.2614 twist part=0.1919 rms=2.01 core=2.338
+  sweep 100 E=2.2471 twist part=0.1660 rms=1.90 core=2.887
+  sweep 150 E=2.2382 twist part=0.1463 rms=1.76 core=3.707
+  sweep 200 E=2.2227 twist part=0.1229 rms=1.61 core=5.571
+  sweep 250 E=0.0527 twist part=0.0162 rms=4.45 core=0.002
+  sweep 300 E=0.0036 twist part=0.0022 rms=6.45 core=0.000
+  sweep 350 E=0.0006 twist part=0.0004 rms=6.98 core=0.000
+
+## N=18 ell=2 added phase t0=1/5 (gaps 2/15 and 1/5 at the two fibres)
+pair formed in disc r0=5.0 after 1600 sweeps: E=2.1253 rms=1.78
+release: N=18 NT=24 Ns=2 ell=2.00 t0=0.2000 delta=0.1333 eps=-1 rho=9.5 uniform flux E=0.990
+  sweep 0 E=21.5936 twist part=19.4683 rms=2.48 core=2.290
+  sweep 10 E=4.2916 twist part=2.0005 rms=2.32 core=1.581
+  sweep 30 E=2.8474 twist part=0.7474 rms=2.35 core=1.904
+  sweep 50 E=2.6180 twist part=0.5121 rms=2.28 core=2.947
+  sweep 100 E=0.2752 twist part=0.1096 rms=4.06 core=0.088
+  sweep 150 E=0.0181 twist part=0.0148 rms=6.97 core=0.000
+  sweep 200 E=0.0036 twist part=0.0033 rms=7.21 core=0.000
+  sweep 250 E=0.0008 twist part=0.0007 rms=7.29 core=0.000
+
+## N=24 control, stopped at 500 sweeps
+N=24 NT=28 A=498.8 abelian solenoid r0=5.5 E=5.3124 (continuum uniform A/S=5.2490) symdev=8.5e-16
+  disc sweep 50 E=5.2591 rms=3.81 emax=0.009
+  disc sweep 100 E=5.2586 rms=3.81 emax=0.009
+  disc sweep 150 E=5.2575 rms=3.81 emax=0.009
+  disc sweep 200 E=5.2542 rms=3.81 emax=0.009
+  disc sweep 250 E=5.2440 rms=3.81 emax=0.009
+  disc sweep 300 E=5.2125 rms=3.81 emax=0.009
+  disc sweep 350 E=5.1200 rms=3.81 emax=0.009
+  disc sweep 400 E=4.8811 rms=3.79 emax=0.010
+  disc sweep 450 E=4.4090 rms=3.75 emax=0.013
+  disc sweep 500 E=3.7532 rms=3.65 emax=0.025
+  disc sweep 550 E=3.0741 rms=3.46 emax=0.058
+  disc sweep 600 E=2.5763 rms=3.16 emax=0.145
+  disc sweep 650 E=2.3259 rms=2.81 emax=0.318
+  disc sweep 700 E=2.2226 rms=2.51 emax=0.579
+  disc sweep 750 E=2.1813 rms=2.30 emax=0.891
+  disc sweep 800 E=2.1641 rms=2.15 emax=1.208
+  disc sweep 850 E=2.1566 rms=2.04 emax=1.496
+  disc sweep 900 E=2.1532 rms=1.97 emax=1.742
+  disc sweep 950 E=2.1515 rms=1.92 emax=1.946
+  disc sweep 1000 E=2.1506 rms=1.89 emax=2.111
+  disc sweep 1050 E=2.1501 rms=1.86 emax=2.245
+  disc sweep 1100 E=2.1499 rms=1.84 emax=2.353
+  disc sweep 1150 E=2.1497 rms=1.83 emax=2.441
+  disc sweep 1200 E=2.1496 rms=1.81 emax=2.514
+  disc sweep 1250 E=2.1495 rms=1.81 emax=2.573
+  disc sweep 1300 E=2.1495 rms=1.80 emax=2.623
+  disc sweep 1350 E=2.1495 rms=1.79 emax=2.664
+  disc sweep 1400 E=2.1495 rms=1.79 emax=2.699
+min in disc r0=5.5: sweeps=1400 E=2.1495 rms=1.79 emax=2.699
+release rho=11.5 sweep=1 E=2.1264 rms=1.70 emax=2.700
+release rho=11.5 sweep=2 E=2.1200 rms=1.68 emax=2.700
+release rho=11.5 sweep=3 E=2.1164 rms=1.67 emax=2.701
+release rho=11.5 sweep=4 E=2.1137 rms=1.67 emax=2.701
+release rho=11.5 sweep=5 E=2.1117 rms=1.66 emax=2.702
+release rho=11.5 sweep=6 E=2.1099 rms=1.66 emax=2.703
+release rho=11.5 sweep=7 E=2.1085 rms=1.66 emax=2.703
+release rho=11.5 sweep=8 E=2.1072 rms=1.66 emax=2.703
+release rho=11.5 sweep=9 E=2.1061 rms=1.66 emax=2.704
+release rho=11.5 sweep=10 E=2.1049 rms=1.66 emax=2.704
+release rho=11.5 sweep=21 E=2.0977 rms=1.68 emax=2.691
+release rho=11.5 sweep=51 E=2.0877 rms=1.74 emax=2.493
+release rho=11.5 sweep=100 E=2.0760 rms=1.86 emax=2.025
+release rho=11.5 sweep=200 E=2.0545 rms=2.11 emax=1.298
+release rho=11.5 sweep=300 E=2.0349 rms=2.36 emax=0.872
+release rho=11.5 sweep=400 E=2.0157 rms=2.60 emax=0.605
+release rho=11.5 sweep=500 E=1.9953 rms=2.85 emax=0.424
+
+## N=24 ell=2 delta=1/6
+pair formed in disc r0=5.5 after 1400 sweeps: E=2.1495 rms=1.79
+release: N=24 NT=28 Ns=2 ell=2.00 t0=0.1667 delta=0.1667 eps=-1 rho=11.5 uniform flux E=1.201
+  sweep 0 E=29.3102 twist part=27.1608 rms=2.69 core=2.708
+  sweep 10 E=4.8658 twist part=2.5354 rms=2.62 core=2.106
+  sweep 30 E=2.7830 twist part=0.6582 rms=2.48 core=2.377
+  sweep 50 E=2.5184 twist part=0.4079 rms=2.35 core=3.200
+  sweep 100 E=2.0106 twist part=0.1948 rms=1.96 core=16.517
+  sweep 150 E=0.0292 twist part=0.0237 rms=8.19 core=0.000
+  sweep 200 E=0.0093 twist part=0.0082 rms=8.58 core=0.000
+  sweep 250 E=0.0032 twist part=0.0029 rms=8.69 core=0.000
