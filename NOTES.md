@@ -40,7 +40,7 @@ The [published conjecture, p. 23](https://doi.org/10.1007/JHEP08(2024)039) count
 
 ## Rank-two attractors
 
-**F17 · Counting solved here in the draft; finiteness open.** [Paper](papers/rank-two-attractors.pdf) · [Hexagon 2612.04034v1](https://hexagonmath.org/2612.04034v1) · [Audit](RANK-TWO-AUDIT.md) · [Checks](check_rank_two.py)
+**F17 · Counting solved here in the draft; finiteness open.** [Revised paper](papers/rank-two-attractors-v2.pdf) · [Hexagon 2612.04034](https://hexagonmath.org/2612.04034) · [Audit](RANK-TWO-AUDIT.md) · [Checks](check_rank_two.py)
 
 The [fixed-norm theorem](https://arxiv.org/abs/2112.06995v3) bounds rank-two points one discriminant at a time. The new draft makes the bound uniform. Put $d=\lvert Q(e,f)\rvert$ for a basis of the integral charges in $H^{3,0}\oplus H^{0,3}$. Then $e\wedge f$ is an indivisible Hodge class of square $d^2$ in $\bigwedge^2H^3$, and the [rank theorem](papers/hodge-rank.pdf) counts such classes. At level at least three the number of rank-two points with $d\le X$ outside positive-dimensional strict special subvarieties is $O_\varepsilon(X^\varepsilon)$. On a curve with full symplectic monodromy this covers every rank-two point. Without the level hypothesis the same bound holds for points isolated in the rank-two locus.
 

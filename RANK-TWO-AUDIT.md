@@ -4,6 +4,8 @@
 
 [Paper](papers/rank-two-attractors.pdf) · [TeX](papers/rank-two-attractors.tex) · [Checks](check_rank_two.py) · [Rank theorem](papers/hodge-rank.pdf) · [Catalog entry F17](README.md#f17)
 
+[26 December bibliography revision](research/hexagon-bibliographies.md) · [Revised PDF, 7 pages](papers/rank-two-attractors-v2.pdf)
+
 ## Assessment
 
 The paper answers the counting form of F17. In a polarized integral variation of odd weight $w$ with $h^{w,0}=1$, it counts rank-two points by the charge discriminant $d=|Q(e,f)|$. The bound is $O_\varepsilon(X^\varepsilon)$ in three settings:

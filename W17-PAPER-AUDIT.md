@@ -6,6 +6,8 @@
 - [Primary exact certificate](check_w17_paper.py) · [Independent enumeration](audit_w17_paper_independent.py) · [Outputs](w17-paper-checks.txt)
 - [Physical problems](W17-PHYSICAL-NEXT.md) (not part of Paper I).
 
+[26 December bibliography revision](research/hexagon-bibliographies.md) · [Revised PDF](papers/heterotic-sublattice-v2.pdf)
+
 ## Adversarial checks
 
 | Risk | Result |
@@ -27,7 +29,7 @@ The first algorithm forms successive sumsets and constructs right NS weights. Th
 
 - [Heidenreich–Reece–Rudelius, arXiv:1606.08437, §3](https://arxiv.org/abs/1606.08437) already develops the perturbative heterotic level-one comparison and broad Abelian sublattice WGC, including specific twisted cosets and Wilson-line effects. **That broad conjecture is not new here.**
 - [Reece–Rudelius, arXiv:2603.04494](https://arxiv.org/abs/2603.04494) gives the monopole interpretation, concrete heterotic examples, and an all-moduli question. [Etheredge et al., arXiv:2502.14951](https://arxiv.org/abs/2502.14951) originates the general confinement relation. No priority is asserted for those ideas.
-- [Fischer et al., arXiv:1209.3906](https://arxiv.org/abs/1209.3906), Table 1 and Appendix C, and [Olguin-Trejo et al., arXiv:1808.06622](https://arxiv.org/abs/1808.06622), Table I, provide the classification data. [Giedt, hep-ph/0204315](https://arxiv.org/abs/hep-ph/0204315) provides the conventional worldsheet framework.
+- [Fischer et al., arXiv:1209.3906v1](https://arxiv.org/abs/1209.3906v1), Table 5.2 and Appendix C, and [Olguín-Trejo et al., arXiv:1808.06622v2](https://arxiv.org/abs/1808.06622v2), Table 1, provide the classification data. [Giedt, hep-ph/0204315](https://arxiv.org/abs/hep-ph/0204315) provides the conventional worldsheet framework.
 
 Targeted searches of arXiv and the mathematical-physics literature (heterotic orbifold sublattice weak gravity, oscillator projections, twisted charge cosets, and monopole confinement) found no earlier source giving the same combined explicit character-distance bound, uniform order-36 root construction, and all-nine primitive-sector formula with small-charge compensation. The elementary ingredients and general WGC claim are known. Priority is not certified exhaustively; the scope and novelty assertions have been narrowed accordingly.
 

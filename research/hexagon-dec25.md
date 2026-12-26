@@ -1,5 +1,7 @@
 # G21, F07 and F03 · Final checks and Hexagon deposits
 
+[G21 I bibliography revision and checks](hexagon-bibliographies.md) · 26 December 2026
+
 Hexagon received three separate submissions on 25 December 2026, Eastern time. The receipts report processing. Publication requires subsequent compilation and moderator approval. Identifier links may be unavailable until approval. The PDFs here are local pdfLaTeX builds from the uploaded TeX. Each ZIP contains one source file plus checks under `anc/`.
 
 | Paper | Hexagon | Receipt in UTC on 26 December | Files |

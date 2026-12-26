@@ -6,6 +6,8 @@ This review covers the mathematical claims developed on December 25 and 26. The 
 
 [Final audits and Hexagon submissions](hexagon-dec25.md) · G21 2612.08092 · F07 2612.08093 · F03 2612.08094
 
+[Bibliography revisions and submission checks](hexagon-bibliographies.md) · G21 I, W17 I and F17
+
 ## Three principal results
 
 ### G21 III · Proposed counterexample to Cecotti–Vafa
