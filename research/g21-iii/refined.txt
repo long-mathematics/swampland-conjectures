@@ -1,0 +1,19 @@
+ell (-0.036244837556-0.177576937744i, internal radius 1e-84)
+absolute intersection downstairs 4
+loop 0 steps 279
+loop 1 steps 256
+loop 2 steps 246
+loop 3 steps 267
+trace test 2 and integral monodromies passed
+trace test 6 and integral monodromies passed
+scaled periods (+4.144601619247-4.104217373057i, internal radius 4.3e-32) (+2.608664753664+2.301805068597i, internal radius 5.3e-32)
+ratio (+0.040113892784+0.595097293021i, internal radius 3.7e-32)
+length test passed
+d,h,t 1 4 0 reduced (-0.451034745126+6.691186949244i, internal radius 9e-31)
+d,h,t 1 4 1 reduced (+0.102701820110+1.657678371463i, internal radius 3.3e-31)
+d,h,t 1 4 2 reduced (+0.387241313718+1.672796737311i, internal radius 6.7e-31)
+d,h,t 1 4 3 reduced (+0.010174694448+1.866207666431i, internal radius 3.8e-31)
+d,h,t 2 2 0 reduced (-0.112758686282+1.672796737311i, internal radius 2.2e-31)
+d,h,t 2 2 1 reduced (-0.186957528974+1.052085214202i, internal radius 2.3e-31)
+d,h,t 4 1 0 reduced (+0.160455571138+2.380389172084i, internal radius 1.5e-31)
+PASS: all seven candidates have nonreal j.
