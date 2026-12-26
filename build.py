@@ -105,7 +105,7 @@ for area,k in zip(sections,counts):
         if ident=='F07':
             desc+=' [Non-isolation theorem](papers/fermat-curve.pdf)'
         if ident=='G21':
-            desc+=' [Finite quotient theorem](papers/graviphoton-quotients.pdf)'
+            desc+=' [Extensions and audit](research/g21-extension.md) · [Finite quotient theorem](papers/graviphoton-quotients.pdf)'
         if ident=='L04':
             desc+=' [Geometric restriction](research/referee-l04.md)'
         if ident=='D19':

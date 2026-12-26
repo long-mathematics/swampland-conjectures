@@ -8,6 +8,12 @@ This review covers the mathematical claims developed in the December 25 pass. Th
 
 ## Three principal results
 
+### G21 · Extensions beyond the submitted theorem
+
+[New results, independent checks and priority review](g21-extension.md) · [Singular models and K3 products](g21-products.md) · [Schoen fiber products](g21-schoen.md) · [Integral transfer](g21-transfer.md) · [Frobenius tests](g21-arithmetic.md) · [Decision theorem](g21-decision.md)
+
+The geometric conjecture holds if some projective klt model with trivial canonical bundle has positive augmented irregularity. It also holds for the rigid projective small resolutions in the stated reduced-fiber class. There is an exact decision procedure under an absolute endomorphism hypothesis. These notes leave the general conjecture open and are separate from the submission.
+
 ### G21 · Real modular invariant for finite quotients
 
 [Paper](../papers/graviphoton-quotients.pdf) · [TeX](../papers/graviphoton-quotients.tex) · [Web proof](geometry.md) · [Audit and prior work](referee-g21.md)

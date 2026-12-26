@@ -4,6 +4,8 @@ Updated 25 December 2026 · [Catalog](CATALOG.md) · [Priority list](README.md)
 
 ## December 25 review
 
+[G21 follow-up and adversarial audit](research/g21-extension.md). Positive augmented irregularity on a singular birational model with Cartier trivial canonical divisor and klt singularities suffices for real $j$. The [K3 argument](research/g21-products.md) bounds the conductor using the smaller translation invariant factor. The [Schoen argument](research/g21-schoen.md) constructs a common base conjugation. The [two-prime method](research/g21-decision.md) decides reality given a nonscalar absolute Hodge endomorphism. Arbitrary rigid threefolds remain open.
+
 See the [three Hexagon submissions and final review](research/hexagon-dec25.md). The [audit index](research/README.md) links the new results and their limitations. The [G21 proof](papers/graviphoton-quotients.pdf) now covers arbitrary finite volume-preserving actions on abelian threefolds under the rigid resolution hypothesis. The [F07 proof](papers/fermat-curve.pdf) exhibits an actual Hodge curve for the rank-415 sextic flux. The [geometric L04 bound](research/referee-l04.md) assumes the specified ruled model and discriminant data.
 
 ## Heterotic positive-cone conjecture
