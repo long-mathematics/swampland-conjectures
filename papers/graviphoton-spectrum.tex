@@ -1,0 +1,401 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,xcolor,fancyhdr}
+\usepackage[margin=0.96in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}G21 \quad Integral periods}\rhead{\small Research draft \quad 26 December 2026}\cfoot{\thepage}
+\newcommand{\Z}{\mathbb Z}\newcommand{\C}{\mathbb C}\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}\newcommand{\OO}{\mathcal O}
+\newcommand{\p}{\varpi}\newcommand{\vol}{\Omega}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Mult}{\operatorname{Mult}}\newcommand{\He}{\operatorname{He}}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}{Lemma}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newtheorem{prop}{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Gau}{\mathcal G}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\hypersetup{pdftitle={Integral periods of rigid abelian threefold quotients}}
+\begin{document}
+\noindent{\color{blueink}\LARGE\bfseries Integral periods of rigid abelian\\[3pt] threefold quotients}\par
+\medskip\noindent{\large Eight modular invariants and a field-of-definition obstruction}\par
+\medskip\noindent Long Mathematics \quad$\cdot$\quad AI-generated research draft for verification
+
+\section{Results}
+Let $A$ be a complex abelian threefold with a finite group of holomorphic automorphisms preserving a volume form. Suppose $X$ is a smooth projective crepant resolution of its quotient with trivial canonical bundle and $h^{1,0}=h^{2,0}=h^{2,1}=0$. Write $\Lambda_X$ for the integrals of a nonzero holomorphic three-form on integral three-cycles. By duality the Griffiths intermediate Jacobian $J^2(X)$ is $\C/\Lambda_X$, independently of scaling. Its endomorphisms are the multipliers of the lattice.
+
+\begin{theorem}\label{spectrum}
+Assuming the case reduction and reality theorem in \cite{g}, the exact set of values of $j(J^2(X))$ in this class consists of the following eight singular moduli. Each entry is $j(\tau)$ for the indicated $\tau$.
+\[
+\begin{array}{rcl@{\qquad}rcl}\toprule
+ D& f &\tau &D& f &\tau\\\midrule
+ -3&1&(-1+\sqrt{-3})/2&-4&1&i\\
+ -12&2&\sqrt{-3}&-16&2&2i\\
+ -27&3&(-1+3\sqrt{-3})/2&-7&1&(-1+\sqrt{-7})/2\\
+ -108&6&3\sqrt{-3}&&&\\
+ -243&9&(-1+9\sqrt{-3})/2&&&\\\bottomrule
+\end{array}
+\]
+Here $D$ and $f$ are the discriminant and conductor of the period order. All square roots have positive imaginary part.
+\end{theorem}
+
+\begin{theorem}\label{arithmetic}
+There is a smooth projective rigid Calabi--Yau threefold over $\Q$ whose intermediate Jacobian over $\C$ has $j=j(3\sqrt{-3})$ of degree three. In particular the intermediate Jacobian has no model over $\Q$.
+\end{theorem}
+
+The second theorem is independent of the classification and of the Heisenberg computation. It gives a negative answer to the forward implication of Saito--Yui \cite[Question 7.1]{sy} and to Yui \cite[\S5.4]{yui}, understood for the actual complex torus. Up to isogeny our example has the elliptic curve with $j=0$. Reality as proposed by Cecotti and Vafa \cite{cv} is consistent with this example. The general reality question remains open.
+
+\section{Integral comparisons}
+
+All period inclusions use forms normalized by pullback. For a dominant rational map $V\dashrightarrow W$ of smooth projective threefolds with one-dimensional top lines, resolve its graph as $V\leftarrow B\to W$. The first projection is surjective on integral homology by the degree-one projection formula and Poincar\'e duality. This proves $\Lambda_V\subseteq\Lambda_W$. It also proves that an affine isogeny of $A$ commuting with the action supplies its complex determinant as a multiplier of $\Lambda_X$.
+
+\begin{lemma}\label{pair}
+Suppose $V\dashrightarrow X$ has degree $n$, $X$ rigid as above and $h^{3,0}(V)=1$. Let $a_V$ be the absolute cup pairing of an integral basis of the saturated plane of type $(3,0)+(0,3)$ in free third cohomology. Then
+\[
+ [\Lambda_X:\Lambda_V]=n/a_V .
+\]
+\end{lemma}
+\begin{proof}
+In the resolved graph the pullback from $X$ spans the extreme plane over $\C$ by rigidity and birational invariance of the top line. The plane is therefore rational and is also pulled back from $V$ over $\Q$, by pushing forward to $V$. The pullback from $V$ is split integrally by pushforward, so it preserves saturation. The pairing on the image from $X$ is $n$ times the unimodular pairing on free $H^3(X,\Z)$. Thus the index on planes is $n/a_V$. Integral homology evaluates onto the full dual of each saturated plane by primitivity and the universal coefficient theorem. Evaluation on the top form embeds this dual in $\C$. Dualizing gives the stated index. See also \cite{transfer}.
+\end{proof}
+
+Write $\zeta=\exp(2\pi i/3)$, $\OO=\Z[\zeta]$, $\Gau=\Z[i]$. For $V=\C^3/L$ we use the coordinate form. Its periods are the additive span of determinants of triples in $L$. For $L=R^3$, with $R=\Z[\theta]$ equal to $\OO$ or $\Gau$, the form in lattice coordinates is
+$\bigwedge_j(dx_j+\theta\,dy_j)=a+\theta b$.
+The integral classes $a,b$ span a saturated plane because coefficients $1,\theta$ occur. Pairing with the conjugate gives
+$a_V=|\theta-\bar\theta|^2$, respectively $3$ or $4$. This is unchanged in an $R$-basis of any free $R$-lattice. More generally for a sublattice of index $d$ in $R^3$ with period index $m=[R:\Lambda_V]$, one gets $a_V=d|\theta-\bar\theta|^2/m$ by the same dual-index calculation.
+
+\begin{lemma}\label{cycle}
+Let a cyclic group of order $n$ act linearly on $A$ with determinant one. Suppose every nonidentity element has the same one-dimensional fixed subspace. Let $T$ be an invariant real three-dimensional subtorus on which the action preserves orientation and is generically free. Then
+\[
+ \frac1n\int_T\Omega_A\in\Lambda_Y
+\]
+for a smooth projective crepant resolution $Y$ of the cyclic quotient. Hence it is also a period on any further smooth projective quotient resolution with compatible form.
+\end{lemma}
+
+\begin{proof}
+Write $Q$ for the quotient, $\Sigma$ for its singular locus, $\rho:Y\to Q$ for the transverse minimal resolution and $E=\rho^{-1}\Sigma$. The singular curves are disjoint elliptic curves. Indeed all fixed components are parallel translates, and a group element preserving one acts by translation on it. Stabilizers are constant along each such component. In a small product tube upstairs (the common axis torus times a normal ball) the stabilizer has transverse weights $1,-1$ for a suitable generator. The quotient has transverse type $A_{e-1}$ at stabilizer order $e$. Its minimal resolution has fiber a chain of $e-1$ spheres. This resolution can be obtained by successively blowing up the singular curves, as seen on $xy=z^e$ where the central chart reduces $e$ by two. The remaining group acts in simultaneous diagonal coordinates and preserves every sphere, since diagonal rotations lie in the connected torus acting on this resolution.
+
+Thus each part of $E$ fibers over an elliptic curve with that chain as fiber, with trivial action on fiber homology. Its $H_2$ is free by the integral homology spectral sequence (the fiber has zero $H_1$ and the base has real dimension two). These descriptions also give crepancy by the transverse surface resolution.
+
+The oriented quotient $T/C_n$ gives a class $c\in H_3(Q,\Z)$ with $n c$ the pushforward of $[T]$. Locally the stabilizers act by rotations on the real tangent space, so the quotient has an integral fundamental class. Resolve the graph $A\dashrightarrow Y$. Lifting $[T]$ through its degree-one projection and pushing to $Y$ gives a class $y$ over $n c$ with integral $\int_T\Omega_A$. By collapsing the exceptional and singular sets there is an isomorphism
+$H_3(Y,E;\Z)\simeq H_3(Q,\Sigma;\Z)$.
+The pairs are triangulable and the map on collapsed spaces is a homeomorphism. The boundary of the relative image of $c$ in $H_2(E,\Z)$ is killed by $n$, hence zero. Lift to $y'\in H_3(Y,\Z)$. Then $ny'-y$ comes from $H_3(E,\Z)$ and pairs trivially with the top form, which vanishes on each complex surface stratum. This proves the assertion.
+\end{proof}
+
+\section{The cubic invariant}
+
+Take the lattice and group
+\[
+ L=\{v\in\OO^3:\ \textstyle\sum v_i\in2\OO\},\qquad
+ G=\langle z\rangle\times S,\qquad z=\zeta I,
+\]
+where $S$ consists of the 24 determinant-one signed permutation matrices (the rotation group of the cube). Also use $S_0\subset S$ of order eight preserving the first coordinate line, and $G_0=\langle z\rangle\times S_0$. Both groups preserve $L$ and the volume form. Write $X,X_0$ for projective crepant resolutions. We use Bridgeland--King--Reid \cite[Theorem 1.2]{bkr} for existence throughout. The main component of the equivariant Hilbert scheme is projective here.
+
+\paragraph{Rigidity.}
+The scalar kills all invariant classes of types $(1,0),(2,0),(2,1)$. By the orbifold Hodge formula \cite[Theorem 1.5]{yas}, a fixed elliptic curve can contribute to $h^{2,1}$ only if its stabilizer inside the centralizer acts by translations on that component. Indeed the age is one and one takes invariants of $H^{1,0}$ on a representative of each orbit. Isolated points contribute only on the diagonal. For a linear $g$ with fixed line, the components are labeled by
+\[
+ (L\cap (1-g)\C^3)/(1-g)L
+\]
+by applying $1-g$ to lifts. It suffices to check the following cases, allowing coordinate relabeling and sign changes.
+\begin{itemize}
+\item A coordinate half-turn $\diag(1,-1,-1)$ has labels given by residue pairs $(a,a)$ in $(\OO/2\OO)^2$. A different coordinate half-turn preserves each label and reverses the axis.
+\item For $g=-(23)$ with $(23)$ the interchange of the last two coordinates, the numerator consists of $(a,b,b)$ with $a\in2\OO$ and the denominator of $(2x,t,t)$ with $t\equiv x\bmod 2\OO$. The first coordinate half-turn preserves the labels and reverses the axis.
+\item A quarter-turn fixing the first coordinate acts on the last pair by $(u,v)\mapsto(-v,u)$ or its inverse. The projection of $L$ to the pair is unrestricted. The image of $1-g$ is exactly the pairs equal modulo two, so the fixed curve is connected. The scalar preserves it and acts nontrivially.
+\item For a three-cycle $p$ or its inverse with signs and a scalar twist, cubing gives the identity. The label group is killed by three since $3-(1+g+g^2)$ is divisible by $1-g$. At three we may replace $L$ by $\OO^3$ since their index is four. There the twisted cycle is diagonally conjugate by units to a pure cycle. The image of $1-p$ is the full sum-zero lattice. Again $z$ acts on the connected curve.
+\end{itemize}
+These exhaust the curve cases by the eigenvalues of the rotations. Nontrivial scalar twists of rotations of order one, two or four have no eigenvalue one. The first three checks work in $G_0$ as well (its interchanges are on the last two coordinates). This proves rigidity in both cases. Compare the Hodge data in \cite[Table 2]{fish}, groups $[72,42]$ and $[24,10]$.
+
+\paragraph{The two local calculations.}
+Scale by $1/2$ so the torus periods are $\OO$ (the determinant ideal of $L$ is $2\OO$). For either resolution write $M$ for the scaled lattice. Lemma~\ref{pair} gives index $[M:\OO]=24$ for $X$ and $8$ for $X_0$. The scalar $1-\zeta$ on $A$ commutes with both groups, hence $(1-\zeta)^3=-3-6\zeta$ is a multiplier. Thus the conductor divides six. Complex conjugation preserves both actions, so $M$ is stable under conjugation by the graph argument applied to the conjugate variety in both directions.
+
+At two write $R=\OO\otimes\Z_2$. The lattice $N=M\otimes\Z_2$ contains $2RN$ because $6\OO$ acts. As two is inert, $RN=2^{-k}R$. The index of $N$ over $R$ is eight, so $[RN:N]=2^{2k-3}$ is between one and four. Hence $k=2$ and $4N$ is an index-two lattice between $2R$ and $R$. The only conjugation-stable line in $\F_4$ over $\F_2$ is $\F_2$. Thus $4N=\Z_2+2R$.
+
+For $X$ we still need to decide between the four lines at three. On $A$ take the real torus $\R^3/(\R^3\cap L)$ and the pure three-cycle $p$. Its unscaled period is two because the coordinate sum must be even. Its scaled period is one, so Lemma~\ref{cycle} gives $1/3\in M$. This accounts for the entire local index three. Together these calculations give exactly
+\[
+ M_X=\tfrac1{12}(\Z+6\OO),\qquad
+ M_{X_0}=\tfrac14(\Z+2\OO).
+\]
+This proves the two entries $-108,-12$, since $\Z+6\OO=\Z+3\sqrt{-3}\Z$ and $\Z+2\OO=\Z+\sqrt{-3}\Z$. The group $\langle z,p\rangle$ alone on $\C^3/\OO^3$ is rigid by the same cycle check. Here the index is three, and Lemma~\ref{cycle} gives $1/3$, hence the order has discriminant $-27$.
+
+\paragraph{Descent and the question of Saito and Yui.}
+An integral basis of the sum-even lattice in $\Z^3$ is also an $\OO$-basis of $L$. In that basis $S$ acts by integral matrices. Realize the torus as the cube of $y^2=x^3+1$ over $\Q$. The scalar group on that cube is stable under Galois, given by simultaneous $x\mapsto\zeta x$ in each factor. Thus the whole geometric group is stable. More explicitly, in the Hilbert scheme of length 72 subschemes take the reduced closure of the free orbits. This locus is defined over $\overline{\Q}$ and invariant under Galois, so descends as a closed subscheme over $\Q$. After base change it is the smooth projective crepant resolution of \cite[Theorem 1.2]{bkr}. The product form is rational and invariant and extends without zeros. Cohomology and base change give the required vanishings over $\Q$.
+
+The primitive reduced positive forms at discriminant $-108$ are $(1,0,27)$ and $(4,\pm2,7)$. By the CM theorem \cite[Corollary 21.2]{cm} the corresponding $j$ has degree three even over $\Q(\sqrt{-3})$, hence also over $\Q$ since the class polynomial is rational of degree three. No elliptic curve over $\Q$ has this complex isomorphism class. The threefold is modular by Gouv\^ea--Yui \cite[Theorem 3]{gy}. This proves Theorem~\ref{arithmetic}. In particular the field-of-definition problem is distinct from the comparison of Hecke characters under twists studied in \cite{mol}. A seminar by Ito \cite{ito} announced related work with Yui.
+
+\section{A Gaussian example}
+
+Use the full determinant-one diagonal group of fourth roots of unity, of order 16. Put $\epsilon=i-1$. In $\Gau^3$ take the inverse image $L$ of the following additive subspace modulo two.
+\[
+ (a+b_1\epsilon,a+b_2\epsilon,a+b_3\epsilon),\qquad
+ a,b_j\in\F_2,\qquad\sum b_j=0.
+\]
+Its index is eight. This is a lattice over $\Z$, and scalar multiplication by $i$ does not preserve it. The group does preserve it since the exponents sum to zero modulo four. The resulting torus is abelian by isogeny.
+
+There are no trivial or mutually inverse coordinate characters, including self-inverses. This kills the untwisted contributions since $H^{2,1}$ identifies with the tensor square of the tangent representation by unitarity and determinant one. A nonidentity element with a fixed line is, up to permutation, $q=\diag(i,-i,1)$ or $d=q^2$. On the first pair the projected lattice is $P=\{(a,b)\in\Gau^2:a\equiv b\bmod\epsilon\}$, and the intersection lattice is $\epsilon P$. Thus $(1-q)L$ fills the intersection lattice and $d$ has labels $\epsilon P/2P$. The element $\diag(i,i,-1)$ commutes, acts trivially on these labels and reverses the fixed direction. This proves rigidity.
+
+The torus periods equal $2\Gau$. Indeed all columns modulo two lie in the sum of the constant line and $\epsilon\Gau^3$ modulo two. The determinant vanishes there since $\epsilon^2=0$ modulo two. Using the all-ones column with $\epsilon(1,1,0)$ and $\epsilon(1,0,1)$ gives $\pm\epsilon^2$. Replacing the last column by $2e_1$ gives $\pm2\epsilon$ (first coordinate indexed by one). These generate $2\Gau$ additively. Thus $a_A=8\cdot4/4=8$, and the period index is two.
+
+For $q$ take the real subtorus given by $(x,\bar x,t)$ with $x\in\C$, $t\in\R$. Its lattice has $x\in\Gau$, $t\in\Z$ with $t\equiv x\bmod\epsilon$, since conjugation is trivial modulo two in $\Gau$. This is index two in $\Gau\oplus\Z$. The coordinate determinant for the latter parametrization is $-2i$. The real subtorus therefore gives $\pm4i$. Lemma~\ref{cycle} gives $i$ on the resolution of the full quotient. Its lattice is exactly $2\Gau+\Z i$, homothetic to $\Z+2\Gau$. This realizes $-16$.
+
+For the product lattice $\Gau^3$ the same group works. Labels on the first pair are modulo $\epsilon$ for $q$ and modulo two for $d$. The sign $\diag(-1,1,-1)$ fixes all labels and reverses the axis. Multiplication by $i$ on a single coordinate gives maximal order. Compare \cite{mol}. Roan \cite[Theorem 1]{roan} supplies the cyclic examples of discriminants $-3$ and $-7$.
+
+\section{Excluding conductor four}\label{exclude}
+
+We give the reduction in detail since four candidate values disappear here. Use the notation of \cite[\S2]{g} after dividing out pure translations. Thus $G$ is identified with its faithful linear part, still equipped with an affine cocycle. We have a splitting $U\oplus W$ with $\dim W=1$, a character $\lambda$ of order three, four or six on $W$ and a nontrivial kernel $H\subset SU(U)$. Put
+\[
+ R=\Z[\lambda(G)],\quad P=\pr_U L,\quad K=L\cap U,\quad
+ D=\pr_W L,\quad D_0=L\cap W.
+\]
+The projections are lattices by averaging over $H$. Both line lattices are $R$-modules. The lattice $L$ is the inverse image of the graph of an isomorphism
+$\psi:D/D_0\to P/K$, equivariant for $G$.
+Normalize the translation of a lift of a generator to zero on $W/D$ by a change of origin. All projected translations then lie in the $R$-stable image $B$ of $H$ in $W/D$.
+
+If $\beta\in R$ sends $D$ into $D_0$ and all representatives of $B$ into $D_0$, the operator with blocks $1,1+\beta$ preserves $L$ and commutes with the affine action. Thus $\beta$ is a multiplier by subtracting one from its determinant (trivial for $\beta=-1$).
+
+\paragraph{The only exceptional configuration.}
+From \cite[\S2]{g}, an odd kernel yields conductor dividing three. For an even kernel its central involution $t$ acts by $(-1,1)$ on the two blocks, so $2P\subseteq K$ and $2D\subseteq D_0$. The projected image is trivial, killed by $1-\zeta$ in the Eisenstein case, or killed by two. In the first two cases the multipliers contain $\Z+2R$ since $\Z+2(1-\zeta)\OO=\Z+2\OO$. In the last case both $B$ and $D/D_0$ must have order four for conductor four to be possible. Indeed each has size at most four. In the Eisenstein case the order-two alternative is impossible by inertness. In the Gaussian case a module of size two is killed by $1-i$, so if either has size at most two we may use $2(1-i)R$ and $\Z+2(1-i)R=\Z+2R$.
+
+Assume therefore $D_0=2D$ and $B=(\tfrac12D)/D$. We first show $H=Q_8$. Its allowed element orders are $1,2,3,4,6$ by the lattice trace argument in \cite{g}. A Sylow three-subgroup is cyclic of order at most three since it centralizes a nontrivial central element and so lies in a circle. In a Sylow two-subgroup the pairs of opposite order-four unit quaternions give mutually perpendicular lines in the imaginary quaternions. Indeed the product of two nonparallel representatives has order four and hence zero real part. Thus there are at most three pairs. Surjectivity onto $B$ and uniqueness of the involution force this Sylow group to be quaternion of order eight. If $|H|=24$ the kernel of the map to $B$ has order six, so its unique subgroup of order three is normal in $H$. Its centralizer has index at most two and lies in a circle, impossible by the allowed orders.
+
+\paragraph{Two binary planes.}
+The involution $t$ maps to zero in $B$ as a commutator. Subtracting a lattice vector makes its line translation zero and shifting on $U$ makes $t$ linear. Write $(u_g,w_g)$ for translations of lifts. Commuting with $t$ gives $2u_g\in K$ for all $g$. For $r\in H$ of order four, $(1-r)P\subseteq K$ by the graph description and equality holds since both indices are four (use the eigenvalues $i,-i$). Squaring gives $(1-r)K=2P$.
+In particular $H$ acts trivially on both binary planes
+\[
+ F=K/2P,\qquad V=P/K .
+\]
+On $E=H/\langle t\rangle$ define
+\[
+ x_r=2u_r\bmod 2P,\qquad \phi_r=\psi(2w_r\bmod 2D),\qquad
+ M_r:F\to V,\quad y\longmapsto (1-r)y/2\bmod K.
+\]
+Here $M_1=M_t=0$ on $F$. The three maps $r\mapsto x_r,\phi_r,M_r$ are additive and well defined on $E$. For the first use that $2u_g$ is a crossed homomorphism modulo $2P$ and $H$ acts trivially on $F$. This also gives $x_{grg^{-1}}=g x_r$. For the last use $1-rs=(1-r)+r(1-s)$ and triviality on $V$. Every $M_r$ with $r\ne0$ in $E$ is invertible by the two lattice equalities. The map $\phi$ is an isomorphism, and
+\[
+                 \phi_r=M_r x_r
+\]
+by squaring the affine lift of $r$, since $(1+r)u_r$ and $(1-r)u_r$ agree modulo $K$. Thus $x$ is also an isomorphism.
+
+\paragraph{Eisenstein case.}
+Choose $g$ of order three mapping to a primitive cube root on $W$ (the kernel has order eight). The action on $V$ is irreducible modulo two and the action on $E$ is identified with it by $\phi$, by conjugating the projected translations. Hence the action on $F$ is irreducible as well. On $P/2P$ the trace is zero modulo two, a sum of two traces equal to one. But the complex action on $U$ is nonscalar by its conjugation on $E$. Its two eigenvalues are distinct cube roots with product $\lambda(g)^{-1}\ne1$, so one is one and the other primitive. The underlying rational trace is one. This is a contradiction.
+
+\paragraph{Gaussian case.}
+Identify $F$ with $V$ using one nonzero $M_r$. The other two become $T$ and $1+T$, both invertible. Thus $T$ has no eigenvalue in $\F_2$ and defines an $\F_4$ structure. In these coordinates the $M_r$ are multiplication by $\ell_r$ for an additive isomorphism $\ell:E\to\F_4$. Every invertible binary-linear map on $\F_4$ is multiplication by a nonzero constant, possibly after squaring (these give all six). Since $\phi_r=\ell_r x_r$ is bijective, $x_r=c\ell_r$ and $\phi_r=c\ell_r^2$. Multiplication by $i$ transported from $D/2D$ through $\psi$ is a nonidentity involution $J$, so has the form $v\mapsto b v^2$. It follows that $J\phi_r=M_r s$ for a single $s\in F$.
+
+Choose a representative $s_0\in K$ and take the affine isogeny
+\[
+                (u,w)\longmapsto (u+s_0/2,(1+2i)w).
+\]
+The linear part preserves $L$ since $2iD\subseteq2D$. Its commutation defect with $r\in H$ is $((1-r)s_0/2,2i w_r)\in L$ by the identity just proved. For a lift $g$ of $i$ on $W$, the defect is a point fixed by the linear part of $H$, since the isogeny commutes with the affine $H$ and $g$ normalizes it. Explicitly the defects $d(g)$ satisfy $d(gh)=d(g)+g_{\rm lin}d(h)$. The fixed subgroup is exactly the image of $W$, since $(1-r)u\in K$ implies $u\in P$ for an order-four $r$ and one can subtract a lattice vector with that projection. Adding a translation on $W$ therefore cancels $d(g)$ by surjectivity of $1-i$ on $W/2D$. We have supplied the determinant $1+2i$, excluding conductor four also here.
+
+\section{The remaining upper bound}
+
+For clarity, the inputs from \cite{g} are its reducible line analysis, the exclusion of irreducible actions without scalar, the reduction with scalar to a linear sign-group case or the group of order 27, and reality for that last case. No conjecture about other threefolds is used.
+\paragraph{Scalar cases.}
+After removing translations, a scalar $\zeta I$ gives a free $\OO$-lattice. In the linear sign-group case of \cite[\S4]{g}, scalar multiplication by $1-\zeta$ commutes with the action, so its determinant $(1-\zeta)^3=-3-6\zeta$ preserves the period lattice by graph pullback. Thus the conductor divides six. In the affine Heisenberg case Lemma~\ref{pair} applies in any $\OO$-basis because the group has order 27 and the resolution is rigid. Thus $\OO\subseteq M\subseteq\frac19\OO$ after scaling. In particular $9\OO M\subseteq\OO\subseteq M$, so its conductor divides nine. The same argument works for a cyclic scalar group of order three with index one.
+
+\paragraph{Cyclic order seven.}
+The analytic exponents are $1,2,4$ or their negatives. The quadratic subfield generator $\alpha=(1+\sqrt{-7})/2$ belongs to $\Z[\zeta_7]$ and acts by the same scalar on all three lines, up to simultaneous conjugation. This follows e.g.\ by using $1+\zeta_7+\zeta_7^2+\zeta_7^4$ as the generator. The generator of the group is linear after shifting origin. The determinant $\alpha^3=-\alpha-2$ generates the maximal quadratic order, so $D=-7$.
+
+\paragraph{Eliminating Gaussian conductor three.}
+For the remaining reducible cases Section 2 of \cite{g} bounds the conductor by a divisor of $2,3$ or $4$, with three possible only when the line kernel has odd order and hence equals $C_3$. Suppose this happens with Gaussian character of order four. A Sylow 2-subgroup maps isomorphically onto the image of the line character, so take a lift $g$ of order four with line eigenvalue $i$. On the complementary two-space the generator $h$ of the kernel has eigenvalues $\zeta,\zeta^2$.
+
+If $g$ inverts $h$, it exchanges those two lines. Its square on their sum is the negative of its determinant, hence $iI$, contradicting $g^4=1$. If $g$ centralizes $h$, its two eigenvalues on the complement are fourth roots of product $-i$. Exactly one has order four. Thus $gh$ has one primitive twelfth root, one root of order three or six, and the line eigenvalue $i$. The six-dimensional rational representation, which adds the conjugate eigenvalues, would contain exactly two primitive twelfth roots. Their multiplicity count must be divisible by $\varphi(12)=4$. This excludes the proposed $D=-36$ entirely.
+
+\paragraph{Counting.}
+The possible conductors are now $1,2,3,6,9$ in the Eisenstein field, $1,2$ in the Gaussian field and one in the field of discriminant $-7$. In particular neither $-48$ nor $-64$ survives, each of which would have contributed two real values. The reduction from twelve candidates to eight uses Section~\ref{exclude}.
+For a primitive quadratic equation $a\tau^2+b\tau+c=0$, $a>0$, the multiplier ring has basis $1,a\tau$ by testing multiplication on $1,\tau$. Its discriminant is $D=b^2-4ac$. In the closed standard modular domain $j$ is real exactly on the imaginary axis or the boundary, by uniqueness of the interior representative and the edge identifications. Hence enumerate $0\le b\le a\le c$, $a\le\sqrt{|D|/3}$ with $b=0$, $b=a$ or $a=c$. Signs agree under the edge identifications. The checker \texttt{check\_g21\_spectrum.py} enumerates the list in Theorem~\ref{spectrum}, including the unique real classes for $-108$ and $-243$.
+
+Only conductor nine remains to be realized.
+
+\section{The two isolated Heisenberg models}
+Put $\p=\zeta-1$, so $\p^2=-3-3\p$. The geometric classification is due to Glei{\ss}ner and Kotonski \cite[Proposition 4.18]{gk}. We work directly with the following lattices. The row numbers refer to \cite[\S5]{g}.
+\begin{theorem}\label{main}
+The two isolated Heisenberg models below admit smooth projective rigid crepant resolutions. Their period orders and modular invariants are
+\[
+\begin{array}{ccll}
+\text{lattice row of \cite{g}}&\text{order}&\text{discriminant}&\text{invariant}\\ \hline
+3&\Z+9\OO&-243&j((-1+9\sqrt{-3})/2)\\
+2&\Z+3\OO&-27&j((-1+3\sqrt{-3})/2).
+\end{array}
+\]
+In particular conductor nine really occurs.
+\end{theorem}
+
+Use indices $0,1,2$ modulo three, $u=e_0+e_1+e_2$, and the lattices
+\[
+ L_3=\OO u+\OO\p e_1+\OO\p e_2,\qquad
+ L_2=\{w\in\OO^3:\textstyle\sum w_i\in\p\OO\}.
+\]
+Thus $L_3\subset L_2$ with index three. On either torus use the affine generators $P,H,Z$ with the following linear parts and translations.
+\[
+ p e_i=e_{i+1},\quad h=\diag(1,\zeta,\zeta^2),\quad z=\zeta I,\qquad
+ t_P=2e_2,\quad t_H=u/\p,\quad t_Z=0.
+\]
+All three linear maps preserve both lattices. Modulo $L_3$ the affine lifts satisfy
+$P^3=H^3=Z^3=1$, $HP=PHZ$, $ZH=HZ$, $ZP=PZ$.
+Indeed the cube translations for $P,H$ are $2u,3e_0/\p$ and the commutation defects lie in $L_3$ by substitution. The 27 linear parts $p^i h^j z^k$ are distinct. Thus each action is faithful with group $\He(3)$ and preserves the volume form. Write $A_i=\C^3/L_i$.
+
+\paragraph{Fixed loci.}
+
+Every noncentral element is conjugate to a power of one of $H,P,PH,PH^2$. Indeed conjugating a noncentral element exhausts its central coset, and these are the four lines in the quotient by the center. For either lattice the elements in question are fixed-point-free. We give explicit tests to avoid depending on a comparison of conventions in the literature.
+
+For $H$ the first coordinate translates by $1/\p$, whereas the first-coordinate projection of $L_2$ is $\OO$. For $P$ use the invariant sum of coordinates. The translation has sum $2\notin\p\OO$. For $PH^j$ with $j=1,2$ the linear part fixes the functional
+$w_0+w_1+\zeta^{-j}w_2$. Its image on $L_2$ lies in $\p\OO$ and its value on the translation is congruent modulo $\p\OO$ to
+\[
+  2\zeta^{-j}+j(2+\zeta^{-j})/\p .
+\]
+Modulo $\p$ this equals $2-j^2=1$ since $\zeta^{-j}\equiv1-j\p\bmod\p^2$. This proves the assertion also on $A_3$.
+
+Only the scalar subgroup has fixed points. The resulting singularities are of type $\frac13(1,1,1)$. Blowing them up gives a projective crepant resolution $X_i$, locally the zero section in $\mathcal O_{\mathbb P^2}(-3)$ replacing the vertex of the cubic Veronese cone. The holomorphic three-form extends without zeros. The rational cohomology in degree three is the invariant cohomology of the torus, by transfer on the free locus and Mayer--Vietoris with the rational homology sphere links and exceptional planes. Similarly $H^1$ vanishes and all added classes in degree two are algebraic. The scalar kills $H^{1,0},H^{2,0},H^{2,1}$ on the torus, so these are rigid Calabi--Yau threefolds.
+
+By Lemma~\ref{pair} and the determinant ideals we have the following index calculation.
+\begin{lemma}\label{index}
+Normalize the forms on each quotient to pull back to the coordinate volume form on its covering vector space. Then
+\[
+ \Lambda_{A_i}\subseteq\Lambda_{X_i},\qquad
+ [\Lambda_{X_i}:\Lambda_{A_i}]=9,\qquad
+ \Lambda_{A_3}=\p^2\OO,\quad\Lambda_{A_2}=\p\OO .
+\]
+\end{lemma}
+\section{Detecting a denominator on the third lattice}
+
+Use the $\OO$-basis $f=u,d_1=\p e_1,d_2=\p e_2$ of $L=L_3$ for this section and the next. Divide the volume form by $\p^2$, so the torus periods now equal $\OO$. Put $M=\Lambda_{X_3}/\p^2$ in the notation of Lemma \ref{index}. The key claim is
+\begin{equation}\label{goal}
+                  M\not\subseteq \p^{-3}\OO .
+\end{equation}
+
+Let $\Gamma$ be generated on $\C^3$ by $L$ and our three chosen affine lifts. For $g\in\Gamma$ write $m_g$ for its linear part and $t_g$ for its translation in the indicated basis. Then $v_g=\p t_g\in L$ and
+$v_{gh}=v_g+m_g v_h$. Define the inhomogeneous group cochain
+\[
+ D(g,h,k)=\det(v_g,m_g v_h,m_{gh}v_k)\in\OO .
+\]
+It is a cocycle by the crossed homomorphism identity and determinant one.
+
+\paragraph{Why the periods detect this cocycle.}
+Remove the inverse images of the finitely many singular points from the vector space. The resulting space is the complement of a locally finite discrete set in $\mathbb R^6$, hence is 4-connected by general position, with free $\Gamma$-action. Its quotient is the smooth open set in $X_3$. Its classifying map induces an isomorphism on third integral homology, by the Serre spectral sequence for the universal-cover fibration over $B\Gamma$. The form on this open set is represented in group cohomology by $D/(6\p^3)$. Indeed a straight bar simplex has vertices $0,t_g,t_{gh},t_{ghk}$, and integration gives precisely that determinant divided by $6\p^3$. Straight simplices need not avoid the deleted points. The calculation takes place in the full vector space where the form is smooth and invariant. More explicitly one can map the free bar complex equivariantly through dimension four into the complement by connectivity and homotope to the straight realization in the vector space. Stokes' formula on the homotopy gives the same integrals on cycles. The map to the complement induces the inverse on third homology since its composite with the classifying map is the bar inclusion up to homotopy.
+
+Write $[x]_\p$ for the coefficient of $\p$ in $\OO/3=\F_3[\p]/(\p^2)$. If \eqref{goal} fails, all evaluations of $D$ on integral three-cycles belong to $6\OO$. Hence $[D]_\p/3$, using $r\mapsto r/3\bmod\Z$ on $\F_3$, is zero in $H^3(\Gamma,\Q/\Z)$ by the universal coefficient theorem and divisibility of $\Q/\Z$.
+
+\paragraph{Removing mixed arguments.}
+Reduce $v_g=a_g+\p b_g$, $m_g=U_g+\p V_g$ modulo $3$. The quantities $a_g,U_g,V_g$ depend only on $g\bmod L$. In $\F_3$ put
+\[
+ J(g,h)=\det(b_g,a_g,U_g a_h)+\det(a_g,U_g b_h,U_g a_h).
+\]
+With the usual differential $\delta J(g,h,k)=J(h,k)-J(gh,k)+J(g,hk)-J(g,h)$, the cocycle $R=[D]_\p+\delta J$ factors through $\Gamma/L$.
+
+Indeed $a_{gh}=a_g+U_g a_h$ and $b_{gh}=b_g+U_g b_h+V_g a_h$. Let $B_1,B_2,B_3$ denote the three terms replacing one $a$ at a time by $b$ in $\det(a_g,U_g a_h,U_{gh}a_k)$. The $b$-dependent terms of $[D]_\p$ sum to $B_1+B_2+B_3$. The two summands of $J$ contribute $-B_1+B_2$ and $B_2-B_3$ respectively under $\delta$, giving $-B_1+2B_2-B_3$. They cancel in characteristic three. Thus $R$ is normalized and vanishes whenever an argument lies in $L$.
+
+\section{An integer certificate}
+
+Suppose contrary to \eqref{goal} there exists a normalized cochain $B:\Gamma^2\to\Q/\Z$ with $\delta B=R/3$. Consider the multiplication
+\[
+ (s,g)(t,h)=(s+t+B(g,h),gh)
+\]
+on $\Q/\Z\times\Gamma$. It is associative on triples with any entry over $L$. In particular the part over $L$ is a central extension with commutator an alternating biadditive form $\beta$ on $L$. We may normalize its multiplication to use an invariant bilinear cocycle by taking the 3-primary part of $B$ and using $\beta/2$ on $L$. Indeed division by two is unique there, and a symmetric difference cocycle gives a split abelian extension since $L$ is free. Extend this change of section arbitrarily to $\Gamma$. The form $\beta$ is invariant under each $m_g$ since commuting a lift of $g$ past elements over $L$ induces an automorphism of that central extension.
+
+Write $\ell_g$ for the central correction when commuting the lift of $g$ to the right past a lift of $x\in L$. Explicitly
+\[
+ \ell_g(x)= B(g,x)-B(m_g x,g).
+\]
+It is additive by associativity on mixed triples and the invariance of $\beta/2$. Associativity on the same triples also gives
+\[
+ \ell_{gh}(x)=\ell_h(x)+\ell_g(m_hx),\qquad
+ \ell_d(x)=\beta(d,x)\quad(d\in L).
+\]
+For $w$ with $w^3\in L$ sum $\delta B(w,w^i,w)$ for $i=0,1,2$. The terms telescope, so
+\[
+ \ell_w(w^3)=\tfrac13[\det(v_w,m_wv_w,m_w^2v_w)]_\p .
+\]
+Indeed the $\delta J$ terms telescope to zero since $a_{w^3}=0$. The $i=2$ determinant has equal first and last columns and the $i=1$ term is the displayed determinant.
+
+We now give the full finite check. For $w=H,P,PH,PH^2$ in that order, the cubic translations in the ordered integral basis
+$\mathcal B=(f,d_1,d_2,\p f,\p d_1,\p d_2)$ and the residues before division by three are
+\[
+ \begin{array}{c|rrrrrr|r}
+ H&-3&-2&-2&-1&-1&-1&2\\
+ P&2&0&0&0&0&0&2\\
+ PH&-5&0&-5&-2&0&-2&1\\
+ PH^2&1&0&-4&2&0&-1&1
+ \end{array}
+\]
+
+Define rows $r_0,\ldots,r_{84}$ in the 33 unknown values of $\beta$ and $\ell_P,\ell_H,\ell_Z$ as follows, writing $b_j$ for entry $j$ of $\mathcal B$ starting at zero.
+
+\begin{itemize}
+\item For $m=p,h,z$ in order, take $\beta(mb_j,mb_k)-\beta(b_j,b_k)$ for increasing $j$, then increasing $k<j$. These are rows 0 through 44.
+\item Take the word pairs
+\[
+ (PPP,1),\ (HHH,1),\ (ZZZ,1),\ (HP,PHZ),\ (ZH,HZ),\ (ZP,PZ).
+\]
+For each pair $(s,t)$ in order, $d=t_s-t_t\in L$ is the difference of the actual translations. Append $\ell_s(b_j)-\ell_t(b_j)-\beta(d,m_t b_j)$ for $j=0,\ldots,5$, using the product rule for $\ell$. These are rows 45 through 80.
+\item Append $\ell_w(w^3)$ in the order of the four rows of the cubic table.
+\end{itemize}
+
+As integer linear forms one has the identity
+\[
+\begin{aligned}
+0={}&r_4+r_5+r_6-r_{13}-r_{14}-r_{40}+r_{45}-r_{46}-r_{47}-r_{50}\\
+    &-r_{54}-2r_{67}-r_{70}+r_{71}+r_{74}+r_{75}+r_{79}\\
+    &-r_{81}-r_{82}+r_{83}+r_{84}.
+\end{aligned}
+\]
+For direct verification use $pf=f$, $pd_1=d_2$, $pd_2=\p f-d_1-d_2$, $hf=f+d_1+(2+\p)d_2$, $hd_1=\zeta d_1$, $hd_2=\zeta^2d_2$. The companion program \texttt{check\_g21\_heisenberg.py} verifies all 33 coefficients by substitution. Rows 0 through 80 must vanish. The final four give $(-2-2+1+1)/3\ne0$ in $\Q/\Z$, a contradiction. This proves \eqref{goal}.
+
+\paragraph{Recovering both orders.}
+Since $[M:\OO]=9$, we have $M\subseteq\frac19\OO=\p^{-4}\OO$. By \eqref{goal}, $M$ contains $w/9$ with $w\in\OO$ prime to $\p$. Consequently $M=\OO+\Z w/9$. Locally at three this is $w(\Z_3+9\OO_3)/9$, with $\OO_3=\OO\otimes\Z_3$. Away from three it is maximal. Its multiplier order is $\Z+9\OO$.
+
+In the original coordinates $\Lambda_{X_3}=\p^2 M\subseteq\Lambda_{X_2}$ by the degree-three rational map induced by lattice inclusion. This period inclusion follows by resolving its graph, since a degree-one projection is surjective on integral homology by duality. Therefore $\Lambda_{X_2}$ contains $\p\OO+\Z\p^2w/9$. After dividing by $\p$ this contains $\OO+\Z\p w/9$, of index nine over $\OO$ since $\p w$ is primitive at three. Lemma \ref{index} gives equality.
+
+Locally at three, multiplying this last lattice by $9/(\p w)$ gives $\Z_3+\p^3\OO_3=\Z_3+3\OO_3$. This proves the second order assertion. Both lattices have real $j$ even without invoking the general theorem. Conjugation followed by translation by $u/\p$ normalizes the actions. It sends $P$ to $P$, $H$ to $H^{-1}$ and $Z$ to $Z^{-1}$ modulo lattice translations, as follows from $1/\bar\p=-\zeta/\p$. The associated period lattices are homothetic to their conjugates. The reduced-form calculation above gives a unique real class at each of the two discriminants, completing Theorem \ref{main}.
+
+This realizes the final entry of Theorem~\ref{spectrum}.
+
+\section*{Realizations at a glance}
+\begin{center}
+\begin{tabular}{rll}
+\toprule
+$D$&Group or construction&Period calculation\\
+\midrule
+$-3$&Scalar of order three&\cite[Theorem 1]{roan}, \S6\\
+$-4$&Diagonal fourth roots, product lattice&\S4\\
+$-7$&Cyclic group of order seven&\cite[Theorem 1]{roan}, \S6\\
+$-12$&$\mu_3\times S_0$ on the sum-even lattice&\S3\\
+$-16$&Diagonal fourth roots, glued lattice&\S4\\
+$-27$&Scalar and three-cycle on the product&\S3, also \S\S7--9\\
+$-108$&$\mu_3\times S$ on the sum-even lattice&\S3\\
+$-243$&Affine Heisenberg action on $L_3$&\S\S7--9\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two instances of conductor three illustrate why a classification of actions alone does not count modular invariants. Conversely, even fixing an abstract group and a complex representation need not fix the integral periods. The two lattices in Section 4 yield different orders, as do the two Heisenberg lattices.
+
+The distinction also matters in the arithmetic example. The scaled lattice in Section 3 is generated by $1/12$ and $\zeta/2$. After multiplying by twelve, the inclusion $\Z+6\OO\subset\OO$ induces a cyclic isogeny of degree six to the curve with $j=0$. A rational model for this target is compatible with the cubic field needed for the source.
+
+\clearpage
+\section*{Scope, provenance and checks}
+The field-of-definition example uses only Sections 1--3. The exact list additionally uses \cite{g}, an earlier research manuscript. The integral rotation groups without the extra scalar in Section 3 occur in the Kummer construction studied in \cite{donten}. The group and Hodge tables \cite{fish}, isolated quotient classification \cite{gk}, and work on quotients free in codimension two \cite{gachet} are background. We make no claim to the first construction of these underlying quotient varieties. The distinction made here is between integral period orders within an isogeny class.
+
+A user-supplied review attributed to Claude suggested the scalar bounds and order-seven simplification. ChatGPT generated the present arguments and text. Separate AI checks detected a sign error in the unpublished calculation of $J$ that preceded this version. The second determinant enters with a plus sign. The repository includes tests of that correction, the integer certificate and the linear quotient calculations. The programs do not verify the geometric comparison theorems. The script \texttt{check\_g21\_sectors.py} uses SymPy, and the other two scripts use standard Python. No independent human verification or exhaustive priority claim is asserted.
+\begin{thebibliography}{99}\small
+\bibitem{cv} S. Cecotti and C. Vafa, \emph{Theta-problem and the String Swampland}, \href{https://arxiv.org/abs/1808.03483}{arXiv:1808.03483}, Section 3.
+\bibitem{g} C. D. Long, \emph{Reality of the graviphoton modular invariant for finite quotients of abelian threefolds}, \href{https://hexagonmath.org/2612.08092}{Hexagon 2612.08092}, \href{https://github.com/long-mathematics/swampland-conjectures/blob/8913a4834d9dc77978fb3219625dbad31c7b7fe5/papers/graviphoton-quotients.tex}{repository source}.
+\bibitem{gk} C. Glei{\ss}ner and J. Kotonski, \emph{Crystallographic Groups and Calabi--Yau 3-folds of Type $\mathrm{III}_0$}, \href{https://arxiv.org/abs/2204.01414}{arXiv:2204.01414}.
+\bibitem{gachet} C. Gachet, \emph{Finite quotients of abelian varieties with a Calabi--Yau resolution}, \href{https://doi.org/10.5802/jep.277}{doi:10.5802/jep.277}.
+\bibitem{fish} M. Fischer, S. Ramos-S\'anchez and P. K. S. Vaudrevange, \emph{Heterotic non-Abelian orbifolds}, \href{https://arxiv.org/abs/1304.7742}{arXiv:1304.7742}.
+\bibitem{roan} S.-S. Roan, \emph{Intermediate Jacobian and Some Arithmetic Properties of Kummer-surface-type CY 3-folds}, \href{https://arxiv.org/abs/math/0407193}{arXiv:math/0407193}.
+\bibitem{yas} T. Yasuda, \emph{Twisted jets, motivic measure and orbifold cohomology}, \href{https://arxiv.org/abs/math/0110228}{arXiv:math/0110228}, Theorem 1.5.
+
+\bibitem{transfer} Long Mathematics, \emph{Integral tests for arbitrary rigid threefolds}, \href{https://github.com/long-mathematics/swampland-conjectures/blob/8913a4834d9dc77978fb3219625dbad31c7b7fe5/research/g21-transfer.md}{project note}, Section 1.
+\bibitem{bkr} T. Bridgeland, A. King and M. Reid, \emph{Mukai implies McKay: the McKay correspondence as an equivalence of derived categories}, \ax{math/9908027}.
+\bibitem{sy} M.-H. Saito and N. Yui, \emph{The modularity conjecture for rigid Calabi--Yau threefolds over $\Q$}, \ax{math/0009041}.
+\bibitem{gy} F. Q. Gouv\^ea and N. Yui, \emph{Rigid Calabi--Yau threefolds over $\Q$ are modular}, \ax{0902.1466}.
+\bibitem{yui} N. Yui, \emph{Modularity of Calabi--Yau varieties: 2011 and beyond}, \ax{1212.4308}.
+\bibitem{mol} A. Molnar, \emph{Arithmetic and intermediate Jacobians of some rigid Calabi--Yau threefolds}, \ax{1502.02778}.
+\bibitem{cm} A. V. Sutherland, \emph{Ring class fields and the CM method}, MIT 18.783, Fall 2023, \href{https://math.mit.edu/classes/18.783/2023/LectureNotes21.pdf}{Lecture 21}.
+\bibitem{donten} M. Donten, \emph{On Kummer 3-folds}, \ax{0812.3758}, Sections 3, 4.3 and 4.6.
+\bibitem{ito} R. Ito, \emph{Rigid Calabi--Yau Threefolds and Their Intermediate Jacobians}, \href{https://www.queensu.ca/mathstat/rikuto-ito-nagoya-university-0}{Queen's University seminar}, 22 October 2025, joint work with N.~Yui.
+\end{thebibliography}
+\end{document}

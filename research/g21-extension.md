@@ -4,6 +4,10 @@
 
 **Open in general.** [Cecotti and Vafa, §3, equation (6)](https://arxiv.org/pdf/1808.03483#page=5) propose that the rank-two integral period lattice of every rigid Calabi–Yau threefold gives an elliptic curve with real modular invariant. We treat smooth complex projective threefolds with trivial canonical bundle and $h^{1,0}=h^{2,0}=h^{2,1}=0$. No counterexample was established. The notes below are follow-up research. They are separate from the [Hexagon submission](hexagon-dec25.md).
 
+**26 December follow-up** · [Eight intermediate Jacobians for rigid abelian quotients](../papers/graviphoton-spectrum.pdf) · [Independent AI checks, priority review and reproduction](g21-spectrum.md)
+
+The new draft realizes discriminant $-108$. Its modular rigid example over $\mathbb Q$ has a Griffiths intermediate Jacobian with cubic $j$, giving a proposed counterexample to Saito–Yui Question 7.1. The exact eight-value list uses the earlier G21 case reduction. The example itself is independent of that reduction.
+
 ## Where reality is proved
 
 1. [Quotients and singular models](g21-products.md). It suffices that **some** normal projective klt birational model $Y$ with $K_Y\sim0$ Cartier has positive augmented irregularity. Equivalently, on that model, one can test for an infinite étale fundamental group of the smooth locus, a nonzero reflexive symmetric differential of positive degree or a finite self-map of degree greater than one. This covers $c_2$-contractions onto targets of dimension at least two. The new product case treats every finite volume-preserving quotient of an elliptic curve times a K3 surface under the stated birational and rigidity hypotheses. Its actual period order is Gaussian or Eisenstein of conductor at most four. The order bound is specific to this product case.
