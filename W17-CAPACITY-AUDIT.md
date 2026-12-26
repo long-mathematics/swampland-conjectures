@@ -42,6 +42,15 @@ Here the bounds on $X$ and $|\mathrm{Ric}|\le CK$ were used. Hence $I\le\delta(Z
 
 **7. Correction terms.** Section 5.1 bounds the effect of an extra smooth error density. Under the same scale hypotheses, a fixed-width charged family would require error integral per compact volume of order at least $L$ in the tested region. Error densities uniformly small compared with the controlled fields can be absorbed. The result supplies no bound on the omitted heterotic terms in a string-scale core. It does not apply to delta sources by a limiting argument with unbounded $K$.
 
+## Addendum: codimension-two sources
+
+26 December 2026. Section 5 of the note and the general test $aA-u$ were added after the audit above. They have had an internal derivation check and [exact checks](check_w17_codimension_two.py), with no external review.
+
+- **Gap found.** For a tension source of spacetime dimension $k$ and weight $e^{-2b\Phi}$ the coefficient of $aS_{00}-s$ is $(a(1-b)-k+8b)/2$. With $a=4$ the original hypothesis was silent about $(8,1)$, the only type with $k\le8$ for which no $a>2$ gives a positive coefficient. The wrapped vortices proposed by Reece and Rudelius have $k=8$ and unknown $b$.
+- **Tension bound.** Keeping this source as a separate density $\tau$ adds $C\lambda K[\tau]$ to the capacity estimate. It enters neither the time nor the dilaton equation. The negative part of the weighted Ricci tensor does not see it either, so the bad-set estimate is unchanged. The resulting lower bound on the tension has no $\lambda$. Its constant is not explicit.
+- **Product condition.** With a product metric, $H=0$ and only $\tau$, the traceless planar equation forces constant dilaton. This gives $|F|=|\kappa|$ pointwise and deficit at least $2\pi\|m\|$. All nonzero classes from $\Lambda$ have squared length at least two. In $E^\vee/\Gamma^\vee$ only $\pm W$ pass in RR and none in W24.
+- **Limits.** The converse examples solve the Einstein, dilaton and Bianchi equations used here. They need a gauge current. The condition is not proved for nonproduct metrics or nonzero $H$, and says nothing about string-scale or nongeometric cores.
+
 ## Computational audit
 
 Run from the repository root with assertions enabled. The second script uses SymPy.
@@ -49,6 +58,7 @@ Run from the repository root with assertions enabled. The second script uses Sym
 ~~~sh
 python3 check_w17_capacity.py
 python3 audit_w17_capacity.py
+python3 check_w17_codimension_two.py
 python3 check.py
 python3 check_w17_indices.py
 python3 audit_w17_indices.py
