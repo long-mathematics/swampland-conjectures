@@ -60,7 +60,11 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 | Selected compact initial configurations spread in the simulation | Numerical, classical |
 | A small gauge instanton can concentrate on a fibre with bounded classical action | Explicit trial family in Paper II |
 
-**Open.** Determine the effective differential C-field and the localized inflow, including any membrane ends on a wall. Prove or exclude a finite-tension, stable tube with a physical monopole endpoint and identify its charge in both frames. All checks are internal.
+**Sharp indices, 26 December.** For the original gauge Cartan, the [minimum-index calculation](W17-INDICES.md) gives worst-case indices 3 in RR and 9 in W24 when the electric sublattice may depend on the modulus. A single marked sublattice across all moduli requires 9 and 81 respectively. This includes metrics mixing the planes. The radius test in RR identifies precisely which of the four lines pass. The calculation constrains candidate magnetic charges under the tree-level prescription. [Audit and prior work](W17-INDICES-AUDIT.md).
+
+**Six wall insertions, 26 December.** The [two-wall calculation](W17-WALL.md) on one balanced W24 fibre gives a unique minimum with common positive orientation, three segments on each wall. Every active covering sector has the same nonzero order-three anomaly under the unshifted source condition. The equivariant Green–Schwarz square supplies the inverse pure class in a relative calculation. Mixed probes require the full-string response in the split assignment. Four of 64 minimal signed choices per plane pass the diagonal mixed test. [Independent calculations, prior work and limits](W17-WALL-AUDIT.md).
+
+**Open.** Determine the physical differential C-field and localized inflow, including the realization of the full-string term and the singular wall sectors. Prove or exclude a finite-tension, stable tube with a physical monopole endpoint and identify its charge in both frames. All checks are internal.
 
 <a name="w17-notes"></a>**Notes, in order.** Later notes correct earlier ones.
 
@@ -73,6 +77,8 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 7. [Stability and the strong form](W17-STABILITY.md) · [checks](check_w17_stability.py)
 8. [Local differential data and analytic virial test](W17-PHYSICAL-NEXT.md): the flat torsion class on a five-dimensional lens-space link determines its flat character uniquely; fractional ALE instanton charge alone cannot exclude a mobile integer-charge fivebrane. Classical stationary tubes on the flat-internal branch have vanishing external curvature. The full microscopic problem remains open.
 9. [Paper II](papers/heterotic-fivebranes.pdf) · [Proof audit](W17-II-AUDIT.md) · [Direct checks](check_w17_ii.py) · [Independent calculation](audit_w17_ii.py)
+10. [Six wall insertions](W17-WALL.md) · [Audit](W17-WALL-AUDIT.md) · [Direct checks](check_w17_wall.py) · [Independent calculation](audit_w17_wall.py)
+11. [Sharp indices and the RR radius test](W17-INDICES.md) · [Audit](W17-INDICES-AUDIT.md) · [Finite checks](check_w17_indices.py) · [Direct spectrum search](audit_w17_indices.py)
 
 ### Graviphoton theta for rigid Calabi–Yau threefolds
 
@@ -264,4 +270,4 @@ Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar
 
 Run `python3 check_w24.py` and `python3 audit_w24_independent.py` for the two independent exact W24 spectrum certificates; `python3 check_w24_monoid.py` verifies the exact charge monoid using both algorithms. See [W24-AUDIT.md](W24-AUDIT.md) for physical scope and priority.
 
-For W17, run `check_w17.py`, `check_w17_extensions.py`, `check_w17_w24_physical.py`, `check_w17_resolution.py`, `check_w17_inflow.py`, `audit_w17_inflow.py`, `check_w17_endpoints.py` `check_w17_stability.py`, `check_w17_ii.py` and `audit_w17_ii.py`, each with `python3`. The tube simulation is [w17_tube_lattice.c](w17_tube_lattice.c). Its header gives the build command and options, and [w17-tube-output.txt](w17-tube-output.txt) records the quoted runs.
+For W17, run `check_w17.py`, `check_w17_extensions.py`, `check_w17_w24_physical.py`, `check_w17_resolution.py`, `check_w17_inflow.py`, `audit_w17_inflow.py`, `check_w17_endpoints.py`, `check_w17_stability.py`, `check_w17_ii.py`, `audit_w17_ii.py`, `check_w17_wall.py`, `audit_w17_wall.py`, `check_w17_indices.py` and `audit_w17_indices.py`, each with `python3`. The tube simulation is [w17_tube_lattice.c](w17_tube_lattice.c). Its header gives the build command and options, and [w17-tube-output.txt](w17-tube-output.txt) records the quoted runs.
