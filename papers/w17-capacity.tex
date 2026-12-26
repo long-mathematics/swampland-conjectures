@@ -41,7 +41,11 @@ core size and curvature. On product geometries we find the sharp
 condition: a carrier of the flux class $m$ has deficit angle at least
 $2\pi|m|$, so $|m|<1$ for the smallest representative. Every class
 transported from the vacuum without Wilson lines has $|m|^2\ge2$ and is
-excluded. The result tests smooth static carriers. It does not determine
+excluded. For torus-invariant fields the same exclusion holds with
+varying torus metric, lapse, dilaton, three-form and mixed gauge
+components, once the core is thick in string units and its size and
+curvature are comparable. If the source carries no gauge current, no
+nontrivial class survives there. The result tests smooth static carriers. It does not determine
 the localized string spectrum or decide the full confined-monopole
 conjecture.
 \end{abstract}
@@ -273,7 +277,7 @@ Hodge stars in the other equation carry factors $e^{A-u}$ and
 $e^{-u}$, up to signs. Apply the ordinary integrated Weitzenb\"ock
 formula to $\chi^2 h,\chi^2 e$. The curvature operator is bounded by
 $CK$ and differentiation of the cutoff costs $CKI_2$.
-Thus $[|\nabla h|^2+|\nabla e|^2]\le CKN_\tau$.
+Thus $[|\nabla h|^2+|\nabla e|^2]\le CKN$, since $\tau$ is absent.
 The spacetime curvature differs from its spatial block by terms bounded
 by $C(|\nabla^2 A|+|dA|^2)$. Passing to $R_+$ adds terms bounded by
 $C(|\nabla h|+|\nabla e|+|dA||H|+|H|^2)$. We conclude
@@ -741,6 +745,219 @@ $E^\vee$, cannot by themselves supply the confined lattice required by
 the proposal in either model. This does not contradict the proposal,
 since carriers outside these hypotheses remain possible.
 
+\subsection{Torus-invariant tubes with varying moduli}\label{warp}
+
+We remove the product metric and the condition $H=0$. Assume $p=2$,
+$\sigma=0$, finite tension $\int_\Sigma\tau<\infty$, and that the metric,
+$u,A,\tau,H$ and the gauge field are invariant under translations of
+$T$, the last up to gauge. The tension sheets wrap $T$, so $P_\perp$
+projects onto the base directions. Spectators form a block orthogonal
+to the base, as before. An invariant base one-form valued in the active
+torus directions vanishes by the order-three action. Hence
+\[
+ g=g_\Sigma(x)+G_{ab}(x)\,dy^ady^b ,
+\]
+with $G$ arbitrary subject to the symmetry and the comparison bounds.
+Mixed components $D_i\varphi_a$ and $[\varphi_a,\varphi_b]$ of $F$ are
+allowed, and so are electric fields.
+
+At a fixed site $a$ let $Q_a$ be the coroot lattice of $C_a$. Suppose
+the boundary transport of the radius-$w$ disk lifts at every site to the
+class of $\exp(2\pi i(m+\gamma))$ in $\widetilde C_a$, with one common
+$\gamma\in\Gamma^\vee$. Put
+\[
+ \|m\|_*=\min_{\gamma\in\Gamma^\vee}\max_a\min_{q\in Q_a}|m+\gamma+q| .
+\]
+
+\begin{thm}\label{warped}
+Fix $B$, $\Lambda_0$ and finitely many classes $m$. For every $\eta>0$
+there is $\eps_1>0$ such that if $\lambda K\le\eps_1$ and
+$Kw^2\le\Lambda_0$, then every such tube satisfies
+\[
+ 2\pi\|m\|_*-\eta\ \le\ \tfrac12\int_\Sigma\tau\,dA_\Sigma
+ \ \le\ 2\pi+\eta .
+\]
+If in addition the gauge equation
+$d_{\mathcal A}(e^{-u}*F)=\pm e^{-u}*H\wedge F$ holds with no source
+term, then $\|m\|_*=0$ for $\eps_1$ small enough. The torus diameter
+does not enter.
+\end{thm}
+
+\begin{cor}\label{warpedcor}
+For fixed $B,\Lambda_0$ there is $\eps_1>0$ such that no tube as in
+Theorem~\ref{warped} carries a nonzero class of $\Lambda/\Gamma^\vee$.
+In W24 none carries a nonzero class of $M/\Gamma^\vee$, where
+$M=\Lambda+\sum\Z W_j$.
+\end{cor}
+\begin{proof}
+If $m+\gamma\in Q_a$ at every site, then $m+\gamma\in\Lambda$ pairs
+integrally with every $v_a$, because coroots of $C_a$ do. The labels
+include $V$ and each $V+W_j$, so $m+\gamma\in\Gamma^\vee$ and the class
+is zero. Otherwise some $m+\gamma+q$ is a nonzero vector of the same
+coset of $\Lambda$ for every $q\in Q_a$. Its square is at least two for
+$m\in\Lambda$. In W24 every nonzero vector of $M$ has square at least
+$4/3$ by exact enumeration. Both exceed one. Apply the theorem with
+$\eta$ small.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{warped}]
+Scale lengths so that $K=1$. Invariant fields descend to the quotient of
+$T$ by its $n$-torsion for every $n$, compatibly with the order-three
+action. Theorem~\ref{main} uses the gauge field only through its
+curvature squares, so it applies on these smaller tori. Letting $n$ grow
+removes $D$ from \eqref{small} and leaves $\eps=\lambda$. Volumes are
+taken per torus volume. We first assume $\int\tau\le T_0$. Constants $C$
+may depend on $B,T_0$. All integrals are over $\Sigma$, and weights are
+bounded.
+
+\emph{Step 1. First bounds.} Logarithmic cutoffs in \eqref{cap} give
+$N\le C\lambda$. Write $J=G^{-1}dG$. The forms $X_a=dy^a$ are the
+harmonic forms of Section~3.3, so \eqref{forms} gives
+$\int|J|^2\le C\lambda$. Put $\psi=u-A-\tfrac12\log\det G$ and
+$L=\Delta_\Sigma-\langle d\psi,d\,\cdot\,\rangle$, which is $L_f$ on
+functions of $x$. A direct reduction of \eqref{ein} gives
+\begin{align}
+ \kappa g_\Sigma+\nabla^2\psi&=\tfrac14\tr(J\otimes J)+dA\otimes dA
+ +\tfrac12Q(H)+\lambda\big(Q(F)-Q(R_+)\big)+\tfrac12\tau g_\Sigma,
+ \label{base}\\
+ -\tfrac12\,{\rm div}_\psi J&=G^{-1}\big(\tfrac12Q(H)
+ +\lambda(Q(F)-Q(R_+))\big)_{TT},\label{torus}
+\end{align}
+where base components are understood in \eqref{base}. Let $\cR_1$
+denote the norm of all components of $R_+$ other than the planar
+curvature $\kappa$ itself. It is bounded by a constant times
+\[
+ |\nabla J|+|J|^2+|\nabla^2A|+|dA|^2+|dA||J|+|\nabla H|
+ +(|dA|+|J|)|H|+|H|^2 .
+\]
+Section~3.2 bounds $\int|\nabla H|^2$ by $C\lambda$. Weighted Bochner
+formulas with the lower bound $\kappa g_\Sigma+\nabla^2\psi\ge-Cg_\Sigma$
+do the same for $\nabla^2A$ and for $\nabla J$, using \eqref{torus} and
+$dJ=-J\wedge J$. Hence $\int\cR_1^2\le C\lambda$.
+
+\emph{Step 2. Improved bounds.} The time equation has no $\tau$, and
+only components in $\cR_1$ have a time index. Its integral is
+$\int(\tfrac12|e|^2+\lambda|F_e|^2)\le\lambda\int\cR_1^2\le C\lambda^2$.
+Every magnetic component of $H$ has a torus index, since the base has
+dimension two. Let $F_1$ be the magnetic components of $F$ with a torus
+index. The trace of \eqref{torus} is an equation for the bounded function
+$\log\det G$. Its integral bounds
+$\int(|h|^2+\lambda|F_1|^2)$ by $C\int|e|^2+C\lambda\int\cR_1^2$, up to
+$C\lambda\int|F_e|^2$. Altogether
+\begin{equation}
+ \int\big(|H|^2+\lambda|F_1|^2+\lambda|F_e|^2+\lambda\cR_1^2\big)
+ \le C\lambda^2 .\label{improved}
+\end{equation}
+For the constant reference frame
+$L\,\tr G=\tr(G\,{\rm div}_\psi J)+\tr(dG\,G^{-1}dG)$, whose last term is
+at least $c|J|^2$. Integrating it, and testing the equation for $A$
+with $A$, gives $\int(|J|^2+|dA|^2)\le C\lambda^2$. The equations
+\eqref{bi} have right sides $O(\lambda)$, so interior elliptic estimates
+and \eqref{improved} give $|H|\le C\lambda$ pointwise. Similarly
+$|J|+|dA|\le C\lambda$. The right sides of the equations for $A$ and
+$\log\det G$ are now $O(\lambda)$ pointwise and $O(\lambda^2)$ in $L^1$.
+Their squares have integral $O(\lambda^3)$. By \eqref{base} the
+relevant weighted Ricci tensor is at least $-C\lambda$, so Bochner gives
+\[
+ \int\big(|\nabla^2A|^2+|\nabla^2\log\det G|^2\big)\le C\lambda^3 .
+\]
+
+\emph{Step 3. The traceless equation.} In $Q(F)_{ij}$ on the base a
+summed base index contributes a multiple of $g_\Sigma$. So the traceless
+part of $Q(F)$ is bounded by $C(|F_1|^2+|F_e|^2)$ and that of $Q(R_+)$
+by $C\cR_1^2$. These are bounded functions with integral $O(\lambda)$.
+The traceless part of \eqref{base} therefore gives
+\begin{equation}
+ \int|(\nabla^2u)_0|^2\,dA_\Sigma\le C\lambda^3 .\label{hopf}
+\end{equation}
+Set $v=u/\lambda$. By \eqref{dil} and \eqref{improved}
+\begin{equation}
+ L v=|R_+|_s^2-|F|_s^2-\lambda^{-1}|H|_s^2=:\rho,\qquad
+ |\rho|\le C,\qquad \int|\rho|\le C .\label{vq}
+\end{equation}
+We claim that $v$ oscillates by at most $C(1+\log^+r)$ on balls of radius
+$r$. On the ball of radius $Mr$ split $u$ into an $L$-harmonic function
+with the same boundary values and a remainder $\lambda z$ with
+$Lz=\rho$, vanishing on the boundary. The planar Green function is at most
+$C(1+\log^+(Mr/|x-y|))$, so $|z|\le C(1+\log^+(Mr))$ by the two bounds
+on $\rho$. For large $M$ the oscillation of the harmonic part halves by
+the H\"older estimate of De Giorgi. Iterating to infinity, with $u$
+bounded, proves the claim.
+
+\emph{Step 4. A Liouville statement.} Let $g_\infty$ be a complete
+$C^{1,\alpha}$ metric on the plane comparable to the Euclidean metric.
+Let $v_\infty\in W^{2,2}_{\rm loc}$ have vanishing traceless Hessian and
+oscillation $C(1+\log^+r)$. Then $v_\infty$ is constant. In a global
+conformal coordinate $g_\infty=e^{2\omega}|dz|^2$ the condition is
+$\partial_z(e^{-2\omega}\partial_zv_\infty)=0$. Thus
+$e^{-2\omega}\partial_{\bar z}v_\infty$ is entire, and the rotated gradient
+is a Killing field. It is complete, so it is a translation or a rotation
+field in a suitable coordinate, if nonzero. For a rotation the
+area of a centered disk is a constant times the change in $v_\infty$, hence
+$O(\log R)$, contradicting quadratic growth. For a translation
+$g_\infty=dr^2+q(r)^2ds^2$ on $\R^2$ and $v_\infty'=cq$. Put
+$I(R)=\int_{|r|\le R/6}q$, so $I(R)\le C(1+\log^+R)$. If $q_*$ is the
+minimum of $q$ on $[R/6,R/3]$, then $q_*\le6(I(2R)-I(R))/R$, and the
+ball of radius $R$ contains $\{|r|\le R/6,|s|\le R/(3q_*)\}$. The area
+bound yields $I(2R)-I(R)\ge cI(R)$ for a fixed $c>0$, hence power growth,
+a contradiction.
+
+\emph{Step 5. Limits.} Suppose the lower bound fails along tubes with
+$\lambda_i\to0$. Center at the disks. Curvature bounds and comparison
+with the plane give a subsequence with $g_{\Sigma,i}\to g_\infty$ in
+$C^{1,\alpha}_{\rm loc}$. After subtracting constants, $v_i$ converges in
+$C^{1,\alpha}_{\rm loc}$ and weakly in $W^{2,2}_{\rm loc}$ by Step 3. By
+\eqref{hopf} the traceless Hessian of $v_i$ is $O(\sqrt{\lambda_i})$ in
+$L^2$. Step 4 shows that the limit is constant, so $dv_i\to0$ locally
+uniformly. The planar identity
+\[
+ |\nabla^2v|^2-(\Delta v)^2+\kappa|dv|^2
+ ={\rm div}\big(\nabla^2v(\nabla v)-\Delta v\nabla v\big)
+\]
+with a cutoff gives $\int\chi^2(\Delta v_i)^2\to0$. By \eqref{vq},
+\eqref{improved} and the common normalization,
+$|\kappa_i|^2-|F_{12,i}|^2\to0$ in $L^1_{\rm loc}$. Since
+$|a-b|^2\le|a^2-b^2|$ for $a,b\ge0$, also
+$|\kappa_i|-|F_{12,i}|\to0$ in $L^2_{\rm loc}$. The trace of \eqref{base}
+gives $\kappa_i-\tau_i/2\to0$ in $L^2_{\rm loc}$.
+
+At a fixed site the connection over the disk reduces exactly to $C_a$.
+The lifted endpoint is reached by a path of length at most the integral
+of $|F_{12}|$, whose norm is constant along $T$. Therefore
+$2\pi\|m\|_*\le\int_{\rm disk}|F_{12,i}|$. The disks have bounded radius,
+and the previous paragraph bounds the right side by
+$\tfrac12\int\tau_i+o(1)$. This is a contradiction. The assumption
+$\int\tau\le T_0$ was harmless here, since a larger integral satisfies the
+lower bound.
+
+\emph{Step 6. The upper bound.} We have $d\psi\in L^2$ and
+$\Delta\psi\in L^1$, so $\int\Delta\psi=0$. The other terms in the trace
+of \eqref{base} give
+$\int\kappa\ge\tfrac12\int\tau-C(B)\lambda\int\tau$. Here the bounds of
+Step 1 were used in the form $N\le C(B)\lambda\int\tau$, with no $T_0$.
+The Cohn--Vossen inequality gives $\int\kappa\le2\pi$, and the claim
+follows.
+
+\emph{Step 7. The gauge equation.} Suppose it holds and $\|m\|_*>0$ along
+a sequence $\lambda_i\to0$. Step 6 bounds the tension. On unit balls in
+the cover, local gauges and elliptic regularity bound the curvatures in
+$W^{1,p}$. A subsequence converges locally uniformly to a connection for
+which only $F_{12}$ is nonzero, by \eqref{improved}. The terms with $H$
+and $d\psi$ disappear in the limit. The limiting equation and the Bianchi
+identity make $F_{12}$ covariantly constant, so $|F_{12}|=c_0$. By Step 5
+$\kappa_i\to c_0$ in $L^1_{\rm loc}$. Its integral over any fixed ball is
+at most $2\pi+o(1)$, while the plane has infinite area. Hence $c_0=0$, and
+the integral of $|F_{12,i}|$ over the disk tends to zero. This
+contradicts $\int_{\rm disk}|F_{12,i}|\ge2\pi\|m\|_*$.
+\end{proof}
+
+The proof is by compactness and gives no explicit $\eps_1$. By
+Theorem~\ref{gate}(3) the constant $2\pi$ is attained on products whenever
+$\|m\|_*=\|m\|<1$. Combined with Theorem~\ref{main} for the other tension
+types, the last statement leaves no smooth torus-invariant carrier with a
+single pure tension source, $k\le8$, no gauge current, bounded $u,A$, and
+$\lambda K$ small with $Kw^2$ bounded.
+
 \section{Two further tests}
 
 \subsection{A necessary size for corrections}
@@ -810,9 +1027,10 @@ scale bounds, even if nonflat internal curvature and both electric
 and magnetic components are allowed. There is no need to decide
 whether a candidate in this class is metastable. Among pure
 tension carriers with $k\le8$ the surviving type is $(8,1)$, subject to
-Theorem~\ref{lower}. The sharp constant in Theorem~\ref{gate} is proved
-only for products with $H=0$. We do not know whether it persists for
-general metrics as $\lambda K\to0$. A finite-energy
+Theorem~\ref{lower}. Theorem~\ref{warped} gives the sharp constant for
+torus-invariant fields as $\lambda K\to0$. We have not proved it for
+fields that vary along the torus. There the source density can itself vary
+along the torus, which the averaging in \eqref{hopf} does not control. A finite-energy
 endpoint within an excised core cannot fix the long-segment bound as
 long as the intervening region satisfies the same hypotheses. The
 test does not require a stationary isolated endpoint pulling against

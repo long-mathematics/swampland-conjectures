@@ -51,6 +51,16 @@ Here the bounds on $X$ and $|\mathrm{Ric}|\le CK$ were used. Hence $I\le\delta(Z
 - **Product condition.** With a product metric, $H=0$ and only $\tau$, the traceless planar equation forces constant dilaton. This gives $|F|=|\kappa|$ pointwise and deficit at least $2\pi\|m\|$. All nonzero classes from $\Lambda$ have squared length at least two. In $E^\vee/\Gamma^\vee$ only $\pm W$ pass in RR and none in W24.
 - **Limits.** The converse examples solve the Einstein, dilaton and Bianchi equations used here. They need a gauge current. The condition is not proved for nonproduct metrics or nonzero $H$, and says nothing about string-scale or nongeometric cores.
 
+## Addendum: varying torus metric and three-form
+
+26 December 2026. Section 5.4 of the note replaces the product metric and $H=0$ by invariance along the torus. The reduction formulas and the planar identities have [symbolic checks](check_w17_warped.py). The compactness proof has had an internal adversarial reading only.
+
+- **Why the order improves.** The first estimate gives $N=O(\lambda)$. The time equation and the trace of the torus equation then contain only curvature components of squared integral $O(\lambda)$, multiplied by $\lambda$. This makes the integrals of $|H|^2$, $|J|^2$, $|dA|^2$ and $\lambda|F_1|^2$ of order $\lambda^2$. The squared traceless Hessian of $u$ has integral $O(\lambda^3)$, while $u$ itself varies at order $\lambda$.
+- **Weak limits are not enough.** Oscillating $F_{12}$ and $\kappa$ could have equal weak limits of their squares and unequal integrals. The strong estimate of the traceless Hessian gives strong local convergence of $|\kappa|-|F_{12}|$ to zero.
+- **Logarithmic growth.** The rescaled dilaton need not be bounded. The Liouville step allows logarithmic oscillation and excludes both the rotational and the translational case by quadratic area growth.
+- **Lattice step.** The lift is tested at each fixed site. A nonzero class in $\Lambda/\Gamma^\vee$ fails to lie in the coroot lattice of some site, where every representative has squared length at least two. For W24 the bound $4/3$ holds on all of $M$.
+- **Hypotheses.** Bounded dilaton and lapse, finite tension, comparability with a flat product, torus invariance, small $\lambda K$ and bounded $Kw^2$. The threshold is not explicit. Fields varying along the torus, singular or string-scale cores and nongeometric carriers are not covered. A gauge current on the source evades the final no-current statement but not the bound $2\pi\|m\|_*$.
+
 ## Computational audit
 
 Run from the repository root with assertions enabled. The second script uses SymPy.
@@ -59,6 +69,7 @@ Run from the repository root with assertions enabled. The second script uses Sym
 python3 check_w17_capacity.py
 python3 audit_w17_capacity.py
 python3 check_w17_codimension_two.py
+python3 check_w17_warped.py
 python3 check.py
 python3 check_w17_indices.py
 python3 audit_w17_indices.py
