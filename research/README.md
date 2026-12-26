@@ -10,7 +10,7 @@ This review covers the mathematical claims developed in the December 25 pass. Th
 
 ### G21 · Extensions beyond the submitted theorem
 
-**26 December follow-up** · [Eight intermediate Jacobians for rigid abelian quotients](../papers/graviphoton-spectrum.pdf) · [Independent AI checks, priority review and reproduction](g21-spectrum.md)
+**26 December follow-up** · [Eight intermediate Jacobians for rigid abelian quotients](../papers/graviphoton-spectrum.pdf) · [Companion 2612.08246](https://hexagonmath.org/2612.08246) (submitted) · [Independent AI checks, priority review and reproduction](g21-spectrum.md)
 
 The [companion paper](../papers/graviphoton-spectrum.pdf) realizes discriminant $-108$. Its modular rigid example over $\mathbb Q$ has a Griffiths intermediate Jacobian with $\mathbb Q(j)=\mathbb Q(\sqrt[3]{2})$, giving a proposed counterexample to Saito–Yui Question 7.1. The exact eight-value list uses the earlier G21 case reduction. The example itself is independent of that reduction.
 

@@ -6,6 +6,25 @@
 
 **Eight of the twelve candidate values survive**, using the original G21 reduction and reality theorem. The scope is smooth projective rigid crepant resolutions of volume-preserving finite quotients of complex abelian threefolds, with $h^{1,0}=h^{2,0}=0$. This does not settle the [Cecotti–Vafa conjecture](https://arxiv.org/abs/1808.03483) for arbitrary rigid threefolds. The previous Hexagon submission is unchanged.
 
+## Hexagon deposit
+
+Hexagon received **[2612.08246](https://hexagonmath.org/2612.08246)** on 26 December 2026 at 07:36 UTC. The receipt reported processing. The private build succeeded. Publication requires a separate moderation decision and the public link may be unavailable until approval.
+
+* **Title**  ·  Eight intermediate Jacobians from abelian threefold quotients and a counterexample to Saito–Yui
+* **Contributor**  ·  Christopher D. Long
+* **Subjects**  ·  math.AG, cross-listed math.NT, MSC 14J32
+* **License**  ·  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+* **Disclosures**  ·  Primarily AI-generated text. No parts checked and understood by a human.
+* **Original G21**  ·  [2612.08092](https://hexagonmath.org/2612.08092) is a separate work. Its source was left unchanged.
+
+The [deposited files](https://github.com/long-mathematics/swampland-conjectures/tree/1cfdaca1b740ed043c22b0b9588bef1a8fafaa24/papers) were checked by downloading the original ZIP from Hexagon after submission. The archive and all four extracted files matched the repository byte for byte. The receipt’s source-package digest and the SHA-256 of the uploaded ZIP are distinct fields.
+
+| Object | SHA-256 |
+| --- | --- |
+| Source package reported by Hexagon | `c234d2b35d76e9b21f01cdd1030b025ea9e7a1c3057a178144410de3336ff5ee` |
+| Uploaded ZIP, also verified on download | `975132134674b12f846951cc0af4b4e47abb8fab3897267f98f9247014c23566` |
+| Main TeX file | `8d1a92aabcb4e9a3c1e450d1ff4532da734530e0834861bc2e6ab3abd070f33d` |
+
 ## Final independent review
 
 Three fresh AI referee passes started from the [December 26 draft](https://github.com/long-mathematics/swampland-conjectures/tree/4bce5856d45f9800354323763acbd55d82cb31fe). They separately examined the field-of-definition example, the conductor exclusions and the Heisenberg cohomology calculation. The arithmetic and Heisenberg reviewers then reviewed the revised proofs. The resulting manuscript puts the descent question first.
