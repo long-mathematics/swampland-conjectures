@@ -1,0 +1,639 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\Rm}{\operatorname{Rm}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\df}{\mathrm{d}}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\av}{\operatorname{avg}}
+\setlength{\emergencystretch}{2em}
+\title{A capacity obstruction to static heterotic flux tubes}
+\author{W17 research note \quad $\cdot$ \quad long-mathematics}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study a static system obtained by retaining the displayed first-order
+heterotic equations, including the torsionful curvature square. On a
+smooth torus cover of a cyclic orbifold, under quantitative scale and
+geometry hypotheses, a weighted field integral on a cylinder of length
+$L$ and radius $w$ is at most $C L/\log(L/w)$ per compact volume.
+A fixed-width gauge realization of a nonzero magnetic character on a
+positive proportion of the cross sections would cost at least $cL$.
+The endpoint cores may be excised. For an entire straight tube the fields
+are flat. The proof uses the time and dilaton equations together, then
+bounded harmonic forms and the curvature commutator to estimate the
+term of unfavorable sign. The result tests a class of smooth carriers.
+It does not determine the localized string spectrum or decide the full
+confined-monopole conjecture.
+\end{abstract}
+
+\section{The physical question}
+
+The confinement proposal of Etheredge et al.~\cite{E} and
+Reece--Rudelius~\cite[Eq.~(55)]{RR} concerns the dual of the magnetic
+lattice generated using genuine and confined charges. If $\Gamma$ is the
+electric lattice, the extra magnetic data are characters
+$P\mapsto m\cdot P\bmod 1$, with $m$ taken modulo $\Gamma^\vee$.
+A missing superextremal charge must be detected by at least one such
+character for the proposed inclusion to hold. Neither the dual lattice
+calculation nor a permitted clutching function constructs a soliton.
+
+We treat the $\Z/3$ models of the W17 index calculation~\cite{notes}.
+In the six-dimensional RR model at large radius, the winding residue
+of $W=(0,0,1,1,2,0,0,0)/3$ in one $E_8$ needs detection. In the
+four-dimensional W24 model there are two independent Wilson directions
+on the original gauge Cartan. Our obstruction treats every nonzero
+character in the conventional gauge realization below. It requires no
+root representative, factorization of the active torus into two-planes,
+self-duality, or assumption of a local energy minimum.
+
+Maxfield and Sethi~\cite[Secs.~3,4]{MS} emphasized that instantons and
+anti-instantons add in the dilaton equation even when their signed
+charges cancel. The tangent curvature term can have the opposite sign.
+We keep that term. Two further issues are the relation between field
+energy and a fractional charge invisible in the simply connected cover
+group, and whether an endpoint can cut off the long-distance problem.
+We obtain a local estimate on the middle of a segment, without imposing
+an equation at either end.
+
+\section{Geometry and equations}
+
+Use a ten-dimensional static string-frame metric
+\[
+ -e^{2A}dt^2+g,\qquad M=\Omega\times T,\quad
+ \Omega\subset\R^p,\quad p=2\ \text{or}\ 3,\qquad \dim T=9-p .
+\]
+Here $M$ is the spatial cover. For a straight tube $p=2$ and for
+an endpoint pair $p=3$. Flat spatial worldvolume directions with
+translation-invariant fields may be given auxiliary periods. Thus
+the active internal torus has dimension four or six and the remaining
+circles, if any, are spectators. We integrate per reference torus
+volume $V$. Let $g_0$ be the product of the Euclidean metric and a flat
+torus metric of diameter $D>0$. Assume
+\[
+ B^{-1}g_0\le g\le Bg_0,\qquad |A|+|u|\le B,\qquad u=2\Phi,
+ \qquad f=u-A,\qquad d\mu=e^{-f}d\vol_g .
+\]
+Constant normalizations of $u,A$ can be fixed beforehand.
+Use $L_f=\Delta_g-\langle df,d\,\cdot\,\rangle$ with the
+divergence-of-gradient convention.
+The order-three isometry acts on the active torus with no invariant
+tangent direction, trivially on the base and spectators, preserving
+$g,u,A$. Spectator directions form a separate metric block and the
+metric and weights are independent of those coordinates. All fields
+are smooth upstairs wherever the estimates are applied. Finite
+isotropy does not produce a boundary term on this cover.
+
+Write $\lambda=\alpha'/4>0$. In the conventions of
+\cite[Eqs.~(3.1)--(3.12)]{MS}, let $R_+$ be the curvature of
+$\nabla^{10}+H/2$, with the torsion indices raised in the Lorentz
+metric. Take the following retained equations as an exact system for
+this note. This convention does not promote a finite-order effective
+action to exact string theory. The basic equations used are
+\begin{align}
+ \Ric^{10}_{ab}+(\nabla^{10})^2_{ab}u
+ &=\tfrac12 Q_{ab}(H)+\lambda\big(Q_{ab}(F)-Q_{ab}(R_+)\big)+S_{ab},
+ \label{ein}\\
+ L_f u&=-|H|_s^2-\lambda(|F|_s^2-|R_+|_s^2)+s,\label{dil}\\
+ dH&=\lambda\big(\tr R_+\wedge R_+-\tr F\wedge F\big)+J_4,\qquad
+ d(e^{-u}*_{10}H)=e^{-u}J_8. \label{bi}
+\end{align}
+The $s$ subscript on a norm denotes signed Lorentz contraction,
+$Q_{ab}(P)=\langle\iota_aP,\iota_bP\rangle_s$, with usual form
+factorials and positive compact gauge inner product. For $R_+$ the
+last two indices also contract with the spacetime metric, as in
+\cite[Eq.~(3.5)]{MS}. The unsubscripted norms below are positive,
+using a static orthonormal frame with the time sign replaced by plus.
+In particular $\cR=|R_+|$ counts all components, even when the signed
+square cancels. The scalar equation follows by combining the dilaton
+equation with the metric trace. No gauge equation is needed, so the
+bounds apply to solutions that also satisfy it.
+
+In the source-free system $S,s,J_4,J_8$ vanish. We allow smooth
+sources with $\sigma\ge0$ and a fixed constant $B$ enlarged as needed,
+\begin{equation}
+ |S|+|s|+|J_4|+|J_8|\le B\sigma,\qquad
+ 4S_{00}-s\ge B^{-1}\sigma .\label{source}
+\end{equation}
+Here $0$ denotes the orthonormal time index. These are hypotheses on
+effective densities. For orientation, a static tension action
+$-\int e^{-bu}$ times the induced volume in $k$ spacetime dimensions
+with positive density $\sigma$ relative to the bulk prefactor gives
+$S=(b g_{10}-P_\parallel)\sigma/2$ and
+$s=(k-8b)\sigma/2$. Indeed the scalar source before taking the
+metric trace is $b\sigma$, and one subtracts $\tr S$.
+The tangent projector includes time. Thus $4S_{00}-s$ has coefficient
+$2+2b-k/2$, equal to one for $(k,b)=(6,1)$ and $(2,0)$.
+This illustrates the sign for smooth densities of either orientation.
+Neither distributional branes nor the singular-wall inflow are
+covered by this example.
+
+Assume time independence in a static gauge, or directly the static
+decompositions used below. Set $\Ric_f=\Ric_g+\nabla^2 f$.
+Let $K$ be a uniform upper bound on
+\begin{equation}
+ |\Rm_g|+\cR+|F|+|H|^2+|du|^2+|dA|^2+\sigma .
+ \label{size}
+\end{equation}
+All summands have units of inverse length squared. The following are
+our scale assumptions:
+\begin{equation}
+ D^2\|(\Ric_f)_-\|_\infty\le B,\qquad
+ \eps=\lambda K+\lambda D^2K^2\le\eps_0(B). \label{small}
+\end{equation}
+The first uses the negative part as a quadratic form. In the purely
+magnetic source-free case it follows, with an adjusted constant, from
+the second by the spatial equation. The second is stronger than just
+small curvature in string units when $D$ is large. In particular a
+core on scale $\ell$ with $K\asymp\ell^{-2}$ must have
+$\ell^2\gg\sqrt\lambda D$ as well as $\ell\gg\sqrt\lambda$.
+The estimates are uniform only for fixed comparison and source bounds.
+
+\section{Capacity estimate}
+
+\begin{thm}\label{main}
+There are $\eps_0(B)>0$ and $C(B)<\infty$ such that under the
+hypotheses above, every compactly supported Lipschitz cutoff
+$0\le\chi\le1$ on $\Omega$ at distance at least $10D$ from its
+boundary satisfies
+\begin{align}
+ \int_M\chi^4\cE\,d\mu
+ &\le C V\int_\Omega (|\partial\chi|^2+\lambda|\partial\chi|^4)\,dx,
+ \label{cap}\\
+ \cE&=|du|^2+|dA|^2+|H|^2+\lambda|F|^2+\sigma
+           +\lambda\cR^2+\lambda|\Rm_g|^2 .\nonumber
+\end{align}
+Here $\partial$ denotes the Euclidean gradient. The left side is a
+positive control integral. It is not identified with an ADM tension.
+\end{thm}
+
+We prove the result in four steps. Constants denoted by $C$ can
+increase from line to line and depend only on $B$ and dimension.
+All local estimates with $g$-volume and with $\mu$ are comparable.
+Write $[h]=\int\chi^4 h\,d\mu$ and $I_j=V\int|\partial\chi|^j dx$.
+Set
+\[
+ \cP=|H|^2+\lambda |F|^2+\sigma,\qquad
+ N=[\cP+\lambda\cR^2+|du|^2+|dA|^2]+I_2 .
+\]
+
+\subsection{The time equation makes the flux sign definite}
+
+Write $H=h+e^A dt\wedge e$, $F=F_m+e^A dt\wedge F_e$, with
+spatial components. Since $\Ric^{10}_{00}=\Delta A+|dA|^2$ and
+$(\nabla^{10})^2_{00}u=-\langle dA,du\rangle$, equation
+\eqref{ein} gives
+\[
+ L_f A=\tfrac12 |e|^2+\lambda|F_e|^2-\lambda Q_{00}(R_+)+S_{00}.
+\]
+Therefore
+\begin{align*}
+ L_f(4A-u)&=|h|^2+|e|^2+\lambda(|F_m|^2+3|F_e|^2)
+ +4S_{00}-s-\lambda\big(4Q_{00}(R_+)+|R_+|_s^2\big)\\
+ &\ge c\cP-C\lambda\cR^2,\qquad c>0 .
+\end{align*}
+Both $|L_f u|$ and $|L_f A|$ are bounded by $C(\cP+\lambda\cR^2)$.
+Test each with the bounded function itself times $\chi^4$. Integration
+by parts and Young's inequality bound $[|du|^2+|dA|^2]$ by
+$C([\cP+\lambda\cR^2]+I_2)$. Testing the lower bound with $\chi^4$
+costs at most $C I_2^{1/2}[|du|^2+|dA|^2]^{1/2}$.
+Absorbing a small multiple of $[\cP]$ yields
+\begin{equation}
+ N\le C\big(I_2+\lambda[\cR^2]\big).\label{trace}
+\end{equation}
+This estimate also gives a necessary curvature budget without
+\eqref{small}. Dropping the last term in \eqref{trace} would be
+unjustified.
+
+\subsection{Ricci curvature, warp and torsion}
+
+The spatial equation has the form
+\[
+ \Ric_f=dA\otimes dA+\tfrac12 Q(H)_{\rm sp}
+ +\lambda\big(Q(F)_{\rm sp}-Q(R_+)_{\rm sp}\big)+S_{\rm sp}.
+\]
+Consequently $|\Ric_f|\le CK$ and
+$[|\Ric_f|^2+|L_f u|^2+|L_f A|^2]\le CKN$, using $\lambda K\le1$.
+The weighted Bochner formula applied to $v=u,A$ gives
+\[
+ \tfrac12 L_f|dv|^2=|\nabla^2v|^2+
+ \langle dv,d L_fv\rangle+\Ric_f(\nabla v,\nabla v).
+\]
+Integrate with $\chi^4$ and integrate the middle term by parts.
+Cutoff terms cost at most half the Hessian integral plus
+$C[|L_fv|^2]+CKI_2$, since $|dv|^2\le K$. Hence
+\begin{equation}
+ [|\nabla^2 u|^2+|\nabla^2 A|^2+|\Ric_g|^2]\le CKN .\label{ric}
+\end{equation}
+
+Equation \eqref{bi} bounds the spatial exterior derivatives and
+codifferentials of $h,e$ in sum by
+\[
+ C\left(\lambda(\cR^2+|F|^2)+\sigma+(|du|+|dA|)|H|\right).
+\]
+Indeed $dH$ controls $dh$ and $de+dA\wedge e$, and the spatial
+Hodge stars in the other equation carry factors $e^{A-u}$ and
+$e^{-u}$, up to signs. Apply the ordinary integrated Weitzenb\"ock
+formula to $\chi^2 h,\chi^2 e$. The curvature operator is bounded by
+$CK$ and differentiation of the cutoff costs $CKI_2$.
+Thus $[|\nabla h|^2+|\nabla e|^2]\le CKN$.
+The spacetime curvature differs from its spatial block by terms bounded
+by $C(|\nabla^2 A|+|dA|^2)$. Passing to $R_+$ adds terms bounded by
+$C(|\nabla h|+|\nabla e|+|dA||H|+|H|^2)$. We conclude
+\begin{equation}
+ [\cR^2]\le C[\lvert\Rm_g\rvert^2]+CKN .\label{plus}
+\end{equation}
+
+\subsection{Harmonic forms with prescribed torus periods}
+
+Choose a smooth relatively compact base domain inside $\Omega$
+containing the $6D$-neighborhood of $\operatorname{supp}\chi$.
+No condition on its outer diameter or on the number of components is
+needed. On its product with $T$, choose a flat orthonormal basis
+$dy^a$ of constant internal one-forms for the reference metric, including
+spectators. These denote forms, regardless of integrality of periods.
+Use $X_a=dy^a+dv^a$ with $v^a$ zero at the base boundary, minimizing
+the weighted Dirichlet integral of $X_a$. The correction is unique by
+the Dirichlet principle. Locally $X_a=dz_a$ with $L_f z_a=0$.
+For spectators the original forms are already weighted harmonic.
+On the active torus uniqueness makes the vector of corrections
+equivariant under the orthogonal order-three representation on the
+flat forms. Thus at every base point its flat fiber mean vanishes.
+This property, rather than the existence of any invariant individual
+one-form on the quotient, is what the argument uses.
+
+We give details of a bound uniform in the outer domain. The flat
+torus Poincar\'e inequality gives
+$\int_T |v^a|^2\le CD^2\int_T|\partial_Tv^a|^2$ with flat measure
+(for a nonzero dual character, points of opposite phase are at
+distance at most $D$). For a base ball centered in
+$\operatorname{supp}\chi$ put
+$E(r)=\int_{B_r\times T}|dv^a|^2d\mu$, integrating only on the
+chosen domain. Testing the equation with a base cutoff squared
+times $v^a$, equal to $v^a$ on $B_r$ and vanishing beyond $B_{r+bD}$,
+gives
+\[
+ E(r)\le CV(r+bD)^p+Cb^{-2} E(r+bD).
+\]
+This also holds across the domain boundary by the zero trace.
+Choose fixed $b$ with $Cb^{-2}<1/2$. Iterating and using finiteness on
+this domain gives $E(4D)\le CVD^p$. The convergent sum is bounded
+independently of its outer radius.
+
+Bochner gives $L_f|X_a|^2\ge-2BD^{-2}|X_a|^2$.
+Lift to flat product coordinates on the torus universal cover. The
+local mean value inequality for a nonnegative subsolution of a
+uniformly elliptic divergence form equation with bounded potential
+on balls of radius $2D$, rescaled to unit size, bounds $|X_a|^2$
+by a constant times its average there. Here the density in the
+divergence form and its reciprocal are uniformly bounded. A flat
+Dirichlet cell of the period lattice lies in a ball of radius $D$,
+so the number of cells meeting a lifted radius-$2D$ ball in the
+torus coordinates is at most $C D^{9-p}/V$. The integral bound just
+proved therefore yields
+\begin{equation}
+ \sup_{\operatorname{supp}\chi\times T}|X_a|\le C,\qquad
+ [|\nabla X_a|^2]\le C N .\label{forms}
+\end{equation}
+For the second estimate integrate the Bochner identity again with
+$\chi^4$. Use $|\Ric_f|\le C(|dA|^2+\cP+\lambda\cR^2)$ and absorb
+the term containing $\chi^3|d\chi||X_a||\nabla X_a|$.
+
+Let $G=(\langle X_a,X_b\rangle_g)$ and let $\bar G(x)$ be its flat
+torus average. The tangential restrictions of the corrections are
+exact, so their flat vector averages vanish. Jensen's inequality
+and metric comparison imply $\bar G\ge B^{-1}\operatorname{Id}$,
+even though there may be horizontal components and metric cross
+terms. Call a point bad if $G$ has an eigenvalue less than $1/(2B)$.
+Fiber Poincar\'e applied to $G$ and \eqref{forms} give
+\begin{equation}
+ [\mathbf 1_{\rm bad}]\le C[|G-\bar G|^2]
+ \le CD^2\sum_a[|\nabla X_a|^2]\le CD^2N .\label{bad}
+\end{equation}
+The cutoff being constant along each torus is essential here.
+
+\subsection{Controlling the remaining curvature}
+
+For clarity we derive the localized Hessian estimate needed one
+derivative beyond \eqref{forms}. Set $X=dz=X_a$, $Y=\nabla X$.
+Local potentials need not be globally defined. Commuting derivatives of
+a scalar twice with the rough Laplacian gives schematically
+\[
+ \Delta Y=\nabla^2\Delta z+\Rm_g*Y+\nabla\Ric_g*X ,
+\]
+where stars are dimensionally bounded contractions. The derivative
+of curvature is a derivative of Ricci by the contracted Bianchi
+identity. Also $\Delta z=\langle df,X\rangle$ and hence
+$|d\Delta z|\le C(|\nabla^2 f|+\sqrt K|Y|)$.
+Integrate against $\chi^4Y$ with \emph{unweighted} volume.
+Move one derivative off $\nabla^2\Delta z$ and off $\nabla\Ric_g$.
+The resulting products with $\nabla Y$ are absorbed by Young's
+inequality, those with $\nabla X$ cost $CK[|Y|^2]$ since
+$|\Ric_g|\le CK$, and those with $d\chi$ cost a multiple of
+$J=\int\chi^2|d\chi|^2|Y|^2 d\vol_g$ plus the same lower-order
+bounds. By \eqref{ric} and \eqref{forms},
+\[
+ \int\chi^4|\nabla Y|^2d\vol_g\le CKN+CJ .
+\]
+To avoid assuming a uniform derivative bound on $X$, integrate
+$\langle\nabla X,\chi^4 |Y|^2Y\rangle$ by parts. Boundedness of $X$
+gives
+\begin{align*}
+ \int\chi^4 |Y|^4 d\vol_g
+ &\le C\int (\chi^4|Y|^2|\nabla Y|+\chi^3 |d\chi||Y|^3)d\vol_g\\
+ &\le \tfrac12\int\chi^4|Y|^4 d\vol_g
+     +C\int\chi^4|\nabla Y|^2d\vol_g+CI_4 .
+\end{align*}
+Since $J\le\delta\int\chi^4|Y|^4d\vol_g+C_\delta I_4$, a small
+fixed $\delta$ absorbs the unwanted term. The antisymmetrization of
+$\nabla Y$ is $\Rm_g$ acting on $X$. Consequently
+\begin{equation}
+ \sum_a[|\Rm_g(\cdot,\cdot,\cdot,X_a^\sharp)|^2]\le CKN+CI_4 .
+ \label{contraction}
+\end{equation}
+
+At good points these contractions control all components with one
+index in the span of the $X_a^\sharp$, by the lower Gram bound
+and curvature symmetries. The complementary space has dimension
+$p\le3$. The remaining algebraic curvature tensor is determined by
+its Ricci contraction on that space, which differs from the corresponding
+block of $\Ric_g$ only by already controlled components.
+At bad points use $|\Rm_g|\le K$. Equations
+\eqref{ric}, \eqref{bad} and \eqref{contraction} imply
+\[
+ [|\Rm_g|^2]\le C(K+D^2K^2)N+CI_4 .
+\]
+Thus \eqref{plus} yields
+$\lambda[\cR^2+|\Rm_g|^2]\le C\eps N+C\lambda I_4$.
+Insert this into \eqref{trace} and take $C\eps_0$ sufficiently
+small to absorb the term in $N$. This proves Theorem~\ref{main}.
+The integration arguments extend from smooth to Lipschitz cutoffs by
+approximation inside the domain.
+
+\section{Consequences for tubes and endpoints}
+
+\begin{cor}\label{tube}
+For $p=2$ and $\Omega=\R^2$ the static metric is flat, $A,u$ are
+constant, and $F,H,\sigma$ vanish. For $p=3$, let a segment have
+length $L$, with its middle half and a cylinder around that half
+of radius $R=L/8$ at least $10D$ from the excluded region.
+For $0<w<R$ write $b=\log(R/w)$. When $b\ge1$,
+\[
+ \frac1V\int_{|z|\le L/8,\ r\le w}\cE\,d\mu
+ \le C\left(\frac{L}{b}+\frac{\lambda L}{w^2b^4}
+                        +\frac{\lambda}{L}\right),
+\]
+where $z$ is axial distance from the midpoint and $r$ the base
+distance to the axis. This requires no equations inside excluded
+endpoint neighborhoods.
+\end{cor}
+
+\begin{proof}
+Use the radial cutoff $\psi=1$ up to $w$, then
+$\psi(r)=\log(R/r)/b$ up to $R$, then zero. On the two-plane
+\[
+ \int|\partial\psi|^2=\frac{2\pi}{b},\qquad
+ \int|\partial\psi|^4=\frac{\pi(w^{-2}-R^{-2})}{b^4}.
+\]
+For $p=2$ let $R$ tend to infinity at fixed $w$. In three dimensions
+multiply by an axial cutoff equal to one for $|z|\le L/8$, zero for
+$|z|\ge L/4$, of slope at most $8/L$.
+Use $\int\psi^2\le C R^2/b^2$ and $\int\psi^4\le\pi R^2$.
+\end{proof}
+
+It follows that a sequence of such static segments with fixed
+parameters cannot keep a positive amount of the control integral per
+unit length within any $w=o(L)$ bounded below by a positive constant.
+We next show why a localized gauge character forces a positive cost.
+
+\subsection{The character measured on a disk}
+
+Take $G_c=E_8\times E_8$ with a fixed bi-invariant metric.
+At an internal fixed point $a$ let $v_a$ be the local shift
+$V+\sum i_j W_j$ modulo the cocharacter lattice $\Lambda$ and let
+$C_a$ be the identity component of the centralizer of
+$\exp(2\pi i v_a)$. Use an equivariant bundle with the specified
+isotropy type over the transverse disk at that site. This is a
+reduction to the centralizer, trivial over the disk. The fixed-site
+connection along the disk takes values in its Lie algebra in this
+trivialization. The path of boundary transport starting at the identity
+lifts to the universal group $\widetilde C_a$. Its endpoint, up to
+conjugation, is independent of the choice of disk trivialization,
+since a change of frame extends over the disk. In particular the
+distance to the lifted identity is well defined.
+
+Here $\Gamma=\Lambda+\Z V+\sum\Z W_j$ with the conventional
+marking in~\cite{notes}. For the conventional gauge realization
+of $m$ we test the lift of
+$\theta\mapsto\exp(i\theta m)$, $0\le\theta\le2\pi$, up to conjugacy
+or small endpoint error in that lift. This is a physical boundary
+condition, not a consequence of the mass formula. If
+$m\notin\Lambda$ the projected endpoint already differs from the
+identity. If $m\in\Lambda$ and $m\notin\Gamma^\vee$, some
+$m\cdot v_a$ is nonintegral: in both examples the fixed-point labels
+include zero and each Wilson unit. The kernel of the torus
+cocharacter map to $\pi_1(C_a)$ is the coroot lattice of $C_a$.
+Indeed the universal covering group is a vector group times simply
+connected compact simple factors. The torus exponential upstairs
+has precisely the coroot kernel in the simple factors and zero
+kernel on the vector part.
+Every such coroot pairs integrally with $v_a$ by the centralizer
+root condition. Thus the closed path has a nonidentity lift at that
+site. This argument uses the fixed-site centralizer, not the
+fundamental group of $E_8$.
+
+\begin{lem}\label{flux}
+Suppose a radius-$w$ disk has boundary transport at a fixed site
+with lifted endpoint distance at least $\delta>0$. For bounded $K$,
+fixed $w>0$, $B,D$ and $\delta$, one has
+\[
+ V^{-1}\int_{\text{disk}\times T}|F|^2\,d\mu_{\rm slice}
+ \ \ge\ c(B,\delta)\,w^{-2}
+ \min\{1,(K w D)^{-1}\}^{\,9-p}
+\]
+with a possible adjustment of $c$ depending only on dimension.
+Here $d\mu_{\rm slice}$ can be the reference product measure or any
+uniformly comparable slice measure.
+\end{lem}
+
+\begin{proof}
+In radial gauge on the disk, the boundary transport up to angle
+$\theta$ equals the holonomy of the sector loop from the center out,
+along the arc and back. In the cover group $G_c$ some such loop has
+distance at least $\delta_0>0$ from the identity, uniformly for the
+finitely many sites. Otherwise the whole path would lie in a small
+normal ball where the unique logarithm commutes with the isotropy.
+It would lift inside the identity chart of $\widetilde C_a$ with
+endpoint distance smaller than $\delta$. Radial gauge is a disk
+gauge, so it has not changed the lifted class.
+
+Move that particular sector to a neighboring torus point at distance
+$s$ and identify base fibers by parallel transport. The change of
+holonomy in $G_c$ has distance at most $C K w s$ by integrating the
+curvature over the swept ribbon. This is the usual holonomy variation
+estimate~\cite{CVS}: differentiate parallel transport in the sweep
+parameter, conjugate curvature back to the base and use invariance of
+the norm. The sector perimeter is at most $(2+2\pi)w$.
+Thus on a flat torus ball of radius
+$\min(D,\delta_0/(2CKw))$ the ordinary holonomy distance is at least
+$\delta_0/2$. The torus ball occupies a fraction at least the radius
+ratio to the power $9-p$, by contracting a Dirichlet cell.
+For each such point contract the sector to the center and use the
+same holonomy estimate on the filling. Its curvature integral in
+absolute value is bounded below, so Cauchy--Schwarz on the disk
+gives a squared-curvature cost at least $c/w^2$. Integrate in the
+torus directions. If $K=0$ the initial holonomy is impossible.
+\end{proof}
+
+\begin{cor}[Obstruction to localized static carriers]\label{end}
+Under the uniform hypotheses of Theorem~\ref{main}, no entire
+straight tube carries the above nontrivial lifted holonomy.
+Nor can a family of arbitrarily long static segments with fixed
+$\lambda,D,K,B$ have that condition with fixed $w,\delta>0$ on a
+positive fraction of the central quarter of the segment, even with
+arbitrary cores excised near the two ends.
+\end{cor}
+
+\begin{proof}
+For the segments the lower bound from Lemma~\ref{flux}, multiplied
+by $\lambda$ and integrated along the axis, grows at least linearly.
+The upper bound in Corollary~\ref{tube} is sublinear. For the straight
+case flatness on a contractible disk gives a trivial lift.
+\end{proof}
+
+\section{Two further tests}
+
+\subsection{A necessary size for corrections}
+
+Replace \eqref{source} by
+\[
+ |S|+|s|+|J_4|+|J_8|\le B(\sigma+\rho),\qquad
+ 4S_{00}-s\ge B^{-1}\sigma-B\rho,
+\]
+for an additional smooth nonnegative error density $\rho$ included
+in the bound \eqref{size}. The conclusion of Theorem~\ref{main}
+holds with $C[\rho]$ added on the right. Indeed add $[\rho]$ to
+$N$, and to the right side inside the parentheses in \eqref{trace}.
+All subsequent quadratic errors from the sources are then bounded
+by $CKN$, using $\rho^2\le K\rho$. The other steps are unchanged.
+In particular, errors bounded by $\delta\cE$ for sufficiently small
+$\delta$ are absorbed. For the segment test with a persistent lift,
+the weighted error integral per torus volume on the support of
+the cutoff must be at least $cL$ for all sufficiently large $L$.
+Corrections confined to the excluded ends cannot do this.
+We have no such small-error estimate for the full string equations.
+
+\subsection{A four-dimensional check without the diameter bound}
+
+Suppose $p=2$, $\Omega=\R^2$, and $g$ splits as the product of a
+metric on $X=\R^2\times T^2$ and a flat spectator torus. Assume
+$\int_X|\Rm_X|^2<\infty$ and the boundary term in the
+four-dimensional Chern--Gauss--Bonnet formula tends to zero along
+an exhaustion by disks times $T^2$. This holds, for example, for
+a product of a flat cone end and a fixed flat torus outside a
+compact set: the boundary has only one nonzero principal curvature
+and the ambient curvature there vanishes. Then the straight-tube
+conclusion holds with just $\lambda K$ sufficiently small in place
+of \eqref{small}.
+
+Indeed the exhaustion domains have Euler characteristic zero, so
+in full real tensor norms
+\[
+ \int_X |\Rm_X|^2
+ =\int_X (4|\Ric_X|^2-\mathrm{Scal}_X^2)\le4\int_X|\Ric_X|^2 .
+\]
+Use the planar cutoffs tending pointwise to one. By
+\eqref{trace} and \eqref{plus}, absorbing $C\lambda KN$,
+$N$ is bounded by $C(I_2+\lambda\int_M|\Rm_g|^2d\mu)$.
+All the global integrals in $N$ are therefore finite by Fatou.
+Taking limits in \eqref{ric} and using weight comparison and the
+product identity shows that the global $N$ is at most
+$C\lambda K$ times itself. It vanishes, as does the full
+curvature. This proof requires neither the harmonic forms nor
+a bound on $D$. It applies to the indicated product geometries
+and does not assume that every gauge truncation forces such a
+metric splitting.
+
+\section{Scope of the obstruction}
+
+The asymptotic behavior in Sasaki--Yata~\cite[Eq.~(58)]{SY}
+involves growth of $e^{2\Phi}$ like a squared logarithm. It lies
+outside the bounded-dilaton hypothesis, even though asymptotic
+curvature can be small. A noncompact throat or a singular fivebrane
+can also invalidate the hypotheses. The harmonic-form argument has
+a different target from compact torus stability~\cite{CMT} or the
+four-dimensional soliton problem~\cite{MMS}. We control a local
+integral with a cutoff and use at most three untested directions.
+
+The result excludes a smooth static realization with the stated
+scale bounds, even if nonflat internal curvature and both electric
+and magnetic components are allowed. There is no need to decide
+whether a candidate in this class is metastable. A finite-energy
+endpoint within an excised core cannot fix the long-segment bound as
+long as the intervening region satisfies the same hypotheses. The
+test does not require a stationary isolated endpoint pulling against
+a single string.
+
+Several possibilities remain. A true magnetic carrier might have a
+string-scale core along its whole length, a different topology or
+isotropy, fields outside the controlled range, a localized sector at
+the orbifold, or genuinely time-dependent dynamics. A phase measured
+only through additional fields need not fix the disk lift used here.
+The estimates do not exclude a finite pair at a given separation,
+compute an endpoint mass, establish the exact extremality criterion,
+or yield a counterexample to equation (55) of~\cite{RR}. W24 also
+has a separate vacuum and rank-reduction problem~\cite{notes}.
+An admissible ultraviolet carrier, or an obstruction that controls
+these remaining sectors, is needed to decide the physical conjecture.
+
+\paragraph{Provenance.}
+AI-generated research draft. The repository records internal checks,
+including an independent calculation of the signs and finite character
+tests. No external referee review is implied.
+
+\raggedright
+\begin{thebibliography}{9}
+\bibitem{E} M.~Etheredge, B.~Heidenreich, N.~Pittman, S.~Rauch,
+M.~Reece and T.~Rudelius,
+\emph{Confined monopoles and failure of the Lattice Weak Gravity
+Conjecture}, JHEP 10 (2025) 186,
+\href{https://arxiv.org/abs/2502.14951}{arXiv:2502.14951}.
+\bibitem{RR} M.~Reece and T.~Rudelius,
+\emph{Nonabelian Lattice Weak Gravity Conjecture and monopole
+confinement}, JHEP 11 (2026) 222,
+\href{https://arxiv.org/abs/2603.04494}{arXiv:2603.04494}.
+\bibitem{MS} T.~Maxfield and S.~Sethi,
+\emph{Domain walls, triples and acceleration}, JHEP 08 (2014) 066,
+\href{https://arxiv.org/abs/1404.2564}{arXiv:1404.2564}.
+\bibitem{SY} S.~Sasaki and M.~Yata,
+\emph{Gauge five-brane solutions of co-dimension two in heterotic
+supergravity}, JHEP 10 (2017) 214,
+\href{https://arxiv.org/abs/1708.08066}{arXiv:1708.08066}.
+\bibitem{CVS} S.~Chanillo and J.~Van Schaftingen, \emph{Estimates
+of the amplitude of holonomies by the curvature of a connection on a
+bundle}, Pure Appl. Funct. Anal. 5 (2020), 891--897,
+\href{https://arxiv.org/abs/1905.01869}{arXiv:1905.01869}.
+\bibitem{CMT} G.~Carron, I.~Mondello and D.~Tewodrose,
+\emph{Torus stability under Kato bounds on the Ricci curvature}, J. London Math. Soc. 107 (2023), 943--972,
+\href{https://arxiv.org/abs/2207.05419}{arXiv:2207.05419}.
+\bibitem{MMS} A.~Moroianu, \'A.~Murcia and C.~S.~Shahbazi,
+\emph{Heterotic solitons on four-manifolds}, New York J. Math. 28 (2022), 1463--1497,
+\href{https://arxiv.org/abs/2101.10309}{arXiv:2101.10309}.
+\bibitem{notes} Long Mathematics, \emph{Swampland conjectures},
+\href{https://github.com/long-mathematics/swampland-conjectures/blob/ec5bd6aaf757cc0b4b692dbd95bebae7ba603e17/W17-INDICES.md}{W17 index note}
+and linked calculations, revision ec5bd6a (2026).
+\end{thebibliography}
+\end{document}

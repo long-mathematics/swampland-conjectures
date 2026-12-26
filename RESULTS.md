@@ -48,7 +48,7 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 
 **Paper II · Wrapped Fivebranes and Local Anomaly Matching in Heterotic Orbifolds.** [PDF](papers/heterotic-fivebranes.pdf) · [TeX](papers/heterotic-fivebranes.tex) · [Audit and limitations](W17-II-AUDIT.md). On the chosen W24 resolution, balanced torus fibres realize nine of 27 gauge characters. Two exceptional planes with opposite orientations supply a third generator. Each wrapped component passes the integrated tensor test. At the orbifold, an ordinary compact membrane network with no wall ends cannot cancel the unmodified ambient tensor class for any nonzero character. The physical tensor equation and wall spectrum remain open.
 
-**Where it stands.** The perturbative electric bound holds at tree level in the stated class. Numerical spreading of selected classical tubes puts pressure on a stronger reading requiring longevity. It does not classify all tubes or disprove physical confinement.
+**Where it stands.** The perturbative electric bound holds at tree level in the stated class. A [new static obstruction](papers/w17-capacity.pdf) excludes a class of smooth tubes even with nonflat internal fields. Localized microscopic sectors and dynamical endpoints remain open.
 
 | Result | Status |
 | --- | --- |
@@ -59,6 +59,8 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 | Each Wilson-charged class in the two examples has a root representative admitting a four-dimensional $SU(2)$ truncation ([note](W17-STABILITY.md)) | Two W24 classes lack a $Y$-neutral root |
 | Selected compact initial configurations spread in the simulation | Numerical, classical |
 | A small gauge instanton can concentrate on a fibre with bounded classical action | Explicit trial family in Paper II |
+
+**Static flux tubes, 26 December.** The [capacity estimate](papers/w17-capacity.pdf) keeps the torsionful curvature term in the retained heterotic equations. On a smooth torus cover with bounded metric distortion, lapse and dilaton and the stated smallness bounds, an entire static straight tube must be flat. For a long static segment, a persistent gauge character costs at least $cL$ in the middle at fixed width $w$, while a positive field integral there is bounded by $O(L/\log(L/w))$. The endpoint cores may be excised. This does not exclude string-scale or singular carriers, different realizations of the phase, or time-dependent confinement. [Source](papers/w17-capacity.tex) · [Audit, limits and priority](W17-CAPACITY-AUDIT.md)
 
 **Sharp indices, 26 December.** For the original gauge Cartan, the [minimum-index calculation](W17-INDICES.md) gives worst-case indices 3 in RR and 9 in W24 when the electric sublattice may depend on the modulus. A single marked sublattice across all moduli requires 9 and 81 respectively. This includes metrics mixing the planes. The radius test in RR identifies precisely which of the four lines pass. The calculation constrains candidate magnetic charges under the tree-level prescription. [Audit and prior work](W17-INDICES-AUDIT.md).
 
@@ -79,6 +81,7 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 9. [Paper II](papers/heterotic-fivebranes.pdf) · [Proof audit](W17-II-AUDIT.md) · [Direct checks](check_w17_ii.py) · [Independent calculation](audit_w17_ii.py)
 10. [Six wall insertions](W17-WALL.md) · [Audit](W17-WALL-AUDIT.md) · [Direct checks](check_w17_wall.py) · [Independent calculation](audit_w17_wall.py)
 11. [Sharp indices and the RR radius test](W17-INDICES.md) · [Audit](W17-INDICES-AUDIT.md) · [Finite checks](check_w17_indices.py) · [Direct spectrum search](audit_w17_indices.py)
+12. [Static capacity obstruction](papers/w17-capacity.pdf) · [TeX](papers/w17-capacity.tex) · [Audit](W17-CAPACITY-AUDIT.md) · [Local tests](check_w17_capacity.py) · [Symbolic checks](audit_w17_capacity.py)
 
 ### Graviphoton theta for rigid Calabi–Yau threefolds
 
@@ -531,4 +534,4 @@ Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar
 
 Run `python3 check_w24.py` and `python3 audit_w24_independent.py` for the two independent exact W24 spectrum certificates; `python3 check_w24_monoid.py` verifies the exact charge monoid using both algorithms. See [W24-AUDIT.md](W24-AUDIT.md) for physical scope and priority.
 
-For W17, run `check_w17.py`, `check_w17_extensions.py`, `check_w17_w24_physical.py`, `check_w17_resolution.py`, `check_w17_inflow.py`, `audit_w17_inflow.py`, `check_w17_endpoints.py`, `check_w17_stability.py`, `check_w17_ii.py`, `audit_w17_ii.py`, `check_w17_wall.py`, `audit_w17_wall.py`, `check_w17_indices.py` and `audit_w17_indices.py`, each with `python3`. The tube simulation is [w17_tube_lattice.c](w17_tube_lattice.c). Its header gives the build command and options, and [w17-tube-output.txt](w17-tube-output.txt) records the quoted runs.
+For W17, run `check_w17.py`, `check_w17_extensions.py`, `check_w17_w24_physical.py`, `check_w17_resolution.py`, `check_w17_inflow.py`, `audit_w17_inflow.py`, `check_w17_endpoints.py`, `check_w17_stability.py`, `check_w17_ii.py`, `audit_w17_ii.py`, `check_w17_wall.py`, `audit_w17_wall.py`, `check_w17_indices.py`, `audit_w17_indices.py`, `check_w17_capacity.py` and `audit_w17_capacity.py` (SymPy), each with `python3`. The tube simulation is [w17_tube_lattice.c](w17_tube_lattice.c). Its header gives the build command and options, and [w17-tube-output.txt](w17-tube-output.txt) records the quoted runs.
