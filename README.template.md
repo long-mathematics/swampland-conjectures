@@ -4,9 +4,9 @@ A research catalog of mathematical and physical conjectures about which low-ener
 
 **Explore:** [Full catalog](CATALOG.md) · [Detailed results and status register](RESULTS.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
-**25 December 2026** · [Proofs, independent checks, prior work and open cases](research/README.md)
+**26 December 2026** · [Proofs, independent checks, prior work and open cases](research/README.md)
 
-[Final G21, F07 and F03 audits, submitted archives and receipt details](research/hexagon-dec25.md)
+[25 December submissions for G21 I, F07 and F03](research/hexagon-dec25.md)
 
 ## Selected results
 
@@ -19,7 +19,7 @@ A research catalog of mathematical and physical conjectures about which low-ener
 | <a name="f17"></a> <a name="f18"></a> **F17/F18 — Rank-two attractors** | Counting and discriminant-descent results under explicit monodromy and Hodge hypotheses. [Counting preprint](https://hexagonmath.org/2612.04034v1) · [Descent preprint](https://hexagonmath.org/2612.04662v1) · [Scope](RESULTS.md#f17) |
 | <a name="f22"></a> **F22 — Hodge tadpole** | Mathematical results for generalized Hodge tadpole bounds; physical Calabi–Yau stabilization is a separate open problem. [Preprint](https://hexagonmath.org/2612.02826v1) · [Scope](RESULTS.md#f22) |
 | <a name="f21"></a> **F21 — Sharp flux complexity** | Polynomial-format bounds in restricted algebraic and modular cases. [Preprint](https://hexagonmath.org/2612.03174v1) · [Scope](RESULTS.md#f21) |
-| <a name="g21"></a> **G21 — Graviphoton periods** | Real $j$ for rigid Calabi–Yau threefolds with a projective klt birational model of trivial canonical bundle and positive augmented irregularity, and for a class of Schoen threefolds. General case open. [Eight values for abelian quotients and a Saito–Yui counterexample](papers/graviphoton-spectrum.pdf) · [Companion 2612.08246](https://hexagonmath.org/2612.08246) (submitted) · [Period calculations and priority review](research/g21-spectrum.md) · [Extensions and audit](research/g21-extension.md) · [Original abelian quotient paper](papers/graviphoton-quotients.pdf) · [Hexagon 2612.08092v1](https://hexagonmath.org/2612.08092v1) · [Original audit](research/referee-g21.md) |
+| <a name="g21"></a> **G21 — Graviphoton periods** | **Proposed counterexample to Cecotti–Vafa.** A simply connected rigid Calabi–Yau threefold with Hodge numbers $(30,0)$ has nonreal $j$ for every possible integral period lattice consistent with the two computed cycles. [G21 III](papers/graviphoton-kummer.pdf) · [Hexagon 2612.08270](https://hexagonmath.org/2612.08270) (submitted) · [Audit and receipt](research/g21-iii-audit.md) · [Verifier](research/g21-iii/). Earlier results include [reality for abelian quotients](https://hexagonmath.org/2612.08092v1), [eight values and a Saito–Yui counterexample](https://hexagonmath.org/2612.08246v1) and [further positive cases](research/g21-extension.md). |
 | <a name="f07"></a> **F07 — Higher-order stabilization** | A smooth Hodge curve through the rank-415 Fermat sextic witness rules out isolation at charge 435/4 for that flux. [Hexagon 2612.08093](https://hexagonmath.org/2612.08093) (submitted) · [Proof](papers/fermat-curve.pdf) · [Audit](research/referee-f07.md) |
 | <a name="f06"></a> **F06 — Sparse flux** | Sharp ratio 17/5 through six terms, 19/6 on exactly six, and minimum positive charge nine at the specified Fermat point. [Calculation](research/six-terms.md) · [Extended audit](research/referee-f06.md) |
 | <a name="l04"></a><a name="f23"></a> **L04/F23 — Other class results** | In one repeated ruled-surface family, exact discriminant order ten on each E8 implies at most five blocks. [Geometric hypotheses](research/referee-l04.md) · [Anomaly certificates and conditional Dwork deductions](RESULTS.md) |
@@ -32,6 +32,7 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 
 ## Reproducibility and scope
 
+- Run `python3 research/g21-iii/verify_g21.py` to reproduce the [G21 III period certificate](research/g21-iii/).
 - Run `python3 build.py` to validate the catalog and regenerate the reading copies.
 - Run `python3 research/verify.py --full` for the [25 December calculations](research/README.md).
 - See [papers/](papers/) for manuscripts, [RESULTS.md](RESULTS.md) for proof notes and exact certificates, and [SOURCES.md](SOURCES.md) for references.

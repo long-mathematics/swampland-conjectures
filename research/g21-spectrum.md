@@ -4,11 +4,11 @@
 
 **Discriminant $-108$ occurs.** The paper gives a second result that is independent of the proposed classification. A modular rigid Calabi–Yau threefold over $\mathbb Q$ can have a Griffiths intermediate Jacobian with $\mathbb Q(j)=\mathbb Q(\sqrt[3]{2})$. Sections 1–3 suffice for this example.
 
-**Eight of the twelve candidate values survive**, using the original G21 reduction and reality theorem. The scope is smooth projective rigid crepant resolutions of volume-preserving finite quotients of complex abelian threefolds, with $h^{1,0}=h^{2,0}=0$. This does not settle the [Cecotti–Vafa conjecture](https://arxiv.org/abs/1808.03483) for arbitrary rigid threefolds. The previous Hexagon submission is unchanged.
+**Eight of the twelve candidate values survive**, using the original G21 reduction and reality theorem. The scope is smooth projective rigid crepant resolutions of volume-preserving finite quotients of complex abelian threefolds, with $h^{1,0}=h^{2,0}=0$. The [Cecotti–Vafa conjecture](https://arxiv.org/abs/1808.03483) for arbitrary rigid threefolds is addressed in a separate [G21 III manuscript](g21-iii-audit.md).
 
 ## Hexagon deposit
 
-Hexagon received **[2612.08246](https://hexagonmath.org/2612.08246)** on 26 December 2026 at 07:36 UTC. The receipt reported processing. The private build succeeded. Publication requires a separate moderation decision and the public link may be unavailable until approval.
+Hexagon received **[2612.08246](https://hexagonmath.org/2612.08246)** on 26 December 2026 at 07:36 UTC. The receipt reported processing. The private build succeeded. [Version 1 is now public](https://hexagonmath.org/2612.08246v1). A [bibliography review](g21-ii-bibliography.md) records corrections for a possible future revision. The deposited v1 files are unchanged.
 
 * **Title**  ·  Eight intermediate Jacobians from abelian threefold quotients and a counterexample to Saito–Yui
 * **Contributor**  ·  Christopher D. Long

@@ -74,9 +74,17 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 8. [Local differential data and analytic virial test](W17-PHYSICAL-NEXT.md): the flat torsion class on a five-dimensional lens-space link determines its flat character uniquely; fractional ALE instanton charge alone cannot exclude a mobile integer-charge fivebrane. Classical stationary tubes on the flat-internal branch have vanishing external curvature. The full microscopic problem remains open.
 9. [Paper II](papers/heterotic-fivebranes.pdf) · [Proof audit](W17-II-AUDIT.md) · [Direct checks](check_w17_ii.py) · [Independent calculation](audit_w17_ii.py)
 
-### Graviphoton theta for finite quotients and rigid double octics
+### Graviphoton theta for rigid Calabi–Yau threefolds
 
-**G21 · Open (substantial class theorem).** [General quotient proof](papers/graviphoton-quotients.pdf) · [Independent audit](research/referee-g21.md) · [Earlier abelian proof](GRAVIPHOTON-ABELIAN.md) · [Exact finite certificate](check_abelian_quotients.py) · [Earlier double-octic note](GRAVIPHOTON-NOTE.md) · [Catalog entry G21](#g21)
+**G21 III · Proposed counterexample to the universal reality conjecture.** [Hexagon 2612.08270](https://hexagonmath.org/2612.08270) (submitted) · [PDF](papers/graviphoton-kummer.pdf) · [TeX](papers/graviphoton-kummer.tex) · [Source ZIP](papers/graviphoton-kummer-source.zip) · [Audit and deposit](research/g21-iii-audit.md) · [Reproducible checks](research/g21-iii/)
+
+The manuscript constructs a simply connected projective rigid threefold with Hodge numbers $(30,0)$ by resolving a Kummer fibration. Two global graph centers resolve the common nodal cubic fibers. Two integral three-cycles have absolute intersection four, hence span a lattice of index four. An integer interval calculation excludes real $j$ for all seven possible full lattices. By birational invariance of the period lattice up to scale, this also excludes a real birational model. External expert review is pending.
+
+Under the type IIB period identification, the example excludes a graviphoton angle of $0$ or $\pi$ in every integral duality frame. This is a statement about the [rigid Calabi–Yau proposal following equation (6)](https://arxiv.org/pdf/1808.03483v1#page=5). The QCD speculation remains separate.
+
+**G21 II · Abelian quotient classification.** [Hexagon 2612.08246v1](https://hexagonmath.org/2612.08246v1) · [Eight intermediate Jacobians and a Saito–Yui counterexample](papers/graviphoton-spectrum.pdf) · [Audit](research/g21-spectrum.md) · [Bibliography review](research/g21-ii-bibliography.md)
+
+**G21 I · Reality for abelian threefold quotients.** [Hexagon 2612.08092v1](https://hexagonmath.org/2612.08092v1) · [General quotient proof](papers/graviphoton-quotients.pdf) · [Independent audit](research/referee-g21.md) · [Earlier abelian proof](GRAVIPHOTON-ABELIAN.md) · [Exact finite certificate](check_abelian_quotients.py) · [Earlier double-octic note](GRAVIPHOTON-NOTE.md) · [Catalog entry G21](#g21)
 
 **Extensions after submission.** [Proofs and priority check](research/g21-extension.md). Let $X$ be a smooth complex projective rigid Calabi–Yau threefold. If some normal projective klt birational model $Y$ with $K_Y\sim0$ Cartier has positive augmented irregularity, then $j$ is real. The [product theorem](research/g21-products.md) handles arbitrary finite volume-preserving quotients of an elliptic curve times a K3 surface. A [separate argument](research/g21-schoen.md) proves birational conjugacy for rigid projective small resolutions of fiber products of rational elliptic surfaces with sections and reduced fibers, assuming no simultaneous additive fibers.
 
@@ -88,7 +96,7 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 
 Every rigid double octic in the eight-plane classification also has real graviphoton modular invariant. The 2026 sequel ([Prop. 2.3](https://arxiv.org/abs/2602.19413v1)) already proves conjugation equivalences for the two imaginary-quadratic arrangements; our [quadratic-field certificates](check_graviphoton.py) independently verify these. Birational invariance uses the **integral** period lattice via degree-one pushforward. A nonsquare-degree rational map to the conjugate gives a finite CM test for a possible counterexample.
 
-**Boundary:** The internal mathematical and computational audit found no gap. The targeted search did not establish priority. External review remains pending. Arbitrary rigid threefolds and the general quantum-gravity claim are open. [Hexagon 2612.08092](https://hexagonmath.org/2612.08092) was submitted on 25 December 2026. See the [deposit record](research/hexagon-dec25.md).
+These positive cases and their [original deposit record](research/hexagon-dec25.md) are independent of the G21 III construction. The priority search did not identify an earlier proof of nonreality for the integral periods of a rigid threefold. It cannot establish priority.
 
 ### Self-dual loci need not be semialgebraic
 

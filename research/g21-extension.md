@@ -2,9 +2,11 @@
 
 25 December 2026 · [Catalog](../CATALOG.md) · [Original paper](../papers/graviphoton-quotients.pdf) · [Previous audit](referee-g21.md)
 
-**Open in general.** [Cecotti and Vafa, §3, equation (6)](https://arxiv.org/pdf/1808.03483#page=5) propose that the rank-two integral period lattice of every rigid Calabi–Yau threefold gives an elliptic curve with real modular invariant. We treat smooth complex projective threefolds with trivial canonical bundle and $h^{1,0}=h^{2,0}=h^{2,1}=0$. No counterexample was established. The notes below are follow-up research. They are separate from the [Hexagon submission](hexagon-dec25.md).
+**Update, 26 December 2026.** [G21 III](g21-iii-audit.md) gives a proposed counterexample using a Kummer fibration. The positive cases below retain their original hypotheses.
 
-**26 December follow-up** · [Eight intermediate Jacobians for rigid abelian quotients](../papers/graviphoton-spectrum.pdf) · [Companion 2612.08246](https://hexagonmath.org/2612.08246) (submitted) · [Independent AI checks, priority review and reproduction](g21-spectrum.md)
+**Scope of the 25 December investigation.** [Cecotti and Vafa, p. 4, equation (6)](https://arxiv.org/pdf/1808.03483#page=5) propose that the rank-two integral period lattice of every rigid Calabi–Yau threefold gives an elliptic curve with real modular invariant. We treat smooth complex projective threefolds with trivial canonical bundle and $h^{1,0}=h^{2,0}=h^{2,1}=0$. That investigation did not produce a counterexample. The notes below are follow-up research. They are separate from the [Hexagon submission](hexagon-dec25.md).
+
+**26 December follow-up** · [Eight intermediate Jacobians for rigid abelian quotients](../papers/graviphoton-spectrum.pdf) · [Hexagon 2612.08246v1](https://hexagonmath.org/2612.08246v1) · [Bibliography review](g21-ii-bibliography.md) · [Independent AI checks, priority review and reproduction](g21-spectrum.md)
 
 The [companion paper](../papers/graviphoton-spectrum.pdf) realizes discriminant $-108$. Its modular rigid example over $\mathbb Q$ has a Griffiths intermediate Jacobian with $\mathbb Q(j)=\mathbb Q(\sqrt[3]{2})$, giving a proposed counterexample to Saito–Yui Question 7.1. The exact eight-value list uses the earlier G21 case reduction. The example itself is independent of that reduction.
 

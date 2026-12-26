@@ -1,5 +1,7 @@
 # G21: conjugation, rigid double octics, and an isogeny test
 
+**26 December update.** [G21 III](research/g21-iii-audit.md) gives a proposed counterexample outside the positive cases considered below.
+
 19 December 2026. Research note and exact certificates; **not a resolution of G21**. [Checker](check_graviphoton.py).
 
 Cecotti and Vafa propose that a rigid Calabi–Yau threefold has real graviphoton

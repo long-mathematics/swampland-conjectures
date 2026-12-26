@@ -1,22 +1,28 @@
-# Swampland research review · 25 December 2026
+# Swampland research review · 25–26 December 2026
 
 [Project](../README.md) · [Results](../RESULTS.md) · [Catalog](../CATALOG.md) · [Baseline before this review](https://github.com/long-mathematics/swampland-conjectures/tree/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a)
 
-This review covers the mathematical claims developed in the December 25 pass. The 160 catalog entries also include questions, standard reductions and suggested tests. A catalog entry is not a claim of a new theorem. The separate reports record internal AI reviews, including independent derivations and attempts to find counterexamples. They are not external peer reviews. Each report identifies prior results and limitations. No exhaustive priority or formal verification claim is made.
+This review covers the mathematical claims developed on December 25 and 26. The 160 catalog entries also include questions, standard reductions and suggested tests. A catalog entry is not a claim of a new theorem. The separate reports record internal AI reviews, including independent derivations and attempts to find counterexamples. They are not external peer reviews. Each report identifies prior results and limitations. No exhaustive priority or formal verification claim is made.
 
 [Final audits and Hexagon submissions](hexagon-dec25.md) · G21 2612.08092 · F07 2612.08093 · F03 2612.08094
 
 ## Three principal results
 
-### G21 · Extensions beyond the submitted theorem
+### G21 III · Proposed counterexample to Cecotti–Vafa
 
-**26 December follow-up** · [Eight intermediate Jacobians for rigid abelian quotients](../papers/graviphoton-spectrum.pdf) · [Companion 2612.08246](https://hexagonmath.org/2612.08246) (submitted) · [Independent AI checks, priority review and reproduction](g21-spectrum.md)
+[Paper](../papers/graviphoton-kummer.pdf) · [TeX](../papers/graviphoton-kummer.tex) · [Submitted ZIP](../papers/graviphoton-kummer-source.zip) · [Hexagon 2612.08270](https://hexagonmath.org/2612.08270) (submitted) · [Audit and receipt](g21-iii-audit.md) · [Certificate, independent implementation and logs](g21-iii/)
+
+The proposed example is a simply connected smooth projective Kummer fibration with Hodge numbers $(30,0)$. The proof excludes real $j$ for every index-four extension of the two-cycle period lattice. Its geometry, topology and interval calculation underwent separate AI checks. Human verification remains outstanding.
+
+### G21 II · Eight Jacobians and the Saito–Yui question
+
+**26 December follow-up** · [Eight intermediate Jacobians for rigid abelian quotients](../papers/graviphoton-spectrum.pdf) · [Hexagon 2612.08246v1](https://hexagonmath.org/2612.08246v1) · [Bibliography review](g21-ii-bibliography.md) · [Independent AI checks, priority review and reproduction](g21-spectrum.md)
 
 The [companion paper](../papers/graviphoton-spectrum.pdf) realizes discriminant $-108$. Its modular rigid example over $\mathbb Q$ has a Griffiths intermediate Jacobian with $\mathbb Q(j)=\mathbb Q(\sqrt[3]{2})$, giving a proposed counterexample to Saito–Yui Question 7.1. The exact eight-value list uses the earlier G21 case reduction. The example itself is independent of that reduction.
 
 [New results, independent checks and priority review](g21-extension.md) · [Singular models and K3 products](g21-products.md) · [Schoen fiber products](g21-schoen.md) · [Integral transfer](g21-transfer.md) · [Frobenius tests](g21-arithmetic.md) · [Decision theorem](g21-decision.md)
 
-The geometric conjecture holds if some projective klt model with trivial canonical bundle has positive augmented irregularity. It also holds for the rigid projective small resolutions in the stated reduced-fiber class. There is an exact decision procedure under an absolute endomorphism hypothesis. These notes leave the general conjecture open and are separate from the submission.
+The geometric conjecture holds if some projective klt model with trivial canonical bundle has positive augmented irregularity. It also holds for the rigid projective small resolutions in the stated reduced-fiber class. There is an exact decision procedure under an absolute endomorphism hypothesis. These earlier sufficient criteria are independent of G21 III.
 
 ### G21 · Real modular invariant for finite quotients
 
@@ -26,7 +32,7 @@ Let a finite group act holomorphically on an abelian threefold preserving a holo
 
 The principal risk was the passage from a rational representation to the actual integral periods. The proof descends endomorphisms by degree-one pushforward, replaces a local norm calculation by an integral orbit sum and treats the residual Heisenberg cocycles by hand. The computations are checks on that proof. The third check examines all 56,632 subspaces of the six-dimensional space over $\mathbb F_3$, obtaining six normalized modules. On the four representative lattices the checks cover 378 cocycles in 60 classes.
 
-[Roan](https://arxiv.org/abs/math/0407193) treats the special cyclic cases. [Gleißner–Kotonski](https://arxiv.org/abs/2204.01414) treat isolated singularities in their classification. The potential contribution is a uniform conclusion for these integral periods including the fixed-curve cases. A classification of orbifold Hodge numbers alone does not determine integral periods. The [general graviphoton question](https://arxiv.org/abs/1808.03483) and arbitrary rigid threefolds remain open here.
+[Roan](https://arxiv.org/abs/math/0407193) treats the special cyclic cases. [Gleißner–Kotonski](https://arxiv.org/abs/2204.01414) treat isolated singularities in their classification. The potential contribution is a uniform conclusion for these integral periods including the fixed-curve cases. A classification of orbifold Hodge numbers alone does not determine integral periods. The general question is addressed separately in [G21 III](g21-iii-audit.md).
 
 ### F03 · Projecting self-dual classes to the base
 

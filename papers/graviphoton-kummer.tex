@@ -1,0 +1,394 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,xcolor,fancyhdr}
+\usepackage[margin=0.96in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}A rigid threefold with nonreal graviphoton invariant}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newcommand{\Z}{\mathbb Z}\newcommand{\C}{\mathbb C}\newcommand{\Q}{\mathbb Q}
+\newcommand{\OO}{\mathcal O}\newcommand{\R}{\mathbb R}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\sm}[4]{\left(\begin{smallmatrix}#1&#2\\#3&#4\end{smallmatrix}\right)}
+\newcommand{\tw}{\times_{\mathbb P^1}}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\title{\color{blueink}\bfseries A rigid Calabi--Yau threefold with nonreal graviphoton invariant}
+\author{Christopher D. Long}
+\date{26 December 2026}
+\hypersetup{pdftitle={A rigid Calabi-Yau threefold with nonreal graviphoton invariant},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a simply connected smooth projective rigid Calabi--Yau threefold with Hodge numbers $(h^{1,1},h^{2,1})=(30,0)$ whose intermediate Jacobian has nonreal $j$-invariant. This gives a counterexample to the reality conjecture of Cecotti and Vafa for the graviphoton coupling of rigid Calabi--Yau compactifications. We resolve a fiberwise Kummer quotient of two rational elliptic surfaces. Two integral three-cycles have absolute intersection four. A computer-assisted enclosure of their period ratio excludes real $j$ for every index-four extension of the lattice they generate.
+\end{abstract}
+
+\section{The reality conjecture}
+
+For type IIB compactification on a rigid Calabi--Yau threefold, Cecotti and Vafa identify the graviphoton coupling with a signed ratio of periods over an integral symplectic basis. They propose that its modular invariant is real for every such threefold \cite[p.~4, (6) and the ensuing conjecture]{cv}. In their formulation reality is the duality-invariant condition associated with time reversal in the photon sector \cite[p.~2, (3)--(4)]{cv}. See also \cite{bekk} for the broader setting. We address the universal assertion about the integral periods.
+
+\begin{theorem}\label{main}
+There exists a simply connected smooth projective complex threefold $X$ with $K_X\simeq\OO_X$, $h^{1,0}=h^{2,0}=0$ and $(h^{1,1},h^{2,1})=(30,0)$ such that
+\[
+ j(\C/\Lambda_X)\notin\R,\qquad
+ \Lambda_X=\left\{\int_\gamma\Omega_X:\gamma\in H_3(X,\Z)\right\},
+\]
+where $\Omega_X$ is any nonzero holomorphic three-form.
+\end{theorem}
+
+For rigid $X$ the form and its conjugate span $H^3(X,\C)$. Integration therefore identifies $H_3(X,\Z)$ modulo torsion with a lattice of rank two. Since $F^2H^3(X,\C)=H^{3,0}(X)$, the torus $\C/\Lambda_X$ is the Griffiths intermediate Jacobian, as in \cite[p.~243]{cvs}. Rescaling the form or changing an integral basis does not change the elliptic curve. With either orientation convention, reality is the same for the curve and its conjugate.
+
+In particular $X$ cannot be birational to its conjugate. For a smooth projective common resolution, pullback identifies the lines of three-forms. Each birational morphism induces a surjection on integral homology by degree-one transfer and Poincar\'e duality. The two period lattices would therefore be homothetic, forcing real $j$. In particular $X$ has no real birational model.
+
+\paragraph{Scope.}
+The results for quotients of abelian threefolds in \cite{g1,g2} concern a subclass in which the modular invariant is real. The example here is a Kummer fibration over a curve. The proof is independent of both earlier results.
+
+\clearpage
+\subsection*{Strategy and earlier work}
+We start with two rational elliptic surfaces, each with five multiplicative singular fibers. A cyclic matching of their base points achieves two things. The different local widths rule out a geometric isogeny, while the same quadratic extension splits both residual two-torsion covers. This gives two global curves whose successive blowups resolve the difficult fibers of the quotient.
+
+Schoen \cite{schoen} studied fiber products of rational elliptic surfaces. Kapustka and Kapustka \cite{kk} treated the associated Kummer fibrations. See also \cite{kap,dhnt,bc}. The configuration $62211$ already occurs in \cite[Lemma 2.4]{kap}. Both surfaces here have five singular fibers, whereas the cases of \cite[Theorem 2.7]{kap} involve a Beauville surface. We verify projectivity directly at the two common nodal cubics.
+
+For methods of computing periods we refer to Cynk and van Straten \cite{cvs} for double octics, \DJ{}onlagi\'c \cite{don} for small resolutions of Schoen fiber products, and Pichon-Pharabod \cite[pp.~6, 13--14]{pp} for extensions of cycles, their intersections and certified periods in the fiber-product and smoothing setting. Our computation takes place over the smooth part of the base and pushes two closed cycles through the free double cover. The intersection of these two classes controls the possible missing periods on the resolved quotient.
+
+\subsection*{A test for all index-four extensions}
+We will obtain two classes with absolute intersection four. By integral Poincar\'e duality the pairing on free middle homology is unimodular, so they generate a subgroup of index four. After rescaling their periods to $1,z$ we will prove
+\begin{equation}\label{coarse}
+ |z-z_0|<2\cdot10^{-5},\qquad z_0=(401+5951i)/10000.
+\end{equation}
+This already suffices. Put $\LL=\Z+\Z z$. If $\Lambda\supset\LL$ has index $[\Lambda:\LL]=4$, then $4\Lambda\subset\LL$. Real $j$ implies $\Lambda=u\bar\Lambda$ for some $u$ by the classification of complex elliptic curves. Covolumes give $|u|=1$. Thus $4u=c+bz$ and $4u\bar z\in\LL$. For $b=0$ we have $u=\pm1$, so the second condition forces $8\Re z\in\Z$, impossible. Otherwise take $b>0$ by changing sign. Then $b\Im z\le4$ and $|c|\le4+b|\Re z|$ give $1\le b\le 6$ and $|c|\le4$. For these integers
+\[
+ \left|\abs{c+bz_0}^2-16\right|\ge 0.03495202.
+\]
+Indeed the minima for successive $b$, multiplied by $10^8$, are $3495202$, $78140808$, $223936818$, $34556768$, $69080050$ and $15532728$. Since $|c+bz_0|<8$ and $b|z-z_0|<0.00012$, the squared length changes by less than $(16+0.00012)0.00012<0.002$, contradicting $\abs{c+bz}=4$.
+
+\paragraph{How to verify the computation.}
+Section~\ref{cert} describes the finite integer calculation, gives a link to the fixed version of the verifier and supplies a second test by reducing all seven lattice candidates. The auxiliary calculations using elliptic integrals are independent numerical checks. The proof uses the interval calculation alone.
+
+\clearpage
+\section{A cyclic matching of two elliptic surfaces}
+
+We choose the unique root $\ell$ of
+\begin{equation}\label{root}
+ f(X)=X^6+2X^5+31X^4-4X^3+31X^2+2X+1
+\end{equation}
+with $|\ell|<1$ and $\Im\ell<0$. Dividing by $X^3$ gives the cubic $s^3+2s^2+28s-8$ in $s=X+1/X$. This cubic is strictly increasing on the real line with its real root in $(0,1)$. Its upper half-plane root gives the specified $\ell$. Numerically $\ell\simeq-0.03624484-0.17757694i$.
+
+Write
+\[
+ \mu(b)=-\frac{3b+1}{b+3},\qquad L=\ell^2,\qquad M=\mu(\ell),
+ \qquad k=-\frac{3+L}{1+3L}.
+\]
+Then $\mu(k)=1/L$ and $k^2=M/L$. Indeed $k^2-M/L$ equals $(\ell+1)f(\ell)/(\ell^2(\ell+3)(1+3\ell^2)^2)$. The five points $0,\infty,1,L,M$ are distinct, as also follows from the enclosures in Section~\ref{paths}.
+
+\subsection*{Weierstrass models}
+For parameter $b$ use the family
+\[
+ E_b(u):\quad y^2=x^3+2A x^2+B x,\qquad
+ A=u^2+3(b+1)u+b,\quad B=(u-1)^3(u-b^2).
+\]
+We have
+\[
+ A^2-B=u((b+3)u+3b+1)^2,\quad
+ \Delta=64B^2(A^2-B),\quad c_4=16(4A^2-3B).
+\]
+Take the relatively minimal smooth elliptic surfaces $S_1,S_2$ with generic fibers $E_\ell(t)$ and $E_k(t/L)$ over $\PP^1_t$. Homogenizing $B$ and $A^2-B$ to degree four gives one additional simple zero of the latter at infinity. The two quartics have disjoint zero sets, so $c_4$ is a unit at each bad point. The models are minimal with $(\pi_i)_*\omega_{S_i/\PP^1}\simeq\OO(1)$ for the projections $\pi_i$. They are rational with $K_{S_i}\sim-F_i$ for a fiber $F_i$ by \cite[\S4.3, Theorem 6.8 and \S\S8.2--8.4]{ss}. The singular fibers are
+\[
+\begin{array}{c|ccccc}
+t&0&\infty&1&L&M\\ \hline
+S_1&I_1&I_1&I_6&I_2&I_2\\
+S_2&I_1&I_1&I_2&I_6&I_2
+\end{array}
+\]
+The matching cycles the three marked points $1,b^2,\mu(b)$ while keeping the ramification of the two nonconstant points of order two at $0,\infty$.
+
+\subsection*{Geometric nonisogeny}
+By the multiplicative case of Kodaira monodromy \cite{kod}, an $I_n$ degeneration acts on integral first homology by the $n$th power of a primitive transvection. Indeed the $n$ nodal necks give positive Dehn twists on parallel primitive circles, since their complement in the smoothing is a union of cylinders. Suppose an isogeny of degree $d$ exists after finite base change. It extends over punctured disks after shrinking, so gives a map of local systems. At an $I_n,I_{n'}$ pair and local ramification index $e$, it intertwines upper unipotents of widths $en,en'$ in oriented bases. It preserves the invariant lines, so its matrix is upper triangular with diagonal $a,c$, where $ac=d$ and $an=cn'$. Hence $n'/n\in d\Q^{\times 2}$. Our ratios include $1$ and $3$, which is impossible.
+
+\section{The projective resolution}
+
+Set $W=S_1\tw S_2$ and $Y=W/\langle\iota\rangle$ for simultaneous inversion. The Kummer resolution problem is studied in \cite[Propositions 2.1 and 2.5]{kk} and \cite[Theorem 7.4]{bc}. In the multiplicative case the sufficient projectivity hypotheses there omit $I_1\times I_1$. We resolve the two such fibers directly on $Y$.
+
+The diagonal on the base pulls back to an anticanonical divisor in $S_1\times S_2$, so $\omega_W\simeq\OO_W$. Its generator, up to constant, is
+\begin{equation}\label{volume}
+ dt\wedge dx_1/y_1\wedge dx_2/y_2.
+\end{equation}
+Indeed the relative invariant differentials generate the two relative dualizing lines in the affine trivializations of $\OO(1)$, and these cancel the $\OO(-2)$ of the base. The involution extends over the relatively minimal smooth surfaces by uniqueness of the minimal regular model and preserves this generator. The singularities of $W$ occur at pairs of nodes and have local equation $xy=zw$. There are $1+1+12+12+4=30$.
+
+\subsection*{Fixed curves and fixed nodes}
+On an $I_n$ polygon inversion takes component $j$ to $-j$ and the edge $j,j+1$ to the edge indexed by $-j-1$. It exchanges the ends of the identity component and reverses the polygon, including for the two edges of $I_2$. Thus no even polygon has a fixed node, and each nodal cubic has one with branches exchanged.
+
+The fixed locus on each smooth surface consists of the zero section, the section $(0,0)$ and a rational double cover $D_i$ branched at $0,\infty$. Indeed the other two roots are $-A\pm\sqrt{A^2-B}$. By local linearization in characteristic zero the fixed locus on each surface is smooth. It has no vertical component, since the ends of every invariant component are exchanged. There is no isolated fixed point at a smooth point of a fiber, since the base direction is invariant. At a fixed node the two local branches are exchanged, so the fixed curve there is ramified over the base. Consequently the fixed curves on $W$ comprise four pairs of sections, four products of a section with a double cover, and two graphs in $D_1\tw D_2$. The two covers are isomorphic over the base, so both graphs are global. In coordinates $q_1^2=q_2^2$ over each branch value the graphs are $q_2=\pm q_1$, so their union has just two ordinary nodes.
+
+\subsection*{Resolving the two crossings}
+Near a fixed node use branch coordinates with $xy=zw$ equal to a base parameter, in which inversion exchanges $x,y$ and $z,w$. To obtain them take one branch equation and its transform. Their product differs from the base parameter by an invariant unit, removable using its local invariant square root. Write $a=x+y$, $b=z+w$, $c=x-y$, $d=z-w$. Then $(c+d)(c-d)=(a+b)(a-b)$ and only $c,d$ change sign. The mixed invariant $(c+d)(c-d)$ is already in $\C[a,b]$. Hence with $U=(c+d)^2$, $V=(c-d)^2$, $r=a+b$, $s=a-b$ the quotient is
+\[
+ UV=r^2s^2,\qquad \text{with graph ideals}\quad (U,V,r),\quad (U,V,s).
+\]
+
+\noindent Blow up one graph, say $(U,V,r)$ locally. The $U$ chart is smooth since $V/U=(r/U)^2s^2$, and similarly for $V$. In the $r$ chart the equation is $U'V'=s^2$, with singular line the strict transform of the second graph. Blowing up that line resolves it. Over a point of the first graph the exceptional conic in homogeneous coordinates $[U:V:R]$ is $UV=s^2R^2$. At $s=0$ it splits into two lines. The second graph remains smooth and rational. At every smooth fixed point of $W$ the eigenvalues are $1,-1,-1$, since the fixed locus is a curve. The other eight curves thus require only the transverse $A_1$ blowup. All these blowups are crepant by adjunction, since the smooth ambient centers have codimension three and the hypersurface has multiplicity two along them.
+
+\paragraph{The ordinary nodes.}
+The remaining fourteen nodes on $Y$ are free pairs upstairs. Successively blow up the reduced images of the component orbits at the three even fibers, taking strict transforms. At any such node the four local branches of the fiber have distinct pairs of component parities. Inversion preserves the parities. Thus each incident image includes exactly one local branch, since the quotient is locally \'etale here. Blowing up the first incident image is the small resolution by a ruling plane of $xy=zw$. For instance the blowup of $(x,z)$ has charts $z=ax,\ y=aw$ and $x=bz,\ w=by$ with exceptional fiber $\PP^1$. On the smooth locus these divisors are Cartier and their blowups change nothing.
+
+The finite quotient $Y$ is projective and the chosen centers are global algebraic subvarieties. The blowups are projective. The local equations are Gorenstein. The descended form trivializes the dualizing line off codimension two, hence everywhere by normality. The resulting smooth projective threefold $X$ has trivial canonical bundle by crepancy.
+
+\section{Rigidity and simple connectivity}
+
+
+Over the punctured base we have a smooth proper family of Kummer K3 surfaces, hence of simply connected fibers \cite{huy,sz}. There is a section. On the generic fiber the exceptional line over the two zero sections has a rational point given by the first tangent summand. The rational section extends by properness over the whole smooth base curve. By the homotopy sequence every loop in the smooth family is represented up to homotopy by a loop on the section. The inclusion of the smooth family surjects on $\pi_1(X)$ by general position. All section loops contract over $\PP^1$, proving simple connectivity. Thus $h^{1,0}=0$ and Serre duality with $K_X$ trivial gives $h^{2,0}=0$.
+
+\paragraph{Euler characteristic.}
+Use the additive Euler characteristic, with compact supports on strata. Each $I_n$ has Euler number $n$. We get $e(W)=30$ from the singular fibers and $e(W^\iota)=10\cdot2-2=18$, hence $e(Y)=24$. The fourteen small resolutions add fourteen. Each curve blowup replaces points by projective lines, except for two fibers of the first blowup that are pairs of intersecting lines. Each of these contributes one extra unit. Thus
+\[
+ e(X)=24+14+20+2=60.
+\]
+
+\paragraph{Picard rank.}
+The generic Kummer surface has Picard rank at most twelve over $K=\C(t)$. To see this, pull back by the finite quotient of the product blown up at the sixteen fixed points. For the Kummer construction and the product description compare \cite{sz}. Pullback on geometric N\'eron--Severi spaces over $\Q$ is injective by the projection formula. The two axes generate the geometric N\'eron--Severi group of the product, since a line bundle normalized to be trivial on both axes induces a homomorphism from the first elliptic curve to the dual of the second, and this group vanishes. The sixteen exceptional classes have ten Galois orbits by the fixed-curve calculation. This gives the bound $2+10$ on invariants. The generic K3 has trivial $\operatorname{Pic}^0$. Descent gives an injection of its Picard group into the Galois invariants by Hilbert 90.
+
+The kernel of restriction to the generic fiber is represented by vertical divisors, by subtracting the divisor of a generic trivialization. The two nodal-cubic products give irreducible fibers. For even $n,m$, the number of component orbits is $(nm+4)/2$, since exactly four component pairs are fixed. This gives $8,8,4$. No new vertical divisors arise. The exceptional divisors over curves dominate the base and all resolution fibers over points have dimension at most one. Thus a fiber and all but one component of each reducible fiber yield a rank bound $1+7+7+3=18$. The exponential sequence gives $h^{1,1}\le12+18=30$. Since $60=2(h^{1,1}-h^{2,1})$, we obtain $(h^{1,1},h^{2,1})=(30,0)$.
+
+\section{Monodromy with integral bases}\label{paths}
+Put $p=-0.05-0.12i$. In the order $1,0,L,M$ use four loops based at $p$. For center $t_j$ and radius $\rho_j$, follow the straight segment to $t_j-i\rho_j$, trace the diamond around $t_j$ through the offsets $\rho_j(-i,1,i,-1,-i)$ in order, and retrace the segment. The radii in this order are $0.2,0.007,0.007,0.06$.
+
+The four closed diamonds occupy disjoint open convex sectors in the indicated counterclockwise order. In coordinates $(u,v)=(\Re(t-p),\Im(t-p))$ these sectors are
+\[
+\begin{array}{c|cccc}
+t_j&1&0&L&M\\ \hline
+ &u>0&u>0&u>0&u<0\\
+ &2v<u&u/2<v<4u&v>4u&v>0
+\end{array}
+\]
+Indeed the enclosing squares suffice, using the certified bounds
+\[
+ -31<10^3\Re L<-30,\quad 12<10^3\Im L<13,\quad
+ -311<10^3\Re M<-310,\quad 161<10^3\Im M<162.
+\]
+Each stem meets its diamond only at the bottom vertex. For the first diamond the vector there toward $p$ is $(-1.05,0.08)$, and for the others $p$ is below the vertex. We may separate each retraced stem slightly. The resulting embedded bouquet has consecutive outward and return arms in that order at the vertex for each positive loop.
+
+\paragraph{Differential equation.}
+On $E_b(u)$ let $\omega=(1,x)^t\,dx/y$, now using $u$ for the Weierstrass base coordinate. For a transported integral one-cycle let $Y$ be the column of its two periods. This identifies complexified homology with $\C^2$. Indeed the second differential has a double pole at infinity with zero residue. A nontrivial relation modulo exact forms would either make a nonzero holomorphic differential exact or yield a meromorphic primitive with a single simple pole on a genus-one curve. Both are impossible.
+
+With primes denoting $u$ derivatives, put
+\[
+ h=\frac{2AA'-B'}{4(A^2-B)}
+   =\frac1{4u}+\frac1{2(u-\mu(b))},\qquad
+ r=\frac{AB'-2BA'}{4B(A^2-B)}
+   =\frac{u+b\mu(b)}{4u(u-1)(u-b^2)(u-\mu(b))}.
+\]
+Then
+\begin{equation}\label{ode}
+ Y'=\mathcal A_b(u)Y,\qquad
+ \mathcal A_b(u)=\begin{pmatrix}-h&r\\-Br&h\end{pmatrix}.
+\end{equation}
+In fact at fixed $x$ direct differentiation gives
+\[
+ \partial_u\omega-\mathcal A_b\omega=
+ d_x\left(\frac1y\binom{(-2h-4Ar)x-2rx^2}{2Brx-2hx^2}\right).
+\]
+Cycles may locally be represented away from branch points and infinity, so the exact term integrates to zero. We use $(b,u)=(\ell,t)$ and $(k,t/L)$ respectively.
+
+\paragraph{Recovering integral coordinates from complex transport.}
+In each system let $F_j$ be the transport from the identity around loop $j$, and $N_j=F_j-I$, using the center as subscript. Put $n=2$ for the first system and $n=6$ for the second. The verifier in Section~\ref{cert} gives
+\[
+ |-\operatorname{tr}(N_0N_L)-n|<10^{-3}.
+\]
+The negative trace equals $n$ times the square of the intersection of the two primitive vanishing cycles. This follows by multiplying the two transvection increments of widths $1,n$, with common twist sign. Thus the cycles have unit absolute intersection. For $e=(1,0)^t$ the matrix
+\begin{equation}\label{bases}
+ V=\big[v,\ N_L v/n\big],\qquad v=N_0e,
+\end{equation}
+has nonzero determinant by the certificate. Since $v$ is on the first vanishing line, the columns give an integral basis multiplied by a common nonzero complex scalar. Write $V_1,V_2$ for the two matrices. Each entry of $V^{-1}F_jV$ is integral. The verifier encloses it within $10^{-3}$ of the corresponding entry below.
+\[
+\begin{array}{c|rrrr}
+t_j&1&0&L&M\\ \hline
+ A_j&\sm{1}{0}{6}{1}&\sm{1}{-1}{0}{1}&\sm{1}{0}{2}{1}&\sm{1}{-2}{0}{1}\\[3pt]
+ C_j&\sm{5}{-2}{8}{-3}&\sm{1}{-1}{0}{1}&\sm{1}{0}{6}{1}&\sm{7}{-2}{18}{-5}
+\end{array}
+\]
+
+\section{Integral three-cycles and their intersection}
+
+Over the smooth base remove the sixteen simultaneous two-torsion points from each product fiber. This is a locally trivial bundle by local triviality of the smooth family with its finite \'etale multisection. It maps by an unramified double cover to an open subset of $X$. Removing finitely many points of a real four-manifold preserves integral $H_2$ by excision. Indeed the relative homology of a ball modulo its punctured ball is concentrated in degree four. Use the tensor summand $H_1(E_1,\Z)\otimes H_1(E_2,\Z)$ of the product $H_2$ at $p$, in lexicographic order in the two integral bases just obtained. The action along loop $j$ is $T_j=A_j\otimes C_j$. Choose the following labels, written as rows for readability but acted on as columns.
+\[
+\begin{array}{c|rr}
+ t_j&\alpha_j&\beta_j\\\hline
+ 1 &(0,0,0,0)&(0,-1,-3,1)\\
+ 0 &(0,-1,-1,-2)&(0,1,1,2)\\
+ L &(0,0,1,0)&(0,-1,0,0)\\
+ M &(-1,-1,0,1)&(1,0,0,-2)
+\end{array}
+\]
+For either list $w$ one checks $\sum_j(I-T_j)w_j=0$. Sweep cycle representatives along the loops and fill the total boundary by an integral three-chain in the punctured product fiber at $p$. Push forward the closed cycle to $X$. The filling contributes no period by \eqref{volume}. Transporting along the original retraced stems gives the same period as along the separated loops, by homotopy with fixed endpoints.
+
+\paragraph{The vertex calculation.}
+Put $J=\sm{0}{1}{-1}{0}$ and $B_0=J\otimes J$. Fiber intersection upstairs is $B_0$ up to overall sign, by the product orientation and the two basis choices. For the two pushed fiber classes the pairing is $\pm 2B_0$. Indeed a transverse intersection downstairs counts intersections upstairs with both lifts, which agree in homology because simultaneous inversion acts trivially on the tensor. All representatives and perturbations can be taken compactly inside the free locus. The factor two is essential when passing from the product to the Kummer surface.
+
+For each list take the eight outward labels $w_j,-T_jw_j$ in succession, obtaining lists $a_r,b_r$ for $\alpha,\beta$. The absolute threefold intersection downstairs is
+\begin{equation}\label{pair}
+ \left|\sum_{r<s}\big(B_0(a_r,b_s)-B_0(a_s,b_r)\big)\right|=4.
+\end{equation}
+For precedents for intersection pairings with local coefficients and ordered crossings, see \cite{dw,lpv} and \cite[p.~6]{pp}. We give the crossing argument with the quotient multiplicity included.
+
+\noindent Trivialize over a small vertex disk and take the first arms radial. In each exterior band move the second loop to a parallel lane so its outgoing endpoint is just after the first and its returning endpoint just before, in positive circular order. There are no exterior crossings. Start the second arms in the gap before the first ray, follow a smaller circle counterclockwise to each required angle, then go out radially. At the two vertices the sums of boundary labels vanish. The two cap points are disjoint and missed by the opposite arms. Such moves lift by local trivialization, moving the corresponding chains in the fiber with the arms. Indeed a change of representative by a fiber boundary can be carried along an edge by sweeping a bounding chain, leaving only end corrections at the vertices. Changing a filling only adds a fiber cycle which can be moved off the other graph.
+
+Each crossing contributes the signed fiber pairing, since the local intersection splits into the base crossing and the transverse intersection of the two fiber cycles. Dropping the common sign and factor two gives
+\[
+ \sum_{r<s}B_0(a_r,b_s)+\sum_{r\ {\rm outgoing}} B_0(a_r,b_r).
+\]
+The outgoing and incoming diagonal sums agree by invariance. Since both lists sum to zero, the displayed expression is half the skew sum in \eqref{pair}. For these labels the two terms are $-8$ and $6$. This proves the asserted index, without assuming that all three-cycles arise from the smooth part.
+
+\section{Certified periods}\label{cert}
+
+For the use of products of elliptic periods compare \cite{don} and \cite[formula (33) and pp.~13--14]{pp}. Along each loop write $F,G$ for the two evolving transport matrices from the identity. With $e=(1,0)^t$ define
+\[
+ D_j=\int_{\text{loop }j} F^t e e^t G\,dt,\qquad
+ P(w)=\sum_j\operatorname{vec}(V_1^t D_j V_2)^t w_j ,
+\]
+where $\operatorname{vec}$ reads by rows. These are integrals of products of the two first components. By \eqref{volume} and \eqref{bases}, $P(w)$ is the threefold period times the same nonzero scalar for both lists. In particular there is no factor depending on the loop or on $w$. The differential in the product integral is $dt$ even when the second transport uses $u=t/L$.
+
+The computation in \texttt{verify\_g21.py} gives, to the displayed precision,
+\[
+ \begin{aligned}
+ P(\alpha)&\simeq 4.144601619247-4.104217373057i,\\
+ P(\beta)&\simeq 2.608664753664+2.301805068597i .
+ \end{aligned}
+\]
+More precisely, the rational comparison made by the verifier is
+\begin{equation}\label{bound}
+ \left|\frac{P(\beta)}{P(\alpha)}-
+   \frac{40113893+595097293i}{10^9}\right|<10^{-9}.
+\end{equation}
+This implies \eqref{coarse}, completing the proof of Theorem~\ref{main} subject to the finite computation. We detail the certification so that the result can be checked without relying on a floating-point integrator.
+
+\paragraph{Arithmetic and initialization.}
+All decisions use integers. A ball has Gaussian integer center numerator and nonnegative integer radius numerator, with common denominator $Q=2^{320}$. Its norm is $|x+iy|_1=|x|+|y|$. This norm dominates Euclidean distance and is submultiplicative. Products include the two linear errors, the product of errors and a rounding allowance of $2/Q$. Division by a positive integer similarly rounds outward. For inversion check a positive denominator bound and use a trial center $w$ in
+\[
+ |1/u-w|_1\le \frac{2|1-uw|_1}{\max(|\Re u|,|\Im u|)} .
+\]
+
+
+Each radius is rounded upward. Every step includes both the propagated uncertainty and its own truncation error.
+
+Eight Newton steps only select a dyadic center $c$. For $f(c+X)=\sum f_jX^j$ the code checks
+\[
+ |f_1|\delta>\sum_{j\ne1}|f_j|\delta^j,\qquad \delta=2^{-280},
+\]
+using a coordinate lower bound on the left and $1$-norms on the right. Rouch\'e's theorem gives exactly one root in the Euclidean disk. The $1$-ball of radius $2\delta$ contains it and satisfies the selection conditions in Section~2.
+
+\paragraph{Continuation and truncation error.}
+Bisect each segment until both tests pass. The first requires $7|\eta|_1$ to be smaller than a lower bound on the distance from the starting point to every finite pole in the $t$-plane. The second is the recurrence inequality below. On a subsegment write $t=t_*+\eta s$, $0\le s\le1$, and use $u=u_*+g s$ with $g=\eta$ or $\eta/L$. In \eqref{ode} multiply through by
+\[
+ D(s)=\frac{u(u-1)(u-b^2)(u-\mu(b))}
+ {u_*(u_*-1)(u_*-b^2)(u_*-\mu(b))}.
+\]
+Now $D Y_s=P Y$ with $D_0=1$ and $P=gD\mathcal A_b=\sm{-H}{T}{U}{H}$ of degree at most five. Each local transport column starts at a coordinate vector. Its coefficients through $N=48$ are computed from
+\[
+ qY_q=\sum_{j=0}^5P_jY_{q-1-j}
+      -\sum_{j=1}^4(q-j)D_jY_{q-j},
+\]
+with omitted negative subscripts. Here $D_j$ is a polynomial coefficient local to this recurrence.
+
+For a scalar polynomial write $[F]_r=\sum_j |F_j|_1r^j$. Use the vector norm
+$\|(x,y)\|_W=\max(|x|_1,|y|_1/W)$ with $W=(1+\lceil|u_*|_1\rceil)^2$ using an upper bound for $|u_*|_1$. Require
+\[
+ [D-1]_2+\frac{2}{N+1}\big([H]_2+\max(W[T]_2,[U]_2/W)\big)<1.
+\]
+To see why, multiply the recurrence by $2^{q-N}/q$ for $q>N$. Relative to the previous scaled coefficients, a term involving $D_j$ costs at most $2^j |D_j|_1$, and a term involving $P_j$ costs the corresponding weighted entry times $2^{j+1}/q$. Bounding each row separately shows that $2^{q-N}\|Y_q\|_W$ is bounded by the maximum of the previous six such numbers. Thus with $R=\max_{0\le j\le5}2^{-j}\|Y_{N-j}\|_W$, the omitted tail has norm at most $R$ throughout $0\le s\le1$. The series solves the equation by coefficient comparison, hence is the required transport by uniqueness.
+
+Let $X,Y$ now be truncated first components with error bounds $A,C$. Integrate the degree-$N$ truncation of $XY$ term by term from zero to one, bounding the error by
+\[
+ 4^{-N-1}[X]_4[Y]_4 + A[Y]_1+C[X]_1+AC .
+\]
+The first term bounds all discarded products of polynomial terms. Multiply the result by $\eta$ for the change of variable. If the incoming global transports are $F,G$ and the local product integral matrix is $D_{\rm loc}$, add $F^tD_{\rm loc}G$ to the loop integral, then left multiply each incoming transport by its local endpoint matrix.
+
+\subsection*{A second test on the modular domain}
+There is also a direct check of all possible isomorphism classes. Multiplying any index-four extension $\Lambda$ by four gives a sublattice $4\Lambda\subset\LL$ of index four. By Hermite normal form a basis is $h,t+dz$ for $hd=4$, $0\le t<h$. For each of these seven possibilities apply the word in the table to $(t+dz)/h$. A word $b_0,\dots,b_s$ means subtract $b_0$, then successively replace $w$ by $-1/w-b_j$.
+\[
+\begin{array}{ccccl}
+\toprule
+ d&h&t&\text{word}&\text{image, rounded}\\
+\midrule
+ 1&4&0&(0,0)&-0.451035+6.691187i\\
+ 1&4&1&(0,-3)&\phantom{-}0.102702+1.657678i\\
+ 1&4&2&(1,2,0)&\phantom{-}0.387241+1.672797i\\
+ 1&4&3&(1,3)&\phantom{-}0.010175+1.866208i\\
+ 2&2&0&(0,0)&-0.112759+1.672797i\\
+ 2&2&1&(1,1)&-0.186958+1.052085i\\
+ 4&1&0&(0)&\phantom{-}0.160456+2.380389i\\
+\bottomrule
+\end{array}
+\]
+In all seven cases the integer checks give $\Im w>0$, $0.01<|\Re w|<0.46$ and $|w|>1.06$. Thus $w$ and $-\bar w$ are distinct points in the open modular fundamental domain. They cannot have the same $j$. This also proves nonreality without identifying which of the seven is the actual Jacobian.
+
+\subsection*{Reproduction and checks}
+The \href{https://github.com/long-mathematics/swampland-conjectures/tree/94462b3e0b17196b735d75e65d5ee95c84c083b8/research/g21-iii}{archived verifier, independent checks and logs} are in the directory \texttt{research/g21-iii} of \texttt{long-mathematics/swampland-conjectures} at commit
+\[
+ \texttt{94462b3e0b17196b735d75e65d5ee95c84c083b8}.
+\]
+Run \texttt{python3 verify\_g21.py} with assertions enabled (Python 3.9 or later, standard library only). The step counts are $219,202,188,209$. The option \texttt{--refine} uses $N=56$, $Q=2^{376}$ and pole-distance factor nine. It takes $279,256,246,267$ steps and gives the same inequalities.
+
+For an independent numerical check, \texttt{check\_elliptic\_integrals.py} computes local bases from complete elliptic integrals and continues them by matching nearby lattices. Gauss--Legendre quadrature on two different polygonal paths gives ratios differing by less than $2\cdot10^{-28}$, both inside \eqref{bound}. The same program computes intersections from the cyclic order of endpoints of chords in the vertex disk. All $8^2$ choices of a hub for each of the two chord systems give the same pairing on the kernel of the boundary map. These tests supplement the proof. Only the first interval computation is required.
+
+\paragraph{Provenance.}
+ChatGPT developed the argument and programs, generated the text and assisted with the literature search and separate adversarial checks. The contributor reports no part of the proof as personally checked and understood. The computer-assisted calculation uses explicit error bounds. The geometric and topological arguments have not been formally verified.
+
+\clearpage
+\begin{thebibliography}{99}
+\small
+\bibitem{bekk} K. B\"onisch, M. Elmi, A.-K. Kashani-Poor and A. Klemm,
+\emph{Time reversal and CP invariance in Calabi--Yau compactifications},
+J. High Energy Phys. \textbf{09} (2022), 019. \DOI{10.1007/JHEP09(2022)019}.
+
+\bibitem{bc} D. Burek and S. Cynk,
+\emph{Crepant resolutions of fiber products and Kummer fibrations of rational elliptic surfaces with non-reduced fibers},
+preprint (2026), \ax{2609.12522}.
+
+\bibitem{cv} S. Cecotti and C. Vafa,
+\emph{Theta-problem and the String Swampland},
+preprint (2018), \ax{1808.03483v1}.
+
+\bibitem{cvs} S. Cynk and D. van Straten,
+\emph{Periods of rigid double octic Calabi--Yau threefolds},
+Ann. Polon. Math. \textbf{123} (2019), 243--258. \DOI{10.4064/ap180608-23-10}.
+
+\bibitem{dw} M. Dettweiler and S. Wewers,
+\emph{Variation of parabolic cohomology and Poincar\'e duality},
+\href{https://smf.emath.fr/node/43624}{S\'emin. Congr. \textbf{13} (2006), 145--164}.
+
+\bibitem{don} A. \DJ{}onlagi\'c,
+\emph{Numerical calculation of periods on Schoen's class of Calabi--Yau threefolds},
+J. Algebra \textbf{710} (2027), 341--385, available online. \DOI{10.1016/j.jalgebra.2026.06.020}.
+
+\bibitem{dhnt} C. F. Doran, A. Harder, A. Y. Novoseltsev and A. Thompson,
+\emph{Calabi--Yau threefolds fibred by Kummer surfaces associated to products of elliptic curves}, in \emph{String-Math 2014}, Proc. Sympos. Pure Math. \textbf{93} (2016), 263--287. \DOI{10.1090/pspum/093/01572}.
+
+\bibitem{huy} D. Huybrechts, \emph{Lectures on K3 Surfaces}, Cambridge Studies in Advanced Mathematics \textbf{158}, Cambridge University Press, 2016. \DOI{10.1017/CBO9781316594193}.
+
+\bibitem{kk} G. Kapustka and M. Kapustka,
+\emph{Fiber products of elliptic surfaces with section and associated Kummer fibrations},
+Internat. J. Math. \textbf{20} (2009), no.~4, 401--426. \DOI{10.1142/S0129167X09005339}. Proposition numbers refer to \ax{0802.3760v1}.
+
+\bibitem{kap} M. Kapustka, \emph{Correspondences between modular Calabi--Yau fiber products}, Manuscripta Math. \textbf{130} (2009), 121--135. \DOI{10.1007/s00229-009-0272-5}. Numbering as in \ax{0802.3763v1}.
+
+\bibitem{kod} K. Kodaira, \emph{On compact analytic surfaces II}, Ann. of Math. (2) \textbf{77} (1963), 563--626. \DOI{10.2307/1970131}.
+
+\bibitem{lpv} P. Lairez, E. Pichon-Pharabod and P. Vanhove,
+\emph{Effective homology and periods of complex projective hypersurfaces}, Math. Comp. \textbf{93} (2024), 2985--3025. \DOI{10.1090/mcom/3947}. See also \ax{2306.05263v2}, \S5.2.1.
+
+\bibitem{g1} C. D. Long, \emph{Reality of the graviphoton modular invariant for finite quotients of abelian threefolds}, \href{https://hexagonmath.org/2612.08092v1}{Hexagon 2612.08092v1} (2026).
+
+\bibitem{g2} C. D. Long, \emph{Eight intermediate Jacobians from abelian threefold quotients and a counterexample to Saito--Yui}, \href{https://hexagonmath.org/2612.08246v1}{Hexagon 2612.08246v1} (2026).
+
+\bibitem{pp} E. Pichon-Pharabod, \emph{Periods of fibre products of elliptic surfaces and the Gamma conjecture}, preprint (2025), \ax{2505.07685v2}.
+
+\bibitem{schoen} C. Schoen, \emph{On fiber products of rational elliptic surfaces with section}, Math. Z. \textbf{197} (1988), no.~2, 177--199. \DOI{10.1007/BF01215188}.
+
+\bibitem{ss} M. Sch\"utt and T. Shioda, \emph{Elliptic surfaces}, in \emph{Algebraic Geometry in East Asia---Seoul 2008}, Adv. Stud. Pure Math. \textbf{60} (2010), 51--160. \DOI{10.2969/aspm/06010051}. Numbering as in \ax{0907.0298v3}.
+
+\bibitem{sz} A. N. Skorobogatov and Yu. G. Zarhin, \emph{The Brauer group of Kummer surfaces and torsion of elliptic curves}, J. Reine Angew. Math. \textbf{666} (2012), 115--140. \DOI{10.1515/CRELLE.2011.121}. See also \ax{0911.2261v2}, \S1.
+\end{thebibliography}
+\end{document}
