@@ -6,9 +6,13 @@
 
 **Eight of the twelve candidate values survive**, using the original G21 reduction and reality theorem. The scope is smooth projective rigid crepant resolutions of volume-preserving finite quotients of complex abelian threefolds, with $h^{1,0}=h^{2,0}=0$. The [Cecotti–Vafa conjecture](https://arxiv.org/abs/1808.03483) for arbitrary rigid threefolds is addressed in a separate [G21 III manuscript](g21-iii-audit.md).
 
-## Hexagon deposit
+## Bibliographic revision
 
-Hexagon received **[2612.08246](https://hexagonmath.org/2612.08246)** on 26 December 2026 at 07:36 UTC. The receipt reported processing. The private build succeeded. [Version 1 is now public](https://hexagonmath.org/2612.08246v1). A [bibliography review](g21-ii-bibliography.md) records corrections for a possible future revision. The deposited v1 files are unchanged.
+[Version 2](../papers/graviphoton-spectrum-v2.pdf) · [TeX](../papers/graviphoton-spectrum-v2.tex) · [Source ZIP](../papers/graviphoton-spectrum-v2-source.zip) · [Review and checks](g21-ii-bibliography.md) · [Hexagon history](https://hexagonmath.org/2612.08246)
+
+## Hexagon deposit of v1
+
+Hexagon received **[2612.08246](https://hexagonmath.org/2612.08246)** on 26 December 2026 at 07:36 UTC. The receipt reported processing. The private build succeeded. [Version 1 is now public](https://hexagonmath.org/2612.08246v1). A [bibliography review](g21-ii-bibliography.md) records the changes in the revised manuscript. The deposited v1 files are unchanged.
 
 * **Title**  ·  Eight intermediate Jacobians from abelian threefold quotients and a counterexample to Saito–Yui
 * **Contributor**  ·  Christopher D. Long

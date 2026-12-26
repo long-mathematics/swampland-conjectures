@@ -2,7 +2,13 @@
 
 26 December 2026 · [Hexagon 2612.08246v1](https://hexagonmath.org/2612.08246v1) · [Repository TeX](../papers/graviphoton-spectrum.tex) · [Original audit](g21-spectrum.md)
 
-This is a review for a possible future revision. The v1 files are unchanged. The keys below refer to `graviphoton-spectrum.tex`. Of eleven entries cited solely by arXiv number, eight have identifiable journal or book versions. Keep the versioned arXiv links for locators that could only be checked there. The two substantive title changes concern Bridgeland–King–Reid and Yasuda. Gleißner–Kotonski has a conflicting title in some indexes.
+**Version 2** · [Revised PDF](../papers/graviphoton-spectrum-v2.pdf) · [Revised TeX](../papers/graviphoton-spectrum-v2.tex) · [Source ZIP](../papers/graviphoton-spectrum-v2-source.zip) · [Hexagon version history](https://hexagonmath.org/2612.08246)
+
+The revised manuscript applies the corrections below, credits Vélu’s 1971 paper on isogenies and updates the status of the general conjecture with a reference to [G21 III](g21-iii-audit.md). The 26 bibliography entries are all cited. The 14-page pdfLaTeX build was checked from the unpacked archive. The statements, displayed formulas and tables were compared with v1. The three ancillary scripts match the deposited v1 files byte for byte and passed on rerun. The original v1 files are unchanged.
+
+The SHA-256 of the v2 ZIP is `a6489dd2c33f5e834d0f58914242e5dc1df915cc926ae1c16a4e01054fe531d1`.
+
+**Review of v1.** The keys below refer to `graviphoton-spectrum.tex`. Of eleven entries cited solely by arXiv number, eight have identifiable journal or book versions. Keep the versioned arXiv links for locators that could only be checked there. The two substantive title changes concern Bridgeland–King–Reid and Yasuda. Gleißner–Kotonski has a conflicting title in some indexes.
 
 ## Published works
 
@@ -17,7 +23,7 @@ This is a review for a possible future revision. The v1 files are unchanged. The
 | `gk` | C. Gleißner and J. Kotonski, *Crystallographic groups and Calabi–Yau 3-folds of type III₀*, [Asian J. Math. **29** (2025), no. 4, 517–534](https://doi.org/10.4310/AJM.251216034253). | [arXiv:2204.01414v1](https://arxiv.org/pdf/2204.01414v1#page=10), Remark 4.12, p. 10, and Proposition 4.18, p. 12. These give the two lattices and the two isolated Heisenberg quotients. See the metadata caveat below. |
 | `donten` | M. Donten, *On Kummer 3-folds*, [Rev. Mat. Complut. **24** (2011), no. 2, 465–492](https://doi.org/10.1007/s13163-010-0049-0). | [Publisher PDF](https://link.springer.com/content/pdf/10.1007/s13163-010-0049-0.pdf), §§3.1–3.2, 4.3 and 4.6 for the S₄ and order-eight dihedral actions. This source uses D₈ where the physics table uses D₄ for the order-eight group. |
 
-**The title of Gleißner–Kotonski.** [Gleißner’s university publication list](https://www.komplexe-analysis.uni-bayreuth.de/de/team/gleissner-christian/index.php) identifies the Asian Journal article as type III₀ and links to the [publisher record](https://intlpress.com/JDetail/2000653623018319873). Both the [MaRDI record](https://portal.mardi4nfdi.de/wiki/Publication:6880522) and the [volume and page listing](https://www.researchgate.net/publication/398716684_Crystallographic_groups_and_Calabi-Yau_3-folds_of_type_mathrmII_0) display II₀. Retain III₀ following the authors. The journal PDF was unavailable for checking its printed title and numbering. Give the arXiv version explicitly for both locators. The authors’ [other 2025 paper](https://doi.org/10.4171/RLM/1070) is a separate classification.
+**The title of Gleißner–Kotonski.** [Gleißner’s university publication list](https://www.komplexe-analysis.uni-bayreuth.de/de/team/gleissner-christian/index.php) identifies the Asian Journal article as type III₀ and links to the [publisher record](https://intlpress.com/JDetail/2000653623018319873). Both the [MaRDI record](https://portal.mardi4nfdi.de/wiki/Publication:6880522) and the [volume and page listing](https://www.researchgate.net/publication/398716684_Crystallographic_groups_and_Calabi-Yau_3-folds_of_type_mathrmII_0) display II₀. The authors also cite the article as III₀ in [their published bibliography, reference 22](https://ems.press/content/serial-article-files/52302#page=37). The revision follows their spelling and specifies the version used. The journal PDF was unavailable for checking its printed title and numbering. Give the arXiv version explicitly for both locators. The authors’ [other 2025 paper](https://doi.org/10.4171/RLM/1070) is a separate classification.
 
 ## References to retain as preprints
 
@@ -37,4 +43,4 @@ No journal publication was verified for these three works. The arXiv records and
 - `g` — [C. D. Long, Hexagon 2612.08092v1](https://hexagonmath.org/pdf/2612.08092v1), §§2–5 and §5, rows 2–3, match the case reduction and the row convention. Retain a versioned preprint citation.
 - `transfer` — [Integral tests for arbitrary rigid threefolds, Section 1](https://github.com/long-mathematics/swampland-conjectures/blob/8913a4834d9dc77978fb3219625dbad31c7b7fe5/research/g21-transfer.md) at the pinned commit contains the degree and pairing index formula used in the companion. For a rigid target the absolute pairing is one.
 
-The opening discussion in v1 also records the status of the general reality conjecture at that time. A future revision should point to the separate [G21 III manuscript](g21-iii-audit.md) and distinguish the nonreal example there from the real cubic value here.
+The opening discussion in v1 also records the status of the general reality conjecture at that time. Version 2 now points to the separate [G21 III manuscript](g21-iii-audit.md) and distinguishes the nonreal example there from the real cubic value here.
