@@ -163,6 +163,10 @@ rotation = diag(R, R)
 edge = diag(-S, -S)
 run("S4 x mu3", 1, L2, [p, rotation, edge, z], 72, 4, 3)
 real_cycle(1, L2, E[:, :3], p, 3, (Rational(2, 3), 0))
+# The quarter-turn fixes the third axis here. Test both real tori with
+# unscaled coordinate periods, before the paper's normalization by 1/2.
+real_cycle(1, L2, E[:, :3], rotation, 4, (Rational(1, 2), 0))
+real_cycle(1, L2, E[:, [0, 1, 5]], rotation, 4, (0, 1))
 run("D8 x mu3", 1, L2, [rotation, edge, z], 24, 4, 3)
 run("permutation x mu3", 1, E, [p, z], 9, 1, 3)
 real_cycle(1, E, E[:, :3], p, 3, (Rational(1, 3), 0))

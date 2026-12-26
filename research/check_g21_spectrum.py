@@ -88,3 +88,39 @@ for A, B in product(GL, repeat=2):
             tests += 1
 assert tests == 108
 print(tests, "binary plane configurations with unique shift")
+
+
+# Verify the cubic and the explicit singular modulus in Z[a]/(a^3-2).
+# Use integer triples rather than numerical approximations to j.
+def add(*terms):
+    return tuple(map(sum, zip(*terms)))
+
+
+def scale(n, x):
+    return tuple(n*v for v in x)
+
+
+def mul(x, y):
+    a, b, c = x
+    d, e, f = y
+    return (a*d+2*b*f+2*c*e, a*e+b*d+2*c*f, a*f+b*e+c*d)
+
+
+one = (1, 0, 0)
+zero = (0, 0, 0)
+x = (-1, -2, -2)
+x2 = mul(x, x)
+x3 = mul(x2, x)
+assert add(x3, scale(3, x2), scale(-21, x), scale(25, one)) == zero
+# Velu quotient by (-1,0), then quotient by the two points over x.
+A = scale(-5*3, one)
+B = scale(1-7*(-3), one)
+t = add(scale(3, x2), A)
+w = add(scale(2, add(x3, mul(A, x), B)), mul(t, x))
+U, V = add(A, scale(-10, t)), add(B, scale(-14, w))
+four_u3 = scale(4, mul(U, mul(U, U)))
+denominator = add(four_u3, scale(27, mul(V, V)))
+j = (50337742902000, 39953093016000, 31710790944000)
+assert denominator != zero
+assert mul(j, denominator) == scale(1728, four_u3)
+print("D=-108: j in the basis 1, cbrt(2), cbrt(4)", j)
