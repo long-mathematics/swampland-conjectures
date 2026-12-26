@@ -5,6 +5,7 @@
 \newtheorem{thm}{Theorem}
 \newtheorem{lem}[thm]{Lemma}
 \newtheorem{cor}[thm]{Corollary}
+\newtheorem{prop}[thm]{Proposition}
 \newcommand{\R}{\mathbb R}
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\Ric}{\operatorname{Ric}}
@@ -33,11 +34,16 @@ $L$ and radius $w$ is at most $C L/\log(L/w)$ per compact volume.
 A fixed-width gauge realization of a nonzero magnetic character on a
 positive proportion of the cross sections would cost at least $cL$.
 The endpoint cores may be excised. For an entire straight tube the fields
-are flat. The proof uses the time and dilaton equations together, then
-bounded harmonic forms and the curvature commutator to estimate the
-term of unfavorable sign. The result tests a class of smooth carriers.
-It does not determine the localized string spectrum or decide the full
-confined-monopole conjecture.
+are flat. This covers every pure tension source of spacetime dimension
+$k\le8$ and dilaton weight $e^{-2b\Phi}$ except $(k,b)=(8,1)$, the
+codimension-two case. There the tension is bounded below in terms of the
+core size and curvature. On product geometries we find the sharp
+condition: a carrier of the flux class $m$ has deficit angle at least
+$2\pi|m|$, so $|m|<1$ for the smallest representative. Every class
+transported from the vacuum without Wilson lines has $|m|^2\ge2$ and is
+excluded. The result tests smooth static carriers. It does not determine
+the localized string spectrum or decide the full confined-monopole
+conjecture.
 \end{abstract}
 
 \section{The physical question}
@@ -123,20 +129,34 @@ equation with the metric trace. No gauge equation is needed, so the
 bounds apply to solutions that also satisfy it.
 
 In the source-free system $S,s,J_4,J_8$ vanish. We allow smooth
-sources with $\sigma\ge0$ and a fixed constant $B$ enlarged as needed,
+sources with densities $\sigma,\tau\ge0$ and a fixed constant $B$
+enlarged as needed,
 \begin{equation}
- |S|+|s|+|J_4|+|J_8|\le B\sigma,\qquad
- 4S_{00}-s\ge B^{-1}\sigma .\label{source}
+\begin{gathered}
+ S=S'+\tfrac12\tau P_\perp,\qquad |S'|+|s|+|J_4|+|J_8|\le B\sigma,\\
+ aS'_{00}-s\ge B^{-1}\sigma\quad\text{for some fixed }a\in(2,B].
+\end{gathered}\label{source}
 \end{equation}
-Here $0$ denotes the orthonormal time index. These are hypotheses on
+Here $0$ denotes the orthonormal time index and $P_\perp$ is a
+measurable field of orthogonal projections onto spatial two-planes. These are hypotheses on
 effective densities. For orientation, a static tension action
 $-\int e^{-bu}$ times the induced volume in $k$ spacetime dimensions
 with positive density $\sigma$ relative to the bulk prefactor gives
 $S=(b g_{10}-P_\parallel)\sigma/2$ and
 $s=(k-8b)\sigma/2$. Indeed the scalar source before taking the
 metric trace is $b\sigma$, and one subtracts $\tr S$.
-The tangent projector includes time. Thus $4S_{00}-s$ has coefficient
-$2+2b-k/2$, equal to one for $(k,b)=(6,1)$ and $(2,0)$.
+The tangent projector includes time. Thus $aS_{00}-s$ has coefficient
+\begin{equation}
+ \tfrac12\big(a(1-b)-k+8b\big).\label{coef}
+\end{equation}
+For $k\le8$ some $a>2$ makes this positive in every case except
+$(k,b)=(8,1)$. Take $a$ large if $b<1$, any $a$ if $b=1$ and $k<8$,
+and $2<a<(8b-k)/(b-1)$ if $b>1$, an interval which is nonempty since
+$k<6b+2$. For $(8,1)$ one has $s=S_{00}=0$ and
+$S=\tfrac12\sigma P_\perp$. No choice of $a$ detects it, and this is the
+term $\tau$ in \eqref{source}. The wrapped codimension-two vortices
+of~\cite{RR} have $k=8$. Their dilaton weight is not known.
+Several species may be combined when they admit a common $a$.
 This illustrates the sign for smooth densities of either orientation.
 Neither distributional branes nor the singular-wall inflow are
 covered by this example.
@@ -145,7 +165,7 @@ Assume time independence in a static gauge, or directly the static
 decompositions used below. Set $\Ric_f=\Ric_g+\nabla^2 f$.
 Let $K$ be a uniform upper bound on
 \begin{equation}
- |\Rm_g|+\cR+|F|+|H|^2+|du|^2+|dA|^2+\sigma .
+ |\Rm_g|+\cR+|F|+|H|^2+|du|^2+|dA|^2+\sigma+\tau .
  \label{size}
 \end{equation}
 All summands have units of inverse length squared. The following are
@@ -171,7 +191,8 @@ $0\le\chi\le1$ on $\Omega$ at distance at least $10D$ from its
 boundary satisfies
 \begin{align}
  \int_M\chi^4\cE\,d\mu
- &\le C V\int_\Omega (|\partial\chi|^2+\lambda|\partial\chi|^4)\,dx,
+ &\le C V\int_\Omega (|\partial\chi|^2+\lambda|\partial\chi|^4)\,dx
+   +C\lambda K\int_M\chi^4\tau\,d\mu,
  \label{cap}\\
  \cE&=|du|^2+|dA|^2+|H|^2+\lambda|F|^2+\sigma
            +\lambda\cR^2+\lambda|\Rm_g|^2 .\nonumber
@@ -184,10 +205,11 @@ We prove the result in four steps. Constants denoted by $C$ can
 increase from line to line and depend only on $B$ and dimension.
 All local estimates with $g$-volume and with $\mu$ are comparable.
 Write $[h]=\int\chi^4 h\,d\mu$ and $I_j=V\int|\partial\chi|^j dx$.
+The density $\tau$ is kept out of the next two quantities.
 Set
 \[
  \cP=|H|^2+\lambda |F|^2+\sigma,\qquad
- N=[\cP+\lambda\cR^2+|du|^2+|dA|^2]+I_2 .
+ N=[\cP+\lambda\cR^2+|du|^2+|dA|^2]+I_2,\qquad N_\tau=N+[\tau].
 \]
 
 \subsection{The time equation makes the flux sign definite}
@@ -201,11 +223,13 @@ $(\nabla^{10})^2_{00}u=-\langle dA,du\rangle$, equation
 \]
 Therefore
 \begin{align*}
- L_f(4A-u)&=|h|^2+|e|^2+\lambda(|F_m|^2+3|F_e|^2)
- +4S_{00}-s-\lambda\big(4Q_{00}(R_+)+|R_+|_s^2\big)\\
- &\ge c\cP-C\lambda\cR^2,\qquad c>0 .
+ L_f(aA-u)&=|h|^2+\big(\tfrac a2-1\big)|e|^2
+ +\lambda\big(|F_m|^2+(a-1)|F_e|^2\big)\\
+ &\quad+aS_{00}-s-\lambda\big(aQ_{00}(R_+)+|R_+|_s^2\big)
+ \ \ge\ c\cP-C\lambda\cR^2,\qquad c>0 .
 \end{align*}
 Both $|L_f u|$ and $|L_f A|$ are bounded by $C(\cP+\lambda\cR^2)$.
+The density $\tau$ enters neither, since its time component vanishes.
 Test each with the bounded function itself times $\chi^4$. Integration
 by parts and Young's inequality bound $[|du|^2+|dA|^2]$ by
 $C([\cP+\lambda\cR^2]+I_2)$. Testing the lower bound with $\chi^4$
@@ -226,7 +250,7 @@ The spatial equation has the form
  +\lambda\big(Q(F)_{\rm sp}-Q(R_+)_{\rm sp}\big)+S_{\rm sp}.
 \]
 Consequently $|\Ric_f|\le CK$ and
-$[|\Ric_f|^2+|L_f u|^2+|L_f A|^2]\le CKN$, using $\lambda K\le1$.
+$[|\Ric_f|^2+|L_f u|^2+|L_f A|^2]\le CKN_\tau$, using $\lambda K\le1$.
 The weighted Bochner formula applied to $v=u,A$ gives
 \[
  \tfrac12 L_f|dv|^2=|\nabla^2v|^2+
@@ -236,7 +260,7 @@ Integrate with $\chi^4$ and integrate the middle term by parts.
 Cutoff terms cost at most half the Hessian integral plus
 $C[|L_fv|^2]+CKI_2$, since $|dv|^2\le K$. Hence
 \begin{equation}
- [|\nabla^2 u|^2+|\nabla^2 A|^2+|\Ric_g|^2]\le CKN .\label{ric}
+ [|\nabla^2 u|^2+|\nabla^2 A|^2+|\Ric_g|^2]\le CKN_\tau .\label{ric}
 \end{equation}
 
 Equation \eqref{bi} bounds the spatial exterior derivatives and
@@ -249,12 +273,12 @@ Hodge stars in the other equation carry factors $e^{A-u}$ and
 $e^{-u}$, up to signs. Apply the ordinary integrated Weitzenb\"ock
 formula to $\chi^2 h,\chi^2 e$. The curvature operator is bounded by
 $CK$ and differentiation of the cutoff costs $CKI_2$.
-Thus $[|\nabla h|^2+|\nabla e|^2]\le CKN$.
+Thus $[|\nabla h|^2+|\nabla e|^2]\le CKN_\tau$.
 The spacetime curvature differs from its spatial block by terms bounded
 by $C(|\nabla^2 A|+|dA|^2)$. Passing to $R_+$ adds terms bounded by
 $C(|\nabla h|+|\nabla e|+|dA||H|+|H|^2)$. We conclude
 \begin{equation}
- [\cR^2]\le C[\lvert\Rm_g\rvert^2]+CKN .\label{plus}
+ [\cR^2]\le C[\lvert\Rm_g\rvert^2]+CKN_\tau .\label{plus}
 \end{equation}
 
 \subsection{Harmonic forms with prescribed torus periods}
@@ -309,7 +333,8 @@ proved therefore yields
  [|\nabla X_a|^2]\le C N .\label{forms}
 \end{equation}
 For the second estimate integrate the Bochner identity again with
-$\chi^4$. Use $|\Ric_f|\le C(|dA|^2+\cP+\lambda\cR^2)$ and absorb
+$\chi^4$. Use $\Ric_f\ge-C(\cP+\lambda\cR^2)$, where the
+nonnegative term $\tau P_\perp$ has been dropped, and absorb
 the term containing $\chi^3|d\chi||X_a||\nabla X_a|$.
 
 Let $G=(\langle X_a,X_b\rangle_g)$ and let $\bar G(x)$ be its flat
@@ -346,7 +371,7 @@ $|\Ric_g|\le CK$, and those with $d\chi$ cost a multiple of
 $J=\int\chi^2|d\chi|^2|Y|^2 d\vol_g$ plus the same lower-order
 bounds. By \eqref{ric} and \eqref{forms},
 \[
- \int\chi^4|\nabla Y|^2d\vol_g\le CKN+CJ .
+ \int\chi^4|\nabla Y|^2d\vol_g\le CKN_\tau+CJ .
 \]
 To avoid assuming a uniform derivative bound on $X$, integrate
 $\langle\nabla X,\chi^4 |Y|^2Y\rangle$ by parts. Boundedness of $X$
@@ -361,7 +386,7 @@ Since $J\le\delta\int\chi^4|Y|^4d\vol_g+C_\delta I_4$, a small
 fixed $\delta$ absorbs the unwanted term. The antisymmetrization of
 $\nabla Y$ is $\Rm_g$ acting on $X$. Consequently
 \begin{equation}
- \sum_a[|\Rm_g(\cdot,\cdot,\cdot,X_a^\sharp)|^2]\le CKN+CI_4 .
+ \sum_a[|\Rm_g(\cdot,\cdot,\cdot,X_a^\sharp)|^2]\le CKN_\tau+CI_4 .
  \label{contraction}
 \end{equation}
 
@@ -374,10 +399,10 @@ block of $\Ric_g$ only by already controlled components.
 At bad points use $|\Rm_g|\le K$. Equations
 \eqref{ric}, \eqref{bad} and \eqref{contraction} imply
 \[
- [|\Rm_g|^2]\le C(K+D^2K^2)N+CI_4 .
+ [|\Rm_g|^2]\le C(K+D^2K^2)N+CK[\tau]+CI_4 .
 \]
 Thus \eqref{plus} yields
-$\lambda[\cR^2+|\Rm_g|^2]\le C\eps N+C\lambda I_4$.
+$\lambda[\cR^2+|\Rm_g|^2]\le C\eps N+C\lambda K[\tau]+C\lambda I_4$.
 Insert this into \eqref{trace} and take $C\eps_0$ sufficiently
 small to absorb the term in $N$. This proves Theorem~\ref{main}.
 The integration arguments extend from smooth to Lipschitz cutoffs by
@@ -386,7 +411,7 @@ approximation inside the domain.
 \section{Consequences for tubes and endpoints}
 
 \begin{cor}\label{tube}
-For $p=2$ and $\Omega=\R^2$ the static metric is flat, $A,u$ are
+Suppose $\tau=0$. For $p=2$ and $\Omega=\R^2$ the static metric is flat, $A,u$ are
 constant, and $F,H,\sigma$ vanish. For $p=3$, let a segment have
 length $L$, with its middle half and a cylinder around that half
 of radius $R=L/8$ at least $10D$ from the excluded region.
@@ -499,7 +524,7 @@ torus directions. If $K=0$ the initial holonomy is impossible.
 \end{proof}
 
 \begin{cor}[Obstruction to localized static carriers]\label{end}
-Under the uniform hypotheses of Theorem~\ref{main}, no entire
+Under the uniform hypotheses of Theorem~\ref{main} with $\tau=0$, no entire
 straight tube carries the above nontrivial lifted holonomy.
 Nor can a family of arbitrarily long static segments with fixed
 $\lambda,D,K,B$ have that condition with fixed $w,\delta>0$ on a
@@ -514,6 +539,208 @@ The upper bound in Corollary~\ref{tube} is sublinear. For the straight
 case flatness on a contractible disk gives a trivial lift.
 \end{proof}
 
+\section{Codimension-two tension}\label{two}
+
+The sources $(k,b)=(8,1)$ are invisible to the time and dilaton
+equations. We now ask what they can carry. Throughout $p=2$ and
+$\Omega=\R^2$ unless a segment is mentioned.
+
+\subsection{Two exact identities}
+
+\begin{prop}\label{sum}
+Let $A,u$ be bounded on $\R^2\times T$ with $B^{-1}g_0\le g\le Bg_0$.
+Assume \eqref{ein}--\eqref{source} and $\int\lambda\cR^2d\mu<\infty$,
+but not \eqref{small} or any curvature bound. Then all terms below are
+integrable and
+\begin{align*}
+ \int\big(\tfrac12|e|^2+\lambda|F_e|^2+S_{00}\big)d\mu
+ &=\lambda\int Q_{00}(R_+)\,d\mu,\\
+ \int\big(|H|_s^2+\lambda|F|_s^2-s\big)d\mu
+ &=\lambda\int|R_+|_s^2\,d\mu .
+\end{align*}
+If the curvature square is omitted from the equations, it suffices that
+$aA-u$ is bounded above and $u-A$ is bounded below. Then $aA-u$ is
+constant and $\cP=0$.
+\end{prop}
+\begin{proof}
+Put $h=aA-u$ and $L_fh=P-n$ with $P\ge c\cP$ and
+$0\le n\le C\lambda\cR^2$. Let $\chi$ be planar logarithmic cutoffs,
+so $\int|d\chi|^2d\mu\to0$. Testing with $\chi^2h$ and with $\chi^2$
+gives
+\[
+ \int\chi^2|dh|^2\le C\int\chi^2(P+n)+C\int|d\chi|^2,\qquad
+ \int\chi^2P\le\int\chi^2 n+
+ 2\Big(\int|d\chi|^2\Big)^{1/2}\Big(\int\chi^2|dh|^2\Big)^{1/2}.
+\]
+Hence $P$ is integrable. The right sides of the equations for $L_fu$
+and $L_fA$ are then integrable, so the same test shows
+$du,dA\in L^2$. Testing each equation with $\chi^2$ now has no boundary
+contribution in the limit. For the last assertion $L_fh\ge c\cP\ge0$.
+The density $e^{-f}$ is bounded above, so the cutoffs still have energy
+tending to zero. The weighted space is therefore parabolic, and a subharmonic function bounded above on it is constant.
+\end{proof}
+
+Thus the flux in any straight tube is paid for by curvature, whatever
+the scales. For a magnetic field with $e=0$ and $s=0$ the second
+identity reads
+$\int|H|^2+\lambda\int|F|^2=\lambda\int|R_+|_s^2$.
+
+\subsection{A lower bound for the tension}
+
+\begin{thm}\label{lower}
+Under the hypotheses of Theorem~\ref{main}, let a straight tube
+have lifted endpoint distance at least $\delta>0$ on a disk of
+radius $w$ at a fixed site. Then
+\[
+ \frac1V\int_M\tau\,d\mu\ \ge\
+ \frac{c(B,\delta)}{Kw^2}\,\min\{1,(KwD)^{-1}\}^{7}.
+\]
+For segments of length $L$ satisfying this disk condition on a fixed
+positive fraction of the central quarter, with $\lambda,D,K,B,w$
+fixed, the same bound holds for the average over the middle half of
+the tension per unit length, up to an error tending to zero as
+$L\to\infty$ (with $7$ replaced by $6$).
+\end{thm}
+\begin{proof}
+Take logarithmic cutoffs in \eqref{cap}. For $p=2$ the gradient terms
+vanish in the limit and $\lambda\int|F|^2d\mu\le C\lambda K\int\tau d\mu$.
+Divide by $\lambda$ and use Lemma~\ref{flux}. For segments use the
+cutoff of Corollary~\ref{tube}, whose error per length is
+$O((\lambda K b)^{-1})$ after the same division, up to smaller terms.
+\end{proof}
+
+The bound does not contain $\lambda$. When $Kw^2$ and $D/w$ are bounded
+it is a fixed positive tension in units where the source
+$\tfrac12\tau P_\perp$ produces curvature of the same order, that is, a
+fixed fraction of the tension that closes up the transverse plane. A
+light localized tube of this kind does not exist.
+
+\subsection{The sharp condition on products}
+
+Normalize the gauge inner product so that roots have square two and
+the curvature squares of a connection and of $R_+$ cancel for the
+standard embedding. This is the trace convention of~\cite{MS}. A planar
+rotation curvature $\kappa$ then has the same square as a Cartan field
+of length $|\kappa|$. For a class $m+\Gamma^\vee$ put
+$\|m\|=\min_{\gamma\in\Gamma^\vee}|m+\gamma|$.
+
+\begin{thm}\label{gate}
+Let $M=\Sigma\times T$ with a product metric, $T$ flat, and $g_\Sigma$
+complete and comparable to the Euclidean plane. Let $u,A$ be bounded
+functions on $\Sigma$. Assume $H=0$, $\sigma=0$, and
+$\tau P_\perp=\tau\pi_\Sigma$ with $\tau\ge0$ a function on $\Sigma$.
+Let the internal flat connection have the marked isotropy generated by
+$\exp(2\pi iV)$ and the $\exp(2\pi iW_j)$, and suppose the boundary
+transport lifts to the class of $\exp(2\pi i(m+\gamma))$ for some
+$\gamma\in\Gamma^\vee$.
+\begin{enumerate}
+\item Then $A,u$ are constant, $F$ has only $\Sigma$ components,
+$|F|=|\kappa|$ pointwise in the above normalization, and the Gauss
+curvature is $\kappa=\tau/2$.
+\item The deficit angle $\Delta=\int_\Sigma\kappa$ satisfies
+$2\pi\|m\|\le\Delta<2\pi$. In particular $\|m\|<1$.
+\item Conversely each class with $\|m\|<1$ occurs for a smooth solution
+of \eqref{ein}--\eqref{bi} with $\Delta=2\pi\|m\|$ and arbitrarily
+large core.
+\item If in addition the source-free gauge equation
+$d_{\mathcal A}(e^{-u}*F)=0$ holds, everything is flat and
+$m\in\Gamma^\vee$.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+(1) For this metric the only curvature components with a time index are
+$R_{0i0j}=\pm(\nabla^2A+dA\otimes dA)_{ij}$. The frame pair contains
+time, so $-Q_{00}(R_+)\ge0$. Since $S_{00}=0$,
+$L_fA=\lambda|F_e|^2-\lambda Q_{00}(R_+)\ge0$. The function $A$ is
+bounded and $\Sigma$ is parabolic, so $A$ is constant and $F_e=0$.
+In the $T$ directions the left side of \eqref{ein} vanishes, as do
+$Q(R_+)$ and $S$. Hence $Q(F)_{yy}=|\iota_yF|^2=0$ for each such $y$.
+On $\Sigma$ the terms $\Ric$, $Q(F)$, $Q(R_+)$ and $S$ are all
+multiples of $g_\Sigma$, because $F$ and $R_+$ are two-forms on a
+surface. Thus $\nabla^2u$ is pure trace.
+
+Suppose $u$ is not constant. A pure trace Hessian makes the metric a
+warped product along $\nabla u$. If $u$ has a critical point, then
+$g_\Sigma=dr^2+q^2d\theta^2$ on the plane with $u'=cq$, $c\ne0$, and the
+area is at most $2\pi|c|^{-1}$ times the oscillation of $u$. This
+contradicts infinite area. Without critical points
+$g_\Sigma=dr^2+q^2ds^2$ on $\R^2$, $u'=cq$ and $\int_\R q<\infty$.
+For large $R$ choose $r_*\in[R/6,R/3]$ minimizing $q$, so that
+$Rq(r_*)\le6\int_{R/6}^{\infty}q\to0$. Travelling along $s$ at $r_*$
+shows that the ball of radius $R$ about the origin contains
+$\{0\le r\le R/6,\ |s|\le R/(3q(r_*))\}$. Its area divided by $R^2$ is
+unbounded, contradicting comparability with the plane. So $u$ is
+constant. Equation \eqref{dil} gives $|F|^2=|R_+|^2$, which is
+$|F|=|\kappa|$, and the trace of \eqref{ein} gives $\kappa=\tau/2$.
+
+(2) Here $\kappa\ge0$, so $\int\kappa\le2\pi$ by Cohn--Vossen, with
+strict inequality since equality would give subquadratic area growth.
+By (1) and the Bianchi identity $F$ is covariantly constant along $T$.
+It is equivariant, so it commutes with the internal isotropy, and
+parallel transport along $\Sigma$ preserves the flat equivariant bundle
+on $T$. The connection over a fixed-site slice therefore reduces to the
+identity component $C$ of the centralizer of all the marked isotropy.
+In radial gauge the lifted boundary transport is the endpoint of a path
+of length at most $\int_\Sigma|F|=\Delta$. The lift to $\widetilde C$ of
+$\exp(2\pi i x)$, $x$ in the Cartan algebra, has distance
+$2\pi\min_{q\in Q_C}|x+q|$ from the identity, with $Q_C$ the coroot
+lattice of $C$. Its roots lie in $\Lambda$ and pair integrally with $V$
+and every $W_j$, so $Q_C\subset\Gamma^\vee$. This proves the bound.
+
+(3) Take $m$ of least length in its class, a rotationally symmetric
+smooth metric with compactly supported $\kappa\ge0$ of total
+$2\pi|m|<2\pi$, constant $u,A$, $\tau=2\kappa$ and the Cartan field
+$F=\kappa\,m/|m|\,d\mathrm{area}$. All terms in the equations cancel
+as in (1), and $dH=0$ because four-forms vanish on $\Sigma$. If $m=0$
+take the flat solution. Rescaling enlarges the core.
+
+(4) The equation says $*_\Sigma F$ is covariantly constant. Hence
+$|\kappa|=|F|$ is constant. It is integrable over infinite area and
+therefore zero.
+\end{proof}
+
+The solutions in (3) show that the time inequality in \eqref{source}
+cannot simply be dropped from Corollary~\ref{end}: they carry a
+nontrivial lifted class with bounded $u,A$ and arbitrarily small
+$\lambda K$. By (4) they require a current in the gauge equation.
+We do not claim that heterotic string theory supplies this source.
+
+\begin{cor}\label{transport}
+Under the hypotheses of Theorem~\ref{gate} no class in
+$\Lambda/\Gamma^\vee$ other than zero can be carried. In particular no
+nonzero magnetic charge of a vacuum without Wilson lines is carried,
+for any compatible shift and Wilson lines on $\Lambda$.
+\end{cor}
+\begin{proof}
+We have $\Gamma^\vee\subset\Lambda$, so every representative of a nonzero
+class is a nonzero vector of the even lattice $\Lambda$ and has
+$|m|\ge\sqrt2$. The electric lattice without Wilson lines is
+$\Gamma_0=\Lambda+\Z V$, and $\Gamma_0^\vee\subset\Lambda$ by
+unimodularity.
+\end{proof}
+
+This applies directly to the charges transported from the Wilson-free
+vacuum in~\cite[Sec.~4.6]{RR}. A larger group is used in the
+moduli-independent index calculation~\cite{notes}, namely
+$E^\vee/\Gamma^\vee$ with $E=L+\Z V$. Exact enumeration gives the
+following minimal squared lengths.
+\begin{center}
+\begin{tabular}{lcccccc}
+$\|m\|^2$&$0$&$2/3$&$4/3$&$2$&$8/3$&$10/3$\\ \hline
+RR, $9$ classes&1&2&2&4&0&0\\
+W24, $81$ classes&1&0&8&32&24&16
+\end{tabular}
+\end{center}
+In W24 no nonzero class passes. In RR only $\pm W$ pass, with
+$\Delta\ge2\pi\sqrt{2/3}$, about $293.9^\circ$. The line they generate
+does not suffice for Eq.~(55) of~\cite{RR} at large radius: for
+$\lambda=(-1,0,0,0,-1,0,0,0)$ the charge $\lambda+W$ pairs integrally
+with $W$, has nonzero winding, and fails the tree-level mass test there.
+So carriers of the kind in Theorem~\ref{gate}, with charges in
+$E^\vee$, cannot by themselves supply the confined lattice required by
+the proposal in either model. This does not contradict the proposal,
+since carriers outside these hypotheses remain possible.
+
 \section{Two further tests}
 
 \subsection{A necessary size for corrections}
@@ -521,7 +748,7 @@ case flatness on a contractible disk gives a trivial lift.
 Replace \eqref{source} by
 \[
  |S|+|s|+|J_4|+|J_8|\le B(\sigma+\rho),\qquad
- 4S_{00}-s\ge B^{-1}\sigma-B\rho,
+ aS_{00}-s\ge B^{-1}\sigma-B\rho,\qquad \tau=0,
 \]
 for an additional smooth nonnegative error density $\rho$ included
 in the bound \eqref{size}. The conclusion of Theorem~\ref{main}
@@ -547,7 +774,7 @@ a product of a flat cone end and a fixed flat torus outside a
 compact set: the boundary has only one nonzero principal curvature
 and the ambient curvature there vanishes. Then the straight-tube
 conclusion holds with just $\lambda K$ sufficiently small in place
-of \eqref{small}.
+of \eqref{small}, again for $\tau=0$.
 
 Indeed the exhaustion domains have Euler characteristic zero, so
 in full real tensor norms
@@ -581,7 +808,11 @@ integral with a cutoff and use at most three untested directions.
 The result excludes a smooth static realization with the stated
 scale bounds, even if nonflat internal curvature and both electric
 and magnetic components are allowed. There is no need to decide
-whether a candidate in this class is metastable. A finite-energy
+whether a candidate in this class is metastable. Among pure
+tension carriers with $k\le8$ the surviving type is $(8,1)$, subject to
+Theorem~\ref{lower}. The sharp constant in Theorem~\ref{gate} is proved
+only for products with $H=0$. We do not know whether it persists for
+general metrics as $\lambda K\to0$. A finite-energy
 endpoint within an excised core cannot fix the long-segment bound as
 long as the intervening region satisfies the same hypotheses. The
 test does not require a stationary isolated endpoint pulling against
