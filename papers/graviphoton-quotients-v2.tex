@@ -1,0 +1,188 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\definecolor{ink}{HTML}{16324A}
+\definecolor{green}{HTML}{026F65}
+\setlength{\emergencystretch}{2em}
+\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}\newcommand{\PP}{\mathbb P}
+\newtheorem{thm}{Theorem}\newtheorem{lem}[thm]{Lemma}\newtheorem{cor}[thm]{Corollary}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\newcommand{\project}[2]{\href{https://github.com/long-mathematics/swampland-conjectures/blob/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a/#1}{#2}}
+\newcommand{\checks}[1]{\href{https://github.com/long-mathematics/swampland-conjectures/tree/c5a80ab6764e891b9ac10ae6932582257b9abee7/research}{#1}}
+\newcommand{\tightlist}{\setlength{\itemsep}{4pt}\setlength{\parskip}{1pt}}
+\newcommand{\axref}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\title{Reality of the graviphoton modular invariant for finite quotients of abelian threefolds}
+\author{Christopher D. Long}
+\date{25 December 2026}
+\hypersetup{pdftitle={Reality of the graviphoton modular invariant for finite quotients of abelian threefolds},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let a finite group preserve a holomorphic volume form on a complex abelian threefold. If the quotient admits a smooth projective rigid Calabi--Yau crepant resolution, we prove that the elliptic curve of integral periods of the resolution has real modular invariant. The result allows nonabelian linear parts, translations and fixed curves. For reducible linear actions we bound the conductor of an order acting on the periods or treat a cyclic action directly. For irreducible actions we use fixed components to exclude nonrigid cases and construct antiholomorphic normalizers for the remaining integral lattices and affine cocycles.
+\end{abstract}
+
+\section*{Introduction}
+Cecotti and Vafa \cite[p.~4, (6) and the ensuing conjecture]{cv} propose that the period ratio of a rigid Calabi--Yau threefold always has real modular invariant. Here rigid means $h^{2,1}=0$, and we take a Calabi--Yau threefold to have trivial canonical bundle and $h^{1,0}=h^{2,0}=0$. We prove their prediction for a class of crepant resolutions.
+
+\textbf{Theorem.} Let a finite group act by holomorphic automorphisms on a complex abelian threefold, preserving a holomorphic volume form. Suppose the quotient admits a smooth projective rigid Calabi--Yau crepant resolution \(X\). The elliptic curve of integral periods of a nonzero holomorphic volume form on \(X\) has real \(j\). There is no restriction on the linear image or on the dimensions of fixed loci.
+
+Roan \cite[Theorem 1]{roan} identifies the intermediate Jacobians in the cyclic cases of orders three and seven. See also Molnar \cite{mol} for product quotients. When the locus with nontrivial stabilizer is finite and nonempty, the classification of Glei{\ss}ner and Kotonski \cite[Theorem 1.1]{gk} already implies the desired reality. Indeed, after removing translations the eight biholomorphism classes are topologically distinct, whereas conjugation preserves the underlying topology. The abelian linear case admits the stronger conclusion of an isomorphism of the quotient with its conjugate \cite{prev}. The space-group and Hodge tables \cite{space,hodge} provide related classification data. We give a uniform argument, including nonabelian actions with fixed curves, without assuming these tables. It works with integral periods since a rational isogeny need not preserve reality of the modular invariant.
+
+Replace the acting group by its effective image. Quotient first by the translation kernel, replacing the abelian variety by an isogenous one. Write the result as \(A=V/L\), and identify the residual group \(G\) with its faithful unitary linear part in \(SU(3)\), remembering its translation cocycle. The quotient variety is unchanged. The descended volume form on the smooth locus extends across a crepant resolution and trivializes its canonical bundle.
+
+\section*{1. Three tests}\label{three-tests}
+
+\begin{itemize}
+\tightlist
+\item
+  The orbifold Hodge-number formula for a projective crepant resolution gives \(H^{2,1}(A)^G=0\). Since $\bigwedge^2 V^*\otimes\overline{V}^*\simeq V\otimes V$ by determinant one and unitarity, this means \(V\) and its complex conjugate have no common irreducible constituent. Also, if a nonidentity element has an elliptic curve as a component of its fixed set and its stabilizer \textbf{inside the centralizer} acts on that component by translations, then \(h^{2,1}(X)>0\), impossible. Indeed the two nontrivial normal eigenvalues are reciprocal and the age is one. The quotient of this component contributes its \(h^{1,0}=1\) shifted by \((1,1)\). Both tests use only the ordinary, untwisted-by-discrete-torsion geometric resolution. Apply Yasuda \cite[Theorem 1.5]{yas} with the common resolution $X$ and the crepant morphism to $A/G$. The coarse space has Gorenstein quotient singularities. In the global quotient description each fixed component is taken modulo its stabilizer inside the centralizer, one per orbit, with the age shift. See also Batyrev \cite[Theorem 7.5]{bat} and the correction \cite{corr}. Here the action has no nonidentity pseudoreflections.
+\item
+  Write \(\Lambda\) for the periods of a holomorphic volume form on \(X\) over integral three-cycles. This is a full lattice by rigidity. The real and imaginary parts of the form are a real basis of \(H^3\), hence integration gives a real linear isomorphism \(H_3(X,\mathbb R)\to\mathbb C\). The unimodular pairing on the free lattice identifies its ratio, up to modular change and orientation, with the graviphoton period ratio. If a self-isogeny of \(A\) commutes with the affine action, its complex determinant \(a\) satisfies \(a\Lambda\subseteq\Lambda\). Indeed it descends to a dominant rational self-map of \(X\), scaling the volume form by \(a\). Resolve the graph with projections \(p,q\) from a common smooth variety, \(p\) birational. Then \(q^*\Omega=a p^*\Omega\), and \(p_*\) on integral homology is surjective by Poincaré duality and the degree-one projection formula. Explicitly, for $\gamma\in H_3(X,\Z)$ take a lift $\widetilde\gamma$ by capping the pullback of its Poincar\'e dual with the fundamental class. Then $a\int_\gamma\Omega=\int_{q_*\widetilde\gamma}\Omega$. Applying the same argument to a birational map and its inverse gives equality up to homothety. An antiholomorphic automorphism of the quotient yields a birational equivalence with the conjugate by projectivity. Hence $\Lambda$ is homothetic to $\overline{\Lambda}$ and $j(\Lambda)=\overline{j(\Lambda)}$.
+\item
+  An element of prime order \(p\) forces \(p-1\le6\) from the integral lattice. Order five is impossible since the analytic exponents would be \(\pm1,\pm2,0\) modulo five with nonzero sum. Order nine is impossible since the exponents would be \(\pm1,\pm2,\pm4\) modulo nine, again with nonzero sum. In each case the exponents follow by adjoining the negatives to get the rational six-dimensional representation.
+\end{itemize}
+
+\section*{2. All reducible representations}\label{all-reducible-representations}
+
+Every reducible representation here contains a line. First suppose some such line \(W\) has character \(\lambda\) with nontrivial kernel \(H\). Write \(V=U\oplus W\) with \(U\) an invariant complement of dimension two, possibly reducible. Now \(H\) is a nontrivial finite subgroup of \(SU(U)\). No nonidentity member of \(H\) has a fixed vector in \(U\). The projection \(P\) to \(W\) is thus the average over \(H\). In particular \(L'=PL\) is a lattice and \(E=W/L'\) an elliptic curve. The order of \(\lambda\) is \(3,4\) or \(6\) by the elliptic lattice and the first test. Set \(R=\mathbb Z[\lambda(G)]\), either Gaussian or Eisenstein. The lattice \(L\cap W\) is also an \(R\)-module.
+
+Every element of \(H\) has order \(1,2,3,4\) or \(6\). Its trace on \(U\) is real and twice that trace is integral by the rational representation, so the trace is a rational algebraic integer of absolute value at most two. For even \(|H|\), its unique involution acts as \(-I_U\), hence \(2PL\subseteq L\). For odd \(|H|\), it is a 3-group and is cyclic, since the centralizer in \(SU(2)\) of a nontrivial central element of this group is a circle. Thus \(H=C_3\) and \(3PL\subseteq L\). Let \(d\) be 2 or 3 accordingly.
+
+Choose a lift of a generator of \(\lambda(G)\). Move the origin to make the projected affine action of this lift on \(E\) linear, using surjectivity of \(1-\lambda\). The projected translations of \(H\) form an \(R\)-stable group \(B\subset E\), the image of a homomorphism, by conjugation. All projected translations of \(G\) now belong to \(B\).
+
+Here are the possibilities for an annihilator of \(B\).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A Sylow 3-subgroup of \(H\) is cyclic of order at most three by the same centralizer argument. Thus \(B_3\) is trivial in the Gaussian case, since \(x^2+1\) has no root modulo three. In the Eisenstein case it is killed by \(1-\zeta\), for \(\zeta=\exp(2\pi i/3)\).
+\item
+  A nontrivial 2-primary image has exponent two. Otherwise a point of order four exists, whose double is the image of \(-I_U\). Every nonzero point of order two must then equal this image, since a lift has order two or six, or has order four with nonzero doubled image. Thus the 2-primary image would be cyclic of order four. Neither \(x^2+1\) nor \(x^2+x+1\) has a root modulo four.
+\item
+  Simultaneous nonzero 2- and 3-parts are impossible. Otherwise adding a nonzero 3-point to each nonzero 2-point gives points of order six. Their triples must all equal the image of \(-I_U\). That would make the 2-part cyclic of order two in the Eisenstein case, contradicting the absence of a root of \(x^2+x+1\) modulo two.
+\end{enumerate}
+
+In the Eisenstein case the nontrivial cyclic $3$-image is fixed by $\zeta$, as the automorphism group of $C_3$ has order two. These arguments use that $B$ is the image of $H$ itself, so the order of a point divides the order of any preimage.
+
+For every \(\beta\in d\,\mathrm{Ann}_R(B)\), \(1+\beta P\) preserves \(L\) and fixes all translations modulo \(L\). In fact for a translation vector \(t\) one has \((\beta/d)Pt\in L'\). The complex determinant is \(1+\beta\), so the period multiplier ring contains \(\mathbb Z+d\,\mathrm{Ann}_R(B)\) by the second test, with \(\beta=-1\) automatic. Consequently it contains an order of conductor \(1,2,3\) or \(4\) in the Gaussian or Eisenstein field. For the possible ideal \(d(1-\zeta)R\), adjoining integers gives \(\mathbb Z+dR\).
+
+An even kernel with nonzero 2-primary image gives the order \(\mathbb Z+4R\) inside the multiplier ring. An even kernel otherwise gives \(\mathbb Z+2R\), and an odd kernel gives \(\mathbb Z+3R\). All such lattices are homothetic to their conjugates. For an elementary check, reduce their period ratio to the standard modular domain and let \(a\tau^2+b\tau+c=0\) be primitive with \(a>0\). Its multiplier ring is \(\mathbb Z+\mathbb Za\tau\) by multiplying \(1,\tau\), so \(b^2-4ac=-3f^2\) or \(-4f^2\) for \(f\) dividing the stated conductor. For \(f=1,2,3,4\), enumerating \(1\le a\le\sqrt{|D|/3},\, |b|\le a\le c\) leaves only \(b=0,\ |b|=a\) or \(a=c\) (for \(-3,-12,-27,-48,-4,-16,-36,-64\) respectively the counts with \(b\ge0\) are \(1,1,1,2,1,1,2,2\)). Each equality identifies \(\tau\) with \(-\overline\tau\) up to a modular transformation. This argument uses the integral lattice throughout.
+
+\textbf{The remaining reducible actions.} If every line constituent is faithful, the presence of one makes \(G\) cyclic, so all constituents are faithful lines. Its order \(m\) is odd by determinant one (three primitive exponents for even order would sum to an odd number). The six-dimensional rational representation is a sum of faithful cyclotomic representations, hence \(\varphi(m)\mid6\). By \S1 the only possible odd orders are three and seven, since the trivial group violates rigidity. The generator acts without eigenvalue one, so we can translate the origin to a fixed point. For order three the generator is scalar and an Eisenstein basis gives the required conjugation. For order seven, \(L\) is a fractional ideal of \(\mathbb Z[\zeta_7]\) inside its rational cyclotomic module. This ring has class number one. Indeed the discriminant has absolute value \(7^5\), so the Minkowski bound \cite{neuk} is less than \(4.14\), whereas the residue degrees of 2 and 3 are 3 and 6. No proper integral ideal has norm at most four. Identify \(L\) with \(\mathbb Z[\zeta_7]\) by a module isomorphism. Conjugation preserves the lattice and inverts the generator. Its extension to real tangent spaces exchanges reciprocal eigenspaces, hence is antilinear since by \S1 no character occurs on both sides of the complex structure. This concludes the reducible case without a finite affine enumeration.
+
+\section*{3. Irreducible representations without a scalar}\label{irreducible-representations-without-a-scalar}
+
+For an irreducible analytic character \(\chi\), the first test and rationality of \(\chi+\bar\chi\) imply that the character field is imaginary quadratic. Its Galois orbit consists exactly of the two distinct characters.
+
+First suppose seven divides \(|G|\). An element of order seven has exponents \(1,2,4\) up to negation and permutation. Thus the field is \(K=\mathbb Q(\sqrt{-7})\). Any element whose order is divisible by seven has order seven, because a primitive eigenvalue of order a multiple of seven can only have order seven or fourteen by the degree bound, already using all six dimensions, and three odd exponents cannot sum to zero modulo fourteen. At elements of order prime to seven the character is rational by disjointness of the cyclotomic fields. The squared absolute difference of the two characters is seven on order-seven elements. Orthogonality gives exactly \(2|G|/7\) such elements. Any order-seven subgroup \(C\) is Sylow, since its centralizer is diagonal with exponent-seven 7-part of rank one (every nonidentity 7-element acts without eigenvalue one), and a larger 7-group normalizing it would centralize it. Therefore \(|N_G(C)|=21\). For clarity, any proper subgroup of a finite $7$-group has a strictly larger normalizer, and a $7$-group acts trivially on $C$ by conjugation when it normalizes $C$. The number of Sylow subgroups is $(2|G|/7)/6$. The centralizer is just \(C\), as its action on each eigenspace is by roots in \(\mathbb Q(\zeta_7)\) (use the character projection onto that eigenspace), and the normalizer has odd order.
+
+An element \(p\) of order three in the normalizer thus permutes the three eigenlines cyclically. It has a fixed point even for the affine action. To see this, write \(N=1+p+p^2\). The quotient \(L^p/NL\) is killed by three. In fact for \(\ell\in L^p\) one has \[
+ 0=\sum_{d\in C}d\ell=\ell+\sum_{d\in\mathcal R}N d\ell ,
+\] where \(\mathcal R\) contains one representative of every nonidentity orbit in \(C\) under conjugation by \(p\). Indeed \(V^C=0\) and \(C_C(p)=1\). Thus \(L^p=NL\). The affine translation lift \(t\) has \(Nt\in L^p\), so subtracting a lattice vector puts it in \(\ker N=(1-p)V\).
+
+Write \(\zeta=\exp(2\pi i/3)\) throughout. Every element of the centralizer of \(p\) acts trivially on the fixed line. Indeed its eigenvalue there is the average of \(\chi(cp^j)\), hence is \(\pm1\) in \(K\). On the other two lines the eigenvalues lie in \(K(\zeta)\) by the same Fourier projection and are conjugate over \(K\). All roots of unity in this biquadratic field are sixth roots (its quadratic subfields have discriminants \(-7,-3,21\), and a primitive seventh root would require degree six). Their relative norm is one. The determinant now forces the first eigenvalue to be one. The first test excludes this case.
+
+Thus \(G\) has order \(2^a3^b\), so it is solvable by Burnside's theorem \cite[Chapter 31]{group}. If the scalar subgroup is trivial, take a nontrivial abelian normal subgroup. Its distinct character spaces are transitively permuted and therefore are three lines. Let \(D\) be the full diagonal kernel in this monomial basis. A lift \(p\) of a three-cycle has order three by the determinant. The diagonal group has order prime to three, because otherwise its elementary 3-torsion has a nonzero vector fixed by \(p\) and hence a nonidentity scalar. The integral norm argument applies to \(D\) directly. Its character spaces are nontrivial by transitivity, and a diagonal element commuting with \(p\) would be scalar, so \(V^D=0\) and \(C_D(p)=1\). Thus \(p\) has an affine fixed point. The centralizer of \(p\) is \(\langle p\rangle\) since a commuting diagonal element must be scalar. The first test again excludes rigidity.
+
+\section*{4. Irreducible representations with a scalar}\label{irreducible-representations-with-a-scalar}
+
+The scalar subgroup is now \(Z=\langle\zeta I\rangle\), so the character field is \(\mathbb Q(\zeta)\). In the scalar case seven cannot divide the order, since an order-seven element would give character field \(\mathbb Q(\sqrt{-7})\) by the eigenvalue calculation in \S3. Thus \(G\) is solvable by Burnside. Normalize the scalar affine generator to be linear by changing origin. Put \(O=\mathbb Z[\zeta]\), \(\pi=\zeta-1\). The lattice is free of rank three over the Euclidean ring \(O\), and all translations belong to \(M=A[\pi]\simeq L/\pi L\) by commutation with the scalar.
+
+Suppose first there is a noncentral abelian normal subgroup. As in \S3 the representation is monomial. The projected lattices on the three lines are fractional \(O\)-ideals up to scale, since the projectors have coefficients in \(\mathbb Q(\zeta)\). For the last assertion each diagonal entry of any \(g\in D\) is a root of unity, with characteristic polynomial over \(\mathbb Q(\zeta)\). More directly, to see the character lines individually over this field, Galois acts on the three characters of \(D\) and commutes with a transitive permutation group containing a three-cycle. Its permutation image thus has order dividing three. There are no ninth roots by \S1, and adjoining roots of 2-power order to \(\mathbb Q(\zeta)\) has 2-power degree. Hence all three characters are defined over \(\mathbb Q(\zeta)\), as required. Normalize the projected ideals to \(O\). The monomial entries are now sixth roots of unity. A further diagonal unit change makes a lift of the three-cycle the pure permutation \(p\).
+
+The 2-part of \(D\) is trivial or the full even sign group \(V_4\), by cycling the coordinates. Its 3-part is scalar or all determinant-one cube roots, by dimension over \(\mathbb F_3\).
+
+\begin{itemize}
+\tightlist
+\item
+  If \(V_4\) occurs, averaging on \(V_4\) by a shift in \(M\) kills all translations on \(V_4\), and normality kills all others because \(M^{V_4}=0\) (the sum of the four matrices is zero). Twice every coordinate projection is integral. Thus \(2O^3\subset L\subset O^3\). The image modulo two is invariant under \(p\), and hence a sum of eigenlines of \(p\) over \(\mathbb F_4\). Complex conjugation followed by the transposition \(s:i\mapsto-i\) of the indices \(i\in\mathbb Z/3\) fixes each eigenline and preserves the lattice. It normalizes \(D\) and sends \(p\) to \(p^{-1}\). If the permutation image contains \(s\), write a lift as \(\mathrm{diag}(w_i)s\). For full diagonal 3-part, every determinant-one monomial lift of the same permutation with sixth-root entries is in the group. For scalar 3-part, write \(w_i=\pm\zeta^{a_i}\). Conjugating \(p\) by the lift gives \(p^{-1}\) times a diagonal in \(D\), so the cyclic differences of the \(a_i\) are constant. Thus \(-a_{-i}-a_i\) is constant. The conjugated lift differs from the original by a scalar cube root times even signs. The resulting antiholomorphic map descends, as required.
+\item
+  Without signs, \(D\) has order nine by noncentrality. The subgroup generated by \(D,p\) is a normal nonabelian group \(H\) of order 27, with center \(Z\), acting irreducibly.
+\end{itemize}
+
+If instead every normal abelian subgroup is scalar, take a minimal nontrivial normal subgroup of \(G/Z\), elementary abelian by solvability, and let \(H\) be its preimage. The commutator pairing on \(H/Z\) takes values in \(Z\), is nonzero and is nondegenerate, since its radical lifts to the center of \(H\), abelian and normal in \(G\). Thus \(H\) is a 3-group of order at least 27. In fact every 3-subgroup has order at most 27. It has exponent three by \S1. If reducible, the dimensions of its irreducible constituents are powers of three, so it is diagonal of order at most nine. If irreducible, the preimage of a central subgroup of order three modulo its scalar center is abelian normal and nonscalar. It gives three permuted lines and hence order at most \(9\cdot3\).
+
+In both remaining cases, \(H\) is therefore an irreducible normal Sylow subgroup with \(H/Z\simeq\mathbb F_3^2\). Conjugation embeds \(G/H\) into \(SL_2(3)\), by the commutator form. Indeed an automorphism trivial modulo \(Z\) and on \(Z\) is given by a homomorphism \(H/Z\to Z\), hence inner by nondegeneracy. The centralizer of \(H\) is scalar.
+
+\textbf{No proper extension of this normal Sylow subgroup is rigid.} If \(G/H\ne1\), take a Sylow 2-subgroup \(S\) of \(G\). Its unique involution \(t\) maps to \(-I\) in \(SL_2(3)\), so \(C_G(t)=ZS\). Indeed \(S\) centralizes its unique involution, and the fixed subspace of \(-I\) on \(H/Z\) is zero, giving \(C_H(t)=Z\). A shift in \(M\) kills translations on \(S\) by averaging and keeps \(Z\) linear. On the one-dimensional \(+1\)-eigenspace of \(t\), all of \(S\) acts trivially. Indeed every other nonidentity element of \(S\) has order four and square \(t\), by the characteristic polynomial of a 2-element of \(SL_2(3)\). Eigenvalue \(-1\) on the line would force equal eigenvalues \(i,i\) or \(-i,-i\) on the other two dimensions by determinant one, contradicting the character field.
+
+Write \(L_\pm\) for the two eigensublattices of \(t\). The components of \(A^t\) are indexed by \(L_-/(1-t)L\), by applying \(1-t\) to lifts. This group has order at least four, since \([L_-:2L_-]=16\) and \([L:L_++L_-]\le4\) by injection into \(L_+/2L_+\) via \(1+t\). A nonzero component label cannot be fixed by a nonidentity scalar, since \(\zeta-1\) is a unit modulo two. If \(\zeta^j s\) with \(s\in S\) stabilizes it, then so does \(\zeta^{j\operatorname{ord}(s)}\), forcing \(j=0\) modulo three. The first test now contradicts rigidity.
+
+\section*{5. The Heisenberg case}\label{the-heisenberg-case}
+
+It remains to take \(G=H\). The previous monomial argument for a 3-subgroup, or diagonalizing a maximal abelian subgroup, gives generators \[
+ z=\zeta I,\qquad p e_i=e_{i+1},\qquad h=\mathrm{diag}(1,\zeta,\zeta^2).
+\] Indeed the diagonal subgroup has order nine and hence contains every determinant-one triple of cube roots. Projected ideals can again be normalized to \(O\), with \(p\) pure. Put \(P=O^3\). Interpolation in \(h\) gives \(3P\subset L\subset P\). Modulo three, write \(O/(3)=\mathbb F_3[\pi]/(\pi^2)\). Let \(U=L\bmod\pi\), \(W=\{w\in\mathbb F_3^3:\pi w\in L\bmod3\}\). Then \(U\subset W\), \(\mathrm{diag}(0,1,2)U\subset W\), and both spaces are invariant under \(p\), a single Jordan block. The nonzero invariant spaces are the constant line \(C\), sum-zero plane \(B\), and whole space. \(U\ne0\) by the projections. If \(U=B\) then \(W\) is the whole space by the diagonal condition. If \(U=C\), \(W\) contains \(B\). In the case \(U=C,W=B\), a lift of the all-ones vector can be made all ones modulo three by multiplying by a power of \(Q=\mathrm{diag}(\zeta,1,1)\), since only its \(\pi\)-coefficient modulo \(B\) matters. This change normalizes \(H\).
+
+Since $3P\subset L$, the pair $U,W$ and the lifts of a basis of $U$ modulo $\pi W$ determine $L$ completely. In order, the possibilities $(U,W)$ are $(\mathbb F_3^3,\mathbb F_3^3)$, $(B,\mathbb F_3^3)$, $(C,\mathbb F_3^3)$ and $(C,B)$. In the last case the three possible lifts are identified by $Q$. The four lattice representatives, written with \(u=(1,1,1)\) and \(e_0,e_1,e_2\) the standard basis, have the following exact checks.
+
+\begin{center}
+\small\begin{tabular}{@{}lrrl@{}}
+\toprule
+Basis over $O$ & Cocycles & Classes & Remaining at $j=0,1,2$\\
+\midrule
+Standard & 27 & 3 & 0, 0, 0 \\
+\(e_0-e_2,e_1-e_2,\pi e_2\) & 81 & 27 & 48, 24, 0 \\
+\(u,\pi e_1,\pi e_2\) & 243 & 27 & 144, 72, 0 \\
+\(u,\pi(e_1-e_2),\pi^2 e_2\) & 27 & 3 & 0 (only \(j=0\) needed) \\
+\bottomrule\end{tabular}\end{center}
+
+\textbf{Proof on cocycle classes.} Number the rows of the table from 1 to 4.
+
+On \(M=L/\pi L\), let \(N=p-1\) and \(D=h-1\). A normalized translation cocycle vanishes on the scalar and factors through \(H/Z\). Its generator values satisfy \[
+N^2x=D^2y=0,\qquad Ny=Dx.
+\] Changing origin by an element of \(M\) adds \((Nv,Dv)\). A lattice normalizer \(F\) acts on these classes by \((F_*t)(g)=F t(F^{-1}gF)\). A fixed class is precisely the condition that a translation can be appended to \(F\) to normalize the affine group. The action \(c\) of complex conjugation on \(M\) includes the factor \(\pi/\bar\pi=-\zeta_3\), since the torus point represented by \(v\) is \(v/\pi\).
+
+In rows 1 and 4 respectively, \(D=0\) and \(N=0\), and the other operator is a single nilpotent Jordan block of size three. In row 4 this follows by applying \(h-1\) to \(u\) and then again, which gives successive nonzero coefficients in the second and third basis positions. Direct substitution shows \(p\) acts trivially modulo \(\pi L\) there. In either row \(\ker J^2=\operatorname{im}J\) for the nonzero operator \(J\), leaving a one-dimensional space of classes. Conjugation is a lattice normalizer of order two, so either it or its negative fixes every class.
+
+For both middle rows, let \(T=Q_*\), and let \(R\) be the action of conjugation on classes. The linear identities \(QpQ^{-1}=zhp\), \(QhQ^{-1}=h\), \(\bar p=p\) and \(\bar h=h^{-1}\) give \[
+T(x,y)=(Qh^{-1}(x-y),Qy),\qquad R(x,y)=(cx,-ch^{-1}y).
+\] Work modulo coboundaries in coefficients of the given basis over \(O\), reduced modulo \(\pi\).
+
+\begin{itemize}
+\tightlist
+\item
+  In row 2 take \(d=(1,1,0)\), \(e=(0,0,1)\), \(\ell(v)=v_1-v_2\), where the coordinates here are numbered 1, 2, 3. Then \(Nv=\ell(v)d\), \(Dv=\ell(v)e\), \((Q-1)v=v_1 e\) and \(c=\operatorname{diag}(-1,-1,1)\). Thus \(x,y\in\langle d,e\rangle\), with coboundaries the multiples of \((d,e)\). Unique representatives are \(x=B e,\ y=C d+A e\). Applying \(T\) gives \(x'=-C d+(B-A-C)e\) and \(y'=C d+(A+C)e\). Adding \(C(d,e)\) restores the normal form.
+\item
+  In row 3 take \(f=(1,0,0)\), \(d=(0,1,-1)\), \(e=(0,0,1)\). For \(v=a f+r d+b e\) one obtains \(Nv=-b d\), \(Dv=a d\), \((Q-1)v=-a d+a e\) and \(c=\operatorname{diag}(-1,1,1)\) in the original coefficient coordinates. Coboundaries remove the two \(d\)-components independently. Unique representatives are \(x=A f+B e,\ y=C f-A e\). Applying \(T\) modulo the two removable components gives \(x'=(A-C)f+(B-A-C)e\) and \(y'=C f-(A-C)e\).
+\end{itemize}
+
+Consequently, in \textbf{both} rows, \[
+T(C,A,B)=(C,A-C,B-A-C),\qquad R(C,A,B)=(C,-A,B).
+\] If \(C\ne0\), choose a power of \(T\) making \(A=0\). The new class is fixed by \(R\). If \(C=0\) and \(A\ne0\), choose a power of \(T\) making \(B=0\). The new class is fixed by \(-R\). If \(C=A=0\), use \(R\). Conjugating back gives a normalizer of the required form since \(\bar Q=Q^{-1}\). This proves the assertion for every cocycle, including those with no common fixed point.
+
+\textbf{Independent computational check.} The following calculation is implemented by the \checks{companion programs}, starting with \texttt{check\_heisenberg.py}. Identify \(M\) with \(L/\pi L\) by division by \(\pi\). The translation cocycle vanishes on \(z\), hence factors through the elementary abelian quotient. In each basis enumerate \(x,y\in\mathbb F_3^3\) as translations of \(p,h\). Keep just \[
+ (1+p+p^2)x=(1+h+h^2)y=0,\qquad x+py=y+hx .
+\] For \(j=0,1,2\) test \(c=\pm Q^j\circ\mathrm{conjugation}\) whenever it preserves the lattice (check both directions). On \(M\), take the basis matrix of the antilinear map modulo \(\pi\) with the extra factor \(\pi/\bar\pi=-\zeta\), absorbed by the two signs. For each generator \(g=p,h\) write \(cgc^{-1}=p^ah^bz^k\) by exact matrix matching. Test for a single \(v\in M\) making \[
+ c\,t(g)=t(cgc^{-1})+(cgc^{-1}-1)v
+\] for both generators, where \(t\) is the cocycle. The equation for \(z\) holds automatically. The table shows every cocycle passes, so the affine map \(a\mapsto c(a)+v\) normalizes the action. This independently checks the last step of the proof. The second check uses different lattice coordinates, and the third checks all \(56{,}632\) subspaces modulo three and the two cohomology actions.
+
+\paragraph{Conclusion.}
+The cases exhaust the analytic representation. In the Heisenberg case the computation is redundant for the proof. Nothing here implies reality for rigid threefolds outside this class or for arbitrary effective theories.
+
+\paragraph{Disclosure.}
+ChatGPT generated the arguments and most of the text and assisted with the literature search and verification. The contributor reports having personally checked and understood no part of the argument.
+
+\begingroup
+\begin{thebibliography}{99}\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{cv} S. Cecotti and C. Vafa, \emph{Theta-problem and the String Swampland}, preprint (2018), \href{https://arxiv.org/abs/1808.03483v1}{arXiv:1808.03483v1}.
+\bibitem{roan} S.-S. Roan, \emph{Intermediate Jacobian and Some Arithmetic Properties of Kummer-surface-type CY 3-folds}, preprint (2005 revision), \href{https://arxiv.org/abs/math/0407193v2}{arXiv:math/0407193v2}.
+\bibitem{mol} A. Molnar, \emph{Arithmetic and intermediate Jacobians of some rigid Calabi--Yau threefolds}, preprint (2015), \href{https://arxiv.org/abs/1502.02778v2}{arXiv:1502.02778v2}.
+\bibitem{gk} C. Glei{\ss}ner and J. Kotonski, \emph{Crystallographic groups and Calabi--Yau 3-folds of type $\mathrm{III}_0$}, \href{https://doi.org/10.4310/AJM.251216034253}{Asian J. Math. \textbf{29} (2025), 517--534}. Title and numbering as in \href{https://arxiv.org/abs/2204.01414v1}{arXiv:2204.01414v1}.
+\bibitem{prev} Long Mathematics, \href{https://github.com/long-mathematics/swampland-conjectures/blob/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a/GRAVIPHOTON-ABELIAN.md}{G21 for rigid quotients of abelian threefolds}, project note, 19 December 2026.
+\bibitem{space} M. Fischer, M. Ratz, J. Torrado and P. K. S. Vaudrevange, Classification of symmetric toroidal orbifolds, \href{https://doi.org/10.1007/JHEP01(2013)084}{JHEP 01 (2013), 084}. \href{https://arxiv.org/abs/1209.3906v1}{arXiv:1209.3906v1}.
+\bibitem{hodge} M. Fischer, S. Ramos-S\'anchez and P. K. S. Vaudrevange, Heterotic non-Abelian orbifolds, \href{https://doi.org/10.1007/JHEP07(2013)080}{JHEP 07 (2013), 080}. \href{https://arxiv.org/abs/1304.7742v2}{arXiv:1304.7742v2}.
+\bibitem{yas} T. Yasuda, \emph{Twisted jets, motivic measures and orbifold cohomology}, \href{https://doi.org/10.1112/S0010437X03000368}{Compos. Math. \textbf{140} (2004), 396--422}.
+\bibitem{bat} V. V. Batyrev, \href{https://doi.org/10.1007/PL00011158}{Non-Archimedean integrals and stringy Euler numbers of log-terminal pairs}, J. Eur. Math. Soc. 1 (1999), 5--33. Numbering as in \href{https://arxiv.org/abs/math/9803071v1}{arXiv:math/9803071v1}.
+\bibitem{corr} V. V. Batyrev, Canonical abelianization of finite group actions, correction to the algorithm in \S5 of \emph{Non-Archimedean integrals}, \href{https://arxiv.org/abs/math/0009043v1}{arXiv:math/0009043v1} (2000).
+\bibitem{neuk} J. Neukirch, \emph{Algebraic Number Theory}, Springer, 1999. \doi{10.1007/978-3-662-03983-0}.
+\bibitem{group} G. James and M. Liebeck, \emph{Representations and Characters of Groups}, 2nd ed., Cambridge University Press, 2001, Chapter 31 (Burnside's Theorem), pp.~361--366. \doi{10.1017/CBO9780511814532.032}.
+\end{thebibliography}
+\endgroup
+\end{document}

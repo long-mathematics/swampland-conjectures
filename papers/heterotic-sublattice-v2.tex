@@ -1,0 +1,574 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\mass}{\frac{\alpha' m^2}{4}}
+\title{Sublattice Weak Gravity Bounds in Abelian Heterotic Orbifolds}
+\author{Christopher D. Long}
+\date{21 December 2026}
+\hypersetup{pdftitle={Sublattice Weak Gravity Bounds in Abelian Heterotic Orbifolds},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For conventional symmetric six-dimensional toroidal
+orbifolds of the heterotic string with Abelian supersymmetric
+point group and commuting gauge shifts, we identify an explicit
+moduli-independent lattice of charges and bound its one-string
+tree-level spectrum. The lattice is the Euclidean dual of the
+projection of the parent Narain lattice onto the gauge directions.
+A character-distance construction yields a mass bound at every
+nonzero site for all seventeen point-group types, strictly below
+the usual level-one comparison threshold at every nonzero site
+for six types and at all sites of squared norm at least six
+for every type. The exceptional root case in the order-36 point
+group is handled by a uniform short momentum--winding orbit
+on two hexagonal tori. For all nine cyclic types we also give
+a strict bound on every gauge charge in each primitive twisted
+sector, including charges below the usual left-moving vacuum
+offset. In prime orders three and seven this yields an enlarged
+uniformly bounded sublattice. An explicit small-radius root
+obstruction illustrates why dropping the Wilson-neutrality
+condition is not valid in general. The results are spectral,
+not a proof of nonperturbative monopole confinement.
+\end{abstract}
+
+\section{Introduction and scope}
+The sublattice weak gravity conjecture requires sufficiently
+light charged particles at every site of a finite-index
+sublattice of the electric charge lattice. Heidenreich, Reece
+and Rudelius (HRR) developed the tree-level string comparison
+and established broad sublattice results for perturbative
+heterotic orbifolds \cite[Sec.~3]{hrr}. Reece and Rudelius
+\cite{rr} connect lattice weak gravity failure to fractional
+monopole confinement, following \cite{etheredge}.
+We do not re-claim the general sublattice conjecture as a new
+result. Our purpose is to specify a concrete, relatively fine
+lattice and explicit oscillator thresholds, independent of
+compatible toroidal moduli, including the lowest charges.
+This is also a useful input to the magnetic problem, which
+requires further nonperturbative physics.
+
+We use the following conventions and assumptions throughout.
+The gauge lattice $\Lambda$ is $E_8\oplus E_8$ or $D_{16}^+$,
+even unimodular, with roots of norm squared two. The geometric
+orbifold has a crystallographic finite Abelian point group
+$H\subset SU(3)$ with no common fixed internal direction.
+We use the conventional sixteen-dimensional Cartan of the
+heterotic string, commuting gauge shifts (no gauge lattice
+rotations), compatible discrete Wilson lines, the usual
+supersymmetric GSO and space-group projection, and no additional
+projection or discrete torsion phases. The full affine space
+group acts consistently on the toroidal CFT. We allow
+compatible metric and $B$-field moduli, not blow-up moduli.
+The six-dimensional crystallographic classification in
+\cite{fischer,olguin} has seventeen Abelian point-group
+types under these geometric assumptions.
+The assertions concern the full rank-sixteen \emph{perturbative}
+gauge Cartan, before anomalous-vector masses or Higgsing.
+
+For a charge $P$ let $h=P^2/2$ in this Euclidean Cartan metric.
+We call $\mass\le h$ the weak spectral inequality and
+$\mass<h$ the strict one. These names do not identify a
+particular physical black-hole extremality function: that
+identification uses additional assumptions of the HRR
+comparison. In particular enhancement, additional gauge
+fields or moduli, masses from the Green--Schwarz mechanism,
+loop corrections, and scalar tadpoles can affect the physical
+interpretation. No statement is made about nonperturbative
+stability or completeness of magnetic objects.
+
+\section{Wilson neutrality and compensation}
+Let $W_a$ be the Wilson vectors of the six translations, and set
+\[
+ M=\Lambda+\sum_a\Z W_a,\qquad
+ L=M^\vee=\{P\in\Lambda:P\cdot W_a\in\Z\ \forall a\}.
+\]
+The dual is taken in the Euclidean gauge space. Since the
+Wilson shifts have finite order, $M,L$ are full lattices.
+The gauge projection of the parent Narain lattice is $M$:
+its gauge coordinate has the form $P_0+\sum_a w^aW_a$.
+Equivalently, $L$ is the intersection of this Narain lattice
+with the pure gauge subspace. Indeed zero physical internal
+left- and right-moving momentum forces winding zero for a
+positive definite metric, and at zero winding the momentum
+labels obey $n_a=P\cdot W_a$. Thus $L$ is exactly the
+set of gauge momenta with zero internal momenta and winding
+in the parent toroidal lattice. The assertion is a lattice
+identity, not a magnetic identification.
+
+Write the character group of $H$ additively as $\widehat H$.
+Let $\chi_i$, $1\le i\le3$, be the three coordinate characters
+of the complex geometric representation. Set
+\[
+ S=\{0,\pm\chi_1,\pm\chi_2,\pm\chi_3\},\qquad
+ d(x)=\min\{k\ge0:x\in kS\}.
+\]
+Faithfulness of the point group implies that $S$ generates
+$\widehat H$ (its annihilator is trivial).
+For a fixed $P\in L$ and the zero-internal Narain vector let
+$\phi(P)$ be its residual phase character under the point
+group. More explicitly one can act on the gauge exponential
+and internal momentum--winding ground state before applying
+the oscillator polarizations. The translation conditions
+have already been satisfied; on this one-dimensional
+zero-internal ground-state factor the residual action is a
+character of $H$ because the full space group acts
+consistently. Any affine shift in the geometric action
+has no extra momentum phase there. The proof only needs
+this character, not a choice of shift representative.
+
+\begin{theorem}[Character-distance bound]\label{thm:dist}
+Let $0\ne P\in L$, so $h=P^2/2\in\Z_{>0}$.
+There is a conventional GSO and orbifold projected
+untwisted one-string state of gauge charge $P$ satisfying
+\[
+ \mass=h-1+\max\left(0,\left\lceil\frac{d(\phi(P))-h}{2}\right\rceil\right).
+\]
+In particular $d(\phi(P))\le h$ suffices for a strict
+inequality with mass parameter $h-1$, and
+$d(\phi(P))\le h+2$ suffices for the weak inequality.
+\end{theorem}
+\begin{proof}
+In light-cone gauge, use a single right-moving transverse
+NS fermion of oscillator level $1/2$. The GSO projection
+allows this odd fermion excitation. Its possible characters
+are the set $S$: the two noncompact transverse directions
+are neutral and the complex internal directions have the
+stated signs of the twists. The left and right mass formula
+with this fermion and zero internal momenta is
+\[
+ \mass=h+N_L-1=N_R,
+\]
+where $N_L,N_R$ now count bosonic oscillator levels.
+Choose an integer $j\ge0$, put $N_L=j$ and $N_R=h+j-1$.
+Use level-one transverse bosons on both sides; each can
+supply a character in $S$ and can be repeated. Including
+the fermion there are $j+(h+j-1)+1=h+2j$ character slots.
+All unused slots can be filled by neutral polarizations.
+If $d(\phi(P))\le h+2j$, the sum of their characters can
+be $-\phi(P)$, simultaneously canceling every generator.
+Bosonic excitations do not change GSO parity. Both sides
+satisfy the mass equality and the conventional point group
+projection. Taking $j$ minimal gives the stated formula.
+The construction uses transverse physical oscillators and
+works also for $h=1$; the zero charge needs no statement.
+\end{proof}
+
+The theorem gives an attained bound, not a determination
+of the lightest state: twisted sectors and nonzero internal
+momenta may give better bounds. In particular the one-left
+oscillator construction reaches the threshold $h$, not a
+strict inequality. This distinction matters for comparing
+non-Abelian highest weights.
+
+\section{The seventeen point-group types}
+For the nine cyclic types we list the numerator triple of
+the twist divided by $N$. For the eight product types the
+first generator has numerator $(0,1,-1)$ divided by $N$;
+the second has the listed triple divided by $M$. Let
+$D=\max_{\widehat H} d$. With the above conventions the
+exact values are in Table~\ref{tab:groups}.
+They follow by successive sumsets, starting with $0S=\{0\}$;
+alternatively express each character as an integral
+combination of the three coordinate characters and minimize
+the sum of absolute coefficients. The two accompanying
+independent standard-library scripts implement these
+two methods; the latter exhausts triples of total absolute
+value at most four. The classifications give the twist
+data \cite[Table~5.2]{fischer} and \cite[Table~1]{olguin}.
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lrrl}
+\toprule
+Point group & Twist numerator & $D$ & Strict for $P^2\ge$ (oscillators)\\
+\midrule
+$\Z_3$ & $(1,1,-2)$ & 1 & 2\\
+$\Z_4$ & $(1,1,-2)$ & 1 & 2\\
+$\Z_6$-I & $(1,1,-2)$ & 2 & 4\\
+$\Z_6$-II & $(1,2,-3)$ & 1 & 2\\
+$\Z_7$ & $(1,2,-3)$ & 1 & 2\\
+$\Z_8$-I & $(1,2,-3)$ & 2 & 4\\
+$\Z_8$-II & $(1,3,-4)$ & 2 & 4\\
+$\Z_{12}$-I & $(1,4,-5)$ & 2 & 4\\
+$\Z_{12}$-II & $(1,5,-6)$ & 3 & 6\\
+$\Z_2\times\Z_2$ & $(1,0,-1)$ & 1 & 2\\
+$\Z_2\times\Z_4$ & $(1,0,-1)$ & 2 & 4\\
+$\Z_2\times\Z_6$-I & $(1,0,-1)$ & 3 & 6\\
+$\Z_2\times\Z_6$-II & $(1,1,-2)$ & 2 & 4\\
+$\Z_3\times\Z_3$ & $(1,0,-1)$ & 2 & 4\\
+$\Z_3\times\Z_6$ & $(1,0,-1)$ & 3 & 6\\
+$\Z_4\times\Z_4$ & $(1,0,-1)$ & 2 & 4\\
+$\Z_6\times\Z_6$ & $(1,0,-1)$ & 4 & 8\\
+\bottomrule
+\end{tabular}
+\caption{Character diameters. The last column is a sufficient bound
+from oscillators alone. The last group has an independent strict
+construction for every nonzero charge.}\label{tab:groups}
+\end{table}
+
+In the five diameter-one cases the original NS vector
+polarizations alone cover every residue, so roots in $L$
+are massless in the perturbative spectrum (not necessarily
+gauge bosons). When $D=2$ or 3 the use of at most one
+left boson covers all remaining nonzero sites weakly.
+For the last group at $h=1$ there are genuine phases for
+which this oscillator construction cannot reach the
+threshold. We handle these by different states.
+
+\section{The order-36 case: a short Narain orbit}
+For the order-36 group, identify the character group with
+$(\Z/6)^2$. Then $S$ contains zero and both signs of
+$(1,0)$, $(0,1)$, and $(1,1)$. The sumsets
+have sizes $7,19,34,36$ for lengths one through four;
+the missing characters at length three are $(2,4)$ and
+$(4,2)$.
+
+These phases occur in actual shift data. In $E_8\oplus E_8$
+let $a=(1,-1,0^6)$, $b=(3,1,1,1,0^4)$,
+$c=(1,0,0,0,3,1,1,0)$ and take generator shift
+numerators $A=(a,b)$, $B=(-a,c)$ divided by six.
+Both are integral lattice elements; their Gram matrix
+has diagonal entries 14 and off-diagonal entry 1,
+compared with 2 and 1 for the twist numerators.
+The norm congruences hold: for an element $(k,j)$ of
+order $o$, the level-matching expression is
+$o(k^2+j^2)/3$, an even integer because $6\mid ok,oj$,
+since each term equals $(ok/6)2k$ or $(oj/6)2j$. 
+The mixed shift congruence is zero.
+The root $(a,0)$ has character $(2,4)$.
+Thus the missing characters are not an artifact of
+enumerating unrealizable abstract characters. This
+does not obstruct other string states.
+
+The geometry of this point group is unique in the
+classification \cite[Table~C.1]{fischer}, with
+the factorized hexagonal lattice $A_2^3$ and pure
+rotational generators. The three complex characters
+are pairwise distinct even up to conjugation, so
+compatible metrics and two-forms split into plane blocks.
+Each two-plane has a generator acting by a primitive
+60-degree rotation $R$, and $1-R$ is a unimodular integral
+matrix (determinant one). Wilson compatibility on the
+plane forces $W((1-R)e)=0$ in $\R^{16}/\Lambda$ for
+every translation $e$. Thus all discrete Wilson lines are
+trivial modulo $\Lambda$. We choose the zero representatives,
+so here $L=M=\Lambda$.
+
+\begin{lemma}[Short hexagonal Narain vector]\label{lem:hex}
+For every positive metric and constant $B$-field on a
+rotation-invariant hexagonal two-torus, there is a nonzero
+momentum--winding label with equal left and right
+norms at most $2/3$ in the dimensionless convention below.
+\end{lemma}
+\begin{proof}
+In a suitable integral basis write
+$G=t\left(\begin{smallmatrix}1&1/2\\1/2&1\end{smallmatrix}\right)$,
+$t>0$, $B_{12}=b$, and $T=b+i\sqrt{\det G}$.
+Use $n=(d,0), w=(0,c)$, with coprime integers $c,d$.
+Then $n\cdot w=0$. The Narain convention
+$p_{L,R}=2^{-1/2}e^{-T}(n-Bw\pm Gw)$,
+$e^Te=G$, gives
+\[
+ p_L^2=p_R^2=\frac{|d-cT|^2}{\sqrt3\,\operatorname{Im} T}.
+\]
+(The sign of $c$ can be changed.)
+Choose a bottom row of an integral modular transformation
+bringing $T$ to the standard fundamental domain.
+The imaginary part there is at least $\sqrt3/2$, so the
+fraction is at most $2/3$. This is arithmetic reduction
+of a complex number; it does not assume a physical
+T-duality of the target orbifold.
+\end{proof}
+\begin{theorem}\label{thm:36}
+For $H=\Z_6\times\Z_6$, every nonzero $P\in L$
+admits an untwisted state with $\mass\le h-1/3$.
+\end{theorem}
+\begin{proof}
+Choose the vectors of Lemma~\ref{lem:hex} in the
+first two coordinate planes; they have nonzero labels
+and their rotation characters detect both generators
+jointly. A nontrivial rotation in a plane fixes no
+nonzero momentum or winding vector. Hence the combined
+label has trivial point-group stabilizer. The orbit
+space carries the regular representation (a transitive
+free permutation of vector states, possibly with phases,
+which can be rephased because the conventional group
+action is honest). Choose a neutral GSO-allowed
+right-moving spacetime NS polarization and integer
+neutral bosons of level $h-1$ on the right, with
+$N_L=0$. Equal total left and right internal norms
+ensure level matching; the orbit sum projects to an
+invariant state even in the presence of the residual
+gauge phase. The total left internal norm is at most
+$4/3$, giving the result. No gauge charge from winding
+is added, since the Wilson representatives are zero.
+\end{proof}
+\begin{corollary}[Uniform bound]\label{cor:all}
+For all seventeen types every nonzero $P\in L$ satisfies
+the weak spectral inequality for all compatible toroidal
+moduli. It satisfies the strict inequality whenever
+$P^2\ge6$. At least six types have a strict bound at
+every nonzero $L$ site: the five diameter-one types and
+$\Z_6\times\Z_6$.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{thm:dist} with Table~\ref{tab:groups}
+and Theorem~\ref{thm:36}. In the diameter-one cases
+the strict bound is $h-1$. No necessity or optimality
+claim for the other small-charge cases is made.
+\end{proof}
+
+\section{Primitive twisted sectors of cyclic groups}
+We next obtain a separate bound not requiring Wilson
+neutrality. In this section the cyclic point group is
+generated by $\theta$ of order $N$ with shift $V$ and
+twist $v$ from the first nine rows.
+Let $k$ be coprime to $N$; we call this a primitive sector.
+All three complex directions are rotated by $\theta^k$
+and at least one bosonic mode on each side has frequency
+$1/N$, as is verified for each triple by modular
+multiplication (the conjugate frequencies also occur).
+An affine cyclic generator with no invariant directions
+can be made a rotation by choosing an origin; the local
+gauge shift is then the shift of the corresponding
+constructing element.
+
+For every constructing element
+$g=(\theta^k,e)$ with translation $e$, write its gauge
+shift as $V_g=kV+W(e)$ (modulo $\Lambda$) and assume the
+usual local level-matching congruence
+$N(V_g^2-(kv)^2)\in2\Z$, with $NV_g\in\Lambda$.
+Fixed-point labels are the cosets of translations by
+$(1-\theta^k)$ on the lattice. Wilson compatibility
+makes the translation homomorphism well-defined on this
+quotient, so the local charge cosets collectively exhaust
+$kV+M$. There are no invariant internal momenta.
+The centralizer of $g$ in the space group consists of
+its powers: an element commuting with $g$ has its
+translation uniquely determined by its rotation, since
+$1-\theta^k$ is invertible; every rotation is represented
+by some power of $g$ as $k$ is coprime to $N$.
+In the conventional symmetric orbifold, invariance under
+the constructing element is the worldsheet translation
+condition imposed by level matching: the phase is
+$\exp(2\pi i(L_0-\bar L_0))$ on the twisted Hilbert
+space with its usual vacuum phase
+\cite{giedt,spectra}. Thus there is no separate centralizer
+projection in this case. This argument does not extend
+without change to nonprimitive powers or general product
+point groups.
+
+\begin{theorem}[Primitive-sector bound]\label{thm:prim}
+For each of the nine cyclic types and every primitive
+$k$, every charge $P\in kV+M$ has a perturbative twisted
+state with
+\begin{equation}\label{eq:twisted}
+ \mass=\max(0,h-1+\delta_k),\qquad
+ \delta_k=\frac12\sum_{i=1}^3 f_i(1-f_i),\quad
+ f_i=\{kv_i\}.
+\end{equation}
+For $P\ne0$ this is strictly less than $h$.
+\end{theorem}
+\begin{proof}
+All $0<f_i<1$ and their sum is $a=1$ or 2 by
+$\sum v_i=0$. If $a=1$, take an integer NS weight
+$r_i=-\lfloor kv_i\rfloor$; if $a=2$ take
+$r_i=-\lfloor kv_i\rfloor-1$. Use spacetime component
+zero. In the first case $\sum r_i=1$, in the second
+$\sum r_i=-1$, so the vector conjugacy class is GSO
+allowed. Its shifted components are $f_i$ or $f_i-1$,
+respectively. Directly
+$(r+kv)^2/2+\delta_k=1/2$ in either case, so the
+right mass parameter before adding bosons is zero.
+The left mass parameter before bosons is $h-1+\delta_k$.
+For a gauge charge $P=P_0+V_g$ with $P_0\in\Lambda$,
+the level congruence implies
+$N(h-(kv)^2/2)\in\Z$. Also
+$N((r+kv)^2/2-(kv)^2/2-1/2)\in\Z$:
+$Nr\cdot kv$ is integral, and $(r^2-1)/2$ is integral.
+Using the right mass relation gives
+$N(h-1+\delta_k)\in\Z$.
+Hence the requisite nonnegative bosonic levels
+\[
+ N_L=\max(0,1-\delta_k-h),\quad
+ N_R=\max(0,h-1+\delta_k)
+\]
+are integral multiples of $1/N$; a frequency $1/N$
+boson, repeated arbitrarily, realizes each.
+This includes $h<1-\delta_k$ rather than omitting the
+small charges. The preceding centralizer argument
+and mass matching impose the conventional projection.
+Since $0<\delta_k\le3/8<1$, the strict claim follows
+when $P\ne0$.
+\end{proof}
+
+For orders three and seven all nonidentity powers are
+primitive, with $\delta_k=1/3,2/7$ respectively.
+Suppose $p\in\{3,7\}$, $pV,pW_a\in\Lambda$,
+$pV\cdot W_a,pW_a\cdot W_b\in\Z$, in addition to
+the local modular-invariance conditions.
+Then $pV\in L$. Let $\Gamma=M+\Z V$ denote the
+ambient additive gauge lattice: untwisted charges
+lie in $M$ and the twisted ones in its indicated
+cosets. Every $M$ charge occurs in some untwisted
+state, by choosing its winding and generic momentum
+labels with free point-group orbit and matching
+the integer left/right levels using the even
+Narain pairing. Thus $\Gamma$ is generated by
+physical perturbative charges. If $V\in M$, even
+the first twisted coset equals $M$, so the whole
+lattice is strictly populated by Theorem~\ref{thm:prim}.
+Otherwise set $E=L+\Z V$. For $P\in E\setminus L$
+the residue belongs to a nonzero coset $kV+M$; for
+$L$ use the diameter-one result. Therefore every
+nonzero $P\in E$ admits a strict bound. If
+$[M:\Lambda]=p^r$, unimodularity gives
+$[\Lambda:L]=p^r$ and
+\[
+ [\Gamma:E]=[M:L]=p^{2r},\qquad
+ \Gamma/E\simeq(\Z/p)^{2r}.
+\]
+Indeed $E\cap M=L$ by the order-$p$ residue of $V$,
+and $pM\subset L$ by the congruences.
+For example the two-independent-Wilson-line model
+of \cite{w24} has $p=3$, $r=2$ and index 81.
+This is before its anomalous-vector mass; the physically
+projected spectrum has to be addressed separately.
+For composite $N$ we assert the strict bounds on primitive
+cosets only, not that their union with $L$ is a sublattice.
+
+\paragraph{Non-Abelian interpretation.}
+For a dominant weight $\lambda$ of the unbroken
+level-one algebra satisfying a strict spectral inequality,
+the state can be taken in a representation of highest
+weight $\lambda$. In fact at the same mass the weight
+$\lambda$ belongs to a representation of highest weight
+$\mu\ge\lambda$. If $\mu\ne\lambda$, the difference
+is a nonzero sum of simple roots with nonnegative
+integral coefficients; because both weights are
+dominant and distinct, $\mu^2-\lambda^2>0$.
+For completeness, writing $\beta=\mu-\lambda$ gives
+$\mu^2-\lambda^2=2\lambda\cdot\beta+\beta^2\ge2$,
+using the nonnegative integral root pairings and the
+even positive-definite root lattice. Abelian charges
+are unchanged. The universal heterotic left mass
+lower bound $\alpha'm^2/4\ge\mu^2/2-1$
+then rules out strict inequality at $\lambda$.
+Here the unbroken algebra is the simply laced
+root subalgebra of the level-one gauge lattice,
+at compatible moduli without additional enhancements.
+No such conclusion is automatic for a merely weak
+spectral bound.
+
+\section{Why Wilson neutrality is needed}
+A fixed low charge with no Wilson neutrality can fail
+the same comparison despite lying in the Wilson-line-free
+gauge lattice. We use the six-dimensional $T^4/\Z_3$
+example of \cite[Sec.~3.2]{hrr} and \cite[Sec.~4]{rr},
+with the shifts in one $E_8$
+\[
+ V=(1,-1,0^6)/3,\quad W=(0,0,1,1,2,0,0,0)/3
+\]
+and identical $W$ on both cycles of the first hexagonal
+torus. Consider the root
+\[P=(0,0,1,0,0,1,0,0).\]
+It lies in the gauge lattice, $P\cdot V=0$ and
+$P\cdot W=1/3$. The two residues $V,W$ are independent
+modulo the gauge lattice, so no nonidentity twisted
+sector carries exactly this charge.
+Write $s=w_1+w_2$ for the winding sum. The equality
+$P=P_0+sW$ forces $3\mid s$.
+At $B=0$, the shifted internal covector on that plane
+is
+\[
+ k_i=n_i-P\cdot W+sW^2/2=n_i-1/3+s/3 .
+\]
+Thus both entries are in $\Z-1/3$.
+For $G=t\left(\begin{smallmatrix}1&-1/2\\-1/2&1\end{smallmatrix}\right)$
+the minimum of $k^TG^{-1}k$ is $4/(9t)$:
+write $k=(a,b)/3$ with $a,b=-1\pmod3$;
+$a^2+ab+b^2$ is positive, divisible by three and
+attains three. This is an allowed hexagonal Narain
+point: under the generating rotation
+$R=\left(\begin{smallmatrix}0&-1\\1&-1\end{smallmatrix}\right)$
+the shifted covector maps by $R^{-T}$ preserving
+its fractional class, while $s$ changes by a
+multiple of three. The charge is present, for instance
+from a zero-winding nonzero internal momentum orbit.
+For every untwisted state with this charge, the
+left and right mass formulas and the GSO inequality
+give respectively lower bounds $p_L^2/2$ and $p_R^2/2$
+since $h=1$. Averaging and using
+$p_L^2+p_R^2=k^TG^{-1}k+w^TGw$ on this
+plane gives
+\[
+ \mass\ge\frac{1}{9t}.
+\]
+For $t<1/9$ it exceeds the spectral comparison
+threshold $h=1$. This is a small-radius obstruction
+to replacing $L$ by the unshifted gauge lattice in
+an all-moduli assertion, within the specified
+single-string comparison. It is distinct from the
+large-radius examples of \cite{hrr,rr}, and it does
+not settle their magnetic mechanism. Other charges
+and multiparticle or nonperturbative states are not
+classified here.
+
+\section{Discussion}
+The contribution is the explicit character-distance
+criterion, the exact diameter table with the exceptional
+hexagonal remedy, and the strict primitive-sector
+formula (including small charges). Broad perturbative
+sublattice results, spectral flow and many specific
+orbifold examples precede this work \cite{hrr,rr};
+the scope of the novelty must be read accordingly.
+For prime cyclic groups the enlarged uniform lattice
+can provide sharper algebraic inputs to the confined
+monopole conjecture of \cite{etheredge,rr}.
+The electric proof does not construct a finite-tension
+interface between different embeddings, a finite-energy
+nonperturbative endpoint or a stable tube. Those physical
+questions, as well as the interpretation after rank
+reduction and beyond the tree-level mass comparison,
+remain open.
+
+\clearpage
+\begin{thebibliography}{99}\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{hrr} B. Heidenreich, M. Reece and T. Rudelius, \emph{Evidence for a sublattice weak gravity conjecture}, \href{https://doi.org/10.1007/JHEP08(2017)025}{JHEP \textbf{08} (2017), 025}. \href{https://arxiv.org/abs/1606.08437v3}{arXiv:1606.08437v3}.
+\bibitem{rr} M. Reece and T. Rudelius, \emph{Nonabelian lattice weak gravity conjecture and monopole confinement}, \href{https://doi.org/10.1007/JHEP11(2026)222}{JHEP 11 (2026), 222}. \href{https://arxiv.org/abs/2603.04494v1}{arXiv:2603.04494v1}.
+\bibitem{etheredge} M. Etheredge, B. Heidenreich, N. Pittman, S. Rauch, M. Reece and T. Rudelius, \emph{Confined monopoles and failure of the Lattice Weak Gravity Conjecture}, \href{https://doi.org/10.1007/JHEP10(2025)186}{JHEP 10 (2025), 186}. \href{https://arxiv.org/abs/2502.14951v1}{arXiv:2502.14951v1}.
+\bibitem{fischer} M. Fischer, M. Ratz, J. Torrado and P. K. S. Vaudrevange, \emph{Classification of symmetric toroidal orbifolds}, \href{https://doi.org/10.1007/JHEP01(2013)084}{JHEP \textbf{01} (2013), 084}. Table numbers as in \href{https://arxiv.org/abs/1209.3906v1}{arXiv:1209.3906v1}.
+\bibitem{olguin} Y. Olgu\'in-Trejo, R. P\'erez-Mart\'inez and S. Ramos-S\'anchez, \emph{Charting the flavor landscape of MSSM-like Abelian heterotic orbifolds}, \href{https://doi.org/10.1103/PhysRevD.98.106020}{Phys. Rev. D 98 (2018), 106020}. Table numbers as in \href{https://arxiv.org/abs/1808.06622v2}{arXiv:1808.06622v2}.
+\bibitem{giedt} J. Giedt, \href{https://doi.org/10.2172/796101}{Heterotic orbifolds}, Ph.D. thesis, University of California, Berkeley, 2002. \href{https://arxiv.org/abs/hep-ph/0204315v1}{arXiv:hep-ph/0204315v1}.
+\bibitem{w24} C. D. Long,
+\emph{A heterotic orbifold counterexample to the positive-cone conjecture},
+\href{https://hexagonmath.org/2612.04725v2}{Hexagon 2612.04725v2} (2026).
+\bibitem{spectra} J. Giedt, \href{https://doi.org/10.1006/aphy.2002.6231}{Spectra in standard-like $\Z_3$ orbifold models}, Ann. Phys. 297 (2002), 67--126. \href{https://arxiv.org/abs/hep-th/0108244v1}{arXiv:hep-th/0108244v1}.
+\end{thebibliography}
+
+\appendix
+\section{Reproduction}
+The ancillary files \texttt{check\_w17\_paper.py} and
+\texttt{audit\_w17\_paper\_independent.py} use only
+Python's standard library. The first constructs successive
+character sumsets, checks the primitive-sector level and GSO
+conditions exactly, and checks the auxiliary arithmetic.
+The second exhausts integral triples of coefficients with
+total absolute value at most four and separately searches
+shifted NS weights. Both must be run without optimization.
+They verify the finite data, not by themselves the physical
+projection rules or the mathematical geometric arguments.
+\end{document}

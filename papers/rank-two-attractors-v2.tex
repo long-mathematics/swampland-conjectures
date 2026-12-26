@@ -1,0 +1,241 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Sp}{\mathrm{Sp}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\iso}{\mathrm{iso}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\End}{\operatorname{End}}
+\title{Counting Rank-Two Attractors:\\
+A Subpolynomial Bound by Charge Discriminant}
+\author{Christopher D. Long}
+\date{18 December 2026}
+\hypersetup{pdftitle={Counting Rank-Two Attractors: A Subpolynomial Bound by Charge Discriminant},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A Calabi--Yau threefold is a rank-two attractor when the plane $H^{3,0}\oplus H^{0,3}$ is defined over $\Q$. Its integral charges then form a rank-two lattice, and we call the absolute value of the cup product of a basis the charge discriminant. Finiteness at each fixed discriminant, away from positive-dimensional components, follows from known finiteness of Hodge loci. We prove a bound uniform in the discriminant: in any polarized integral variation of odd weight with one-dimensional extreme Hodge spaces, the number of rank-two points with discriminant at most $X$ is $O_\varepsilon(X^\varepsilon)$. This holds at rank-two points isolated in the rank-two locus with no further hypothesis. If every simple factor of the algebraic monodromy has level at least three, it holds at every rank-two point outside the positive-dimensional strict special subvarieties. For one-parameter families with Zariski-dense symplectic monodromy, such as the fourteen hypergeometric families, it therefore holds at every rank-two point. The proof sends the charge plane to an indivisible Hodge class of square equal to the squared discriminant in the second exterior power and applies the counting argument of our rank theorem for isolated Hodge points. The level hypothesis cannot be dropped. For the symmetric cube of the universal elliptic curve over $Y(3)$ the rank-two points are the CM points, the discriminant is $3|D|/\gcd(3,D)$, and the count grows like $X^{3/2}$. Finiteness itself would follow from a polynomial lower bound for Galois orbits.
+\end{abstract}
+
+\section{Rank-two points and their discriminant}\label{sec:intro}
+Moore asked whether attractor threefolds are arithmetic~\cite[\S8.2]{Moore}. His weak conjectures concern rank two, where the whole plane $H^{3,0}\oplus H^{0,3}$ is rational~\cite[\S8.2, Remark~3]{Moore}. Candelas, de la Ossa, Elmi and van Straten found such points in a one-parameter family and suggested that in one parameter there should be only finitely many~\cite[pp.~14--15]{CdOEvS}. The first paper of~\cite{LongI} proves this for curves with full symplectic monodromy, conditionally on two comparison hypotheses~\cite[Theorem~4.1]{LongI}. At a \emph{fixed} charge discriminant, finiteness of the rank-two points that are isolated in the Hodge locus of their discriminant class is unconditional, by finiteness of Hodge loci of bounded norm~\cite[Theorem~1.1]{BGST}. It gives no information as the discriminant grows. This paper supplies the uniform statement as a counting theorem. We take the counting argument of our rank theorem~\cite{RT} as the engine.
+
+\paragraph{Setting.}
+Let $S$ be a smooth connected complex quasi-projective variety and $V$ a polarized integral variation of Hodge structure on $S$ of odd weight $w=2k+1\ge1$, modulo torsion, with $h^{w,0}=1$. The integral polarization $Q$ is alternating. Fix its sign so that $Q(Cx,x)>0$ for real $x\ne0$, where $C$ is the Weil operator. For $s\in S$ put
+\[
+ L_s=V_s^{w,0}\oplus V_s^{0,w},\qquad
+ M_s=\bigoplus_{0<p<w}V_s^{p,w-p},\qquad
+ \Gamma_s=V_{\Z,s}\cap L_s .
+\]
+For a family of Calabi--Yau threefolds with $V=H^3$ this is the setting of~\cite[\S8.1]{Moore} and~\cite[\S1]{LongI}. A nonzero element of $\Gamma_s$ is an integral attractor charge, and the rank of $\Gamma_s$ is $0$, $1$ or $2$. The \emph{rank-two locus} is
+\[
+ \mathcal R=\{s\in S:\rank\Gamma_s=2\}.
+\]
+For $s\in\mathcal R$ and a basis $e,f$ of $\Gamma_s$ the \emph{charge discriminant} is
+\[
+ d(s)=|Q(e,f)|\in\Z_{>0}.
+\]
+It is independent of the basis and nonzero since $L_s\perp M_s$ and $Q$ is nondegenerate. Lemma~\ref{lem:plucker} identifies $d(s)$ with the covolume of $\Gamma_s$ in the Hodge metric. With the central charge normalized by $|Z(\gamma)|^2=\tfrac12 Q(C\gamma,\gamma)$ at the attractor point, the central charges of $\Gamma_s$ form a lattice in $\C$ of covolume $d(s)/2$.
+
+\paragraph{Exceptional sets.}
+Write $\mathcal R^{\iso}$ for the set of points of $\mathcal R$ that are isolated in $\mathcal R$ for the ordinary topology. Write $E$ for the union of all positive-dimensional strict special subvarieties of $S$. Here special subvarieties are the irreducible components of the locus of Hodge tensors~\cite[\S1 and Definition~4.4]{BKU}, and strict means different from $S$. Let $H_S$ be the connected algebraic monodromy group of $V$. We say $V$ satisfies (L3) if each $\Q$-simple ideal of $\Lie H_S$ has a nonzero Hodge grade of absolute value at least three. This is level at least three in the sense of~\cite[Definitions~4.13 and~4.15]{BKU}. If $H_S=\Sp(V_\Q,Q)$, (L3) holds, since $y\mapsto Q(\omega,y)\omega$ for $0\ne\omega\in V^{w,0}$ is a symplectic endomorphism of grade $w\ge3$ once $w\ge3$.
+
+\begin{theorem}[Isolated rank-two points]\label{th:iso}
+For every $\varepsilon>0$,
+\[
+ \#\{s\in\mathcal R^{\iso}:d(s)\le X\}\ll_{V,\varepsilon}X^\varepsilon\qquad(X\ge1).
+\]
+\end{theorem}
+
+\begin{theorem}[Outside special subvarieties]\label{th:L3}
+Suppose $V$ satisfies \textup{(L3)} and $\mathcal R\ne S$. For every $\varepsilon>0$,
+\[
+ \#\{s\in\mathcal R\setminus E:d(s)\le X\}\ll_{V,\varepsilon}X^\varepsilon\qquad(X\ge1).
+\]
+\end{theorem}
+
+If $\dim S=1$, a positive-dimensional strict subvariety does not exist, so $E=\emptyset$. If $H_S=\Sp(V_\Q,Q)$, no rational plane is monodromy invariant, so $\mathcal R\ne S$.
+
+\begin{corollary}[One parameter]\label{cor:curve}
+Let $S$ be a curve, $w\ge3$ and $H_S=\Sp(V_\Q,Q)$. Then $\#\{s\in\mathcal R:d(s)\le X\}\ll_{V,\varepsilon}X^\varepsilon$. This applies to every integral variation underlying one of the fourteen hypergeometric families of Calabi--Yau threefolds with maximally unipotent monodromy at infinity, including the mirror quintic and the mirror bicubic.
+\end{corollary}
+
+For the hypergeometric groups, Zariski density in $\Sp_4$ follows from the criterion of Beukers and Heckman~\cite{BH}, as recorded by Brav and Thomas~\cite[p.~2 and table]{BT14}. The mirror bicubic has a rank-two point at a rational parameter by the splitting of Chen and Scheidegger~\cite[Theorem~5.13]{CS}, see~\cite[\S8]{LongI}. In several variables Theorem~\ref{th:L3} applies to the families of~\cite[Theorem~4.1(2)]{LongI} and, for instance, to the double octic family of Lam and Tripathy with Zariski-dense $\Sp_{20}$ monodromy~\cite[Corollary~4.3]{LongI}.
+
+\begin{proposition}[The level hypothesis is needed]\label{pr:sym3}
+Let $V=\Sym^3R^1\pi_*\Z$ for the universal elliptic curve over $Y(3)$, with the polarization induced from the cup product. Then $V$ has weight three, $h^{3,0}=1$ and level one, and $\mathcal R$ is the set of CM points. A CM point whose elliptic curve has endomorphism ring of discriminant $D$ has
+\[
+ d=\frac{3|D|}{\gcd(3,D)} .
+\]
+In particular $\mathcal R$ is dense, $\mathcal R^{\iso}=E=\emptyset$, and $\#\{s\in\mathcal R:d(s)\le X\}\asymp X^{3/2}$.
+\end{proposition}
+
+Thus (L3) cannot be removed from Theorem~\ref{th:L3}, and isolation cannot be removed from Theorem~\ref{th:iso}. Section~\ref{sec:finite} explains why a subpolynomial bound is the natural unconditional statement, and how finiteness would follow from Galois orbits.
+
+\paragraph{Relation to the rank theorem.}
+Theorem~1 of~\cite{RT} counts isolated points of the extra Hodge tensor locus in a variation of even weight. The rank-two condition is not a Hodge condition on $V$, since $V$ has odd weight. It becomes one in $\bigwedge^2V$. The isolation that matters here is isolation in $\mathcal R$, which is weaker than isolation in the full tensor locus. Indeed $\mathcal R$ lies in that locus when $\mathcal R\ne S$, by Lemma~\ref{lem:local}, so isolated tensor points of $\mathcal R$ lie in $\mathcal R^{\iso}$. The new ingredient is that rational translates of the discriminant class remain decomposable. This lets the strict dimension inequality of~\cite[Proposition~5]{RT} be run inside $\mathcal R$. Theorem~\ref{th:L3} uses~\cite[Proposition~8]{RT} instead.
+
+\section{The discriminant class}\label{sec:class}
+Put $W=\bigwedge^2V$, a polarized integral variation of even weight $2w$ with the induced form
+\[
+ Q_2(a\wedge b,c\wedge d)=Q(a,c)Q(b,d)-Q(a,d)Q(b,c).
+\]
+It is the restriction of $Q\otimes Q$ on $V\otimes V$ up to a factor two, hence a polarization. Let $q=\pm Q_2$ with the sign making $q$ positive on real classes of type $(w,w)$, as in~\cite[\S1]{RT}.
+
+\begin{lemma}\label{lem:plucker}
+Let $s\in S$.
+\begin{enumerate}
+\item[(a)] If $s\in\mathcal R$ and $e,f$ is a basis of $\Gamma_s$, then $w_s=e\wedge f$ is an indivisible integral class of type $(w,w)$ in $W_s$, unique up to sign, and $q(w_s)=d(s)^2$.
+\item[(b)] Let $a,b\in V_{\R,s}$ span a plane $P$ with $P_\C\cap M_s=0$. If $a\wedge b$ has type $(w,w)$ then $P_\C=L_s$. If moreover $a,b\in V_{\Q,s}$, then $s\in\mathcal R$ and $P$ is spanned by $\Gamma_s$.
+\item[(c)] For $s\in\mathcal R$ the covolume of $\Gamma_s$ in the Hodge metric $Q(Cx,y)$ is $d(s)$. Its first minimum $\lambda_1$ satisfies $\lambda_1^2\le 2d(s)/\sqrt3$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) The line $\bigwedge^2L_s=V^{w,0}_s\wedge V^{0,w}_s$ has type $(w,w)$ and contains $e\wedge f$. A saturated sublattice has a basis extending to a basis of $V_{\Z,s}$, so $e\wedge f$ is part of a basis of $\bigwedge^2V_{\Z,s}$. Finally $Q_2(e\wedge f,e\wedge f)=Q(e,e)Q(f,f)-Q(e,f)Q(f,e)=Q(e,f)^2$.
+
+(b) The decomposition $W_s=\bigwedge^2L_s\oplus(L_s\wedge M_s)\oplus\bigwedge^2M_s$ is compatible with the Hodge decomposition. The middle summand is isomorphic to $L_s\otimes M_s$, whose types are $(w+p,q)$ and $(p,w+q)$ with $0<p,q<w$, so it has no component of type $(w,w)$. Write $a=a_L+a_M$ and $b=b_L+b_M$. The component of $a\wedge b$ in $L_s\otimes M_s$ is $a_L\otimes b_M-b_L\otimes a_M$, and it vanishes. Since $P_\C\cap M_s=0$, projection to $L_s$ is injective on $P$, so $a_L,b_L$ are independent and therefore $a_M=b_M=0$. Thus $P_\C=L_s$ by dimension. Rational $a,b$ then give $\rank\Gamma_s=2$ and $P=\Gamma_s\otimes\R$.
+
+(c) On the real plane $L_{s,\R}$ the operator $C$ satisfies $C^2=-1$, so $\det C=1$. In the basis $e,f$ the Gram matrix of $Q(Cx,y)$ is $C^{\mathsf t}\Omega$ with $\Omega=\left(\begin{smallmatrix}0&\delta\\-\delta&0\end{smallmatrix}\right)$ and $\delta=Q(e,f)$, so its determinant is $\delta^2$. Hermite's inequality in dimension two gives the last claim. For the central charge write $\gamma=c\omega+\bar c\bar\omega$; then $Q(C\gamma,\gamma)=2|c|^2|Q(\omega,\bar\omega)|=2|Z(\gamma)|^2$ with $Z(\gamma)=Q(\gamma,\omega)/|Q(\omega,\bar\omega)|^{1/2}$.
+\end{proof}
+
+Fix $z\in\mathcal R$, a simply connected neighborhood $N$ of $z$ with a flat marking, and transport classes flatly within $N$. For $g\in GL(V_{\R,z})$ write $gw_z=ge\wedge gf$.
+
+\begin{lemma}\label{lem:local}
+There are neighborhoods $N'\subset N$ of $z$ and $\mathcal U$ of $1$ in $GL(V_{\R,z})$ such that whenever $s\in N'$, $g\in\mathcal U\cap GL(V_{\Q,z})$ and $gw_z$ is Hodge at $s$, the point $s$ lies in $\mathcal R$ with $\Gamma_s\otimes\Q=g(\Gamma_z\otimes\Q)$. In particular the Hodge locus of $w_z$ in $N'$ is contained in $\mathcal R$. If $\mathcal R\ne S$, then $w_z$ is new, that is, it does not remain Hodge on any neighborhood of $z$.
+\end{lemma}
+\begin{proof}
+The condition $g(L_z)\cap M_s=0$ holds at $(1,z)$ since $L_z\cap M_z=0$, and it is open in $(g,s)$. Apply Lemma~\ref{lem:plucker}(b). For the last assertion, suppose $w_z$ remains Hodge near $z$. Its Hodge locus is a closed analytic subset of the universal cover with nonempty interior, hence everything, so by analytic continuation the plane $\Gamma_z\otimes\Q$ is flat and $\bigwedge^2$ of it is Hodge at every point. The Mumford--Tate group at each point fixes $e\wedge f$, hence preserves the plane, so the plane is a sub-Hodge structure everywhere. Along paths in $S$ the dimensions of the intersections of the plane with $F^w$ and $F^1$ are upper semicontinuous. They are $h^{w,0}$ and $2-h^{0,w}$ of the plane, and conjugation symmetry forces both to be constant. Hence the plane is the extreme plane everywhere and $\mathcal R=S$.
+\end{proof}
+
+\section{The counting engine and proof of Theorem~\ref{th:iso}}\label{sec:proof}
+We use the notation of~\cite[\S2]{RT}. Twist $W$ to weight zero. For $v\in W_{\Q,z}$ Hodge at $z$, let $Y\subset S$ be an irreducible algebraic subvariety of dimension $m>0$ through $z$ and $B$ a local branch at $z$. Let $H$ be the identity component of the Zariski closure of the monodromy of $Y^{\rm sm}$ on $V$, with $\mathfrak h=\Lie H_\C$ graded by Hodge type at $F_0=F(z)$. It acts on $W$ through $\bigwedge^2$. The isogeny from $H$ to its image in $GL(W)$ does not change $\mathfrak h$ or its grading, so the codimension
+\[
+ c(v)=\sum_{j<0}\dim_\C(\mathfrak h^jv)
+\]
+of~\cite[Lemma~4]{RT} is the same for both groups. Lemma~4 of~\cite{RT} holds in any representation with the same proof.
+
+Consider a set $\mathcal P$ of pairs $(z,v)$ with $v\in W_{\Z,z}$ Hodge at $z$ and the two properties
+\begin{enumerate}
+\item[(P1)] $z$ is isolated in the Hodge locus of $v$;
+\item[(P2)] $m<c(v)$ for every $Y$ and $B$ as above.
+\end{enumerate}
+
+\begin{proposition}[{\cite[\S3]{RT}}]\label{pr:engine}
+For every $\varepsilon>0$, $\#\{z:\exists(z,v)\in\mathcal P,\ q(v)\le X\}\ll_{V,\varepsilon}X^\varepsilon$.
+\end{proposition}
+\begin{proof}
+This is the proof of~\cite[Theorem~1]{RT} applied to $W$, which uses only these properties of the counted inputs. Lemma~7 of~\cite{RT} bounds the coordinates of $v$ polynomially in $q(v)$ on finitely many definable charts. In a chart, (P1) places $v$ in the definable set on which the base point is an isolated solution of $v\in F^0(s)$. Pila's block theorem covers the relevant integral points by $O_\varepsilon(X^\varepsilon)$ blocks from finitely many definable families. At each counted input, Lemma~6 of~\cite{RT} applies by (P1) and (P2) and excludes moving semialgebraic arcs. The isolated-solution map is therefore locally constant on the counted part of each block. O-minimality bounds the number of its values uniformly. As stated at the end of that proof, definability of the set of counted points is never used.
+\end{proof}
+
+\begin{proposition}\label{pr:strict}
+For $z\in\mathcal R^{\iso}$ with $\dim S>0$, the pair $(z,w_z)$ satisfies \textup{(P1)} and \textup{(P2)}.
+\end{proposition}
+\begin{proof}
+(P1) follows from Lemma~\ref{lem:local}, since $\mathcal R\cap N'=\{z\}$ after shrinking. For (P2) we follow~\cite[Proposition~5]{RT}. The inverse image on $B$ of the smooth flag locus $T=\{F:w_z\in F^0\}$ of~\cite[Lemma~4]{RT} is isolated at $z$, so $m\le c$ by the dimension theorem. Suppose $m=c$ and let $f$ be $c$ local equations of $T$ with independent differentials. As in~\cite[Proposition~5]{RT}, the projection of the incidence germ
+\[
+ \{(s,u)\in B\times H(\C):f(u^{-1}F(s))=0\}\quad\text{at }(z,1)
+\]
+to $H(\C)$ is finite and its image contains a neighborhood of $1$. The real orbit $H(\R)^\circ F_0$ is open in the compact dual~\cite[\S2]{RT}, and $T$ has positive codimension $c=m>0$. Hence the set of $u\in H(\R)$ near $1$ with $f(u^{-1}F_0)\ne0$ is open and nonempty. Since $H$ is connected, $H(\Q)$ is dense in $H(\R)$~\cite[Theorem~25.70]{Milne}, so we may take $u=g\in H(\Q)\cap\mathcal U$ arbitrarily close to $1$. The finite projection then gives $s\in B$ arbitrarily close to $z$ with $gw_z=ge\wedge gf$ Hodge at $s$. Moreover $s\ne z$, because $f(g^{-1}F_0)\ne0$ means that $gw_z$ is not Hodge at $z$. By Lemma~\ref{lem:local}, $s\in\mathcal R$, contradicting $z\in\mathcal R^{\iso}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:iso}]
+If $\dim S=0$ there is at most one point. Otherwise apply Proposition~\ref{pr:engine} to $\mathcal P=\{(z,w_z):z\in\mathcal R^{\iso}\}$, which is admissible by Proposition~\ref{pr:strict}. Since $q(w_z)=d(z)^2$ by Lemma~\ref{lem:plucker}, the count up to $X$ is $\ll_{V,\varepsilon}X^{2\varepsilon}$.
+\end{proof}
+
+\section{Proof of Theorem~\ref{th:L3}}\label{sec:L3}
+Let $z\in\mathcal R\setminus E$. By Lemma~\ref{lem:local} and $\mathcal R\ne S$, the class $w_z$ is new, and $\dim S>0$.
+
+\emph{(P1).} By Cattani, Deligne and Kaplan~\cite[Theorem~1.1 and Corollaries~1.2--1.3]{CDK} the Hodge locus of the flat translates of $w_z$ is algebraic. Let $Y$ be a component through $z$ and suppose $\dim Y>0$. The generic Mumford--Tate group of $Y$ fixes $w_z$, so $w_z$ is Hodge on the special closure of $Y$. This closure is positive-dimensional and contains $z$. It is strict because $w_z$ is new. This contradicts $z\notin E$.
+
+\emph{(P2).} This is~\cite[Proposition~8]{RT} applied to $v=w_z$. That proof uses that $v$ is Hodge, new and isolated for its own condition, that every positive-dimensional $Y$ through $z$ has the generic Mumford--Tate group of $S$, and (L3). The second property holds because otherwise the special closure of $Y$ would be a positive-dimensional strict special subvariety through $z$. In outline, $c_1=\dim\mathfrak h^{-1}w_z$ equations already isolate $z$ on every branch by horizontality, so $m\le c_1$. If $c=c_1$, every grade of absolute value at least two in $\mathfrak h$ kills $w_z$. By~\cite[Propositions~7.4--7.5]{BKU} and (L3), the stabilizer of $w_z$ would then contain a whole rational simple factor, which gives $c=0$, impossible for $m>0$. Hence $m\le c_1<c$.
+
+Proposition~\ref{pr:engine} now applies to $\mathcal P=\{(z,w_z):z\in\mathcal R\setminus E\}$, and Lemma~\ref{lem:plucker}(a) converts the bound. \qed
+
+\begin{remark}
+In Corollary~\ref{cor:curve} the stabilizer of $w_z$ in $\Sp(V)$ is $\Sp(U)\times\Sp(U^\perp)$ for $U=\Gamma_z\otimes\Q$. With this stabilizer one could also try to apply Urbanik's theorem~\cite[Theorem~1.10]{Urbanik}, as~\cite[\S4]{RT} does in the orthogonal case. We have not checked his equality hypothesis between this stabilizer and the generic group of the subdomain. The proof above does not depend on it.
+\end{remark}
+
+\section{The symmetric cube over \texorpdfstring{$Y(3)$}{Y(3)}}\label{sec:sym3}
+Let $e_1,e_2$ be a symplectic basis of $H^1(E_\tau,\Z)$ with $Q(e_1,e_2)=1$ in a marking where $H^{1,0}=\C(e_1+\tau e_2)$ and $\tau$ lies in the upper half-plane. The group $\Gamma(3)$ is torsion free, so $Y(3)$ is a smooth affine curve carrying the universal curve. Use the monomial lattice $e_1^ae_2^b$, $a+b=3$, in $\Sym^3H^1(E,\Z)$. Symmetrize monomials into $V^{\otimes3}$ and divide $Q^{\otimes3}$ by $12$. This gives an integral $\SL_2(\Z)$-invariant alternating form with
+\[
+ Q_3(e_1^3,e_2^3)=3,\qquad Q_3(e_1^2e_2,e_1e_2^2)=-1,
+\]
+and all other pairings of monomials zero. Up to sign it polarizes $V$. The Hodge line $V^{3,0}$ is spanned by $\omega^3$, where $\omega=e_1+\tau e_2$, so in monomial coordinates $\omega^3=(1,3\tau,3\tau^2,\tau^3)$. The monodromy is Zariski dense in $\SL_2$ acting by $\Sym^3$, as in~\cite[\S7]{RT}. Its Lie algebra has Hodge grades $0,\pm1$ only, so (L3) fails.
+
+\begin{proof}[Proof of Proposition~\ref{pr:sym3}]
+\emph{Rank two forces CM.} If $L$ is rational, so is the line spanned by $\omega^3\wedge\bar\omega^3$. Its Pl\"ucker coordinates $p_{ij}$ satisfy $p_{01}=3(\bar\tau-\tau)\ne0$, $p_{02}=3(\bar\tau^2-\tau^2)$ and $p_{12}=9\tau\bar\tau(\bar\tau-\tau)$. Hence $\tau+\bar\tau$ and $\tau\bar\tau$ are rational, and $\tau$ is imaginary quadratic.
+
+\emph{CM gives rank two.} Let $a\tau^2+b\tau+c=0$ with $a>0$, $\gcd(a,b,c)=1$ and $D=b^2-4ac<0$, so that $D$ is the discriminant of $\End(E_\tau)$. Reducing $\tau^2$ and $\tau^3$ gives $a^2\omega^3=A+\tau B$ with
+\[
+ A=(a^2,0,-3ac,bc),\qquad B=(0,3a^2,-3ab,b^2-ac).
+\]
+Hence $L=\C A\oplus\C B$ is rational.
+
+\emph{The discriminant.} The Pl\"ucker coordinates of $A\wedge B$ in the order $01,02,03,12,13,23$ are
+\[
+ a^2\,(3a^2,\,-3ab,\,b^2-ac,\,9ac,\,-3bc,\,3c^2),
+\]
+and $Q_3(A,B)=3a^2(b^2-ac)-9a^3c=3a^2D$. A prime $p\ne3$ dividing the six entries in parentheses would divide $a$, $c$ and then $b$. If $9$ divided all six entries, then $3$ would divide $a$ and $c$, and then $b$ because $3\mid b^2-ac$, contrary to primitivity. So their gcd is $\gcd(3,b^2-ac)=\gcd(3,D)$. The index of $\Z A+\Z B$ in its saturation $\Gamma_\tau$ is the content of $A\wedge B$, namely $a^2\gcd(3,D)$. Therefore
+\[
+ d(\tau)=\frac{|Q_3(A,B)|}{a^2\gcd(3,D)}=\frac{3|D|}{\gcd(3,D)} .
+\]
+Since $\SL_2(\Z)$ preserves the lattice and $Q_3$, $d$ depends only on the image of $\tau$ in $Y(1)$.
+
+\emph{Counting.} Each point of $Y(1)$ has between one and twelve preimages in $Y(3)$. For an upper bound, CM points of $Y(1)$ correspond to reduced primitive forms, with $|b|\le a\le c$, $a\le\sqrt{|D|/3}$ and $c\le(|D|+a^2)/(4a)$. There are $\ll Y^{3/2}$ of them with $|D|\le Y$, and $|D|\le d$. For a lower bound take integers $T\le a\le2T$, $1\le b\le T/4$ and $3T\le c\le4T$ with $\gcd(a,b)=1$. There are $\gg T^3$ such triples. They are strictly reduced and so give distinct points, with $d\le3|D|\le96T^2$. Hence $\#\{d\le X\}\asymp X^{3/2}$.
+
+The CM points are dense in $Y(3)$, so no point of $\mathcal R$ is isolated in $\mathcal R$. Finally $E=\emptyset$ because the base is a curve.
+\end{proof}
+
+\section{Finiteness, Galois orbits and what remains}\label{sec:finite}
+For an integer-valued invariant, finiteness of $\mathcal R\setminus E$ is the statement that $\#\{d\le X\}$ is eventually constant. Theorems~\ref{th:iso} and~\ref{th:L3} give the bound for every power. They give no finiteness, as for counting results of Pila--Wilkie type in general. The standard Pila--Zannier argument turns them into finiteness once Galois orbits are large.
+
+\begin{corollary}[Finiteness from Galois orbits]\label{cor:galois}
+Suppose $S$ and $V$ come from a smooth projective family over a number field $K$, and that \textup{(L3)} holds with $\mathcal R\ne S$. Suppose there are $A,\delta>0$ such that all but finitely many $z\in\mathcal R\setminus E$ are algebraic and have at least $d(z)^\delta$ conjugates over $K$ lying in $\mathcal R\setminus E$ with discriminant at most $d(z)^A$. Then $\mathcal R\setminus E$ is finite. The same holds with $\mathcal R^{\iso}$ in place of $\mathcal R\setminus E$ and without \textup{(L3)}.
+\end{corollary}
+\begin{proof}
+If not, take such $z$ with $d(z)$ arbitrarily large. Theorem~\ref{th:L3} with $\varepsilon<\delta/A$ bounds the number of points with discriminant at most $d(z)^A$ by $O(d(z)^{A\varepsilon})$, fewer than $d(z)^\delta$ for large $d(z)$.
+\end{proof}
+
+The hypotheses of Corollary~\ref{cor:galois} contain three open problems: algebraicity of rank-two points, Galois stability of rank two together with polynomial control of the discriminant, and a lower bound for orbits. The first two are proved in~\cite[Theorems~3.1 and~4.1]{LongI} under comparison hypotheses. Galois conjugation can change the least discriminant of an individual charge in product examples~\cite{LongII}. Without a lower bound for orbits, unconditional finiteness on curves with full symplectic monodromy remains a special case of the Hodge-theoretic Zilber--Pink conjecture for atypical points of period dimension zero.
+
+\paragraph{Other counts.}
+Our discriminant is the covolume of the charge lattice. It bounds the shortest charge by Lemma~\ref{lem:plucker}(c), but a short charge does not bound $d$: a long thin lattice has a short vector and large covolume. Counting rank-two points by the entropy of their \emph{shortest} charge, or counting pairs $(z,\gamma)$ by $Q(C\gamma,\gamma)$ alone, would require controlling such lattices. A single rational charge gives no Hodge class in $\bigwedge^2V$, so the present method does not apply directly. For each fixed discriminant, finiteness of the points of $\mathcal R^{\iso}$, and under \textup{(L3)} of $\mathcal R\setminus E$, follows already from~\cite[Theorem~1.1]{BGST} applied to $W$, since these points are isolated in the Hodge locus of their class. Our bound makes it uniform. We make no claim about microscopic states or stability of the charges.
+
+\paragraph{Computations.}
+The finite identities of Section~\ref{sec:sym3} were also checked by exact computer arithmetic on all primitive forms with $a\le30$ and $c<45$, together with an independent enumeration of the saturated lattice on a subrange.
+
+\begingroup
+\begin{thebibliography}{99}\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{BGST} B. Bakker, T.~W. Grimm, C. Schnell and J. Tsimerman, \href{https://doi.org/10.46298/epiga.2023.specialvolumeinhonourofclairevoisin.9626}{Finiteness for self-dual classes in integral variations of Hodge structure}, \'Epijournal de G\'eom\'etrie Alg\'ebrique, special volume in honour of C. Voisin (2023), article 1. \href{https://arxiv.org/abs/2112.06995v3}{arXiv:2112.06995v3}.
+\bibitem{BKU} G. Baldi, B. Klingler and E. Ullmo, \href{https://doi.org/10.1007/s00222-023-01226-0}{On the distribution of the Hodge locus}, Invent. Math. 235 (2024), 441--487. Numbering follows \href{https://arxiv.org/abs/2107.08838v4}{arXiv:2107.08838v4}.
+\bibitem{BH} F. Beukers and G. Heckman, \href{https://doi.org/10.1007/BF01393900}{Monodromy for the hypergeometric function ${}_nF_{n-1}$}, Invent. Math. 95 (1989), 325--354.
+\bibitem{BT14} C. Brav and H. Thomas, \href{https://doi.org/10.1112/S0010437X13007550}{Thin monodromy in $\mathrm{Sp}(4)$}, Compositio Math. 150 (2014), 333--343. Page and table as in \href{https://arxiv.org/abs/1210.0523v1}{arXiv:1210.0523v1}.
+\bibitem{CdOEvS} P. Candelas, X. de la Ossa, M. Elmi and D. van Straten, \href{https://doi.org/10.1007/JHEP10(2020)202}{A one parameter family of Calabi--Yau manifolds with attractor points of rank two}, JHEP 10 (2020), 202.
+\bibitem{CDK} E. Cattani, P. Deligne and A. Kaplan, \href{https://doi.org/10.1090/S0894-0347-1995-1273413-2}{On the locus of Hodge classes}, J. Amer. Math. Soc. 8 (1995), 483--506.
+\bibitem{CS} Yibing Chen and E. Scheidegger, \href{https://arxiv.org/abs/2611.30234v1}{Rank-two attractors and modularity for a mirror bicubic}, arXiv:2611.30234v1 (2026).
+\bibitem{LongI} C. D. Long, \href{https://hexagonmath.org/2612.01933v1}{Arithmeticity and transcendence of Calabi--Yau threefold attractors}, Hexagon 2612.01933v1 (2026).
+\bibitem{LongII} C.~D. Long, \href{https://hexagonmath.org/2612.01942v1}{Galois conjugation and charge discriminants of Calabi--Yau attractors}, Hexagon 2612.01942v1 (2026).
+\bibitem{RT} C. D. Long, \href{https://github.com/long-mathematics/swampland-conjectures/blob/9eecdc6768b4c9c2197d4e60cb26a455be51cf2b/papers/hodge-rank.pdf}{Counting Hodge classes in the flux landscape: A sharp rank theorem for isolated points}, preprint (2026), revision \texttt{9eecdc6}. See Theorem~1, Lemma~4, Proposition~5, Lemmas~6--7, Proposition~8.
+\bibitem{Milne} J. S. Milne, \href{https://www.jmilne.org/math/Books/iAG2017.pdf}{Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field}, \href{https://doi.org/10.1017/9781316711736}{Cambridge University Press, 2017}.
+\bibitem{Moore} G. W. Moore, \href{https://arxiv.org/abs/hep-th/9807087v3}{Arithmetic and attractors}, arXiv:hep-th/9807087v3 (1998, revised 2007).
+\bibitem{Urbanik} D. Urbanik, \href{https://arxiv.org/abs/2512.04491v1}{On the complexity of atypical special points}, arXiv:2512.04491v1 (2025).
+\end{thebibliography}
+\endgroup
+\end{document}
