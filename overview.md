@@ -48,7 +48,7 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 
 **Paper II · Wrapped Fivebranes and Local Anomaly Matching in Heterotic Orbifolds.** [PDF](papers/heterotic-fivebranes.pdf) · [TeX](papers/heterotic-fivebranes.tex) · [Audit and limitations](W17-II-AUDIT.md). On the chosen W24 resolution, balanced torus fibres realize nine of 27 gauge characters. Two exceptional planes with opposite orientations supply a third generator. Each wrapped component passes the integrated tensor test. At the orbifold, an ordinary compact membrane network with no wall ends cannot cancel the unmodified ambient tensor class for any nonzero character. The physical tensor equation and wall spectrum remain open.
 
-**Where it stands.** The perturbative electric bound holds at tree level in the stated class. A [new static obstruction](papers/w17-capacity.pdf) excludes a class of smooth tubes even with nonflat internal fields. The [core tests](W17-CORES.md) give finite Yang–Mills energy trial junctions on prescribed cones and an [exterior obstruction](W17-EXCISION.md) for separated positive fivebrane tails. The microscopic tension and dynamical endpoints remain open.
+**Where it stands.** The perturbative electric bound holds at tree level in the stated class. A [new static obstruction](papers/w17-capacity.pdf) excludes a class of smooth tubes even with nonflat internal fields. The [core tests](W17-CORES.md) give finite Yang–Mills energy trial junctions on prescribed cones and an [exterior obstruction](W17-EXCISION.md) for separated positive fivebrane tails. A [smooth relative of the RR model](papers/w17-torsion-fivebranes.pdf) has long-lived confined monopoles at the semiclassical level. At the orbifold points the microscopic tension and dynamical endpoints remain open.
 
 | Result | Status |
 | --- | --- |
@@ -70,6 +70,8 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 
 **Open.** Determine the physical differential C-field and localized inflow, including the realization of the full-string term and the singular wall sectors. Prove or exclude a finite-tension, stable tube with a physical monopole endpoint and identify its charge in both frames. All checks are internal.
 
+**Long-lived tubes, 26 December.** In a [smooth five-dimensional quotient](papers/w17-torsion-fivebranes.pdf) built from the RR gauge data, the charges that fail at large volume are strings wound on a torsion cycle. Their tube is a fivebrane and an antifivebrane pinned at different fixed points of one torus. With a suitable circle holonomy the instanton size mode is gapped on both walls, and no smooth $E_8$ field has the energy of one brane. Given the standard theory of one fivebrane, the pair is a classical local minimum with finite-energy endpoints and an exponentially long life at large volume. The tension is $2\alpha'/(\sqrt3R^2)$ in Planck units. A lattice test agrees on the two larger tori and is inconclusive on the smallest. W24 has massless size modes on both walls, so the same argument gives no trap there. [Audit, limits and prior work](W17-TORSION-AUDIT.md).
+
 <a name="w17-notes"></a>**Notes, in order.** Later notes correct earlier ones.
 
 1. [Original $\mathbb Z_3$ spectral theorem](W17-HETEROTIC.md) · [checks](check_w17.py)
@@ -85,6 +87,8 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 11. [Sharp indices and the RR radius test](W17-INDICES.md) · [Audit](W17-INDICES-AUDIT.md) · [Finite checks](check_w17_indices.py) · [Direct spectrum search](audit_w17_indices.py)
 12. [Static capacity obstruction](papers/w17-capacity.pdf) · [TeX](papers/w17-capacity.tex) · [Audit](W17-CAPACITY-AUDIT.md) · [Local tests](check_w17_capacity.py) · [Symbolic checks](audit_w17_capacity.py)
 13. [Order-three cones and monopole junctions](W17-CORES.md) · [Excision and fivebrane flux](W17-EXCISION.md) · [Audit](W17-CORES-AUDIT.md) · [Direct checks](check_w17_cores.py) · [Independent checks](audit_w17_cores.py)
+14. [Codimension-two tension and torus-invariant tubes](papers/w17-capacity.pdf), §5 of the capacity note · [Lattice and sign checks](check_w17_codimension_two.py) · [Symbolic checks](check_w17_warped.py)
+15. [Long-lived confined monopoles](papers/w17-torsion-fivebranes.pdf) · [TeX](papers/w17-torsion-fivebranes.tex) · [Audit](W17-TORSION-AUDIT.md) · [Checks](check_w17_torsion.py) · [Independent audit](audit_w17_torsion.py) · [Lattice code](w17_twisted_tube.c) · [Output](w17-twisted-tube-output.txt)
 
 ### Graviphoton theta for rigid Calabi–Yau threefolds
 
@@ -276,4 +280,4 @@ Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar
 
 Run `python3 check_w24.py` and `python3 audit_w24_independent.py` for the two independent exact W24 spectrum certificates; `python3 check_w24_monoid.py` verifies the exact charge monoid using both algorithms. See [W24-AUDIT.md](W24-AUDIT.md) for physical scope and priority.
 
-For W17, run `check_w17.py`, `check_w17_extensions.py`, `check_w17_w24_physical.py`, `check_w17_resolution.py`, `check_w17_inflow.py`, `audit_w17_inflow.py`, `check_w17_endpoints.py`, `check_w17_stability.py`, `check_w17_ii.py`, `audit_w17_ii.py`, `check_w17_wall.py`, `audit_w17_wall.py`, `check_w17_indices.py`, `audit_w17_indices.py`, `check_w17_capacity.py`, `audit_w17_capacity.py` (SymPy), `check_w17_cores.py` and `audit_w17_cores.py` (NumPy and SymPy), each with `python3`. The tube simulation is [w17_tube_lattice.c](w17_tube_lattice.c). Its header gives the build command and options, and [w17-tube-output.txt](w17-tube-output.txt) records the quoted runs.
+For W17, run `check_w17.py`, `check_w17_extensions.py`, `check_w17_w24_physical.py`, `check_w17_resolution.py`, `check_w17_inflow.py`, `audit_w17_inflow.py`, `check_w17_endpoints.py`, `check_w17_stability.py`, `check_w17_ii.py`, `audit_w17_ii.py`, `check_w17_wall.py`, `audit_w17_wall.py`, `check_w17_indices.py`, `audit_w17_indices.py`, `check_w17_capacity.py`, `audit_w17_capacity.py` (SymPy), `check_w17_cores.py`, `audit_w17_cores.py` (NumPy and SymPy), `check_w17_codimension_two.py`, `check_w17_warped.py` (SymPy), `check_w17_torsion.py` and `audit_w17_torsion.py` (NumPy), each with `python3`. The twisted lattice test is [w17_twisted_tube.c](w17_twisted_tube.c). The tube simulation is [w17_tube_lattice.c](w17_tube_lattice.c). Its header gives the build command and options, and [w17-tube-output.txt](w17-tube-output.txt) records the quoted runs.
