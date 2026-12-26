@@ -1,0 +1,69 @@
+# Swampland research review · 25 December 2026
+
+[Project](../README.md) · [Results](../RESULTS.md) · [Catalog](../CATALOG.md) · [Baseline before this review](https://github.com/long-mathematics/swampland-conjectures/tree/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a)
+
+This review covers the mathematical claims developed in the December 25 pass. The 160 catalog entries also include questions, standard reductions and suggested tests. A catalog entry is not a claim of a new theorem. The separate reports record internal AI reviews, including independent derivations and attempts to find counterexamples. They are not external peer reviews. Each report identifies prior results and limitations. No exhaustive priority or formal verification claim is made.
+
+## Three principal results
+
+### G21 · Real integral periods for finite quotients
+
+[Paper](../papers/graviphoton-quotients.pdf) · [TeX](../papers/graviphoton-quotients.tex) · [Web proof](geometry.md) · [Audit and prior work](referee-g21.md)
+
+Let a finite group act holomorphically on an abelian threefold preserving a holomorphic volume form. If the quotient admits a smooth projective rigid Calabi–Yau crepant resolution, its integral period lattice gives an elliptic curve with real $j$. This includes nonabelian linear images, translations and fixed curves. The [earlier abelian result](../GRAVIPHOTON-ABELIAN.md) gives the stronger conclusion of an isomorphism of the quotient with its conjugate in that case.
+
+The principal risk was the passage from a rational representation to the actual integral periods. The proof descends endomorphisms by degree-one pushforward, replaces a local norm calculation by an integral orbit sum and treats the residual Heisenberg cocycles by hand. The computations are checks on that proof. The third check examines all 56,632 subspaces of the six-dimensional space over $\mathbb F_3$, obtaining six normalized modules. On the four representative lattices the checks cover 378 cocycles in 60 classes.
+
+[Roan](https://arxiv.org/abs/math/0407193) treats the special cyclic cases. [Gleißner–Kotonski](https://arxiv.org/abs/2204.01414) treat isolated singularities in their classification. The potential contribution is a uniform conclusion for these integral periods including the fixed-curve cases. A classification of orbifold Hodge numbers alone does not determine integral periods. The [general graviphoton question](https://arxiv.org/abs/1808.03483) and arbitrary rigid threefolds remain open here.
+
+### F03 · Projecting self-dual classes to the base
+
+[Paper](../papers/projected-flux.pdf) · [TeX](../papers/projected-flux.tex) · [Audit and prior work](referee-f03.md)
+
+In the full primitive integral fourth cohomology of $E_x^3\times E_y$, the projection at square two in $0<y<x<1/2$ is exactly $(\lambda(it),\lambda(it^3))$ for $t>1$. The key issue was exclusion of every other lattice sector. The graph defines global exponential. Even an open subarc cannot be defined in the real exponential field with parameters, by implicit definability and mixed Ax–Schanuel. The four-factor variant recovers the modular function on the indicated ray.
+
+The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projection separate. The [BGST theorem](https://arxiv.org/abs/2112.06995) on o-minimal definability stands. The local obstruction uses earlier functional transcendence theorems. The marked closure result uses standard Nash and fixed-part arguments. No general conclusion on sharp complexity (F21) follows.
+
+### F07 · A non-isolated flux at the charge budget
+
+[Paper](../papers/fermat-curve.pdf) · [TeX](../papers/fermat-curve.tex) · [Audit and prior work](referee-f07.md)
+
+For the [specific shifted class](../papers/physical-tadpole.pdf) at $Q=435/4$ the Hessian rank is 415 of 426. On the slice $F_0+2aXY+2cYZ+2dXZ$ with $(X,Y,Z)=(x_2^3,x_3^3,x_4^3)$ the full Hodge equations give the smooth reduced germ
+
+$$
+c=d=-ia/\sqrt{1-2a}
+$$
+
+with the square root equal to one at zero. This excludes isolation even allowing higher orders. The ambient dimension is between one and eleven. Other fluxes and the general physical tadpole question remain open. The audit checks signs, normalization, characteristic-zero rank, all ambient rows, convergence and reducedness. The separate 285-dimensional invariant-class example follows from prior complete-intersection theory.
+
+## Further results and corrections
+
+| Scope | Finding | Evidence |
+| --- | --- | --- |
+| F06 · fixed Fermat point, specified basis, covering-space normalization | The published $68/20$ witness remains optimal through six terms. The maximum on exactly six terms is $76/24$. The least positive charge on arbitrary support is nine. Any improvement on $17/5$ needs 7–26 coefficients and $Q\le26$. | [Proof](six-terms.md) · [Expanded search and charge floor](referee-f06.md) |
+| L04 · repeated family on a blown-up ruled surface | The marked-fiber identity and horizontal inequality constrain the ruling. With the prescribed curve and canonical pairings, an effective integral $D\sim-12K$ and order exactly ten on every $E_8$, one marked fiber and $n\le5$ are necessary. Here $T=11n\le55$. Attainment is open. The anomaly-only cap is unchanged. | [Original argument](vertical.md) · [Stronger bound](referee-l04.md) |
+| W24 · anomaly-free projection | Products of rank-one factors allow arbitrary matter multiplicities under both trace conditions and a rational projection. The charge group need not be saturated. | [Proof](heterotic.md) · [Audit](referee-heterotic.md) |
+| W17 and W03 | Sharp signed wall costs for the indicated 27 characters, a stronger classical stability test and a sharp spectral deficit threshold. These leave dynamical monopole endpoints open. | [Notes](heterotic.md) · [Stability](tube.md) · [Audit](referee-heterotic.md) |
+| C05–C08, C10, C22, D03–D04, D07, D14, D16, E03–E06 | Critical slope under a finite polyhedral envelope and definability, FLRW estimates, and torus bounds with a prescribed count. The Gaussian moment inequality is prior work. The hard count does not inherit derivative control. | [Proofs](towers.md) · [Audit and counterexamples](referee-towers.md) |
+| F02, F09, F11, F15, F17–F18, F20, F24 | Existing component bound, classical local tests, and conditional implications of recent arithmetic and cone announcements. The new inputs are not independently established here. Compatibility at two alone cannot control all primes. | [Comparison](comparison.md) · [Audit](referee-f03.md) |
+
+**Correction to the shared charge search.** The old lift filter could discard lattice points near the boundary of a disk by rounding the radius before squaring. The [corrected routine](../verify_tadpole.py) compares with the integer part of the squared radius. The regression includes $(1,1)$ at squared radius two. Repeating the search gave the same four-term maximum, five-term CSV and six-term exclusion. The independent matching and rational rank check includes equality.
+
+## Reproduction
+
+From the repository root use Python 3.10 or later, NumPy, SymPy and a C++17 compiler available as `g++`. Leave assertions enabled. The full run needs room for several million dictionary entries. The three papers can each be built with two runs of pdfLaTeX.
+
+```sh
+python3 build.py
+python3 check.py
+python3 research/verify.py
+python3 research/verify.py --full
+```
+
+The full command includes the shorter checks. The scripts use the corrected code in this revision.
+
+- [G21 checks](check_heisenberg.py) use exact group and lattice arithmetic. [Second implementation](check_g21_independent.py) · [Subspace and cohomology check](referee_g21.py).
+- [F03 checks](audit_f03.py) test the primitive sectors and sample heights. The proof of the analytic and definability assertions is in the paper.
+- [F07 checks](check_flux.py) parse the displayed class, count 49 active rows among 426 and test Taylor coefficients. The [independent calculation](referee_f07.py) also compares the earlier manuscript, verifies a rank lower bound modulo 1009 and supplies eleven exact kernel vectors. The all-orders argument is analytic.
+- [W17 check](check_wall.py) · [Independent wall enumeration](referee_w17.py). These check finite multiplicities.
+- [C++ search](six.cpp) reproduces [118 representatives](six.txt). [Independent residue check](verify_pass.py) · [Field ranks](six_ranks.py) · [Hall and rational ranks](audit_six.py). The [expanded search](sharp_six.py) changes the minimum-charge cutoff, verifies the witness and compares ranks on 5,856 candidates. The [low-charge test](charge_floor.py) excludes all 75 remaining binary supports. The expanded calculation shares the initial support generator. Complete independent reimplementation of that generator remains desirable.

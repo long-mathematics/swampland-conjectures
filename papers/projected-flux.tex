@@ -1,0 +1,172 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,allcolors=teal!70!black]{hyperref}
+\definecolor{ink}{HTML}{16324A}
+\definecolor{green}{HTML}{026F65}
+\setlength{\emergencystretch}{2em}
+\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}\newcommand{\PP}{\mathbb P}
+\newtheorem{thm}{Theorem}\newtheorem{lem}[thm]{Lemma}\newtheorem{cor}[thm]{Corollary}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{green}\textbf{SWAMPLAND}\qquad\headname}
+\fancyhead[R]{\sffamily\footnotesize Research draft\enspace / \enspace25 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}AI-assisted research \enspace $\cdot$ \enspace Internal review only}
+\fancyfoot[R]{\sffamily\thepage}
+\newcommand{\project}[2]{\href{https://github.com/long-mathematics/swampland-conjectures/blob/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a/#1}{#2}}
+\newcommand{\heading}[1]{{\noindent\color{ink}\LARGE\bfseries #1\par}\vspace{9pt}}
+\raggedbottom
+\begin{document}
+\def\headname{F03, F21 \enspace / \enspace Self-dual classes}
+\hypersetup{pdftitle={A projected self-dual locus that defines the exponential}}
+\heading{A projected self-dual locus that defines the exponential}
+\noindent
+For a polarized integral variation of Hodge structure of even weight on a smooth complex quasi-projective variety $B$, let $E$ denote its regular algebraic flat bundle. For an integer $q>0$, write
+\[
+ S_q=\{(b,v)\in E:v\text{ integral},\ C_bv=v,\ Q(v,v)=q\},\qquad
+ P_q=\operatorname{pr}_B S_q ,
+\]
+where $C$ is the Weil operator. Bakker, Grimm, Schnell and Tsimerman [1] proved definability in $\R_{\rm an,exp}$, and asked about semialgebraicity of the marked locus in $E$. The project preprint [2] gave a negative answer. Here we treat the projection, where forgetting the label could erase the obstruction. We give a criterion for the marked question in every base dimension and prove that even a local piece of our projected graph lies beyond the real exponential field.
+
+\section{An exact slice on the base}
+Put $U=\PP^1\setminus\{0,1,\infty\}$ and let $E_x$ be the smooth projective completion of the Legendre curve $v^2=u(u-1)(u-x)$. Consider the product family
+\[
+ \mathcal A_{x,y}=E_x^3\times E_y,\qquad (x,y)\in U^2,
+\]
+with the sum of the four degree-one polarizations. Use the \emph{whole} integral primitive fourth cohomology and its cup form, taking the integral kernel of cup product with the polarization. Write $\ell(t)=\lambda(it)$ for the modular lambda function.
+
+\begin{thm}\label{main}
+The projected locus of square two satisfies
+\[
+ P_2\cap\{(x,y)\in\R^2:0<y<x<1/2\}
+   =\{(\ell(t),\ell(t^3)):t>1\}.
+\]
+Every expansion of the real ordered field defining this projection defines the unrestricted real exponential. In particular the projection is not semialgebraic, globally subanalytic, or definable in any polynomially bounded expansion.
+\end{thm}
+
+\paragraph{Period coordinates.}
+The Legendre uniformization identifies $E_{\ell(t)}$ with $\C/(\Z+it\Z)$. The map $\ell$ decreases analytically from $1/2$ to $0$ on $[1,\infty)$, as also follows from the inverse $K(\sqrt{1-x})/K(\sqrt{x})$ using the complete elliptic integral. The two real periods in the slice can therefore be written $s>t>1$ with $x=\ell(t),\ y=\ell(s)$. Take integral bases $e,f$ on each first cohomology such that
+\[
+ C_te=tf,\qquad C_tf=-t^{-1}e
+\]
+and analogously for $s$. This follows by writing the holomorphic line in the basis dual to $1,it$ and choosing the sign of the second vector consistently. The signs of all four cup bases agree.
+\newpage
+\paragraph{Eliminating the other summands.}
+Write $\omega_i$ for the positive generator in degree two on factor $i$. The integral K\"unneth decomposition has degree patterns $2200$, $2110$ and $1111$, up to permutation. These sectors, separating the middle sector further by its two degree-one slots, are mutually orthogonal, invariant under $C$, and cut out independent primitive conditions by multiplication by $\sum\omega_i$. In particular no fractional projection appears. Each nonzero primitive self-dual sector has positive square.
+\begin{itemize}
+\item For $2200$ write $\sum_{i<j}c_{ij}\omega_i\omega_j$. Primitivity sets every triangle sum to zero. Opposite edges of the tetrahedron thus have equal coefficients $a,b,c$ with $a+b+c=0$. The square is $2(a^2+b^2+c^2)$, at least four off zero.
+\item For $2110$ with fixed degree-one slots the primitive part is $(\omega_i-\omega_j)v$ for the two remaining indices and an integral two-by-two tensor $v$. Its square is divisible by four since the first factor squares to $-2\omega_i\omega_j$ and the tensor square is twice a signed determinant.
+\end{itemize}
+It follows that a primitive self-dual vector of square two belongs entirely to $1111$, which is automatically primitive. This exclusion is important for the projection.
+
+\paragraph{Complementary words.}
+In the integral tensor basis on $1111$, the Weil operator exchanges a word $w$ with its complement $\bar w$ with signed multiplier
+\[
+ (-1)^{\#f(w)}t^{\epsilon_1+\epsilon_2+\epsilon_3}s^{\epsilon_4},
+ \qquad \epsilon_i=1\text{ on }e,\quad \epsilon_i=-1\text{ on }f.
+\]
+The complements pair with value $(-1)^{\#f(w)}$, since the K\"unneth reordering sign is $(-1)^6=1$. Each occupied pair of coefficients $A,B$ thus contributes $2|AB|$ to the self-dual square. At square two there is precisely one such pair, with $|A|=|B|=1$. Orient the pair so that $\epsilon_4=-1$. We need $s=t^j$ for $j=-3,-1,1,3$. Only $j=3$ is possible. Conversely
+\[
+ e\otimes e\otimes e\otimes f-f\otimes f\otimes f\otimes e
+\]
+works when $s=t^3$, proving the equality.
+
+\paragraph{Local obstruction.}
+The product formula [3] gives $\ell(t)=16e^{-\pi t}(1+O(e^{-\pi t}))$. Hence $f(x)=\ell((\ell^{-1}x)^3)$ tends to zero faster than every positive power of $x$. Any nonzero polynomial relation in $x,f(x)$ would, after division by the lowest power of $f$, make a nonzero polynomial in $x$ flat at zero. Even a semialgebraic subarc is impossible, by Nash algebraicity and real-analytic continuation.
+\newpage
+\paragraph{Defining the exponential without a dichotomy theorem.}
+Put $L=\log(16/x)$. The analytic expansion of $\lambda$ in its nome, with a simple zero at zero, yields
+\[
+ \log f(x)=\log16-\frac{L^3}{\pi^2}+O(xL^2),\qquad
+ \frac{xf'(x)}{f(x)}=\frac{3L^2}{\pi^2}(1+o(1)).
+\]
+For the derivative, use $f'(\ell(t))=3t^2\ell'(t^3)/\ell'(t)$ and the differentiated nome expansion. For every fixed real $z$ there is an identity
+\[
+ \boxed{\displaystyle e^z=\lim_{x\downarrow0}
+ \frac{f\left(x+z f(x)/f'(x)\right)}{f(x)}.}
+\]
+Indeed the argument is positive and small eventually. Its $L$ changes by $-z\pi^2/(3L^2)+o(L^{-2})$, giving the asserted limit after cubing. The right side uses only field operations, differentiation and a limit, the latter two expressed by quantifiers. This finishes Theorem~\ref{main}.
+
+\begin{cor}
+For the four-independent-factor family over $U^4$, the projected square-two locus defines the function $t\mapsto \lambda(it)$ on the entire positive real axis.
+\end{cor}
+\begin{proof}
+The preceding two-parameter case is a diagonal pullback, so the exponential and logarithm are available. Fix the fourth parameter to $1/2$, so its period height is one. For the first three heights $t,u,s>1$ require $s>\max(t,u)$ by ordering their parameters. The same complementary-word calculation forces exactly $s=tu$. Thus the projection defines a function $M(\ell(t),\ell(u))=\ell(tu)$. For $y=\ell(u)$ one recovers
+\[
+ u=\lim_{x\downarrow0}\frac{\log M(x,y)}{\log x}.
+\]
+Take the inverse function and use $\ell(1/t)=1-\ell(t)$.
+\end{proof}
+These results constrain possible structures in the sharp definability question F21. They do not contradict sharpness in an expansion containing exponential. The example is a smooth family of abelian fourfolds. No claim about physically admissible fluxes on strict Calabi--Yau fourfolds is needed.
+
+\section{Marked classes in every dimension}
+The next assertion concerns the actual algebraic bundle $E$. Its mechanism is algebraicity of the connection together with the fixed-part theorem.
+\begin{thm}\label{closure}
+For every real semialgebraic subset $A\subset S_q$, its complex Zariski closure in $E$ is still contained in $S_q$. In particular $S_q$ is semialgebraic if and only if it is complex algebraic. Both statements also hold for any finite union of such levels.
+\end{thm}
+\newpage
+\begin{proof}
+Work in a finite cover by algebraic affine charts. Stratify $A$ in each chart into finitely many connected Nash submanifolds. Let $N$ be one such piece. Regard it in $E\times\overline E$ via $p\mapsto(p,\bar p)$ in the chart, and let $W$ be its complex Zariski closure there. Then $W$ is irreducible of complex dimension $\dim_{\R}N$. Indeed, the vanishing ideal is prime by the analytic identity principle on a connected real-analytic manifold. In real and imaginary affine coordinates the dimension equality is the usual dimension theorem for semialgebraic sets [4], followed by complexification. Equivalently a local Nash parametrization by $d$ real coordinates gives transcendence degree $d$, and every nonempty open patch is Zariski dense by analytic continuation.
+
+The first projection $W_{\rm sm}\to E$ gives a tautological section of the flat bundle pulled back from $B$. Its covariant derivative is an algebraic one-form with bundle coefficients. Along $N$ this section is locally horizontal in real tangent directions because the coordinates in a flat integral frame are continuous and integral. At every smooth point of $W$ on $N$ the real tangent of $N$ spans the complex tangent of $W$. Indeed the dimension is correct and the tangent belongs to the totally real diagonal. Hence the derivative vanishes on a Zariski-dense set and so everywhere on $W_{\rm sm}$.
+
+This smooth connected quasi-projective variety carries the pulled-back polarized variation. The tautological section is integral of the prescribed square by parallel transport from any point of $N\cap W_{\rm sm}$. By the theorem of the fixed part [5], each Hodge component of the section is flat. Consequently $Cv=v$ at one point implies $Cv=v$ everywhere there. The image in $E$ is constructible and Euclidean dense in its complex Zariski closure. The locus $S_q$ is closed in $E$ by continuity and local lattice discreteness. Thus the whole closure of $N$ belongs to $S_q$. Take the finite union over charts and strata. For a finite union of levels split $A$ by the algebraic equation for each value of $Q$. The converse follows because complex algebraic sets are real semialgebraic.
+\end{proof}
+
+\noindent
+In particular a semialgebraic marked arc extends inside an algebraic horizontal locus where its class has finite orbit over a dense smooth open of the projected closure, by generic finiteness and the finite-fibre theorem [1]. In higher dimension the relevant monodromy can be that of a proper subvariety.
+
+\newpage
+\section{A local obstruction in the real exponential field}
+The existence of the unrestricted exponential alone also follows from Miller's dichotomy [7]. The projection is definable in $\R_{\rm an,exp}$ by [1], so the field with that predicate is o-minimal. The function $1/f(1/s)$ grows faster than every power of $s$. We now separate this expansion from $\R_{\exp}$ itself. The argument uses mixed Ax--Schanuel with two modular arguments. For the corresponding one-argument setting compare Kesting [10].
+
+\begin{thm}
+No restriction of $f(x)=\ell((\ell^{-1}x)^3)$ to a nonempty open subinterval of $(0,1/2)$ is definable in $\R_{\exp}$, even with real parameters. Consequently the real field expanded by the two-parameter $P_2$ strictly extends the definable sets of $\R_{\exp}$.
+\end{thm}
+\begin{proof}
+Suppose such a restriction were definable. Apply Jones--Wilkie [8], Corollary 3.5, naming the finitely many parameters as constants. The real exponential field is model complete and its bounded-box exponential restrictions are definable in the polynomially bounded restricted analytic structure. Thus the locally polynomially bounded setting of [8] applies. On a smaller open interval $f$ is one coordinate of a regular implicit system over the exponential. Shrink to a continuous definable choice of the auxiliary solutions. The analytic implicit function theorem gives real analytic germs, which we complexify at an interior point.
+
+Introduce variables for the exponential arguments from innermost to outermost. This gives $m$ polynomial equations
+\[
+ F(x,Y,Z)=0,\qquad Z_i=\exp(u_i),\quad 1\le i\le r,
+\]
+where $Y$ consists of $m$ unknowns including $f$ and the argument variables $u_i$. Each added argument has its defining equation. The dependent Jacobian after substitution remains invertible because the new equations are triangular with unit diagonal in the added variables, and elimination gives the original system.
+
+Work in the field $K=\C(x,Y,Z)$ of these germs. Let $k$ be the dimension of the rational span of the $u_i$ modulo constants. We claim
+\[
+ \operatorname{trdeg}_{\C}K\le k+1 .
+\]
+In the free space of coordinate differentials over $K$, the $m$ polynomial rows $dF$ are independent on the tangent subspace given by $dx=0,\ dZ_i=Z_i\,du_i$, by the Jacobian condition. For each of $r-k$ independent integer relations $a\cdot u=c$ one also has $Z^a=e^c$. Both are algebraic identities over $\C$. Consequently the row
+\[
+ \sum_i a_i(dZ_i/Z_i-du_i)
+\]
+maps to zero in $\Omega_{K/\C}$. These rows are independent by their $dZ$ coordinates. They annihilate the above tangent subspace and so are independent of the $dF$ rows. Subtracting $m+r-k$ from $1+m+r$ proves the claim in characteristic zero.
+
+Put $\tau=i\ell^{-1}(x)$ and $\sigma=-\tau^3$. These nonconstant germs take values in the upper half-plane and have $\lambda(\tau)=x$, $\lambda(\sigma)=f(x)$. No fractional linear transformation relates them. Choose $k$ of the $u_i$ as a basis modulo constants and translate them by $i$ to put their centres in the upper half-plane. These translated arguments and their exponentials still belong to $K$.
+
+Apply Bl\'azquez-Sanz--Casale--Freitag--Nagloo [9], Theorem E, to these $k$ arguments and the two modular germs, using the usual $j$-function. For $k=0$ use Theorem D. The parametrization has rank one, the exponential arguments are rationally independent modulo constants, and the modular arguments are unrelated even by a complex M\"obius map. Hence the arguments, the $k$ exponentials and $j,j',j''$ at both modular arguments have transcendence degree at least $k+7$. Yet adjoining $\tau$ to $K$ already supplies $\sigma$ and both modular values since
+\[
+ j=256(1-\lambda+\lambda^2)^3/(\lambda^2(1-\lambda)^2).
+\]
+The four derivatives cost at most four more generators, giving the upper bound $k+1+1+4=k+6$. This contradiction proves the first assertion. The second follows from Theorem~\ref{main} and the real slice.
+\end{proof}
+
+This conclusion does not exclude a sharp structure containing additional analytic functions. The proof for $\R_{\exp}$ uses the specific implicit presentation of its definable functions. It also gives no claim that a short subarc by itself defines the global exponential.
+
+\paragraph{Priority of the ingredients.}
+The marked closure statement is an application of classical Nash geometry and the fixed-part theorem. For another derivation use Adamus--Randriambololona [11], Lemma 2 and Proposition 5. At a smooth point of the irreducible algebraic closure of a connected Nash stratum in $E$, its holomorphic closure is the full germ of that algebraic set. The local horizontal graph is analytic and contains the stratum germ, hence contains this full germ. Horizontality then extends over the connected smooth locus, and the same fixed-part argument applies. The distinctive input to the projected example is the identification of the exact slice after excluding all additional integral sectors.
+
+\medskip\noindent{\small\textbf{References.}
+[1] Bakker, Grimm, Schnell and Tsimerman, \href{https://arxiv.org/abs/2112.06995}{Finiteness for self-dual classes}, Theorem 1.1 and Section 1.4.
+[2] Long, \href{https://hexagonmath.org/pdf/2612.04655v1}{Self-Dual Loci Need Not Be Semialgebraic}.
+[3] NIST \href{https://dlmf.nist.gov/23.17}{DLMF 23.17.7} and \href{https://dlmf.nist.gov/23.18}{23.18}.
+[4] Bochnak, Coste and Roy, \emph{Real Algebraic Geometry}, Chapters 2 and 8.
+[5] Schmid, \emph{Variation of Hodge structure}, Invent. Math. 22 (1973), Theorem 7.22.
+[6] Grimm and Monnee, \href{https://arxiv.org/abs/2311.09295}{Finiteness theorems and counting conjectures for the flux landscape}, Conjecture 2.
+[7] Miller, \href{https://doi.org/10.1090/S0002-9939-1994-1195484-5}{Exponentiation is hard to avoid}.
+[8] Jones and Wilkie, \href{https://arxiv.org/abs/math/0701523}{Locally polynomially bounded structures}, Section 3.
+[9] Bl\'azquez-Sanz, Casale, Freitag and Nagloo, \href{https://arxiv.org/abs/2102.03384}{A differential approach to Ax--Schanuel, I}, Theorems D and E.
+[10] Kesting, \href{https://arxiv.org/abs/2311.06980}{The Klein $j$-function is not Pfaffian over the real exponential field}, Theorem 3.7.
+[11] Adamus and Randriambololona, \href{https://arxiv.org/abs/1105.2310}{Tameness of holomorphic closure dimension in a semialgebraic set}.}
+\end{document}

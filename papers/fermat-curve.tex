@@ -1,0 +1,189 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,allcolors=teal!70!black]{hyperref}
+\definecolor{ink}{HTML}{16324A}
+\definecolor{green}{HTML}{026F65}
+\setlength{\emergencystretch}{2em}
+\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}\newcommand{\PP}{\mathbb P}
+\newtheorem{thm}{Theorem}\newtheorem{lem}[thm]{Lemma}\newtheorem{cor}[thm]{Corollary}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{green}\textbf{SWAMPLAND}\qquad\headname}
+\fancyhead[R]{\sffamily\footnotesize Research draft\enspace / \enspace25 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}AI-assisted research \enspace $\cdot$ \enspace Internal review only}
+\fancyfoot[R]{\sffamily\thepage}
+\newcommand{\project}[2]{\href{https://github.com/long-mathematics/swampland-conjectures/blob/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a/#1}{#2}}
+\newcommand{\heading}[1]{{\noindent\color{ink}\LARGE\bfseries #1\par}\vspace{9pt}}
+\raggedbottom
+\begin{document}
+
+\def\headname{F04, F05, F07 \enspace / \enspace Fermat sextic}
+\hypersetup{pdftitle={An exact Hodge curve through the rank-415 Fermat sextic flux}}
+\heading{An exact Hodge curve through the rank-415 Fermat sextic flux}
+\noindent
+Does the flux that exhausts the available charge in the project's
+\project{papers/physical-tadpole.tex}{fourfold paper, Theorem 1}, isolate the Fermat point once higher derivatives are taken into account? It does not. The curve solves all ambient first derivative equations. The proof combines an exact check of the cycle polynomial with a one-variable contour rotation.
+\section{The curve}
+Write $F_0=\sum_{j=0}^5x_j^6$, $X=x_2^3$, $Y=x_3^3$, $Z=x_4^3$. Let $G_b$ (a fixed label, independent of the coefficient $b$) denote the second flux of Theorem 1 in the cited manuscript. We specify the input again in Section~\ref{data}. Work near $a=0$, using the square root equal to one there. Put
+\[
+ b=-\frac{ia}{\sqrt{1-2a}},\qquad F_a=F_0+2aXY+2b(YZ+XZ).
+\]
+\begin{thm}
+Parallel transport of $G_b$ on $F_a=0$ remains primitive of type $(2,2)$ for every sufficiently small complex $a$. The charge is $435/4=\chi/24$ throughout. The germ in complex-structure moduli has dimension at least one. In particular the eleven-dimensional Hessian kernel of the budget example contains a direction integrating to an actual Hodge curve.
+\end{thm}
+\noindent
+Smoothness is open. The derivative $2XY-2i(YZ+XZ)$ is nonzero in the Fermat Jacobian ring, so local Torelli detects a genuine deformation. The hyperplane class and $c_2=15H^2$ are flat, hence primitivity, shifted quantization and the pairing persist. It remains to prove the Hodge condition.
+
+Let $\mathcal B=\{m\in\{0,\ldots,4\}^6:\sum m_j=6\}$. In the full local slice $F_0+\sum_{m\in\mathcal B}t_m x^m$, put $W=\langle G_b,\operatorname{Res}(\Omega/F)\rangle$ for the standard homogeneous form $\Omega$. The monomials give a basis of tangent directions at zero and still form a local frame nearby. By Griffiths residues, vanishing of $W$ and the 426 first derivatives expresses orthogonality to $F^3$ of the Hodge filtration. For a real class this is equivalent to being of type $(2,2)$. Along our curve $W(0)=0$, so the derivative equations suffice.
+
+\section{The finite input}\label{data}
+We use the cycle normalization of the project manuscript. Write $u=e^{\pi i/6}$, $r=\sqrt[3]2$, $y_j=x_{\pi_j}$ for a printed permutation $\pi$. For a plane and a signed type-three class the degree-twelve polynomials are
+\begin{align*}
+ P(C_\pi^h)&=\operatorname{sgn}(\pi)\prod_{j=0}^2\sum_{l=0}^4
+ u^{(2h_j+1)(l+1)} y_{2j}^{4-l}y_{2j+1}^{l},\\
+ P(T_\pi^h)&=3ir^2 u^{2(h_0+h_1)}D(y_0,y_1,u^{2h_0}y_2)D(y_3,y_4,u^{2h_1}y_5),\\
+ D(x,y,z)&=x(x^2+r yz)(y^3-z^3).
+\end{align*}
+\newpage
+\noindent
+The precise signed sum, in that convention, is
+{\small
+\begin{align*} G_b={}&T_{305412}^{45}-T_{405123}^{24}+T_{045312}^{33}-T_{023145}^{21}-T_{504213}^{33}+C_{012435}^{014}\\
+ &+C_{012435}^{032}-C_{012435}^{040}+C_{012435}^{050}+C_{012435}^{145}-C_{012435}^{305}-C_{012435}^{323}\\
+ &+C_{012534}^{005}+C_{012534}^{023}+C_{012534}^{041}+C_{012534}^{043}+C_{012534}^{130}+C_{012534}^{154}\\
+ &+C_{012534}^{203}-C_{012534}^{332}+C_{012534}^{423}+C_{021534}^{115}-C_{021534}^{152}-C_{021534}^{222}\\
+ &+C_{021534}^{335}-C_{021534}^{442}+C_{021534}^{555}-C_{031524}^{020}+C_{031524}^{115}+C_{031524}^{151}\\
+ &+C_{031524}^{154}+C_{031524}^{155}-C_{031524}^{240}-C_{031524}^{313}+C_{031524}^{335}-C_{031524}^{442}\\
+ &-C_{031524}^{533}+C_{031524}^{555}
+\end{align*}
+}
+Let $P=P(G_b)$ and define $z_\alpha=[x^{\mathbf 4-\alpha}]P$, zero outside $\{0,\ldots,4\}^6$. For $m\in\mathcal B$ put
+\[
+ A_m=z_{m+\operatorname{exp}(XY)},\qquad D_m=z_{m+\operatorname{exp}(YZ)},\qquad E_m=z_{m+\operatorname{exp}(XZ)},
+\]
+where $\operatorname{exp}$ denotes the six exponents. The needed identities are
+\begin{align}
+ z_\alpha\ne0&\Longrightarrow 4\le\alpha_0+\alpha_1+\alpha_5\le8,\label{support}\\
+ A_m&=i(D_m+E_m),\label{identity}\\
+ D_m\ne0&\Longrightarrow m_2+m_4=1,\qquad
+ E_m\ne0\Longrightarrow m_3+m_4=1.\label{weight}
+\end{align}
+These are finite equalities in $\Z[r,u]$. The accompanying \texttt{check\_flux.py} expands the displayed list and reduces by $r^3=2,\ u^6=-1,\ u^4=u^2-1$. There are 367 nonzero coefficients. Among the 426 rows only the following have any nonzero entry.
+\[
+\begin{array}{c|rrrrrr}
+ (m_2,m_3,m_4)&001&010&011&100&101&110\\ \hline
+ \text{rows}&9&8&8&7&8&9
+\end{array}
+\]
+The signed plane count is nine, congruent to three modulo six, and the type-three surfaces have degree twelve. With the primitive projections from the manuscript this gives the half-integral shift required by $c_2/2$. The socle coefficient $[x^{\mathbf4}]P^2=-1305$ gives $Q=-[x^{\mathbf4}]P^2/12=435/4$. The proof uses the cycle-to-residue normalization of the earlier work. Its rank computation is unnecessary for non-isolation.
+
+\section{Reduction of the period derivatives}
+Consider a Taylor term of $\partial_m W$ from $l$ copies of $XY$, $j$ of $YZ$, $k$ of $XZ$. Set $n=l+j+k$ and
+\[
+ d=(l+k,l+j,j+k),\quad p_s=d_s\bmod 2,\quad
+ \nu_s=(m_{s+2}+1)/3\qquad(0\le s\le2).
+\]
+The numerator has exponent vector $\beta=m+(0,0,3d_0,3d_1,3d_2,0)$ with pole order $n+2$. Griffiths reduction replaces a power $\beta_i\ge5$ at pole order $h$ by $\beta_i-6$ at order $h-1$ with multiplier $(\beta_i-5)/(6(h-1))$. An exponent five kills the term. After reduction only residual total degree twelve can pair with $G_b$. Indeed a reduced Fermat monomial has pure Hodge type by its diagonal character. At degree twelve its pairing is a common nonzero scalar times $z$ of the residual exponent by the residue product formula.
+
+\newpage
+By \eqref{support}, a contributing term requires $m_2+m_3+m_4\le2$. The residual coordinates in those positions equal $m_{s+2}+3p_s$, with five forbidden. Degree twelve requires precisely two odd $d_s$, selecting $A_m,D_m$ or $E_m$. A forbidden coordinate gives zero for that pair.
+
+There are $n-1$ reductions in a contributing term. The factors $h-1$ cancel $(n+1)!$ from expanding $-x^m/F^2$ up to a common factor of two. Writing $(x)_r$ for a rising factorial, each decrement by six contributes the next factor in the following multiplier, up to a common scalar:
+\begin{equation}\label{coeff}
+ \frac{(-2a)^l(-2b)^{j+k}}{l!\,j!\,k!}
+ \prod_{s=0}^2\left(\frac{\nu_s+p_s}{2}\right)_{\lfloor d_s/2\rfloor}.
+\end{equation}
+
+Index positions by $X,Y,Z$ in that order. For each pair $P'$ of positions let $p$ be its indicator. With $(v_X,v_Y,v_Z)=(x,y,z)$ unrelated to the projective coordinates, put
+\[
+ I_{P'}=
+ \frac{\displaystyle\int_{\R^3}
+ e^{-x^2-y^2-z^2-2axy-2b(yz+xz)}
+ \prod_s |v_s|^{\nu_s-1}\operatorname{sgn}(v_s)^{p_s}\,dx\,dy\,dz}
+ {\displaystyle\prod_s\Gamma((\nu_s+p_s)/2)}.
+\]
+For small complex $a$ a Gaussian times the integrable local weights dominates even the absolute expansion. Signs select the specified parity and Gaussian moments give \eqref{coeff}. Thus up to a common scalar
+\[
+ \partial_m W=A_m I_{XY}+D_m I_{YZ}+E_m I_{XZ}.
+\]
+Rows outside the support restriction vanish already.
+
+\begin{lem}
+If $\nu_X+\nu_Z=1$, then $I_{YZ}=-i I_{XY}$. If $\nu_Y+\nu_Z=1$, then $I_{XZ}=-i I_{XY}$.
+\end{lem}
+\begin{proof}
+Take $a$ small and positive, then use holomorphic continuation. Expand $e^{-2y(ax+bz)}$ while retaining $e^{-2bxz}$. For $XY$ and $YZ$ only odd powers $n$ contribute by the $y$ sign. Put $z=\lambda x$. The absolute powers of $x$ including the Jacobian give $|x|^{\nu_X+\nu_Z-1}=1$ before the factor $x^n$. The signs make this last factor $|x|^n$ for $XY$ and $|x|^n\operatorname{sgn}\lambda$ for $YZ$. Integrating in $x$, up to common factors the unnormalized expressions are $J_++J_-$ and $J_+-J_-$, where
+\[
+ J_\pm=\int_0^\infty t^{\nu_Z-1}R_n(\pm t)\,dt,\qquad
+ R_n(t)=\frac{(a+bt)^n}{(1+2bt+t^2)^{(n+1)/2}}.
+\]
+Put $s=\sqrt{1-2a}$. The quadratic denominator factors as $(t+is)(t-i/s)$, and $a+bt=b(t+is)$. Since $n\ge(n+1)/2$, the lower half-plane pole cancels. The rational function is bounded at zero and is $O(1/t)$ at infinity.
+
+\newpage
+Rotate the ray through the lower half-plane with $-\pi\le\arg t\le0$. As $0<\nu_Z<1$, both circular arc integrals vanish. It follows that
+\[
+ J_+=e^{-i\pi\nu_Z}J_-,\qquad
+ J_+-J_-=-i\tan(\pi\nu_Z/2)(J_++J_-).
+\]
+The ratio of the normalization denominators for $XY$ and $YZ$ is
+\[
+ \frac{\Gamma(1-\nu_Z/2)\Gamma(\nu_Z/2)}
+ {\Gamma((1-\nu_Z)/2)\Gamma((1+\nu_Z)/2)}
+ =\cot(\pi\nu_Z/2)
+\]
+by reflection. This proves the first identity term by term in the expansion involving $y$. Interchanging $x$ and $y$ proves the second.
+\end{proof}
+By \eqref{weight} the required hypothesis of the lemma holds whenever the relevant coefficient is nonzero. Equation~\eqref{identity} reduces every derivative to
+$(A_m-iD_m-iE_m)I_{XY}=0$. This proves the theorem.
+
+\section{The restricted germ and the scope of the result}
+Use the three-dimensional slice $S$ given by
+\[
+ F=F_0+2aXY+2cYZ+2dXZ .
+\]
+In fact $W|_S=0$ identically. All its Taylor numerators have zero exponents in positions $0,1,5$, contradicting \eqref{support} whenever reduction could pair with the flux. It is essential to retain the derivatives normal to this slice.
+
+\begin{cor}
+On $S$ the pullback of the full analytic Hodge ideal is exactly
+\[
+  (c+ia/\sqrt{1-2a},\ d+ia/\sqrt{1-2a})
+\]
+as a germ at zero. In particular the intersection is smooth and reduced.
+\end{cor}
+\begin{proof}
+The derivatives in two of the 426 directions have linear coefficient rows in $a,c,d$, up to a common nonzero multiplier, given by
+\[
+\begin{array}{c|rrr}
+ m & A_m & D_m & E_m\\ \hline
+ (1,0,1,0,0,4)&-1&i&0\\
+ (0,4,1,0,1,0)&-1&0&i
+\end{array}
+\]
+by direct expansion. The minor in $c,d$ is $-1$. These two functions thus generate the ideal of a smooth graph over $a$ by the implicit function theorem. The curve already proved to solve every derivative gives that entire graph. Every other pulled-back equation vanishes on the graph and hence belongs to this ideal.
+\end{proof}
+
+The curve is algebraic as a germ in the slice. One may use $s$ near one, with $a=(1-s^2)/2$, $c=d=-ia/s$. The full reduced Hodge germ has dimension between one and eleven. For the upper bound, the Hessian has rank 415. The independent check in \texttt{referee\_f07.py} obtains the lower rank bound modulo 1009 and verifies eleven independent null vectors over $\Z[u]$ by exact arithmetic. The other possible components are undetermined. In particular this does not establish a family of algebraic cycles representing the transported mixed class.
+
+\paragraph{Verification.}
+The same program reconstructs complete-intersection determinants in the original coordinates and obtains signed geometric degree $-27$. Thus $G_b=Z_{\rm int}+\frac92 H^2$ and $G_b+c_2/2=Z_{\rm int}+12H^2$ for the signed integral combination $Z_{\rm int}$. The separate check \texttt{check\_flux.py} tests \eqref{coeff} through order twenty over $\Q(i)$ for every active profile. The all-orders conclusion uses the analytic argument.
+
+\newpage
+\section{Comparison with the invariant class}
+For orientation, consider the nonzero invariant primitive $(2,2)$ line alone at the Fermat fibre. This is a different class. Its local Hodge germ is smooth of dimension \emph{285}. The statement is a complete-intersection calculation, included to separate the scope of the mixed result from existing results on invariant cycles.
+
+Take $f_j=x_{2j}^3-i x_{2j+1}^3$ and $g_j=x_{2j}^3+i x_{2j+1}^3$ for $0\le j<3$. The cycle $V(f_0,f_1,f_2)$ is a union of the 27 planes with each phase index even. Its primitive projection is obtained by subtracting $\frac92H^2$. Its polynomial is $-27i(x_0\cdots x_5)^2$ by the three geometric sums in the plane formula. This is the invariant line, since the only exponent of degree twelve in the Jacobian basis fixed by product-one diagonal sixth roots is $(2,\ldots,2)$. Its charge is $243/4$, leaving 48 units of budget, as in the invariant examples of Braun--Valandro and Braun et al.
+
+Vary all six cubics independently and set $F=\sum_{j=0}^2 f_j g_j$. Near the indicated point, smoothness of $F$ and the complete-intersection condition for $V(f_0,f_1,f_2)$ persist. The latter gives a relative flat family of cycles and hence a locally constant cohomology class in the smooth family. For instance one can use the relative Koszul resolution and specialization of the fundamental class. The differential to a local moduli slice has image the degree-six part of $(x_0^3,\ldots,x_5^3)$ in the Fermat Jacobian ring. Its dimension is
+\[
+426-[t^6](1+t+t^2)^6=426-141=285 .
+\]
+Conversely the Hessian pairs the 141 degree-six monomials with all exponents at most two with their unique complements to $(2,\ldots,2)$. Its tangent kernel has dimension 285. Restricting the cubic parameters to a complementary 285-dimensional subspace for the differential gives an immersed germ of that dimension. It fills the smooth implicit germ cut out by 141 independent equations, proving the assertion. All fifteen deformations by $x_j^3x_k^3$, $j<k$, occur simultaneously by varying the nonsingular quadratic form in the six cubes, which locally admits such a factorization.
+
+\paragraph{Scope and sources.}
+The mixed calculation rules out one particular flux for full complex-structure stabilization. The sextic has Picard rank one. General mixed fluxes, elliptic F-theory models and nonperturbative corrections remain outside the argument.
+
+\smallskip\noindent{\small
+\project{papers/physical-tadpole.tex}{Project fourfold manuscript}, Sections 1--3, and \project{tadpole/sextic.py}{cycle formulas}. Braun--Valandro, \href{https://arxiv.org/abs/2009.11873}{arXiv:2009.11873}, Section 5.3. Braun, Fortin, L\'opez Garcia and Villaflor Loyola, \href{https://arxiv.org/abs/2401.00470}{arXiv:2401.00470}, Sections 2--4 and 5.4. Villaflor Loyola, \href{https://arxiv.org/abs/1812.03964}{arXiv:1812.03964}. Kloosterman, \href{https://arxiv.org/abs/2104.14845}{arXiv:2104.14845}, Theorem 1.1. Griffiths, \emph{On the periods of certain rational integrals I, II}, Ann. of Math. 90 (1969).}
+\end{document}

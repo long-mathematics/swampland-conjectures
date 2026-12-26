@@ -1,5 +1,7 @@
 # Obstructions to probe-string improvements of six-dimensional anomaly bounds
 
+**25 December 2026 update.** See the [ruled-surface constraints](research/vertical.md) and [discriminant bound](research/referee-l04.md) for a geometric restriction on this repeated family. These require assumptions beyond the numerical probe tests below.
+
 **L04 · Partial.** Research note, 20 December 2026. AI-generated; internal arithmetic and proof checks, no independent specialist review. [Exact certificate](check_l04.py) · [Catalog](README.md#l04).
 
 ## Scope

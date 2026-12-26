@@ -198,10 +198,12 @@ def lifts(g, weights, cap):
     for v in residues(g):
         choices = []
         for (a, b), w in zip(v, weights):
-            B = isqrt(cap*m*m//w)
+            # Round each coordinate bound, never the squared disk radius.
+            radius_sq = cap*m*m//w
+            B = isqrt(radius_sq)
             xs = range(-B+(a+B) % m, B+1, m)
             ys = range(-B+(b+B) % m, B+1, m)
-            choices.append([(x, y) for x in xs for y in ys if 0 < x*x+y*y <= B*B])
+            choices.append([(x, y) for x in xs for y in ys if 0 < x*x+y*y <= radius_sq])
         for u in product(*choices):
             q = Fraction(sum(w*norm(z) for w, z in zip(weights, u)), m*m)
             if q <= cap:

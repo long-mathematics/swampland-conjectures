@@ -4,6 +4,8 @@ A research catalog of mathematical and physical conjectures about which low-ener
 
 **Explore:** [Full catalog](CATALOG.md) · [Detailed results and status register](RESULTS.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
+**25 December 2026** · [Proofs, independent checks, prior work and open cases](research/README.md)
+
 ## Selected results
 
 | Topic | Result and scope |
@@ -11,11 +13,14 @@ A research catalog of mathematical and physical conjectures about which low-ener
 | <a name="w17"></a> **W17 — Heterotic weak gravity** | Uniform tree-level spectral bounds for all 17 conventional Abelian point-group types, strict bounds on primitive twisted cosets for the nine cyclic types. Physical monopole confinement remains open. [Hexagon 2612.05687](https://hexagonmath.org/2612.05687) (submitted) · [PDF](papers/heterotic-sublattice.pdf) · [Audit](W17-PAPER-AUDIT.md) · [Paper II draft](papers/heterotic-fivebranes.pdf) |
 | <a name="w24"></a> **W24 — Heterotic positive cone** | Explicit counterexample to the perturbative massless-spectrum conjecture, with the exact charge monoid. Separate follow-up on crepant resolution and gauge rank reduction. [Original preprint](https://hexagonmath.org/2612.04725v2) · [Follow-up 2612.05677](https://hexagonmath.org/2612.05677) (submitted) · [PDF](papers/w24-resolution.pdf) · [Scope](RESULTS.md#w24) |
 | <a name="f20"></a> **F20 — Hodge pair counts** | Counterexample to the isolated-pair bound in Grimm–Monnee's Conjecture 1. [Preprint](https://hexagonmath.org/2612.02809v1) · [Scope](RESULTS.md#f20) |
-| <a name="f03"></a> **F03 — Self-dual loci** | Counterexample to semialgebraicity in an algebraic flat bundle and a criterion over curves. [Manuscript](papers/self-dual-semialgebraicity.pdf) · [Scope](RESULTS.md#f03) |
+| <a name="f03"></a> **F03 — Self-dual loci** | The norm-two projection on a Legendre family has a slice with no open arc definable in the real exponential field. [Projection theorem](papers/projected-flux.pdf) · [Earlier marked result](papers/self-dual-semialgebraicity.pdf) · [Scope](RESULTS.md#f03) |
 | <a name="f17"></a> <a name="f18"></a> **F17/F18 — Rank-two attractors** | Counting and discriminant-descent results under explicit monodromy and Hodge hypotheses. [Counting preprint](https://hexagonmath.org/2612.04034v1) · [Descent preprint](https://hexagonmath.org/2612.04662v1) · [Scope](RESULTS.md#f17) |
 | <a name="f22"></a> **F22 — Hodge tadpole** | Mathematical results for generalized Hodge tadpole bounds; physical Calabi–Yau stabilization is a separate open problem. [Preprint](https://hexagonmath.org/2612.02826v1) · [Scope](RESULTS.md#f22) |
 | <a name="f21"></a> **F21 — Sharp flux complexity** | Polynomial-format bounds in restricted algebraic and modular cases. [Preprint](https://hexagonmath.org/2612.03174v1) · [Scope](RESULTS.md#f21) |
-| <a name="g21"></a><a name="l04"></a><a name="f23"></a> **G21/L04/F23 — Other class results** | Graviphoton theta for specified abelian quotients; six-dimensional anomaly certificates; conditional Dwork-sextic deductions. [Results](RESULTS.md) |
+| <a name="g21"></a> **G21 — Graviphoton periods** | Real modular invariant for every smooth projective rigid Calabi–Yau crepant resolution of a finite volume-preserving quotient of an abelian threefold. Includes nonabelian actions and fixed curves. [Proof](papers/graviphoton-quotients.pdf) · [Audit](research/referee-g21.md) |
+| <a name="f07"></a> **F07 — Higher-order stabilization** | A smooth Hodge curve through the rank-415 Fermat sextic witness rules out isolation at charge 435/4 for that flux. [Proof](papers/fermat-curve.pdf) · [Audit](research/referee-f07.md) |
+| <a name="f06"></a> **F06 — Sparse flux** | Sharp ratio 17/5 through six terms, 19/6 on exactly six, and minimum positive charge nine at the specified Fermat point. [Calculation](research/six-terms.md) · [Extended audit](research/referee-f06.md) |
+| <a name="l04"></a><a name="f23"></a> **L04/F23 — Other class results** | In one repeated ruled-surface family, exact discriminant order ten on each E8 implies at most five blocks. [Geometric hypotheses](research/referee-l04.md) · [Anomaly certificates and conditional Dwork deductions](RESULTS.md) |
 
 ## Catalog
 
@@ -36,6 +41,7 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 ## Reproducibility and scope
 
 - Run `python3 build.py` to validate the catalog and regenerate the reading copies.
+- Run `python3 research/verify.py --full` for the [25 December calculations](research/README.md).
 - See [papers/](papers/) for manuscripts, [RESULTS.md](RESULTS.md) for proof notes and exact certificates, and [SOURCES.md](SOURCES.md) for references.
 - Research drafts and preprints are not peer-reviewed by virtue of being listed here. Many results are AI-assisted; internal audits and exact enumerations do not substitute for external expert review.
 - A mathematical result or tree-level string-spectrum theorem is not automatically a resolution of a nonperturbative physical conjecture. The detailed register identifies these distinctions.

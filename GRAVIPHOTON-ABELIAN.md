@@ -1,5 +1,7 @@
 # G21 for rigid quotients of abelian threefolds
 
+**25 December 2026 update.** The [general quotient theorem](papers/graviphoton-quotients.pdf) now gives real modular invariant without the abelian restriction. The isomorphism conclusion below remains stronger for this subclass.
+
 Research draft, 19 December 2026. [Exact finite certificate](check_abelian_quotients.py) · [Earlier G21 note](GRAVIPHOTON-NOTE.md).
 
 **Status:** A proof for a class of compactifications, not the full Cecotti–Vafa conjecture. Internal mathematical and computational audit; no independent referee review or submission. In particular, general nonabelian linear groups and rigid threefolds not birational to such quotients remain outside the main theorem.

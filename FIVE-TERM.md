@@ -1,5 +1,7 @@
 # Five-term fluxes tie the tadpole ratio of 17/5
 
+**25 December 2026 update.** The [six-term calculation](research/referee-f06.md) extends the ratio bound. After the [disk correction](research/six-terms.md) the complete five-term table reproduced unchanged.
+
 16 December 2026 · [Previous search](TADPOLE.md) · [Python checker](verify_five.py) · [Results by support](five_term_results.csv)
 
 **The five-term maximum is $68/20=17/5$.** We counted exactly five nonzero coefficients in the $\chi_\ell$ basis of [Becker et al., v2](https://arxiv.org/abs/2407.16758v2), at the Fermat point of the $2^6$ model with $\tau=i$. Here $r$ is the complex rank of the Hessian on 90 deformations and the axiodilaton, and $Q$ is the covering-space charge. We used the quantization, charge and Hessian formulas (3.19), (3.21) and (3.25).

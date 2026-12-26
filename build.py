@@ -91,9 +91,9 @@ for area,k in zip(sections,counts):
         if status=='Partial':
             desc+=' *'+scope[ident]+'*'
         if ident=='W24':
-            desc+=' [Counterexample and audit](W24-AUDIT.md)'
+            desc+=' [Counterexample and audit](W24-AUDIT.md) · [Projection theorem](research/heterotic.md)'
         if ident=='F03':
-            desc+=' [Counterexample and curve criterion](papers/self-dual-semialgebraicity.pdf)'
+            desc+=' [Marked theorem](papers/self-dual-semialgebraicity.pdf) · [Projection](papers/projected-flux.pdf)'
         if ident=='F20':
             ref='papers/isolated-hodge.pdf'
         if ident=='F17':
@@ -101,7 +101,13 @@ for area,k in zip(sections,counts):
         if ident=='F18':
             desc+=' [Descent theorem](papers/charge-descent.pdf)'
         if ident=='F06':
-            desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md)'
+            desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) · [Six terms and minimum charge](research/referee-f06.md)'
+        if ident=='F07':
+            desc+=' [Non-isolation theorem](papers/fermat-curve.pdf)'
+        if ident=='G21':
+            desc+=' [Finite quotient theorem](papers/graviphoton-quotients.pdf)'
+        if ident=='L04':
+            desc+=' [Geometric restriction](research/referee-l04.md)'
         if ident=='D19':
             desc+=' [Comparison](NOTES.md#class-s-diameter)'
         tag=renamed.get(status,status)

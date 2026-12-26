@@ -4,9 +4,11 @@
 
 Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **An early result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **A preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **Hexagon 2612.04662 shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)). **In heterotic orbifolds**, an explicit model disproves the massless-spectrum positive-cone conjecture ([W24](#w24)), and we test a fivebrane mechanism for confined monopoles ([W17](#w17)).
 
-**21 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
+**25 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
 
 ## Research results
+
+The [25 December review](research/README.md) covers the new proofs, computational evidence and prior work. In particular, see the [product-of-rank-one charge theorem](research/heterotic.md), [tower estimates](research/towers.md), [conditional arithmetic comparisons](research/comparison.md) and [ruled-surface proof](research/vertical.md). In the repeated family with $T=11n$, an effective integral discriminant of class $-12K$ with exact order ten on each $E_8$ forces one marked fiber and [at most five blocks](research/referee-l04.md). The anomaly-only tensor bound is unchanged.
 
 
 ### Six-dimensional anomaly certificates
@@ -72,15 +74,17 @@ An explicit modular-invariant heterotic $E_8\times E_8$ $T^6/\mathbb{Z}_3$ model
 8. [Local differential data and analytic virial test](W17-PHYSICAL-NEXT.md): the flat torsion class on a five-dimensional lens-space link determines its flat character uniquely; fractional ALE instanton charge alone cannot exclude a mobile integer-charge fivebrane. Classical stationary tubes on the flat-internal branch have vanishing external curvature. The full microscopic problem remains open.
 9. [Paper II](papers/heterotic-fivebranes.pdf) · [Proof audit](W17-II-AUDIT.md) · [Direct checks](check_w17_ii.py) · [Independent calculation](audit_w17_ii.py)
 
-### Graviphoton theta: abelian quotients and rigid double octics
+### Graviphoton theta for finite quotients and rigid double octics
 
-**G21 · Open (substantial class theorem).** [New proof and audit](GRAVIPHOTON-ABELIAN.md) · [Exact finite certificate](check_abelian_quotients.py) · [Earlier double-octic note](GRAVIPHOTON-NOTE.md) · [Catalog entry G21](#g21)
+**G21 · Open (substantial class theorem).** [General quotient proof](papers/graviphoton-quotients.pdf) · [Independent audit](research/referee-g21.md) · [Earlier abelian proof](GRAVIPHOTON-ABELIAN.md) · [Exact finite certificate](check_abelian_quotients.py) · [Earlier double-octic note](GRAVIPHOTON-NOTE.md) · [Catalog entry G21](#g21)
 
-**Class theorem.** If a volume-preserving finite action on an abelian threefold has abelian linear image and its quotient admits a rigid smooth projective Calabi–Yau crepant resolution, the quotient is isomorphic to its complex conjugate. Thus its graviphoton modular invariant is real. The proof treats integral cyclotomic lattice gluing and affine translations, including non-isolated singularities; its fourth-root affine certificate exhausts eight lattices and 128 normalized cocycles. A separate corollary of [Gleißner–Kotonski's classification](https://arxiv.org/abs/2204.01414v1) covers all eight type III₀ quotients, including nonabelian examples.
+**All finite groups.** Suppose a finite group acts holomorphically on a complex abelian threefold preserving a volume form. If its quotient admits a smooth projective rigid Calabi–Yau crepant resolution, the elliptic curve of integral periods has real $j$. This includes nonabelian actions, translations and fixed curves. A [proof by hand](research/geometry.md) and [three arithmetic checks](research/README.md) treat the remaining cases. Rational isogeny alone would not suffice.
+
+**Stronger conclusion for abelian linear image.** If a volume-preserving finite action on an abelian threefold has abelian linear image and its quotient admits a rigid smooth projective Calabi–Yau crepant resolution, the quotient is isomorphic to its complex conjugate. Thus its graviphoton modular invariant is real. The proof treats integral cyclotomic lattice gluing and affine translations, including non-isolated singularities; its fourth-root affine certificate exhausts eight lattices and 128 normalized cocycles. A separate corollary of [Gleißner–Kotonski's classification](https://arxiv.org/abs/2204.01414v1) covers all eight type III₀ quotients, including nonabelian examples.
 
 Every rigid double octic in the eight-plane classification also has real graviphoton modular invariant. The 2026 sequel ([Prop. 2.3](https://arxiv.org/abs/2602.19413v1)) already proves conjugation equivalences for the two imaginary-quadratic arrangements; our [quadratic-field certificates](check_graviphoton.py) independently verify these. Birational invariance uses the **integral** period lattice via degree-one pushforward. A nonsquare-degree rational map to the conjugate gives a finite CM test for a possible counterexample.
 
-**Boundary:** The class theorem has an internal proof and exact computational audit; independent expert review and priority verification remain pending. Arbitrary rigid threefolds and the general quantum-gravity claim are open. No Hexagon submission has been made.
+**Boundary:** The internal mathematical and computational audit found no gap. The targeted search did not establish priority. External review remains pending. Arbitrary rigid threefolds and the general quantum-gravity claim are open. No Hexagon submission has been made.
 
 ### Self-dual loci need not be semialgebraic
 
@@ -88,7 +92,7 @@ Every rigid double octic in the eight-plane classification also has real graviph
 
 Bakker, Grimm, Schnell and Tsimerman's [§1.4 question](https://arxiv.org/abs/2112.06995v3) has a negative answer in the algebraic flat bundle: the weight-four rank-five symmetric Legendre variation has a non-semialgebraic self-dual locus at norm 6. Primitive fourth cohomology of the product of four Legendre elliptic curves gives a geometric counterexample at norm 2. Over an algebraic curve, the fixed-norm self-dual locus is semialgebraic exactly when every non-isolated pair has finite monodromy orbit. The proof combines the Nash function characterization and horizontal continuation with the fixed-part theorem and regular Riemann–Hilbert.
 
-**Scope:** This does not disprove semialgebraicity of the projection to the base, the original o-minimal definability theorem, or a physical Calabi–Yau flux conjecture. Automated proof and priority audit passed; independent expert review pending.
+**Projection to the base.** The separate [new proof](papers/projected-flux.pdf) treats the full primitive integral lattice of $E_x^3\times E_y$. At square two and $0<y<x<1/2$ the projection is precisely $(\lambda(it),\lambda(it^3))$ for $t>1$. It defines the exponential function, and no open subarc is definable in the real exponential field, even with parameters. [Audit and prior work](research/referee-f03.md). This leaves the BGST o-minimal theorem intact. Sharp complexity and physical flux questions remain separate.
 
 ### Sharp flux complexity: algebraic and modular cases
 
@@ -200,16 +204,16 @@ The preprint gives sharp dimension thresholds at fixed Hodge numbers for isolate
 **Status:** Research draft; the physical conjecture remains open.  
 **Links:** [PDF](papers/physical-tadpole.pdf) · [TeX](papers/physical-tadpole.tex) · [Audit](PHYSICAL-TADPOLE-AUDIT.md) · [Exact checks](tadpole/)
 
-On the Fermat sextic a shifted primitive Hodge flux has rank **415 of 426** at charge 435/4. A full-rank flux costs 447/4, three units above budget. No correction by at most two plane differences or signed type-three moves reaches budget from that full-rank witness. The resolved double-plane quotients with up to four nodes paired with six lines admit no isolated solution within budget. On the elliptic model over projective three-space, a transverse integral flux has rank at least 2336 of 3878 at charge 944 of 972.
+On the Fermat sextic a shifted primitive Hodge flux has rank **415 of 426** at charge 435/4. For this class the [full Hodge equations](papers/fermat-curve.pdf) cut out a smooth reduced curve on the indicated three-parameter slice. Thus the flux fails to isolate the point, even at higher order. The ambient germ has dimension between one and eleven. [F07 audit](research/referee-f07.md). A full-rank flux costs 447/4, three units above budget. No correction by at most two plane differences or signed type-three moves reaches budget from that full-rank witness. The resolved double-plane quotients with up to four nodes paired with six lines admit no isolated solution within budget. On the elliptic model over projective three-space, a transverse integral flux has rank at least 2336 of 3878 at charge 944 of 972.
 
 ### Numerical tadpole bound in type IIB
 
 **Sparse flux bounds at the Fermat point**
 
-**Status:** The special-point extension was disproved by [Becker et al.](https://arxiv.org/abs/2407.16758v2); our results cover fluxes with up to five terms.  
-**Links:** [F06](#f06) · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv)
+**Status:** The special-point extension was disproved by [Becker et al.](https://arxiv.org/abs/2407.16758v2); our ratio calculation covers up to six terms.  
+**Links:** [F06](#f06) · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv) · [Six terms](research/six-terms.md) · [Sharp result and minimum charge](research/referee-f06.md)
 
-We reproduced 68 massive fields at covering-space charge 20 in the non-geometric $2^6$ model. Our computer-assisted calculation gives a **sharp maximum of $17/5$** at the Fermat point with $\tau=i$ for fluxes using at most five nonzero coefficients in their basis. Exactly five terms tie the record at charge 20. At charge 24 the highest rank is 75, giving $25/8$. Any improvement needs at least six terms and charge at most 26. The unrestricted optimum and the generic questions F04–F05 remain open in this project.
+We reproduced 68 massive fields at covering-space charge 20 in the non-geometric $2^6$ model. Our computer-assisted calculation gives a **sharp maximum of $17/5$** at the Fermat point with $\tau=i$ for fluxes using at most six nonzero coefficients in their basis. Exactly five terms tie the record at charge 20. For exactly five at charge 24 the highest rank is 75. For exactly six the maximum ratio is $76/24=19/6$. The least positive charge on arbitrary support is nine. An improvement on $17/5$ requires seven to twenty-six terms and charge at most 26. The unrestricted optimum and the generic questions F04–F05 remain open in this project.
 
 ## Results by others
 
