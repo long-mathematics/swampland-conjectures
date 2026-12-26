@@ -4,9 +4,11 @@
 
 This review covers the mathematical claims developed in the December 25 pass. The 160 catalog entries also include questions, standard reductions and suggested tests. A catalog entry is not a claim of a new theorem. The separate reports record internal AI reviews, including independent derivations and attempts to find counterexamples. They are not external peer reviews. Each report identifies prior results and limitations. No exhaustive priority or formal verification claim is made.
 
+[Final audits and Hexagon submissions](hexagon-dec25.md) · G21 2612.08092 · F07 2612.08093 · F03 2612.08094
+
 ## Three principal results
 
-### G21 · Real integral periods for finite quotients
+### G21 · Real modular invariant for finite quotients
 
 [Paper](../papers/graviphoton-quotients.pdf) · [TeX](../papers/graviphoton-quotients.tex) · [Web proof](geometry.md) · [Audit and prior work](referee-g21.md)
 

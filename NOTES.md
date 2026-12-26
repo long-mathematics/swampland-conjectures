@@ -4,7 +4,7 @@ Updated 25 December 2026 · [Catalog](CATALOG.md) · [Priority list](README.md)
 
 ## December 25 review
 
-The [audit index](research/README.md) links the new results and their limitations. The [G21 proof](papers/graviphoton-quotients.pdf) now covers arbitrary finite volume-preserving actions on abelian threefolds under the rigid resolution hypothesis. The [F07 proof](papers/fermat-curve.pdf) exhibits an actual Hodge curve for the rank-415 sextic flux. The [geometric L04 bound](research/referee-l04.md) assumes the specified ruled model and discriminant data.
+See the [three Hexagon submissions and final review](research/hexagon-dec25.md). The [audit index](research/README.md) links the new results and their limitations. The [G21 proof](papers/graviphoton-quotients.pdf) now covers arbitrary finite volume-preserving actions on abelian threefolds under the rigid resolution hypothesis. The [F07 proof](papers/fermat-curve.pdf) exhibits an actual Hodge curve for the rank-415 sextic flux. The [geometric L04 bound](research/referee-l04.md) assumes the specified ruled model and discriminant data.
 
 ## Heterotic positive-cone conjecture
 
@@ -78,7 +78,7 @@ For a constant rank-three variation of type (2,2) with identity polarization on 
 
 ## Self-dual semialgebraicity
 
-**F03 · Disproved here in the draft.** Submitted to Hexagon as **2612.04655**; processing and moderation pending. [Paper](papers/self-dual-semialgebraicity.pdf) · [Source](papers/self-dual-semialgebraicity.tex) · [Audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py)
+**F03 · Disproved here in the draft.** Earlier marked paper on [Hexagon 2612.04655v1](https://hexagonmath.org/2612.04655v1). [Paper](papers/self-dual-semialgebraicity.pdf) · [Source](papers/self-dual-semialgebraicity.tex) · [Audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py)
 
 A semialgebraic arc of a horizontal section in the algebraic bundle over a curve forces finite monodromy by Nash algebraicity and analytic continuation. The rank-five symmetric fourth Legendre variation has an infinite-orbit class of norm 6 self-dual on a real interval. The primitive fourth cohomology of a product of four Legendre elliptic curves has such a class of norm 2. Conversely on curves, if all non-isolated self-dual pairs have finite monodromy, their locus is a finite union of algebraic multisections and isolated points.
 
