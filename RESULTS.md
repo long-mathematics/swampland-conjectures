@@ -115,6 +115,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 15. [Long-lived confined monopoles](papers/w17-torsion-fivebranes.pdf) · [TeX](papers/w17-torsion-fivebranes.tex) · [Audit](W17-TORSION-AUDIT.md) · [Checks](check_w17_torsion.py) · [Independent audit](audit_w17_torsion.py) · [Lattice code](w17_twisted_tube.c) · [Output](w17-twisted-tube-output.txt)
 16. [Torsion flux in M-theory](papers/w17-torsion-flux.pdf) and the test of the fivebrane step · [TeX](papers/w17-torsion-flux.tex) · [Audit](W17-DUAL-AUDIT.md) · [Exact checks](check_w17_dual.py) · [Numerical test](audit_w17_dual.py) · [Output](w17-e8-vacua-output.txt)
 
+### Discrete symmetries and gauge couplings
+
+**S12 · Disproved here (draft).** [PDF](papers/discrete-coupling.pdf) · [TeX](papers/discrete-coupling.tex) · [Audit](research/s12/README.md) · [Checks](research/s12/verify_s12.py) · [Catalog entry S12](#s12)
+
+[Buratti et al.](https://arxiv.org/abs/2003.09740v2) propose that with a discrete $\mathbb Z_k$ gauge symmetry the coupling of a $U(1)$ gauge symmetry scales as $g\sim k^{-\alpha}$ with $\alpha>0$. Their test in $AdS_5\times S^5/\mathbb Z_k$ uses isometries. With an O7-plane and four D7-branes the $\mathbb Z_k$ charge of wrapped D3-branes survives, and the seven-brane gauge fields have $1/g^2=N/(2\pi^2L)$ for every $k$. In Planck units $g^2M_5=(2\pi^2)^{2/3}(k/N)^{1/3}$, which grows with $k$ at fixed $N$. The normalization agrees with the dual quiver, where each flavour sees one gauge node.
+
+The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a bound $g\le Ck^{-\alpha}$ with $C$ independent of $N$ is not excluded. A version for at least one $U(1)$ in each theory is not affected. External review is pending.
+
 ### BPS black holes and movable curves
 
 **F12 · Proved here (draft).** [PDF](papers/black-hole-cone.pdf) · [TeX](papers/black-hole-cone.tex) · [Audit](research/f12/README.md) · [Checks](research/f12/verify_f12.py) · [Catalog entry F12](#f12)
@@ -355,11 +363,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 67 |
+| Unsolved | 66 |
 | Debated | 37 |
 | Partial | 37 |
 | Disproved | 6 |
-| Disproved here (draft) | 7 |
+| Disproved here (draft) | 8 |
 | Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -389,7 +397,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="s09"></a>S09 | [Dynamical cobordism](https://arxiv.org/abs/2107.09098v2) | **Unsolved** | 7/6/4 | Topological endings should admit physical end-of-space solutions, often at finite spacetime distance with a running scalar. |
 | <a name="s10"></a>S10 | [Chern–Weil symmetries](https://arxiv.org/abs/2012.00009v2) | **Unsolved** | 8/7/5 | Characteristic-class currents should be gauged or broken by the full theory. |
 | <a name="s11"></a>S11 | [Baby universe hypothesis](https://arxiv.org/abs/2004.06738v3) | **Debated** | 9/4/2 | In the proposed higher-dimensional setting the baby-universe Hilbert space is one-dimensional. |
-| <a name="s12"></a>S12 | [Weak coupling for discrete symmetries](https://arxiv.org/abs/2003.09740v2) | **Unsolved** | 8/7/5 | Large discrete gauge order constrains continuous couplings through black-hole discharge in the proposed setting. |
+| <a name="s12"></a>S12 | [Weak coupling for discrete symmetries](https://arxiv.org/abs/2003.09740v2) | **Disproved here (draft)** | 8/7/5 | With a discrete Z_k gauge symmetry the coupling of any U(1) gauge symmetry is proposed to scale as a negative power of k for large k. This fails for seven-brane gauge fields. In AdS5 × S5/Z_k with an O7-plane and four D7-branes the coupling is independent of k in units of the AdS radius and grows as k^(1/6) in Planck units at fixed flux N. Isometry U(1)s in the same theory still obey the proposed scaling. [Derivation](papers/discrete-coupling.pdf) · [Audit and checks](research/s12/README.md) |
 
 <a name="area-w"></a>
 

@@ -104,6 +104,8 @@ for area,k in zip(sections,counts):
             desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) · [Six terms and minimum charge](research/referee-f06.md)'
         if ident=='F07':
             desc+=' [Non-isolation theorem](papers/fermat-curve.pdf)'
+        if ident=='S12':
+            desc+=' [Derivation](papers/discrete-coupling.pdf) · [Audit and checks](research/s12/README.md)'
         if ident=='F13':
             desc+=' [Proof](papers/curve-towers.pdf) · [Audit and checks](research/f13/README.md)'
         if ident=='F12':
