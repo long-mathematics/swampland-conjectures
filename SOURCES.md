@@ -98,6 +98,7 @@
 - [2302.04275v2](https://arxiv.org/abs/2302.04275v2) · The Tameness of Quantum Field Theory, Part II -- Structures and CFTs
 - [2303.03423v2](https://arxiv.org/abs/2303.03423v2) · Dynamical Cobordism Conjecture: Solutions for End-of-the-World Branes
 - [2303.12103v2](https://arxiv.org/abs/2303.12103v2) · Revisiting the Refined Distance Conjecture
+- [2310.07213v2](https://arxiv.org/abs/2310.07213v2) · Species Scale in Diverse Dimensions
 - [2303.13580v1](https://arxiv.org/abs/2303.13580v1) · Bounds on Species Scale and the Distance Conjecture
 - [2303.13585v2](https://arxiv.org/abs/2303.13585v2) · Non-BPS path to the string lamppost
 - [2305.07701v2](https://arxiv.org/abs/2305.07701v2) · Bounds on Field Range for Slowly Varying Positive Potentials
