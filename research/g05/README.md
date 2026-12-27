@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/semisimple-duality.pdf) · [TeX](../../papers/semisimple-duality.tex) · [Program](verify_g05.py) · [Output](output.txt)
 
-**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the proof. External expert review is pending.
+**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the proof. An [independent AI review](https://github.com/long-mathematics/swampland-conjectures/issues/34) found one missing step, the action on the three-form scalars in Proposition 3. It has been added. No human has reviewed the proof.
 
 ## What is settled
 
@@ -20,7 +20,7 @@
 ## Points to check first
 
 1. **Invariance of a.** It uses that a duality preserves the Green–Schwarz coupling a·B tr R². [Kim, Vafa and Xu](https://arxiv.org/abs/2411.19155v3) use the same invariance for the function b₀·J in section 3.2.
-2. **Translations are dualities (Proposition 3).** The Weierstrass coefficients are pulled back from the base of the elliptic fibration, so translation fixes them. It extends to Schoen's threefold as the identity on the other factor.
+2. **Translations are dualities (Proposition 3).** The Weierstrass coefficients are pulled back from the base of the elliptic fibration, so translation fixes them. It extends to Schoen's threefold as the identity on the other factor. The three-form scalars are fixed because the action on H³ is unipotent and preserves the positive definite Hodge metric.
 3. **Volume (Proposition 4).** The quotient is covered by finitely many copies of Vinberg's simplex, which has two ideal vertices.
 
 ## Checks

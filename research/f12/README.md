@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/black-hole-cone.pdf) · [TeX](../../papers/black-hole-cone.tex) · [Program](verify_f12.py) · [Output](output.txt)
 
-**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the proof. External expert review is pending.
+**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the proof. An [independent AI review](https://github.com/long-mathematics/swampland-conjectures/issues/36) found that an earlier version of Theorem 3(b) was false. The corrected version is below. No human has reviewed the proof.
 
 ## What is settled
 
@@ -10,7 +10,7 @@
 
 - **Geometry (Theorem 1).** This is Theorem 1.8 of [Lehmann and Xiao](https://arxiv.org/abs/1607.05337), who prove it in all dimensions. The note gives a short proof for threefolds.
 - **Regularity (Proposition 2).** The map is a C¹ diffeomorphism of the interiors. The moduli metric stays nondegenerate on flop walls.
-- **Black holes (Theorem 3).** From every vacuum, a charge has a static spherical BPS flow that stays inside the moduli space and ends on a horizon of positive area if and only if it lies in the interior of the dual cone. Such a flow crosses finitely many flops.
+- **Black holes (Theorem 3).** From every vacuum, a charge has a static spherical BPS flow that stays inside the moduli space and ends on a horizon of positive area if and only if it lies in the interior of the dual cone. Such a flow passes through finitely many Kähler cones. For charges outside the cone there are three cases: the scalars reach a wall where a divisor shrinks, or they are unbounded, or they do not move and only the metric degenerates (q a negative multiple of h).
 - **Entropy (Corollary 4).** The entropy to the power 2/3 is strictly superadditive for charges that are not proportional.
 
 ## Limits

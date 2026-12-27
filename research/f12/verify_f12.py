@@ -112,4 +112,13 @@ def exampleC():
         n+=1
     print(f'C: {n} flows from one vacuum stay in the open cone and end at the attractor')
 
-exampleA(); exampleB(); exampleC(); print('all checks passed')
+def outside():
+    """Theorem 3(b) in example A with h=(1,1): the three ways to leave the dual cone"""
+    def Y(q,s):
+        H=(1+s*q[0],1+s*q[1]); m=MA(H); return m,[x/m**(1/3) for x in inverseA(H)]
+    m0,y0=Y((-1,-1),0); m,y=Y((-1,-1),1-1e-9); assert m<1e-12 and close(y,y0,1e-6)      # H_0=0: scalar constant
+    m,y=Y((1,-1),1-1e-9); assert m<1e-3 and max(map(abs,y))>1e3                          # H_0=(2,0), M=0: unbounded
+    # example B, h=(1,3), q=(3,4): H_0 is proportional to (1,2)=2*(1/14)(7,14), M(H_0)>0: finite wall t1=0
+    H0=(Q(5,2),Q(5)); assert H0[1]==2*H0[0]; c=H0[0]/7; assert [c*x for x in phi(KB,(Q(0),Q(1)))]==list(H0)
+    print('outside the dual cone: constant scalar for q=-h, unbounded scalar for q=(1,-1), finite wall in example B')
+exampleA(); exampleB(); outside(); exampleC(); print('all checks passed')

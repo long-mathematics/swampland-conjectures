@@ -23,7 +23,7 @@ A research catalog of mathematical and physical conjectures about which low-ener
 | <a name="f13"></a> <a name="f14"></a> **F13/F14 — Holomorphic curve towers** | **Proof of the curve form of the tower conjecture for charges of regular black holes (draft).** Every such charge q has a multiple Nq such that all multiples of Nq are classes of smooth connected curves. One multiple works for all charges if the threefold is a Mori dream space. Nonzero BPS indices are not established. [Proof](papers/curve-towers.pdf) · [Audit](research/f13/README.md) · [Scope](RESULTS.md#f13) |
 | <a name="s12"></a> **S12 — Weak coupling for discrete symmetries** | **Counterexample to the scaling law of Buratti et al. for general U(1)s (draft).** In AdS5 × S5/Z_k with seven-branes, the seven-brane gauge coupling is independent of k in AdS units and grows as k^(1/6) in Planck units at fixed flux. Isometry U(1)s still obey the law. [Derivation](papers/discrete-coupling.pdf) · [Audit](research/s12/README.md) · [Scope](RESULTS.md#s12) |
 | <a name="g05"></a> **G05 — Semisimple duality action** | **Counterexample to the proposal of Delgado et al. (draft).** In six dimensions with nine tensor multiplets the null anomaly vector is fixed by all dualities. F-theory on a general rational elliptic surface has an infinite unipotent duality action on string charges and finite tensor moduli volume. The four-dimensional Calabi–Yau case is unaffected. [Proof](papers/semisimple-duality.pdf) · [Audit](research/g05/README.md) · [Scope](RESULTS.md#g05) |
-| <a name="g09"></a> **G09 — Geodesics at infinite distance** | **Counterexamples to Raman–Vafa Conjecture 2′ (draft).** The G10 pair moves to infinite distance in the hypermultiplet factor of type IIB on the mirror quintic. A second family stays inside a two-parameter vector multiplet space, along a flop locus at large volume. [Proof](papers/infinite-distance-geodesics.pdf) · [Audit](research/g09/README.md) · [Scope](RESULTS.md#g09) |
+| <a name="g09"></a> **G09 — Geodesics at infinite distance** | **Partial (draft).** The G10 pair contradicts Raman–Vafa Conjecture 2′ if the moduli space of type IIB on the mirror quintic is globally a product with a hypermultiplet factor of infinite diameter. Without these assumptions, pairs with two geodesics converge to infinite distance along a flop locus in a two-parameter vector multiplet space, with a local distance bound. [Proof](papers/infinite-distance-geodesics.pdf) · [Audit](research/g09/README.md) · [Scope](RESULTS.md#g09) |
 | <a name="g10"></a> **G10 — Unique shortest paths** | **Counterexample to Raman–Vafa Conjecture 2 (draft).** Near the conifold point of the mirror quintic two marked points can be joined by two geodesics on one sheet, and a smooth geodesic can tie with the path through the conifold point. Contractibility is unaffected. [Proof](papers/conifold-geodesics.pdf) · [Audit](research/g10/README.md) · [Scope](RESULTS.md#g10) |
 | <a name="g21"></a> **G21 — Graviphoton periods** | **Proposed counterexample to Cecotti–Vafa.** A simply connected rigid Calabi–Yau threefold with Hodge numbers $(30,0)$ has nonreal $j$ for every possible integral period lattice consistent with the two computed cycles. [G21 III](papers/graviphoton-kummer.pdf) · [Hexagon 2612.08270](https://hexagonmath.org/2612.08270) (submitted) · [Audit and receipt](research/g21-iii-audit.md) · [Verifier](research/g21-iii/). Earlier results include [reality for abelian quotients](https://hexagonmath.org/2612.08092) ([revised PDF](papers/graviphoton-quotients-v2.pdf) · [revision record](research/hexagon-bibliographies.md)), [eight values and a Saito–Yui counterexample](https://hexagonmath.org/2612.08246v1) and [further positive cases](research/g21-extension.md). |
 | <a name="f07"></a> **F07 — Higher-order stabilization** | A smooth Hodge curve through the rank-415 Fermat sextic witness rules out isolation at charge 435/4 for that flux. [Hexagon 2612.08093](https://hexagonmath.org/2612.08093) (submitted) · [Proof](papers/fermat-curve.pdf) · [Audit](research/referee-f07.md) |
@@ -38,9 +38,9 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 | --- | ---: |
 | Unsolved | 66 |
 | Debated | 37 |
-| Partial | 37 |
+| Partial | 38 |
 | Disproved | 6 |
-| Disproved here (draft) | 8 |
+| Disproved here (draft) | 7 |
 | Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -53,7 +53,7 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 - Run `python3 research/f13/verify_f13.py` for the exact [F13 checks](research/f13/).
 - Run `python3 research/s12/verify_s12.py` for the exact [S12 checks](research/s12/).
 - Run `python3 research/g05/verify_g05.py` for the exact [G05 checks](research/g05/).
-- Run `python3 research/g09/curve_counts.py` and `python3 research/g09/two_moduli.py` (about ten minutes) for the [G09 checks](research/g09/).
+- Run `python3 research/g09/crossing_metric.py`, `python3 research/g09/curve_counts.py` and `python3 research/g09/two_moduli.py` (about ten minutes) for the [G09 checks](research/g09/).
 - Run `python3 research/g10/verify_g10.py` for the [G10 mirror quintic checks](research/g10/).
 - Run `python3 research/g21-iii/verify_g21.py` to reproduce the [G21 III period certificate](research/g21-iii/).
 - Run `python3 build.py` to validate the catalog and regenerate the reading copies.
