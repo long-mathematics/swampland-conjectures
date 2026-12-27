@@ -128,6 +128,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 
 The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a bound $g\le Ck^{-\alpha}$ with $C$ independent of $N$ is not excluded. A version for at least one $U(1)$ in each theory is not affected. External review is pending.
 
+### Domain walls and scale separation
+
+**A03 · Disproved here (draft).** [PDF](papers/domain-wall-symmetry.pdf) · [TeX](papers/domain-wall-symmetry.tex) · [Audit](research/a03/README.md) · [Checks](research/a03/verify_a03.py) · [Catalog entry A03](#a03)
+
+[Buratti et al.](https://arxiv.org/abs/2003.09740v2) also propose that supersymmetric $AdS_4$ vacua with a $\mathbb Z_k$ symmetry for domain walls have $m_{KK}^2\sim k|\Lambda|$. M-theory on $AdS_4\times S^7/\mathbb Z_k$ is a counterexample. Five-branes on the torsion cycle $S^3/\mathbb Z_k$ are domain walls with an exact $\mathbb Z_k$ symmetry, and the first massive graviton has $m^2=\frac43|\Lambda|$ for every $k\ge3$. The squashed sphere gives the same conclusion with minimal supersymmetry. In the type IIA vacua that motivated the proposal the exact discrete group is bounded, while the scale separation is not.
+
+Versions with further conditions on the walls are not excluded. The result does not say whether scale-separated vacua exist. [Apers et al.](https://arxiv.org/abs/2202.00682v1) had found the converse failure for $AdS_3$ vacua. External review is pending.
+
 ### BPS black holes and movable curves
 
 **F12 · Proved here (draft).** [PDF](papers/black-hole-cone.pdf) · [TeX](papers/black-hole-cone.tex) · [Audit](research/f12/README.md) · [Checks](research/f12/verify_f12.py) · [Catalog entry F12](#f12)

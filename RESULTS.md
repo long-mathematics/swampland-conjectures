@@ -128,6 +128,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 
 The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a bound $g\le Ck^{-\alpha}$ with $C$ independent of $N$ is not excluded. A version for at least one $U(1)$ in each theory is not affected. External review is pending.
 
+### Domain walls and scale separation
+
+**A03 · Disproved here (draft).** [PDF](papers/domain-wall-symmetry.pdf) · [TeX](papers/domain-wall-symmetry.tex) · [Audit](research/a03/README.md) · [Checks](research/a03/verify_a03.py) · [Catalog entry A03](#a03)
+
+[Buratti et al.](https://arxiv.org/abs/2003.09740v2) also propose that supersymmetric $AdS_4$ vacua with a $\mathbb Z_k$ symmetry for domain walls have $m_{KK}^2\sim k|\Lambda|$. M-theory on $AdS_4\times S^7/\mathbb Z_k$ is a counterexample. Five-branes on the torsion cycle $S^3/\mathbb Z_k$ are domain walls with an exact $\mathbb Z_k$ symmetry, and the first massive graviton has $m^2=\frac43|\Lambda|$ for every $k\ge3$. The squashed sphere gives the same conclusion with minimal supersymmetry. In the type IIA vacua that motivated the proposal the exact discrete group is bounded, while the scale separation is not.
+
+Versions with further conditions on the walls are not excluded. The result does not say whether scale-separated vacua exist. [Apers et al.](https://arxiv.org/abs/2202.00682v1) had found the converse failure for $AdS_3$ vacua. External review is pending.
+
 ### BPS black holes and movable curves
 
 **F12 · Proved here (draft).** [PDF](papers/black-hole-cone.pdf) · [TeX](papers/black-hole-cone.tex) · [Audit](research/f12/README.md) · [Checks](research/f12/verify_f12.py) · [Catalog entry F12](#f12)
@@ -372,11 +380,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 66 |
+| Unsolved | 65 |
 | Debated | 37 |
 | Partial | 39 |
 | Disproved | 6 |
-| Disproved here (draft) | 7 |
+| Disproved here (draft) | 8 |
 | Proved here (draft) | 1 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -573,7 +581,7 @@ The three scores in each row give **importance / research fit / approachability*
 | --- | --- | --- | --- | --- |
 | <a name="a01"></a>A01 | [AdS distance conjecture](https://arxiv.org/abs/1906.05225v2) | **Unsolved** | 10/8/4 | As the negative cosmological constant approaches zero in Planck units a tower becomes light as a positive power of its magnitude. |
 | <a name="a02"></a>A02 | [Strong AdS distance](https://arxiv.org/abs/2612.22035v1) | **Debated** | 10/8/4 | Supersymmetric sequences should have a tower at the inverse AdS radius, corresponding to exponent one half. Proposed scale-separated families test this. |
-| <a name="a03"></a>A03 | [Discrete refinement of strong AdS distance](https://arxiv.org/abs/2003.09740v2) | **Unsolved** | 8/8/5 | A growing discrete higher-form symmetry may modify the mass-radius relation and permit a hierarchy. |
+| <a name="a03"></a>A03 | [Discrete refinement of strong AdS distance](https://arxiv.org/abs/2003.09740v2) | **Disproved here (draft)** | 8/8/5 | Supersymmetric AdS4 vacua with a Z_k symmetry for domain walls are proposed to have squared Kaluza–Klein scale of order k times the cosmological constant for large k. This fails for M-theory on AdS4 × S7/Z_k. Five-branes on the torsion three-cycle carry an exact Z_k charge, and the first massive graviton has squared mass 4/3 of the absolute cosmological constant for every k ≥ 3. An N=1 family on the squashed sphere behaves the same way. [Derivation](papers/domain-wall-symmetry.pdf) · [Audit and checks](research/a03/README.md) |
 | <a name="a04"></a>A04 | [Parametric scale separation](https://arxiv.org/abs/2612.22035v1) | **Debated** | 10/8/4 | Can controlled compactifications make the Kaluza–Klein gap arbitrarily large in AdS units? A different tower could still obey A02. |
 | <a name="a05"></a>A05 | [No pure AdS gravity limit](https://arxiv.org/abs/1906.05225v2) | **Partial** | 9/7/4 | Can the light single-trace spectrum reduce to pure supergravity along a sequence with growing central charge? *The holographic bound applies to a class of superconformal spectra.* |
 | <a name="a06"></a>A06 | [Non-supersymmetric AdS instability](https://arxiv.org/abs/2102.01111v2) | **Unsolved** | 10/6/3 | Every non-supersymmetric AdS vacuum in the intended class, especially flux-supported cases, admits a decay or instability. |
