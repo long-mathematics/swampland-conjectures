@@ -8,6 +8,8 @@ In the local RR geometry the stabilizer $G=\mu_3$ acts on the tangent and normal
 
 This is a conditional test of an intrinsic term. [Monnier, (2.12)](https://arxiv.org/abs/1310.2250) explains the torsion term in the smooth fivebrane equation. Its application to a mixed tangent and normal orbifold, and the locality of a particular choice of quadratic refinement in this sense, require justification. In particular a global choice of tensor state need not be a local characteristic class.
 
+**Follow-up, 27 December.** The [sphere link and lens-product calculation](W17-TENSOR-LINK.md) computes the angular self-product and tests a mixed anomaly phase on a quotient filling with the same rotation weights. Its hypotheses on the anomaly theory differ from the characteristic-class hypothesis here.
+
 ## A compact six-dimensional test
 
 Write $B=S^2\times S^2$, with $A,B'$ the two positive integral degree-two generators. Put $x=2A+2B'$ and take the circle bundle $P$ of a line with this Chern class. Use the compact orbifold

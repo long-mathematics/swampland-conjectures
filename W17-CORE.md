@@ -17,6 +17,8 @@ $$
 
 This calculation gives a no-force theorem for an imposed magnetic source in the specified theory. The external source still has a Dirac singularity. Its renormalized excess excludes its microscopic rest energy and the fivebrane tension. Removal of the source at the wall is a different change of state.
 
+**Follow-up, 27 December.** The [responding slab](W17-SCREENED-SLAB.md) changes the real moment condition using a [supersymmetric boundary response](W17-BOUNDARY-WARD.md). The wall density remains bounded in that model. The sign of the image term reverses and the contact limit retains a singular hemisphere charge. The original moment-only limit below concerns the unmodified problem.
+
 ## 1. Physical and mathematical inputs
 
 Use the proposed $3'$ orbi-instanton Higgs cone $\mathcal X$ and the pole of the [boundary calculation](W17-BOUNDARY.md). We need the homogeneous fixed component and its regular orbit from the [quiver proof](W17-QUIVER.md), a triholomorphic compact action, R-rotations and a continuous moment map Hamiltonian on the strata. The wall sigma field is $q$. Impose $X(H)=c\mu_{\mathbb C}(q)$ and $\Phi(H)=c\mu_3(q)$ for the three-block action with $c>0$. The nine-block moment is initially ungauged. The projective seven-plane flux is assumed admissible with its compensating centre data. See [the charged-core analysis](W17-CHARGED-CORE.md) for the change on gauging the wall group.

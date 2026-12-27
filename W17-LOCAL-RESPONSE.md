@@ -6,6 +6,8 @@ The spectator average could have introduced an artificial interaction between th
 
 This calculation tests the iteration of a specified leading action. It makes no statement that a power divergence survives in the microscopic theory. We calculate a Taylor coefficient, with all sources smooth when differentiating.
 
+**Follow-up, 27 December.** The [magnetic matching calculation](W17-SUSY-COMPLETION.md) gives a coset contact that cancels the leading coefficient below, including its pair subtraction, in one explicit matching prescription. The [audit](W17-SUSY-AUDIT.md) explains the gap between this identity and a full microscopic action.
+
 ## 1. An enlarged constraint problem
 
 Write $X=(z_1,z_2,s)\in M$, $Y=(w,y)\in B\times B_2$, where $y$ are the spectator coordinates and $A_2$ is their flat torus area. Keep translation invariance in the three noncompact parallel spatial directions. Work per unit volume there, on the invariant cover in the energy units of the [constraint note](W17-BACKREACTION.md). An overline on a scalar denotes the normalized flat $y$ average. Use
