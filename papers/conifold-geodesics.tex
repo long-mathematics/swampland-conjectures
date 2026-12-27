@@ -1,0 +1,227 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,graphicx}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Geodesics near a conifold point}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\R}{\mathbb R}
+\newcommand{\U}{\widehat U}
+\title{\color{blueink}\bfseries Geodesics and shortest paths are not unique\\ near a conifold point}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={Geodesics and shortest paths are not unique near a conifold point},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Raman and Vafa conjecture that two points of a marked moduli space are joined by at most one geodesic and by exactly one shortest path, where paths may pass through singular points at finite distance. We show that both statements fail near every conifold point of a one-parameter family of Calabi--Yau threefolds whose vanishing period has a simple zero, in particular for type IIB string theory on the mirror quintic. If $p$ and $q$ lie at coordinate distance $\rho$ from the conifold point and are separated by an angle slightly larger than $\pi$, there are two geodesics from $p$ to $q$ on the same sheet of the infinite cover. At one such angle a smooth geodesic and the path through the conifold point are both shortest. The angular window has width asymptotic to $\pi/(2\log(1/\rho))$. The same argument gives unstable Weil--Petersson geodesics, contrary to a sub-conjecture of Cecotti. The contractibility conjecture and the asymptotic form of the geodesic conjecture are not affected.
+\end{abstract}
+
+\section{Statement}
+
+The marked moduli space $\widehat{\mathcal M}$ of a gravitational theory parametrizes the theory together with a basis of its observables. Conjecture~2 of Raman and Vafa \cite{rv} asserts, for the physical metric, that
+\begin{enumerate}
+\item[(i)] there is at most one geodesic between any two points of $\widehat{\mathcal M}$, and
+\item[(ii)] there is exactly one shortest path between any two points, and it is piecewise geodesic, possibly passing through singular points at finite distance.
+\end{enumerate}
+Their main interior test is the conifold point of the mirror quintic \cite[\S6.1]{rv}. We show that it is a counterexample to both parts.
+
+Let $U^*=\{0<\abs z<r_*\}$ with $r_*\le1$, carrying a smooth metric
+\begin{equation}\label{metric}
+ g=a^2\Bigl(\log\tfrac1{\abs z}+b(z)\Bigr)\abs{dz}^2,\qquad a>0,\qquad \abs{b}\le B,\quad \abs{\nabla b}\le B\log\tfrac{e}{\abs z}.
+\end{equation}
+The gradient bound shows that $b$ extends continuously to $0$. Let $\U$ be the universal cover of $U^*$, with $\theta=\arg z\in\R$, together with one added point $0$, the \emph{tip}, at which $\abs z=0$. The tip is at finite distance.
+
+\begin{theorem}\label{main}
+Let $X$ be a surface with a metric, possibly with singular points added, that contains $\U$ as an open subset. There are $C$ and $\rho_0>0$ such that the following holds for $0<\rho<\rho_0$. Put $L=\log(1/\rho)+b(0)$, $p=(\rho,0)$ and $q_\theta=(\rho,\theta)$ in $\U$.
+\begin{enumerate}
+\item[(a)] For every $\theta$ with $\pi+C\rho<\theta<\pi+\dfrac{\pi}{2L}-C\dfrac{\log L}{L^2}$ there are at least two geodesics from $p$ to $q_\theta$ in $\U\setminus\{0\}$, with different initial directions. Both stay in $\abs z\le\rho$.
+\item[(b)] There is a $\theta_1$ with $\pi<\theta_1\le\pi+\dfrac{\pi}{2L}+\dfrac{C}{L^2}$ such that $p$ and $q_{\theta_1}$ are joined by two shortest paths in $X$, one a geodesic avoiding the tip and the other passing through it.
+\end{enumerate}
+\end{theorem}
+
+In (a) the two geodesics are homotopic in the punctured disc, so no choice of marking separates them.
+
+\begin{proposition}\label{wp}
+Let a one-parameter family of Calabi--Yau threefolds over $U^*$ have Picard--Lefschetz monodromy $T v=v+\varepsilon\langle v,\delta\rangle\delta$ with $\varepsilon\neq0$ and $\delta\ne0$. Suppose the period $t=\langle\Omega,\delta\rangle$ of a suitable holomorphic frame has a simple zero at $z=0$ and $e^{-K}=i\langle\Omega,\overline\Omega\rangle$ has a positive limit there. Then the Weil--Petersson metric has the form \eqref{metric} near $0$.
+\end{proposition}
+
+\begin{corollary}\label{quintic}
+Both parts of Conjecture~2 of \cite{rv} fail for the vector multiplet moduli space of type IIB string theory on the mirror quintic.
+\end{corollary}
+
+\begin{proof}
+The complex structure moduli metric is exact in type IIB. In the coordinate $y=1-\psi^{-5}$ the Picard--Fuchs equation has exponents $0,1,1,2$ at the conifold point $y=0$. The coefficient of $\log y$ is a solution $t=y+\tfrac7{10}y^2+\cdots$, a multiple of the period of the vanishing three-sphere, and $e^{-K}$ has a positive limit \cite{cdgp}. Proposition~\ref{wp} applies. The monodromy $T$ has infinite order and acts faithfully on the charges. Hence the part of the marked moduli space over a small punctured disc around the conifold point is a union of copies of the universal cover, as in \cite[\S6.1]{rv}, with one singular point adjoined to each. Theorem~\ref{main} applies.
+\end{proof}
+
+The hypermultiplet scalars do not change this. The $\mathcal N=2$ moduli space is locally a product. Two geodesics in one factor give two geodesics at a constant point of the other, and a shortest path between points with the same hypermultiplet coordinate is constant in that factor.
+
+\begin{corollary}\label{stable}
+In the setting of Theorem~\ref{main} there are geodesics in $\U\setminus\{0\}$ with interior conjugate points. In particular some Weil--Petersson geodesics on the moduli space of the mirror quintic are unstable.
+\end{corollary}
+
+This contradicts the sub-conjecture in \cite[Remark~1]{cec} that every Weil--Petersson geodesic on the moduli space of a Calabi--Yau threefold is stable.
+
+\paragraph{Where the earlier tests stop.} Raman and Vafa study Jacobi fields along a geodesic that runs into the conifold point, and show that they have no zero before the point is reached. The conjugate points found here lie on geodesics that pass close to the point, after the passage. They also observe, using \cite{bkhw}, that geodesics from $\psi=0$ meet the real axis again only beyond $\psi=1$, hence on different sheets. The double points here lie beyond that cut by a further angle of at most about $\pi/(2L)$, on one sheet. The maximal sweep $\widehat\theta\simeq\pi+\delta$ in \cite[\S6.1]{rv} is not approached by geodesics tending to the singular path. Those have sweep tending to $\pi$, and this is the source of the second geodesic.
+
+\section{Geodesics as turning proportional to sweep}
+
+Put $\eta=1/L$ and $z=\rho w$. Dividing \eqref{metric} by the constant $a^2\rho^2L$ gives
+\begin{equation}\label{scaled}
+ \Lambda\abs{dw}^2,\qquad \Lambda=1+\eta(\ell+e),\quad \ell=\log\tfrac1{\abs w},\quad e(w)=b(\rho w)-b(0).
+\end{equation}
+Here $\rho=e^{b(0)-1/\eta}$ is smaller than every power of $\eta$. We work in $\abs w\le4$, with $\rho$ small, and $C$ denotes constants depending only on $B$. Since $\Lambda=\eta(\log\frac1{\rho\abs w}+b(\rho w))$, we have $\eta\log\frac e{\rho\abs w}\le2\Lambda$. The bounds on $b$ give
+\begin{equation}\label{errors}
+ \eta\abs{\nabla e}\le C\rho\Lambda,\qquad \Lambda=(1+\eta\ell)(1+O(\rho)).
+\end{equation}
+Let $w(s)$ be a geodesic parametrized by Euclidean arclength, with unit tangent $T=e^{i\varphi}$ and normal $N=iT$, and let $n=\sqrt\Lambda$. The geodesic equation is $(nT)'=\nabla n$. Write $u\times v=\operatorname{Im}(\bar uv)$, $r=\abs w$ and $\theta'=(w\times T)/r^2$. Define
+\[
+ h=\frac{\eta}{2\Lambda},\qquad J=n\,(w\times T)=n r^2\theta'.
+\]
+
+\begin{lemma}\label{eqs}
+Along a geodesic in $\abs w\le4$,
+\begin{align}
+ \varphi'&=h\,\theta'+O(\rho),\label{turn}\\
+ \abs{J'}&\le C\rho\, r\sqrt\Lambda,\label{ang}\\
+ (r^2)''&\ge1.\label{convex}
+\end{align}
+\end{lemma}
+\begin{proof}
+The normal part of the geodesic equation is $\varphi'=N\cdot\nabla\log n=\frac{\eta}{2\Lambda}N\cdot\nabla(\ell+e)$. Since $N\cdot\nabla\ell=-(w\cdot N)/r^2=(w\times T)/r^2=\theta'$, \eqref{turn} follows from \eqref{errors}. Next, $J'=T\times nT+w\times\nabla n=\partial_\theta n=\eta\,\partial_\theta e/(2\sqrt\Lambda)$, which gives \eqref{ang}. Finally $(r^2)''=2+2\varphi'(w\cdot N)=2-2\varphi'r^2\theta'$. As $r\abs{\theta'}\le1$ and $h\le\eta$, this is at least $2-2\eta-C\rho\ge1$.
+\end{proof}
+
+By \eqref{convex} a geodesic that starts at $w=1$ into the unit disc and avoids the tip has a unique closest point $s_0$ to it. It leaves the disc exactly once, transversally, and satisfies $r(s)^2\ge(s-s_0)^2/2$. Its Euclidean length in the disc is at most $2\sqrt2$. Moreover $J(s_0)\ne0$. Let $\alpha\in(-\frac\pi2,\frac\pi2)$ be the starting angle measured from the inward radius, so that $T(0)=e^{i(\pi-\alpha)}$. Let $\Theta$ be the total change of $\theta$ until the exit, and let $\alpha'$ be the angle from the outward radius to the tangent at the exit.
+
+\begin{lemma}\label{sweep}
+If $J(s_0)>0$, then
+\begin{equation}\label{key}
+ \Theta=\pi-\alpha-\alpha'+\int h\,d\theta+O(\rho),\qquad \alpha,\alpha'\ge-C\rho .
+\end{equation}
+The error is uniform in $\alpha$. Also $\Theta\le\pi+\frac{\pi\eta}2+C\eta^2$.
+\end{lemma}
+\begin{proof}
+The angle $\varphi-\theta$ from the radius to the tangent starts at $\pi-\alpha$. It lies in $(\frac\pi2,\frac{3\pi}2)$ while $r$ decreases, equals $\frac\pi2$ at $s_0$ because $J(s_0)>0$, and then lies in $(-\frac\pi2,\frac\pi2)$. It therefore ends at $\alpha'$ with no multiple of $2\pi$ added. The change of $\varphi$ is thus $\Theta+\alpha+\alpha'-\pi$, and \eqref{turn} gives the formula. By \eqref{ang}, $J$ changes by $O(\rho)$ over the whole path. Since $J(s_0)>0$ and $n=1+O(\rho)$ on $r=1$, both $\sin\alpha$ and $\sin\alpha'$ are at least $-C\rho$.
+
+For the upper bound, let $s$ increase from $s_0$. By \eqref{errors}, up to a factor $1+O(\rho)$ the function $r\sqrt\Lambda$ equals $r\sqrt{1+\eta\log(1/r)}$, which increases on $r\le1$. With $\abs{s-s_0}\le\sqrt2\,r(s)$ and \eqref{ang} this gives
+\begin{equation}\label{jbound}
+ \abs{J(s)-J(s_0)}\le C\rho\,r^2\sqrt\Lambda,\qquad\text{so}\qquad \Bigl|\theta'-\frac{J(s_0)}{r^2\sqrt\Lambda}\Bigr|\le C\rho .
+\end{equation}
+The same holds before $s_0$. Hence $\theta'\ge-C\rho$ and $\int\abs{\theta'}\,ds\le\Theta+C\rho$. In the unit disc $h\le\frac\eta2+C\rho$ by \eqref{errors}. Therefore $\Theta(1-\frac\eta2-C\rho)\le\pi+C\rho$.
+\end{proof}
+
+\begin{lemma}\label{limit}
+Let $\gamma_j$ be geodesics from $w=1$ as above with $J(s_0)>0$ whose minimal distances $r_j$ to the tip tend to $0$. Then $\limsup\abs{\Theta(\gamma_j)-\pi}\le C\rho$.
+\end{lemma}
+\begin{proof}
+We have $J(s_0)=r_j\sqrt{\Lambda}\to0$. By \eqref{ang} the angles $\alpha,\alpha'$ have $\limsup\abs\alpha,\limsup\abs{\alpha'}\le C\rho$. Fix $\kappa\in(0,1)$. On $r\ge\kappa$, \eqref{jbound} gives $\abs{\theta'}\le C\kappa^{-2}J(s_0)+C\rho$, so this part contributes at most $C\rho$ to $\limsup\int h\abs{d\theta}$. On $r<\kappa$ the contribution is at most $(\Theta+C\rho)\sup_{r<\kappa}h$, where $\Theta$ is bounded by Lemma~\ref{sweep}. Since $h\to0$ at the tip, letting $\kappa\to0$ gives $\limsup\abs{\int h\,d\theta}\le C\rho$. Now use \eqref{key}.
+\end{proof}
+
+This is the point of the argument. The turning rate $h=1/(2\log(1/\abs z)+2b)$ tends to zero at the conifold point, but so slowly that a geodesic missing it by a scaled distance of order $\eta^2$ still turns by nearly $\pi\eta/2$.
+
+\section{Two geodesics}
+
+\begin{proof}[Proof of Theorem~\ref{main}\textup{(a)}]
+For $\alpha\in[-\eta^2,\pi\eta]$ consider the geodesic $\gamma_\alpha$ from $w=1$. By \eqref{ang} there is $K$ depending only on $B$ such that $J>0$ along $\gamma_\alpha$ if $\alpha\ge K\rho$, and $J<0$ if $\alpha\le-K\rho$. Let $\alpha_0$ be the supremum of the $\alpha\in[-\eta^2,\eta^2]$ for which $\gamma_\alpha$ reaches the tip or has $J(s_0)<0$. Then $\abs{\alpha_0}\le K\rho$. The set of $\alpha$ for which $\gamma_\alpha$ avoids the tip is open, and the sign of $J(s_0)$ is locally constant on it. Hence $\gamma_{\alpha_0}$ reaches the tip. For $\alpha_0<\alpha\le\pi\eta$ the geodesic avoids the tip with $J(s_0)>0$, and $\Theta(\alpha)$ is a smooth function because the exit is transversal.
+
+\emph{Near $\alpha_0$.} As $\alpha\downarrow\alpha_0$ the minimal distance to the tip tends to $0$. Lemma~\ref{limit} gives $\limsup\Theta(\alpha)\le\pi+C\rho$.
+
+\emph{At $\alpha=\eta^2$.} Here $J=\eta^2+O(\eta^3)$ throughout and $\alpha'=\eta^2+O(\eta^3)$, so $r\ge\eta^3$ along the path. Hence $h=\frac\eta2+O(\eta^2\log\frac1\eta)$ there, and \eqref{key} gives
+\[
+ \Theta(\eta^2)=\pi+\frac{\pi\eta}2+O\bigl(\eta^2\log\tfrac1\eta\bigr).
+\]
+
+\emph{At $\alpha=\pi\eta$.} Now $\alpha'=\pi\eta+O(\rho)$ and $0\le\int h\,d\theta\le\frac{\pi\eta}2+C\eta^2$. Thus $\Theta(\pi\eta)\le\pi-\frac{3\pi\eta}2+C\eta^2<\pi$.
+
+By the intermediate value theorem every value in $(\pi+C\rho,\ \pi+\frac{\pi\eta}2-C\eta^2\log\frac1\eta)$ is taken by $\Theta$ on $(\alpha_0,\eta^2)$ and again on $(\eta^2,\pi\eta)$. The two geodesics start at $p$ in different directions and end at the same point $q_\theta$ of $\U$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{stable}]
+By the three estimates $\Theta$ has an interior maximum at some $\alpha_*\in(\alpha_0,\pi\eta)$. The exit point $e^{i\Theta(\alpha)}$ is stationary at $\alpha_*$. The variation field of the family at the exit is therefore tangent to $\gamma_{\alpha_*}$. Its normal component is a nonzero Jacobi field that vanishes at $p$ and at the exit. So the exit point is conjugate to $p$. The geodesic continues past it, and any longer arc is unstable by the Jacobi condition.
+\end{proof}
+
+\section{Two shortest paths}
+
+Let $d$ be the distance in $X$ and let $D(\theta)=d(p,0)+d(0,q_\theta)$, in the scaled metric \eqref{scaled}. Both are continuous in $\theta$. The lengths of radial segments show $D(\theta)\le2+C\eta$. A path from $p$ to $q_\theta$ that leaves $\abs w<4$ has length at least $6(1-C\eta)$, so it is not shortest and the rest of $X$ plays no role.
+
+\begin{lemma}\label{exist}
+There is a shortest path from $p$ to $q_\theta$. One that avoids the tip is a geodesic contained in $\abs w\le1$. One that meets the tip has length $D(\theta)$.
+\end{lemma}
+\begin{proof}
+If $d(p,q_\theta)=D(\theta)$, join shortest paths from $p$ and $q_\theta$ to the tip. These exist by the Arzel\`a--Ascoli theorem on $\abs w\ge\kappa$ and a diagonal argument as $\kappa\to0$. If $d(p,q_\theta)<D(\theta)$, the paths of a minimizing sequence stay at a distance from the tip bounded below. They lie in a compact part of the cover since their lengths bound $\theta$, and a subsequence converges to a shortest path. Containment in the unit disc follows from \eqref{convex} and the maximum principle for the convex function $r^2$.
+\end{proof}
+
+\begin{lemma}\label{bypass}
+If $0\le\theta\le\pi+C\rho$, then $d(p,q_\theta)\le D(\theta)-\frac{\pi^2}{16}\eta^2+O(\eta^3\log\frac1\eta)<D(\theta)$.
+\end{lemma}
+\begin{proof}
+For $x\ge0$ we have $1+\frac x2-\frac{x^2}8\le\sqrt{1+x}\le1+\frac x2-\frac{x^2}8+\frac{x^3}{16}$. Any path from $\abs w=1$ to the tip crosses every circle, so by \eqref{errors}
+\[
+ D(\theta)\ge2\int_0^1\sqrt{1+\eta\log(1/r)}\,dr-C\rho\ \ge\ 2+\eta-\frac{\eta^2}2-C\rho .
+\]
+Let $s=\pi\eta/4$ and go from $1$ straight to $se^{i\theta/2}$ and then straight to $e^{i\theta}$. First let $\theta\le\pi$. Parametrize the first segment as $w=x+(1-x)se^{i\theta/2}$ with $0\le x\le1$. Since $\cos(\theta/2)\ge0$, its Euclidean length is at most $\sqrt{1+s^2}$, and $\abs w^2\ge x^2+(1-x)^2s^2$. So $\log(1/\abs w)\le m(x):=-\frac12\log(x^2+(1-x)^2s^2)$. Here
+\[
+ \int_0^1m\,dx=1-\frac12\int_0^1\log\Bigl(1+\frac{s^2(1-x)^2}{x^2}\Bigr)dx=1-\frac{\pi s}2+O\bigl(s^2\log\tfrac1s\bigr),
+\]
+because $\int_0^\infty\log(1+u^{-2})\,du=\pi$. Also $\int_0^1m^2\,dx=2+O(s\log\frac1s)$ and $\int_0^1m^3\,dx$ is bounded. Hence the first segment has length at most
+\[
+ \Bigl(1+\frac{s^2}2\Bigr)\Bigl(1+\frac\eta2-\frac{\pi\eta s}4-\frac{\eta^2}4\Bigr)+O\bigl(\eta^3\log\tfrac1\eta\bigr).
+\]
+The second segment has the same bound by symmetry. The total is at most $2+\eta-\frac{\eta^2}2+s^2-\frac{\pi\eta s}2+O(\eta^3\log\frac1\eta)$, and $s^2-\frac{\pi\eta s}2=\frac{\pi^2\eta^2}{16}-\frac{\pi^2\eta^2}{8}=-\frac{\pi^2\eta^2}{16}$. For $\pi\le\theta\le\pi+C\rho$ join $q_\pi$ to $q_\theta$ by an arc of length $O(\rho)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}\textup{(b)}]
+Let $S$ be the set of $\theta\in[1,2\pi]$ for which some shortest path from $p$ to $q_\theta$ avoids the tip, and let $V$ be the set for which some shortest path meets it. By Lemma~\ref{exist}, $S\cup V=[1,2\pi]$. The set $V=\{d(p,q_\theta)=D(\theta)\}$ is closed.
+
+\emph{$S$ is closed.} Let $\theta_j\in S$ tend to $\theta$, with shortest geodesics $\gamma_j$ avoiding the tip. If their distances from the tip have a positive lower bound on a subsequence, a further subsequence converges to a shortest path avoiding the tip, and $\theta\in S$. Otherwise these distances tend to $0$. Since $\theta_j>0$, Lemma~\ref{limit} and its mirror image show that $J(s_0)>0$ for large $j$ and $\abs{\theta-\pi}\le C\rho$. The length of $\gamma_j$ is at least $D(\theta_j)-o(1)$, so $d(p,q_\theta)=D(\theta)$. This contradicts Lemma~\ref{bypass}.
+
+Lemma~\ref{bypass} gives $1\notin V$, so $1\in S$. By Lemma~\ref{sweep} no geodesic that avoids the tip and stays in the unit disc has sweep $2\pi$, so $2\pi\notin S$ and $2\pi\in V$. As $[1,2\pi]$ is connected, there is a $\theta_1\in S\cap V$. Then $\theta_1>\pi$ by Lemma~\ref{bypass}, and the upper bound is Lemma~\ref{sweep}.
+\end{proof}
+
+\section{The Weil--Petersson metric}
+
+\begin{proof}[Proof of Proposition~\ref{wp}]
+The section $A=\Omega-\frac{\varepsilon t\log z}{2\pi i}\delta$ is single-valued and holomorphic at $0$ for a suitable frame $\Omega$, by regularity of the Gauss--Manin connection. Also $\langle A,\delta\rangle=t$ since $\langle\delta,\delta\rangle=0$. Expanding,
+\[
+ E:=e^{-K}=i\langle\Omega,\overline\Omega\rangle=E_0+\kappa\abs t^2\log\abs z,\qquad E_0=i\langle A,\overline A\rangle,\quad \kappa=-\frac{\varepsilon}{\pi},
+\]
+with $E_0$ real analytic and $E(0)=E_0(0)>0$. Write $t'=dt/dz$. The metric coefficient is
+\[
+ \partial_z\partial_{\bar z}K=-\frac{\partial_z\partial_{\bar z}E}{E}+\frac{\abs{\partial_zE}^2}{E^2}.
+\]
+Here $\partial_z\partial_{\bar z}(\abs t^2\log\abs z)=\abs{t'}^2\log\abs z+\operatorname{Re}(t\,\overline{t'}/z)$, and $t/z$ is holomorphic. Likewise $\partial_zE$ is $\kappa t'\bar t\log\abs z$ plus a function with bounded first derivatives. The coefficient is therefore $a^2(\log\frac1{\abs z}+b)$ with $a^2=\kappa\abs{t'(0)}^2/E(0)$. Since $\abs t^2\log\abs z$ has bounded first derivatives, so does $1/E$. Thus $b$ is a sum of a function with bounded first derivatives and terms $c(z)\log\abs z$, where $c$ has bounded first derivatives and $c(0)=0$. This gives the bounds in \eqref{metric}. Since $\kappa t'(0)\ne0$ and the metric is positive, $\kappa>0$ and $a>0$.
+\end{proof}
+
+At an ordinary double point the hypothesis $E(0)>0$ also follows from the limiting mixed Hodge structure: $F^3_{\lim}$ is a line of type $(3,0)$ in the polarized piece of weight three.
+
+\section{The mirror quintic in numbers}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{conifold-geodesics-figure.pdf}
+\caption{Geodesics in the Weil--Petersson metric of the mirror quintic, starting at $y=1-\psi^{-5}=0.01$. Left: sweep minus $\pi$ until $\abs y=0.01$ again. Right: two geodesics with the same end points on the infinite cover, at sweep $\pi+0.1$. Numerical integration.}
+\label{fig}
+\end{figure}
+
+The accompanying program \texttt{verify\_g10.py} computes the metric from hypergeometric series. The Hermitian form $E$ is found as the unique one, up to scale, invariant under the monodromies at $\psi=\infty$ and $\psi=1$. In the normalization $E(0)=1$ it gives $a^2=0.0025153$ and $b(0)=2.5384$ in the coordinate $y$. At $\abs y=0.01$ the sweep has maximum $\pi+0.12771$. For $\theta=\pi+0.1$ the two geodesics start at angles $7.682\cdot10^{-5}$ and $3.0107\cdot10^{-2}$ from the inward radius. Their lengths are $0.0028576654$ and $0.0028569487$ (Figure~\ref{fig}). The tie in Theorem~\ref{main}(b) occurs at $\theta_1=\pi+0.12478$, where both lengths are $0.0028576844$. The values at finite $\rho$ approach $\pi/(2L)$ slowly, because of the $\log L/L^2$ correction. These numbers are floating-point illustrations. The proof does not use them.
+
+\begin{remark}
+Theorem~\ref{main} concerns points at finite distance in the interior. It says nothing against the contractibility of $\widehat{\mathcal M}$ (Conjecture~1 of \cite{rv}) or uniqueness of geodesics near infinite distance (Conjecture~2$'$). Raman and Vafa note that their second conjecture might hold only in that asymptotic form.
+\end{remark}
+
+\paragraph{Prior work.} Attraction of geodesics toward the conifold point of the mirror quintic was seen numerically in \cite{bkhw}. Ruehle and Sung \cite{rs} give a heuristic argument for uniqueness from attractor flows and state that it is not a proof. Cecotti \cite{cec} integrates the geodesics of the leading logarithmic metric. A targeted search on 27 December 2026 found no earlier counterexample. It was not exhaustive.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+
+\begin{thebibliography}{9}\small
+\bibitem{bkhw} R. Blumenhagen, D. Kl\"awer, L. Schlechter and F. Wolf, \emph{The refined swampland distance conjecture in Calabi--Yau moduli spaces}, J. High Energy Phys. \textbf{06} (2018), 052, \ax{1803.04989}.
+\bibitem{cdgp} P. Candelas, X. C. de la Ossa, P. S. Green and L. Parkes, \emph{A pair of Calabi--Yau manifolds as an exactly soluble superconformal theory}, Nucl. Phys. B \textbf{359} (1991), 21--74. \DOI{10.1016/0550-3213(91)90292-6}.
+\bibitem{cec} S. Cecotti, \emph{A property of geodesics in special K\"ahler geometry}, preprint (2024), \ax{2407.09866v1}.
+\bibitem{rv} S. Raman and C. Vafa, \emph{Swampland and the geometry of marked moduli spaces}, preprint (2024), \ax{2405.11611v3}.
+\bibitem{rs} F. Ruehle and B. Sung, \emph{Attractors, geodesics, and the geometry of moduli spaces}, preprint (2024), \ax{2408.00830v1}.
+\end{thebibliography}
+\end{document}

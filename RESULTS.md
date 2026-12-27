@@ -109,6 +109,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 15. [Long-lived confined monopoles](papers/w17-torsion-fivebranes.pdf) · [TeX](papers/w17-torsion-fivebranes.tex) · [Audit](W17-TORSION-AUDIT.md) · [Checks](check_w17_torsion.py) · [Independent audit](audit_w17_torsion.py) · [Lattice code](w17_twisted_tube.c) · [Output](w17-twisted-tube-output.txt)
 16. [Torsion flux in M-theory](papers/w17-torsion-flux.pdf) and the test of the fivebrane step · [TeX](papers/w17-torsion-flux.tex) · [Audit](W17-DUAL-AUDIT.md) · [Exact checks](check_w17_dual.py) · [Numerical test](audit_w17_dual.py) · [Output](w17-e8-vacua-output.txt)
 
+### Geodesics on marked moduli spaces
+
+**G10 · Disproved here (draft).** [PDF](papers/conifold-geodesics.pdf) · [TeX](papers/conifold-geodesics.tex) · [Audit](research/g10/README.md) · [Checks](research/g10/verify_g10.py) · [Catalog entry G10](#g10)
+
+[Raman and Vafa's Conjecture 2](https://arxiv.org/abs/2405.11611v3) asserts at most one geodesic, and exactly one shortest path, between two points of a marked moduli space. Both parts fail near a conifold point of a one-parameter Calabi–Yau family when the vanishing period has a simple zero. The mirror quintic is an example. Put $L=\log(1/\rho)+b(0)$ for two points at coordinate distance $\rho$. For separation angles between $\pi$ and about $\pi+\pi/(2L)$ there are two geodesics on the same sheet of the infinite cover. At one angle $\theta_1>\pi$ a smooth geodesic and the path through the conifold point are both shortest.
+
+The proof writes the geodesic equation as turning equal to $h\,d\theta$ with $h\simeq1/(2\log(1/|z|))$. The conjugate points that result also contradict [Cecotti's sub-conjecture](https://arxiv.org/abs/2407.09866v1) that all Weil–Petersson geodesics on these spaces are stable. Contractibility (G08) and the asymptotic statement (G09) are not affected. External review is pending.
+
 ### Graviphoton theta for rigid Calabi–Yau threefolds
 
 **G21 III · Proposed counterexample to the universal reality conjecture.** [Hexagon 2612.08270](https://hexagonmath.org/2612.08270) (submitted) · [PDF](papers/graviphoton-kummer.pdf) · [TeX](papers/graviphoton-kummer.tex) · [Source ZIP](papers/graviphoton-kummer-source.zip) · [Audit and deposit](research/g21-iii-audit.md) · [Reproducible checks](research/g21-iii/)
@@ -313,11 +321,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 73 |
+| Unsolved | 72 |
 | Debated | 37 |
 | Partial | 36 |
 | Disproved | 6 |
-| Disproved here (draft) | 4 |
+| Disproved here (draft) | 5 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -398,7 +406,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/2405.11611v3) | **Debated** | 7/8/6 | A nontrivial loop class should not attain a positive minimum length in the intended physical space. |
 | <a name="g08"></a>G08 | [Contractible marked moduli](https://arxiv.org/abs/2405.11611v3) | **Partial** | 9/9/5 | Marking all observables should give a contractible parameter space. *The cited cases include marked torus moduli.* |
 | <a name="g09"></a>G09 | [Asymptotic geodesic uniqueness](https://arxiv.org/abs/2405.11611v3) | **Unsolved** | 8/8/5 | In the marked asymptotic region two points admit at most one geodesic in the formulation of Conjecture 2′. |
-| <a name="g10"></a>G10 | [Unique shortest path](https://arxiv.org/abs/2405.11611v3) | **Unsolved** | 9/8/5 | The global marked version requires at most one geodesic and exactly one shortest path, allowing piecewise passage through finite-distance singularities. |
+| <a name="g10"></a>G10 | [Unique shortest path](https://arxiv.org/abs/2405.11611v3) | **Disproved here (draft)** | 9/8/5 | Raman and Vafa conjecture at most one geodesic and exactly one shortest path between any two marked points, allowing passage through finite-distance singularities. Both parts fail near the conifold point of the mirror quintic: on one sheet of the marked cover, points separated by an angle slightly above π are joined by two geodesics, and at one such angle a smooth geodesic ties with the path through the conifold point. [Proof](papers/conifold-geodesics.pdf) · [Audit and checks](research/g10/README.md) |
 | <a name="g11"></a>G11 | [Finitely many massless fields](https://arxiv.org/abs/2509.02632v1) | **Partial** | 9/8/5 | A fixed gravitational effective theory at a regular point has finitely many independent massless fields. *Controlled compactifications with finite cohomology give restricted examples.* |
 | <a name="g12"></a>G12 | [Uniform spectrum bounds](https://arxiv.org/abs/2507.20949v1) | **Partial** | 10/9/5 | For a fixed dimension and supersymmetry class, massless field counts should be bounded across theories. Six-dimensional arguments use extra inputs. *See L03 for two different sets of six-dimensional inputs.* |
 | <a name="g13"></a>G13 | [Finite landscape at fixed cutoff](https://arxiv.org/abs/2601.18863v3) | **Unsolved** | 10/9/4 | At fixed dimension and positive cutoff in Planck units only finitely many inequivalent effective families should remain after the stated restrictions. |
