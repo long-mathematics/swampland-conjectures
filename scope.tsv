@@ -34,6 +34,7 @@ L06	The physical deduction uses the six-dimensional spectrum bounds.
 A05	The holographic bound applies to a class of superconformal spectra.
 C13	The logarithmic estimate uses the species cutoff and emergent string inputs.
 F23	Zheng v1 claims very general Dwork sextics; assuming its generic surface comparisons, our supported-projector specialization covers the rank-2600 noninvariant summand at every smooth fibre. The possible invariant Hodge line remains open. External proof audit incomplete.
+D05	Proved in the vector multiplet directions of M-theory on Calabi–Yau threefolds. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf)
 F13	The general boundary and the existence of quantum BPS states remain open.
 F14	Uniformity up to the boundary of a general threefold remains open. [Proof](papers/curve-towers.pdf)
 G09	The full physical version is open. The mirror-quintic product argument is conditional and the two-parameter flop estimate is local.

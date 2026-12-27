@@ -1,0 +1,11 @@
+P(1,1,1,6,9)[18]                   3*radius^2 >= 1 at 4000 points; smallest value found 1.0000, with movable curves alone 0.0000
+P(1,1,2,2,2)[8]                    3*radius^2 >= 1 at 4000 points; smallest value found 1.0000, with movable curves alone 0.0000; equality along the fibre class
+P2xP2[3,3]                         3*radius^2 >= 1 at 4000 points; smallest value found 1.0000, with movable curves alone 1.0000
+P1xP4[(1,1),(1,4)], first phase    3*radius^2 >= 1 at 4000 points; smallest value found 1.0000, with movable curves alone 0.0625; equality along the fibre class
+P1xP4[(1,1),(1,4)], flop           3*radius^2 >= 1 at 4000 points; smallest value found 1.0000, with movable curves alone 0.0000
+elliptic fibration over P1xP1      3*radius^2 >= 1 at 4000 points; smallest value found 1.0000, with movable curves alone 0.0001; equality along the fibre class
+H1 and H2 on the last example: (aH1+bH2)^3=0 and (aH1+bH2)^2 is nonzero
+symmetric flop: F(X+4Y,-Y)=F(X,Y)-(64/6)Y^3
+normalization: Kaluza-Klein rate^2 4/3, string rate^2 1/3
+six dimensions: 4*radius^2 >= 1 for Hirzebruch bases n=0..12 and del Pezzo bases with 3 to 6 blowups
+all checks passed
