@@ -26,6 +26,7 @@ A research catalog of mathematical and physical conjectures about which low-ener
 | <a name="s12"></a> **S12 — Weak coupling for discrete symmetries** | **Counterexample to the scaling law of Buratti et al. for general U(1)s (draft).** In AdS5 × S5/Z_k with seven-branes, the seven-brane gauge coupling is independent of k in AdS units and grows as k^(1/6) in Planck units at fixed flux. Isometry U(1)s still obey the law. [Derivation](papers/discrete-coupling.pdf) · [Audit](research/s12/README.md) · [Scope](RESULTS.md#s12) |
 | <a name="d05"></a> **D05 — Tower scalar weak gravity** | **Proof for M-theory on Calabi–Yau threefolds, vector multiplet directions (draft).** At every point the M2-branes on holomorphic curves generate the ball of radius 1/√3, and K3 or abelian fibrations attain it. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf) · [Audit](research/d05/README.md) · [Scope](RESULTS.md#d05) |
 | <a name="d06"></a> **D06 — Dense infinite-distance directions** | **Counterexample with eight supercharges (draft).** For some Calabi–Yau threefolds the vector multiplet moduli space of M-theory has finite diameter, so no direction in it reaches infinite distance. In the full moduli space the conjecture fails if geodesics end where a P² shrinks. With reflecting boundaries the full question stays open. [Derivation](papers/dense-directions.pdf) · [Audit](research/d06/README.md) · [Scope](RESULTS.md#d06) |
+| <a name="d16"></a> **D16 — Multi-parameter distance limits** | **Proof at the level of charges (draft).** In the complex structure moduli space of Calabi–Yau varieties finitely many integral charges cover all paths and boundary strata. For threefolds their central charge is at most C·exp(−Δ/√2) at every point, and the rate is optimal. Stable particles with these charges are a separate question. [Proof](papers/finite-towers.pdf) · [Audit](research/d16/README.md) · [Scope](RESULTS.md#d16) |
 | <a name="e04"></a> **E04 — Slope of the species scale** | **Counterexample to the sharp bound of van de Heisteeg et al. (draft).** In six dimensions the squared slope is ¼(1 − (9−T)/(a·j)²), so the proposed maximum 1/(d−2) = ¼ is exceeded at every point when there are T ≥ 10 tensor multiplets. The bound with an unspecified constant remains open. [Derivation](papers/species-slope.pdf) · [Audit](research/e04/README.md) · [Scope](RESULTS.md#e04) |
 | <a name="a03"></a> **A03 — Domain walls and scale separation** | **Counterexample to the refined strong AdS distance conjecture of Buratti et al. (draft).** In AdS4 × S7/Z_k domain walls have an exact Z_k symmetry, but the Kaluza–Klein scale stays at the AdS scale for every k. The same holds for the squashed sphere with N = 1. [Derivation](papers/domain-wall-symmetry.pdf) · [Audit](research/a03/README.md) · [Scope](RESULTS.md#a03) |
 | <a name="g05"></a> **G05 — Semisimple duality action** | **Counterexample under geometric duality assumptions (draft).** In the flux-free Schoen model, the string-charge representation has no invariant complement to the fixed null line. The tensor quotient has finite volume. Full moduli volume is a separate question. [Proof](papers/semisimple-duality.pdf) · [Audit](research/g05/README.md) · [Scope](RESULTS.md#g05) |
@@ -43,12 +44,12 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 62 |
+| Unsolved | 61 |
 | Debated | 37 |
 | Partial | 41 |
 | Disproved | 6 |
 | Disproved here (draft) | 9 |
-| Proved here (draft) | 1 |
+| Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -61,6 +62,7 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 - Run `python3 research/s12/verify_s12.py` for the exact [S12 checks](research/s12/).
 - Run `python3 research/d05/verify_d05.py` for the exact [D05 checks](research/d05/).
 - Run `python3 research/d06/verify_d06.py` for the [D06 checks](research/d06/).
+- Run `python3 research/d16/verify_d16.py` (about one minute) for the [D16 checks](research/d16/).
 - Run `python3 research/e04/verify_e04.py` for the exact [E04 checks](research/e04/).
 - Run `python3 research/a03/verify_a03.py` for the exact [A03 checks](research/a03/).
 - Run `python3 research/g05/verify_g05.py` for the exact [G05 checks](research/g05/).
