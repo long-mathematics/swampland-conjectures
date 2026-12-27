@@ -1,0 +1,7 @@
+A: 4000 charges solved, 3606 attractors in phase I and 394 in phase II; closed form of M, minimum and superadditivity hold
+A: flow h=(1,1) -> q=(3,10) crosses the flop wall once, at r^2 = 3.994 (exact value 4)
+B: 3000 charges with q2>2q1>0: exactly one attractor in the cone
+B: q=(3,4) lies outside; from h=(1,3) the tension of the string on E vanishes at r^2 = 2
+B: its Weyl image (1, 4) lies inside
+C: 1500 flows from one vacuum stay in the open cone and end at the attractor
+all checks passed

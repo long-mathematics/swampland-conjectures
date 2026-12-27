@@ -115,6 +115,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 15. [Long-lived confined monopoles](papers/w17-torsion-fivebranes.pdf) · [TeX](papers/w17-torsion-fivebranes.tex) · [Audit](W17-TORSION-AUDIT.md) · [Checks](check_w17_torsion.py) · [Independent audit](audit_w17_torsion.py) · [Lattice code](w17_twisted_tube.c) · [Output](w17-twisted-tube-output.txt)
 16. [Torsion flux in M-theory](papers/w17-torsion-flux.pdf) and the test of the fivebrane step · [TeX](papers/w17-torsion-flux.tex) · [Audit](W17-DUAL-AUDIT.md) · [Exact checks](check_w17_dual.py) · [Numerical test](audit_w17_dual.py) · [Output](w17-e8-vacua-output.txt)
 
+### BPS black holes and movable curves
+
+**F12 · Proved here (draft).** [PDF](papers/black-hole-cone.pdf) · [TeX](papers/black-hole-cone.tex) · [Audit](research/f12/README.md) · [Checks](research/f12/verify_f12.py) · [Catalog entry F12](#f12)
+
+[Alim, Heidenreich and Rudelius](https://arxiv.org/abs/2108.08309v1) argued that the charges of BPS black holes in M-theory on a Calabi–Yau threefold fill the dual of the effective divisor cone. [Gendler et al.](https://arxiv.org/abs/2212.10573v2) noted that a mathematical proof would be interesting. The geometric core is a theorem of [Lehmann and Xiao](https://arxiv.org/abs/1607.05337) on movable curve classes. The note gives a short proof for threefolds and shows that $D\mapsto D^2$ is a $C^1$ diffeomorphism between the interiors of the extended Kähler cone and the dual cone.
+
+From every vacuum, a charge has a static spherical BPS flow that stays inside the moduli space and ends on a horizon of positive area if and only if it lies in the interior of the dual cone. The flow crosses finitely many flops and never meets a wall where a divisor shrinks. At walls with $SU(2)$ enhancement, Weyl reflections can give further black-hole charges outside the cone. The existence of BPS particles for these charges (F13 and F14) remains open. External review is pending.
+
 ### Duality actions on charge lattices
 
 **G05 · Disproved here (draft).** [PDF](papers/semisimple-duality.pdf) · [TeX](papers/semisimple-duality.tex) · [Audit](research/g05/README.md) · [Exact checks](research/g05/verify_g05.py) · [Catalog entry G05](#g05)
@@ -339,11 +347,12 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 70 |
+| Unsolved | 69 |
 | Debated | 37 |
 | Partial | 36 |
 | Disproved | 6 |
 | Disproved here (draft) | 7 |
+| Proved here (draft) | 1 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -503,7 +512,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="f09"></a>F09 | [Certified flux counts near a boundary](https://arxiv.org/abs/2607.20777v1) | **Unsolved** | 8/10/7 | Can one bound the error in the number and multiplicity of vacua found with truncated periods? |
 | <a name="f10"></a>F10 | [Finiteness of Calabi–Yau threefold types](https://arxiv.org/abs/2010.09769v2) | **Partial** | 10/9/4 | Are there only finitely many deformation types of smooth projective Calabi–Yau threefolds in the chosen strict class? *Boundedness up to codimension one is known in elliptic settings with section and bounded index.* |
 | <a name="f11"></a>F11 | [Morrison–Kawamata cone conjecture](https://arxiv.org/abs/2212.10573v2) | **Unsolved** | 9/10/6 | Does the appropriate automorphism or birational group admit a rational polyhedral fundamental domain on the effective nef or movable cone? |
-| <a name="f12"></a>F12 | [BPS black-hole cone](https://arxiv.org/abs/2212.10573v2) | **Unsolved** | 9/10/6 | In the specified 5D M-theory setting, do BPS black-hole directions fill the dual of the effective divisor cone with the required boundary qualifications? |
+| <a name="f12"></a>F12 | [BPS black-hole cone](https://arxiv.org/abs/2108.08309v1) | **Proved here (draft)** | 9/10/6 | In 5D M-theory on a Calabi–Yau threefold, do BPS black-hole directions fill the dual of the effective divisor cone? Yes, in its interior. From every vacuum a charge has a static spherical BPS flow that stays in the moduli space and ends on a regular horizon exactly when it lies in the interior of the dual cone. The geometric core is a theorem of Lehmann and Xiao. Weyl reflections at SU(2) walls can add further charges. [Proof](papers/black-hole-cone.pdf) · [Audit and checks](research/f12/README.md) |
 | <a name="f13"></a>F13 | [Holomorphic curve towers](https://arxiv.org/abs/2212.10573v2) | **Unsolved** | 9/10/7 | Along each eligible rational BPS ray, are there single-particle curve states at infinitely many multiples? |
 | <a name="f14"></a>F14 | [Finite-index curve support](https://arxiv.org/abs/2108.08309v1) | **Unsolved** | 9/10/6 | Can one choose one finite index working across all eligible directions for the BPS particle condition? |
 | <a name="f15"></a>F15 | [Moore attractor arithmeticity](https://arxiv.org/abs/2009.12650v2) | **Partial** | 9/10/5 | Which Calabi–Yau attractors admit a number-field model? Shimura cases and conditional higher-dimensional counterexamples constrain a blanket claim. *Some Shimura cases give CM points. The cited negative result assumes Zilber–Pink.* |
