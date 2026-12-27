@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Period checks for Section 4 of papers/marked-moduli.pdf (catalog entry G08).  Needs mpmath, about 30 seconds.
+"""Period checks for Section 4 of papers/marked-moduli.pdf (catalog entry G08).  Needs mpmath, about one minute.
 
 Mirror sextic, exponents 1/6, 1/3, 2/3, 5/6, conifold points psi^6 = 1.  Nothing is taken from the Sp(4, Z) matrices:
 the four series at psi = 0 are continued with the Picard-Fuchs equation  psi^6 D^4 f = (D-1)(D-2)(D-4)(D-5) f,
@@ -9,68 +9,82 @@ D = psi d/dpsi.
 2. With base point psi = 0 the H^{3,0} coefficient a0 of Omega vanishes after two conifold loops (Proposition 4).
 3. Near this zero the projection P_+ used in Lemma 2.9 of arXiv:1305.0231v6 leaves the period domain.
 4. |i_phi alpha| / |alpha| = sqrt(3) c for phi = c sum dzbar_i d/dz_i and alpha = dz1 dz2 dz3 (Lemma 3.14 of 2602.13947v2).
+5. The same kind of zero for the mirror quintic.
 """
 from math import comb, factorial
 from mpmath import mp, mpf, mpc, pi, expj, matrix, eye, findroot, fabs, sqrt, norm, nstr, lu_solve, conj, arg
 mp.dps = 34
-AL = [mpf(1)/6, mpf(1)/3, mpf(2)/3, mpf(5)/6]
-P = [1, -12, 49, -78, 40]                                         # (D-1)(D-2)(D-4)(D-5)
 ST = {1: [0, 1], 2: [0, 1, 1], 3: [0, 1, 3, 1], 4: [0, 1, 7, 6, 1]}  # D^n = sum S(n,k) psi^k d^k
-C = [[0]*11 for _ in range(5)]
-for k in range(1, 5): C[k][k+6] += ST[4][k]
-for n, c in ((4, P[0]), (3, P[1]), (2, P[2]), (1, P[3])):
-    for k in range(1, n+1): C[k][k] -= c*ST[n][k]
-C[0][0] -= P[4]
-
-def step(c, y, h, N=115):
-    """Taylor step for (f, f', f'', f''') from c to c+h"""
-    sh = [[sum(C[k][m]*comb(m, j)*c**(m-j) for m in range(j, 11) if C[k][m]) for j in range(11)] for k in range(5)]
-    a = [y[k]/factorial(k) for k in range(4)]
-    for n in range(N):
-        s = mpc(0)
-        for k in range(5):
-            for j in range(11):
-                i = n-j+k
-                if n < j or i < 0 or sh[k][j] == 0 or (k == 4 and j == 0): continue
-                ff = 1
-                for q in range(k): ff *= i-q
-                s += sh[k][j]*ff*a[i]
-        a.append(-s/(sh[4][0]*(n+4)*(n+3)*(n+2)*(n+1)))
-    return [sum(a[i]*(factorial(i)//factorial(i-k))*h**(i-k) for i in range(k, len(a))) for k in range(4)]
-
-def series(psi):
-    """the solutions psi^(6 alpha_j) (1 + ...) and three derivatives, |psi| < 1"""
-    out = []
-    for a in AL:
-        c = mpf(1); v = [mpc(0)]*4; n = 0
-        while True:
-            e = int(round(6*a)) + 6*n; t = c*psi**e; ff = mpf(1)
-            for k in range(4): v[k] += t*ff/psi**k; ff *= e-k
-            if fabs(t) < mpf(10)**(-mp.dps-6): break
-            for b in AL: c *= (a+n)/(a-b+n+1)
-            n += 1
-        out.append(v)
-    return out
-
 b0 = mpf('0.3')
-def loop(j):
-    """arc |psi| = 0.3, straight line towards the j-th conifold point, positive circle around it, and back"""
-    w = expj(2*pi*j/6); arc = [b0*expj(2*pi*j/24*k) for k in range(5)] if j else [mpc(b0)]
-    mid = [mpf('0.45')*w, mpf('0.56')*w, mpf('0.65')*w]
-    return arc + mid + [w-mpf('0.35')*w*expj(2*pi*k/12) for k in range(1, 12)] + mid[::-1] + arc[::-1]
-def go(Y, pts):
-    for p, q in zip(pts, pts[1:]):
-        if fabs(q-p) > mpf(10)**-20: Y = [step(p, y, q-p) for y in Y]
-    return Y
-Y0 = series(b0); A0 = matrix(4, 4)
-for j in range(4):
-    for k in range(4): A0[k, j] = Y0[j][k]
-def mono(j):                                                     # f -> f M along the loop
-    Y = go(Y0, loop(j)); B = matrix(4, 4)
-    for i in range(4):
-        for k in range(4): B[k, i] = Y[i][k]
-    return A0**-1*B
 
+class Family:
+    """psi^m D^4 f = prod (D - e) f  for the exponents e in EX, conifold points psi^m = 1"""
+    def __init__(self, m, EX):
+        self.m, self.EX, self.AL = m, EX, [mpf(e)/m for e in EX]
+        P = [1]
+        for e in EX: P = [(P[i] if i < len(P) else 0)-e*(P[i-1] if i else 0) for i in range(len(P)+1)]
+        self.L = m+5; C = [[0]*self.L for _ in range(5)]
+        for k in range(1, 5): C[k][k+m] += ST[4][k]
+        for n, c in ((4, P[0]), (3, P[1]), (2, P[2]), (1, P[3])):
+            for k in range(1, n+1): C[k][k] -= c*ST[n][k]
+        C[0][0] -= P[4]; self.C = C
+        self.Y0 = self.series(b0); self.A0 = matrix(4, 4)
+        for j in range(4):
+            for k in range(4): self.A0[k, j] = self.Y0[j][k]
+
+    def step(self, c, y, h, N=115):
+        """Taylor step for (f, f', f'', f''') from c to c+h"""
+        C, L = self.C, self.L
+        sh = [[sum(C[k][l]*comb(l, j)*c**(l-j) for l in range(j, L) if C[k][l]) for j in range(L)] for k in range(5)]
+        a = [y[k]/factorial(k) for k in range(4)]
+        for n in range(N):
+            s = mpc(0)
+            for k in range(5):
+                for j in range(L):
+                    i = n-j+k
+                    if n < j or i < 0 or sh[k][j] == 0 or (k == 4 and j == 0): continue
+                    ff = 1
+                    for q in range(k): ff *= i-q
+                    s += sh[k][j]*ff*a[i]
+            a.append(-s/(sh[4][0]*(n+4)*(n+3)*(n+2)*(n+1)))
+        return [sum(a[i]*(factorial(i)//factorial(i-k))*h**(i-k) for i in range(k, len(a))) for k in range(4)]
+
+    def series(self, psi):
+        """the solutions psi^e (1 + ...) and three derivatives, |psi| < 1"""
+        out = []
+        for a, e0 in zip(self.AL, self.EX):
+            c = mpf(1); v = [mpc(0)]*4; n = 0
+            while True:
+                e = e0+self.m*n; t = c*psi**e; ff = mpf(1)
+                for k in range(4): v[k] += t*ff/psi**k; ff *= e-k
+                if fabs(t) < mpf(10)**(-mp.dps-6): break
+                for b in self.AL: c *= (a+n)/(a-b+n+1)
+                n += 1
+            out.append(v)
+        return out
+
+    def loop(self, j):
+        """arc |psi| = 0.3, straight line towards the j-th conifold point, positive circle around it, and back"""
+        w = expj(2*pi*j/self.m); arc = [b0*expj(2*pi*j/(4*self.m)*k) for k in range(5)] if j else [mpc(b0)]
+        mid = [mpf('0.45')*w, mpf('0.56')*w, mpf('0.65')*w]
+        return arc + mid + [w-mpf('0.35')*w*expj(2*pi*k/12) for k in range(1, 12)] + mid[::-1] + arc[::-1]
+
+    def go(self, Y, pts):
+        for p, q in zip(pts, pts[1:]):
+            if fabs(q-p) > mpf(10)**-20: Y = [self.step(p, y, q-p) for y in Y]
+        return Y
+
+    def mono(self, j):                                           # f -> f M along the loop
+        Y = self.go(self.Y0, self.loop(j)); B = matrix(4, 4)
+        for i in range(4):
+            for k in range(4): B[k, i] = Y[i][k]
+        return self.A0**-1*B
+
+def winding(f, z, rad=mpf('0.02'), n=48):
+    v = [f(z+rad*expj(2*pi*k/n)) for k in range(n)]
+    return sum(arg(v[(k+1) % n]/v[k]) for k in range(n))/(2*pi)
+
+X6 = Family(6, (1, 2, 4, 5)); AL, Y0, series, loop, go, mono = X6.AL, X6.Y0, X6.series, X6.loop, X6.go, X6.mono
 M = {0: mono(0)}
 Rm = matrix(4, 4)
 for i in range(4): Rm[i, i] = expj(2*pi*AL[i])                   # psi -> exp(2 pi i/6) psi
@@ -116,8 +130,7 @@ assert fabs(direct[0][0])/size < mpf(10)**-18
 print('   same zero by continuing the equation along the whole path, relative size', nstr(fabs(direct[0][0])/size, 3))
 base = nz(sheet(z, I)); assert base > 0 and fabs(nz(Om)/base-1) < mpf(10)**-18
 print('   <Omega, Omega> > 0 and unchanged by the continuation')
-n = 48; rad = mpf('0.02'); v = [sheet(z+rad*expj(2*pi*k/n), W)[0] for k in range(n)]
-wind = sum(arg(v[(k+1) % n]/v[k]) for k in range(n))/(2*pi)
+wind = winding(lambda p: sheet(p, W)[0], z)
 print('   winding number of a0 on |psi - psi*| = 0.02:', nstr(wind, 6)); assert fabs(wind-1) < mpf(10)**-15
 
 # ---- 3. projection exp . p_+ . log : drop the (-2,2) part of the logarithm
@@ -154,4 +167,12 @@ c = mpf('0.6'); val = {}
 for i in range(3): val[tuple(('zb' if l == i else 'z', l) for l in range(3))] = c
 ratio = sqrt(sum(x*x for x in val.values())); assert fabs(ratio-sqrt(3)*c) < mpf(10)**-30 and ratio > 1 > c
 print('4. |phi| = 0.6 on tangent vectors, |i_phi alpha|/|alpha| =', nstr(ratio, 5), 'on (3,0)-forms')
+
+# ---- 5. mirror quintic, base point psi = 0: negative loop around psi_1, then positive loop around psi_0
+X5 = Family(5, (1, 2, 3, 4)); W = X5.mono(0)*X5.mono(1)**-1
+a0 = lambda p: sum(f[0]*W[l, 0] for l, f in enumerate(X5.series(p)))
+z = findroot(a0, mpc('0.36475', '-0.08714')); wind = winding(a0, z)
+d = X5.go(X5.Y0, X5.loop(1)[::-1]+X5.loop(0)[1:]+[z])
+assert fabs(a0(z)) < mpf(10)**-25 and fabs(wind-1) < mpf(10)**-15 and fabs(d[0][0]) < mpf(10)**-20 and fabs(d[1][0]) > 1
+print('5. quintic: a0 = 0 at psi =', nstr(z, 16), ' winding number', nstr(wind, 6))
 print('all checks passed')
