@@ -1,0 +1,239 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Geodesics at infinite distance}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\PP}{\mathbb P}
+\newcommand{\M}{\widehat{\mathcal M}}\DeclareMathOperator{\Li}{Li}\DeclareMathOperator{\im}{Im}\DeclareMathOperator{\re}{Re}
+\title{\color{blueink}\bfseries Geodesics are not unique at infinite distance\\ in moduli space}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={Geodesics are not unique at infinite distance in moduli space},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Raman and Vafa conjecture that two points of a marked moduli space that are asymptotically at infinite distance from its interior are joined by at most one geodesic. We give two kinds of counterexample in four-dimensional $\mathcal N=2$ theories. First, the moduli space is locally a product of vector and hypermultiplet factors. A pair of geodesics near a conifold point in the first factor can be moved to infinite distance in the second. For type IIB string theory on the mirror quintic this refutes the conjecture as stated. Second, the failure is not caused by hypermultiplets. We extend the conifold argument to any number of moduli and show that nonuniqueness occurs near every point of a conifold divisor satisfying mild conditions. Such a divisor can run into a boundary at infinite distance. This happens for type IIA string theory on the complete intersection of bidegrees $(1,1)$ and $(1,4)$ in $\PP^1\times\PP^4$, along the locus where sixteen curves shrink at large volume. The five-dimensional examples of Raman and Vafa, which have no instanton corrections, are not affected.
+\end{abstract}
+
+\section{Results}
+
+The marked moduli space $\M$ parametrizes a theory with a basis of its observables. Raman and Vafa \cite{rv} make two geometric conjectures about it. Conjecture~2 says that two points are joined by at most one geodesic and by exactly one shortest path. Conjecture~2$'$ is the asymptotic form: if two points both lie asymptotically at infinite distance from the interior of $\M$, then at most one geodesic connects them. Conjecture~2 fails near a conifold point \cite{long}. Raman and Vafa note that Conjecture~2$'$ would survive a counterexample near a singular point at finite distance \cite[\S6]{rv}. We show that it does not, because such singular loci are also present at infinite distance.
+
+\begin{theorem}\label{product}
+Let $\M=V\times H$ with a product metric. Suppose $V$ contains two points $p\neq q$ joined by two different geodesics, and $H$ contains points $h_j$ whose distance from a fixed $h_0$ tends to infinity. Then $(p,h_j)$ and $(q,h_j)$ are joined by two different geodesics, and their distance from $V\times B$ tends to infinity for every bounded set $B\subset H$.
+\end{theorem}
+
+\begin{corollary}\label{iib}
+Conjecture~2$'$ fails for type IIB string theory on the mirror quintic.
+\end{corollary}
+
+So for theories of this kind Conjecture~2$'$ is not weaker than part one of Conjecture~2. It implies that statement for each factor whenever the other factor has infinite diameter.
+
+One may ask for a counterexample inside the vector multiplet moduli space. Consider a polarized variation of Hodge structure of Calabi--Yau threefold type on the complement of a divisor in a complex manifold, with Weil--Petersson metric $\partial\bar\partial K$, $e^{-K}=E=i\langle\Omega,\overline\Omega\rangle$. We call a smooth point $c$ of the divisor a \emph{conifold point} if the following hold near $c$, where $C$ is the component through $c$.
+\begin{enumerate}
+\item[(C1)] The monodromy around $C$ is $Tv=v+\varepsilon\langle v,\delta\rangle\delta$ with $\varepsilon\ne0$, $\delta\neq0$.
+\item[(C2)] For a holomorphic frame $\Omega$ whose single-valued part is nonzero on $C$, the period $t=\langle\Omega,\delta\rangle$ vanishes on $C$ to first order.
+\item[(C3)] $E$ has a positive limit at $c$, the metric is positive definite near $c$ off $C$, and its limit on the tangent space of $C$ is positive definite.
+\end{enumerate}
+
+\begin{theorem}\label{local}
+Every neighborhood of a conifold point $c$ contains points $p,q\notin C$ joined, inside the neighborhood, by two different geodesics avoiding $C$. The two geodesics are homotopic with fixed end points in the complement of $C$, so they join the same two points of $\M$.
+\end{theorem}
+
+\begin{theorem}\label{iia}
+Let $X$ be a smooth complete intersection of bidegrees $(1,1)$ and $(1,4)$ in $\PP^1\times\PP^4$, with complexified K\"ahler moduli $(t_1,t_2)$. In the vector multiplet moduli space of type IIA string theory on $X$ there are points $p_j,q_j$, each pair joined by two different geodesics in $\M$, that converge to a boundary point $p_\infty$ which every path of finite length fails to reach. More precisely, $p_\infty$ has a neighborhood $W$ such that for each compact $K\subset W$ in the moduli space, the length of a path in $W$ from $K$ to $p_j$ or $q_j$ tends to infinity.
+\end{theorem}
+
+The limit is $\im t_2\to\infty$ with $t_1\to0$, where sixteen rational curves shrink. Theorem~\ref{iia} controls paths that stay near $p_\infty$. We do not exclude shorter routes that pass through other infinite-distance limits. Theorem~\ref{product} has no such restriction.
+
+\paragraph{Relation to the earlier evidence.} The asymptotic examples in \cite[\S5, App.~C]{rv} use a cubic prepotential. They study nearby geodesics along paths that run into a locus of divergent curvature. At a flop wall the instanton term $\Li_3(e^{2\pi it_1})$ is of order one however large $\im t_2$ is. It produces the logarithm that bends geodesics. In five dimensions these instantons are absent, and we make no claim there. For infinite distance in the hypermultiplet direction the authors use the overall volume themselves \cite[footnote~11]{rv}.
+
+\section{The product}
+
+\begin{proof}[Proof of Theorem~\ref{product}]
+If $\gamma$ is a geodesic in $V$, then $(\gamma,h_j)$ is a geodesic of the product. The projection to $H$ does not increase lengths, so the distance from $(p,h_j)$ to $V\times B$ is at least the distance from $h_j$ to $B$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{iib}]
+The scalars of a four-dimensional $\mathcal N=2$ supergravity with neutral hypermultiplets take values locally in a product of a special K\"ahler and a quaternionic K\"ahler manifold, and the marked moduli space is a cover of it. The complex structure factor contains two points joined by two geodesics \cite[Thm.~1(a), Cor.~3]{long}. These lie near the conifold point but not at it, so no charged hypermultiplet is massless there. The hypermultiplet factor contains the four-dimensional dilaton $\phi$. At weak coupling the metric is the tree-level one up to terms that vanish with the coupling. It is bounded below by a positive multiple of $d\phi^2$, so weak coupling is at infinite distance.
+\end{proof}
+
+\section{Conifold divisors with any number of moduli}
+
+\subsection{Normal form of the metric}
+
+Let $m=\dim C$. By (C2), $z=t$ is a coordinate transverse to $C$. Choose coordinates $\zeta\in\C^m$ along $C$ vanishing at $c$. The section $A=\Omega-\frac{\varepsilon z\log z}{2\pi i}\delta$ is single-valued and holomorphic, and
+\begin{equation}\label{E}
+ E=E_0(z,\zeta)+\kappa\abs z^2\log\abs z,\qquad \kappa=-\varepsilon/\pi,
+\end{equation}
+with $E_0=i\langle A,\overline A\rangle$ real analytic and $E_0(0,0)>0$. The metric is $g_{i\bar\jmath}=-E_{i\bar\jmath}/E+E_iE_{\bar\jmath}/E^2$. Since the logarithmic term in \eqref{E} does not contain $\zeta$, the only unbounded coefficient is
+\[
+ g_{z\bar z}=\frac{\kappa}{E}\log\frac1{\abs z}+O(1),
+\]
+and the other coefficients have limits at $c$, with first derivatives $O(\log\frac1{\abs z})$. Positivity gives $\kappa>0$. Put $a^2=\kappa/E(c)$. The limit $h$ of $(g_{\zeta_i\bar\zeta_j})$ is positive definite by (C3). A linear substitution $\zeta\mapsto\zeta+zv$ removes the limits of the mixed coefficients $g_{z\bar\zeta_j}$ and changes $g_{z\bar z}$ by a bounded term. A linear change of $\zeta$ then makes $h$ the identity. Neither changes $z$. Let $b$ be the limit at $c$ of $a^{-2}g_{z\bar z}-\log\frac1{\abs z}$ along $\zeta=0$.
+
+Take $\rho>0$ small, $L=\log\frac1\rho+b$, $\eta=1/L$, and scale
+\[
+ z=\rho w,\qquad \zeta=a\rho\sqrt L\,y .
+\]
+\begin{lemma}\label{normal}
+On $\{\eta^5\le\abs w\le4,\ \abs y\le4\}$ and for small $\rho$,
+\[
+ \frac{g}{a^2\rho^2L}=G_0+R,\qquad G_0=\Bigl(1+\eta\log\frac1{\abs w}\Bigr)\abs{dw}^2+\abs{dy}^2,\qquad \abs R+\abs w\,\abs{\nabla R}\le\rho^{1/2}.
+\]
+\end{lemma}
+\begin{proof}
+In this region $\abs z+\abs\zeta\le C\rho\sqrt L$ and $\log(1/\abs z)\le 2L$. Each coefficient differs from its model value by $O(\rho L^{C})$, by the bounds on first derivatives. The coefficient $\frac\kappa E\log\frac1{\abs z}$ differs from $a^2\log\frac1{\abs z}$ by $O((\abs z+\abs\zeta)\log\frac1{\abs z})$. Derivatives in $w$ and $y$ carry a factor $\rho$ or $\rho\sqrt L$. As $\rho=e^{b-1/\eta}$ is smaller than any power of $\eta$, the claim follows.
+\end{proof}
+
+\subsection{The model}
+
+Consider first the plane with metric $(1+\eta\log\frac1{\abs w})\abs{dw}^2$. A geodesic starts at $w=1$ into the unit disc at angle $\alpha>0$ from the inward radius. It leaves the disc once, after a total change $\Theta_0(\alpha)$ of $\arg w$. Let $\Lambda=1+\eta\log\frac1{\abs w}$, let $\varphi$ be the direction of the tangent, and let $\theta=\arg w$. As in \cite[\S2]{long}, in terms of Euclidean arclength $s$,
+\begin{equation}\label{model}
+ d\varphi=\frac{\eta}{2\Lambda}\,d\theta,\qquad J=\sqrt\Lambda\,\abs w^2\theta'\ \text{is constant},\qquad \Theta_0=\pi-2\alpha+\int\frac{\eta}{2\Lambda}\,d\theta,\qquad (\abs w^2)''\ge1 .
+\end{equation}
+The first two are the geodesic equation and rotational symmetry. The third compares the starting and exit angles, which are equal because $J=\sin\alpha$ at both ends.
+
+\begin{lemma}\label{three}
+As $\eta\to0$, with $\lambda=\eta^2\log\frac1\eta$,
+\[
+ \Theta_0(\eta^4)\le\pi+\frac{\pi\eta}2-\frac{3\pi}2\lambda+O(\eta^2),\quad
+ \Theta_0(\eta^2)\ge\pi+\frac{\pi\eta}2-\pi\lambda+O(\eta^2),\quad
+ \Theta_0(\pi\eta)\le\pi-\frac{3\pi\eta}2+O(\eta^2).
+\]
+\end{lemma}
+\begin{proof}
+On $\abs w\le1$ we have $\frac\eta{2\Lambda}\le\frac\eta2$, which gives $\Theta_0\le(\pi-2\alpha)/(1-\frac\eta2)$ and the last bound. Let $r_0$ be the minimal radius, so $r_0\sqrt{\Lambda(r_0)}=\sin\alpha$. For $\alpha=\eta^2$ this gives $r_0\ge\frac12\eta^2$, so $\frac{\eta}{2\Lambda}\ge\frac\eta2(1-2\eta\log\frac1\eta)-O(\eta^2)$ along the path. Since $\int d\theta\ge\pi-2\eta^2$, the second bound follows. For $\alpha=\eta^4$ we have $r_0\le2\eta^4$. The last relation in \eqref{model} gives $\abs w\ge\abs{s-s_0}/\sqrt2$, where $s_0$ is the closest point, and $\theta'\le J/\abs w^2$ with $J\le2r_0$. So the part of the path with $\abs w\ge r_0/\eta$ sweeps an angle $O(\eta)$. On the rest $\log\frac1{\abs w}\ge\log\frac\eta{r_0}\ge3\log\frac1\eta-\log2$. Hence $\int\frac{\eta}{2\Lambda}d\theta\le\frac\eta2(1-3\eta\log\frac1\eta)\Theta_0+O(\eta^2)$, which gives the first bound.
+\end{proof}
+
+Put $\theta_\eta=\pi+\frac{\pi\eta}2-\frac{5\pi}4\lambda$. By Lemma~\ref{three}, for small $\eta$,
+\begin{equation}\label{signs}
+ \Theta_0(\eta^4)<\theta_\eta-\tfrac{\pi}{8}\lambda,\qquad \Theta_0(\eta^2)>\theta_\eta+\tfrac{\pi}{8}\lambda,\qquad \Theta_0(\pi\eta)<\theta_\eta-\tfrac{\pi}{8}\lambda .
+\end{equation}
+
+Now consider $G_0$. Its geodesics are pairs of a geodesic in the $w$-plane and a straight line in $y$. Let $\Phi_0(\alpha,v)$ record $(\Theta_0,y)$ at the exit from $\abs w<1$, for the geodesic from $(w,y)=(1,0)$ with starting angle $\alpha$ in the $w$-plane and constant velocity $v=dy/d\tau\in\R^{2m}$, where $\tau$ is arclength of the $w$-component. Then
+\begin{equation}\label{phi}
+ \Phi_0(\alpha,v)=(\Theta_0(\alpha),\ \ell(\alpha)v),\qquad 1\le\ell(\alpha)\le4,
+\end{equation}
+where $\ell(\alpha)$ is the length of the $w$-component, for $\eta^4\le\alpha\le\pi\eta$.
+
+\subsection{Stability}
+
+\begin{lemma}\label{stab}
+Let $\Phi$ be the map defined like $\Phi_0$ with the metric $G_0+R$. For small $\rho$ it is defined and continuous on $\eta^4\le\alpha\le\pi\eta$, $\abs v\le\frac12$, and $\abs{\Phi-\Phi_0}\le\rho^{1/3}$.
+\end{lemma}
+\begin{proof}
+On this range the model geodesics satisfy $\abs w\ge\frac12\eta^4$ and $\abs y\le2$. Cover the path by dyadic annuli $\abs w\sim2^{-k}$, with $k\le C\log\frac1\eta$. In each, substitute $w=2^{-k}w'$ and $y=y_*+2^{-k}y'$ and divide the metric by $2^{-2k}$. The model becomes $(1+\eta(k\log2+\log\frac1{\abs{w'}}))\abs{dw'}^2+\abs{dy'}^2$, whose coefficients and their derivatives are bounded uniformly in $k$ and $\eta$. By Lemma~\ref{normal} the perturbation is $O(\rho^{1/2})$ in $C^1$ in these coordinates. A geodesic crosses each annulus in at most two intervals of bounded rescaled length, by convexity of $\abs w^2$. So on each interval the difference of initial data is multiplied by at most a constant $C$ and increased by at most $C\rho^{1/2}$. After $O(\log\frac1\eta)$ intervals the total error is at most $\eta^{-C}\rho^{1/2}\le\rho^{1/3}$. The exit from $\abs w<1$ is transversal, with a bound independent of $\rho$, so the exit data obey the same estimate.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{local}]
+Let $\sigma=1/(8\sqrt{2m+1})$ and consider the two boxes
+\[
+ Q_1=[\eta^4,\eta^2]\times[-\sigma,\sigma]^{2m},\qquad Q_2=[\eta^2,\pi\eta]\times[-\sigma,\sigma]^{2m}.
+\]
+Write $\Phi-(\theta_\eta,0)=(\Phi^\theta,\Phi^1,\dots,\Phi^{2m})$. By \eqref{signs} and Lemma~\ref{stab}, $\Phi^\theta$ has opposite signs on the two faces of $Q_1$ where $\alpha$ is extremal, and likewise for $Q_2$, because $\rho^{1/3}$ is much smaller than $\lambda$. By \eqref{phi}, $\Phi^i$ has the sign of $v_i$ on the faces $v_i=\pm\sigma$, because $\ell\sigma\ge\sigma>\rho^{1/3}$. The Poincar\'e--Miranda theorem gives a zero of $\Phi-(\theta_\eta,0)$ in each box. On the common face $\alpha=\eta^2$ there is no zero, so the two zeros have different $\alpha$.
+
+These are two geodesics from $p=(z,\zeta)=(\rho,0)$ to $q=(\rho e^{i\theta_\eta},0)$ with different initial directions. Both avoid $C$, and on both $\arg z$ changes by the same amount $\theta_\eta$. Near $c$ the complement of $C$ has fundamental group $\mathbb Z$, detected by $\arg z$, so they are homotopic. They lift to geodesics in $\M$ with the same end points. As $\rho\to0$ they shrink to $c$.
+\end{proof}
+
+For $m=0$ this is the first part of the theorem in \cite{long}, for one value of $\theta$.
+
+\section{A conifold divisor reaching infinite distance}
+
+Let $X\subset\PP^1\times\PP^4$ be as in Theorem~\ref{iia}, with hyperplane classes $J_1,J_2$. Then
+\[
+ J_2^3=5,\qquad J_1J_2^2=4,\qquad J_1^2=0,\qquad h^{1,1}=2,\qquad \chi=-168 .
+\]
+The map to $\PP^4$ contracts sixteen curves of class $(1,0)$ to the nodes of a quintic $\ell_1f_1=\ell_2f_2$ with $\deg\ell_i=1$, $\deg f_i=4$. This is the classical conifold transition to the quintic \cite{gms}. Write $q_i=e^{2\pi it_i}$.
+
+\begin{lemma}\label{pre}
+Near $(q_1,q_2)=(1,0)$ the prepotential is
+\begin{equation}\label{F}
+ F=-\tfrac16(5t_2^3+12t_1t_2^2)+\text{\normalfont const}-\frac{i}{8\pi^3}\Bigl(16\Li_3(q_1)+f(q_1,q_2)\Bigr),
+\end{equation}
+up to a real quadratic polynomial, where $f$ is holomorphic at $(1,0)$ and vanishes for $q_2=0$.
+\end{lemma}
+\begin{proof}
+The mirror periods are governed by the series $\sum\frac{(n_1+4n_2)!\,(n_1+n_2)!}{n_1!^2\,n_2!^5}z_1^{n_1}z_2^{n_2}$ \cite{hkty}. Put $u=1-z_1$ and $x=z_2/u^5$. Euler's transformation gives
+\[
+ \sum_n\frac{(n+4N)!\,(n+N)!}{n!^2}z_1^n=\frac{(4N)!\,N!\;{}_2F_1(-4N,-N;1;z_1)}{u^{1+5N}},
+\]
+with a polynomial numerator equal to $(5N)!$ at $u=0$. So $u$ times the fundamental period is holomorphic at $(u,x)=(0,0)$, with value $1$ there, and restricts to the quintic period $\sum\frac{(5N)!}{N!^5}x^N$ at $u=0$. The principal discriminant has the parametrization
+\[
+ u=\frac{\lambda(4\lambda+5)}{(1+\lambda)(1+4\lambda)},\qquad x=\frac{(1+\lambda)^4(1+4\lambda)}{(5+4\lambda)^5} .
+\]
+As $u\to0$, $x$ tends to $5^{-5}$ or $\infty$, and as $x\to0$, $u\to\infty$. Hence near $(0,0)$ the periods are singular only along $ux=0$.
+
+At $x=0$ the mirror map is $q_1=1-u$ and $q_2=x$ to leading order, since $\sum_n z_1^n=1/u$ and the logarithmic derivative of the coefficients gives the factor $u^{-5}$. So $(q_1,q_2)$ are coordinates near $(u,x)=(0,0)$. The terms of $F$ of degree $0$ in $q_2$ come from curves contracted by $J_2$. These are the sixteen isolated curves and their multiple covers, which contribute $16\Li_3(q_1)$. For each $k\ge1$ the coefficient of $q_2^k$ is a polynomial in $q_1$. Indeed the invariants of classes that are not multiples of $(1,0)$ agree with those of the flop of the sixteen curves \cite{lr}, and only finitely many classes with $J_2\cdot\beta=k$ are effective both on $X$ and on the flop. The function $f$ is defined by the periods for $0<\abs u<\epsilon$, $0<\abs x<\epsilon$. Its expansion at $x=0$ has coefficients that are single-valued and holomorphic at $u=0$. So $f$ is single-valued, extends across $x=0$, and has no negative powers of $u$ in its Laurent expansion. It is therefore holomorphic at $(0,0)$.
+\end{proof}
+
+The computed invariants support this. For $J_2$-degree $0$, $1$ and $2$ the genus-zero invariants, listed by $J_1$-degree starting from $0$, are
+\[
+\begin{aligned}
+\text{degree }0:\quad&\text{--},\,16;\\
+\text{degree }1:\quad&640,\,2144,\,120,\,-32,\,3;\\
+\text{degree }2:\quad&10032,\,231888,\,356368,\,14608,\,-4920,\,1680,\,-480,\,80,\,-6 .
+\end{aligned}
+\]
+All further entries computed, up to $J_1$-degree nine, vanish. The last two rows sum to $2875$ and $609250$, the invariants of the quintic.
+
+\begin{lemma}\label{con}
+For $\im t_2$ large, the points $(t_1,t_2)=(0,t_2)$ are conifold points with $\abs\varepsilon=16$.
+\end{lemma}
+\begin{proof}
+In the frame $(1,t_i,\partial_iF,2F-t_i\partial_iF)$ only $\partial_1F$ and $2F-t_i\partial_iF$ are multivalued near $t_1=0$. Since $\Li_2(e^x)=\frac{\pi^2}6-x\log(-x)+\cdots$, the monodromy adds $\pm16t_1$ to $\partial_1F$ and fixes $1,t_1,t_2,\partial_2F$. It also fixes $2F-t_i\partial_iF$, where the changes $\pm16t_1^2$ cancel. This is (C1) with $\langle\Omega,\delta\rangle=t_1$ up to sign, which gives (C2). At $t_1=0$ equation \eqref{F} gives $E=\frac{20}3Y^3+O(1)$ with $Y=\im t_2$. So $E>0$, and the limiting metric along the locus is $\frac{3}{4Y^2}(1+o(1))\abs{dt_2}^2$. Finally $g_{1\bar1}=\frac{16}{\pi E}\log\frac1{\abs{t_1}}+O(1)$ while $g_{1\bar2}$ stays bounded, so the metric is positive definite near the locus. This is (C3).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{iia}]
+Let $p_\infty$ be the point $(u,x)=(0,0)$, a transversal crossing of the conifold divisor $\{u=0\}$ and the divisor $\{x=0\}$. The monodromy logarithm around $x=0$ acts as multiplication by $J_2$ on the even cohomology of $X$, up to filtration. Its cube is nonzero because $J_2^3=5$. Let $N$ be the sum of the two monodromy logarithms and let $a_0$ span the limiting $F^3$. The divisor $x=0$ is of type IV, and the type cannot decrease at the crossing, so $N^3a_0\ne0$. Monnee's theorem \cite[Thms.~1.1, 3.1]{mon} says that every path approaching $p_\infty$ has infinite length. His proof gives more. There is a monodromy-invariant charge $v$ and a constant $C_0$ such that on a neighborhood $W$ the normalized mass $M_v=\abs{\langle v,\Omega\rangle}e^{K/2}$ tends to $0$ at $p_\infty$, and
+\[
+ \text{length}(\gamma)\ge\frac1{C_0}\left|\log\frac{M_v(\gamma(1))}{M_v(\gamma(0))}\right|\qquad\text{for paths }\gamma\text{ in }W .
+\]
+Choose $c_j\in\{u=0\}$ with $c_j\to p_\infty$, and by Theorem~\ref{local} and Lemma~\ref{con} choose $p_j,q_j$ so close to $c_j$ that $p_j,q_j\to p_\infty$. On a compact set $K$ the function $M_v$ is bounded below, and $M_v(p_j),M_v(q_j)\to0$. This gives the last statement. Points of $\M$ are distinguished by a marking on which the conifold monodromy acts with infinite order, and the two geodesics of Theorem~\ref{local} have the same lift of end points.
+\end{proof}
+
+By Theorem~\ref{local} both geodesics from $p_j$ to $q_j$ can be kept as close to $c_j$ as desired. The whole configuration, and not only its end points, moves to $p_\infty$.
+
+\section{Numerical check}
+
+The program \texttt{two\_moduli.py} integrates geodesics of the full metric on the $(t_1,t_2)$ space from \eqref{F}, with $f$ truncated at first order in $q_2$. It uses the coordinate $\log t_1$, so sheets are kept apart. Table~\ref{tab} lists pairs of geodesics from $(\rho,iY)$ to $(\rho e^{i\theta},iY)$ with $\rho=10^{-3}$. In each pair the end points agree to the accuracy of the integration, and the starting angles $\alpha$ from the inward direction differ. The fitted coefficient of $\log(1/\abs{t_1})$ agrees with $16/(\pi E)$ to all printed digits. These are floating-point illustrations and are not used in the proofs.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{ccclll}\toprule
+$Y$ & $L$ & $\theta-\pi$ & starting angle $\alpha$ & length & $\min\lvert t_1\rvert/\rho$\\\midrule
+2 & 7.58 & 0.10647 & $2.236\cdot10^{-2}$ & $1.8884171\cdot10^{-3}$ & $1.77\cdot10^{-2}$\\
+ & &  & $7.725\cdot10^{-4}$ & $1.8885993\cdot10^{-3}$ & $2.00\cdot10^{-4}$\\
+10 & 17.64 & 0.06140 & $5.401\cdot10^{-3}$ & $2.7577532\cdot10^{-4}$ & $4.67\cdot10^{-3}$\\
+ & &  & $2.079\cdot10^{-4}$ & $2.7577661\cdot10^{-4}$ & $1.07\cdot10^{-4}$\\
+30 & 42.77 & 0.03045 & $9.737\cdot10^{-4}$ & $8.4176627\cdot10^{-5}$ & $8.83\cdot10^{-4}$\\
+ & &  & $7.616\cdot10^{-5}$ & $8.4176636\cdot10^{-5}$ & $4.90\cdot10^{-5}$\\
+\bottomrule\end{tabular}
+\caption{Two geodesics with the same end points on the same sheet, in the two-modulus Weil--Petersson metric.}\label{tab}
+\end{table}
+
+\begin{remark}
+A corrected asymptotic statement for $\mathcal N=2$ theories in four dimensions must at least exclude neighborhoods of conifold divisors, by Theorem~\ref{local}, and pairs whose separation lies in a factor that stays in the interior, by Theorem~\ref{product}. We do not know whether such a statement holds. Theories with more supersymmetry, where the moduli space is locally symmetric, and the contractibility conjecture are not affected.
+\end{remark}
+
+\paragraph{Prior work.} Positive curvature that diverges at infinite distance, tied to field theory sectors decoupling from gravity, was found in \cite{mmw}. A targeted search on 27 December 2026 found no earlier counterexample to Conjecture~2$'$. It was not exhaustive.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the programs, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft. The paper relies on \cite{long}, which has the same status, for Corollary~\ref{iib} and for equation \eqref{model}.
+
+\begin{thebibliography}{9}\small
+\bibitem{gms} B. R. Greene, D. R. Morrison and A. Strominger, \emph{Black hole condensation and the unification of string vacua}, Nucl. Phys. B \textbf{451} (1995), 109--120, \ax{hep-th/9504145}.
+\bibitem{hkty} S. Hosono, A. Klemm, S. Theisen and S.-T. Yau, \emph{Mirror symmetry, mirror map and applications to complete intersection Calabi--Yau spaces}, Nucl. Phys. B \textbf{433} (1995), 501--552, \ax{hep-th/9406055}.
+\bibitem{lr} A.-M. Li and Y. Ruan, \emph{Symplectic surgery and Gromov--Witten invariants of Calabi--Yau 3-folds}, Invent. Math. \textbf{145} (2001), 151--218, \ax{math/9803036}.
+\bibitem{long} C. D. Long, \emph{Geodesics and shortest paths are not unique near a conifold point}, draft (27 December 2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/conifold-geodesics.pdf}{long-mathematics/swampland-conjectures}.
+\bibitem{mmw} F. Marchesano, L. Melotti and M. Wiesner, \emph{Asymptotic curvature divergences and non-gravitational theories}, J. High Energy Phys. \textbf{02} (2025), 151, \ax{2409.02991}.
+\bibitem{mon} J. Monnee, \emph{No shortcuts to infinity: Weil--Petersson distance in Calabi--Yau complex structure moduli space}, preprint (2026), \ax{2610.00470v1}.
+\bibitem{rv} S. Raman and C. Vafa, \emph{Swampland and the geometry of marked moduli spaces}, preprint (2024), \ax{2405.11611v3}.
+\end{thebibliography}
+\end{document}

@@ -8,7 +8,7 @@
 
 [Raman and Vafa](https://arxiv.org/abs/2405.11611v3) state two parts of Conjecture 2: at most one geodesic between two marked points, and exactly one shortest path, which may pass through singular points at finite distance. Their section 6.1 offers the conifold point of the mirror quintic as evidence. The draft proves that both parts fail there. The double points are on one sheet of the infinite cover, so a finer marking does not remove them.
 
-Conjecture 1 (contractibility, G08) and Conjecture 2′ (asymptotic regions, G09) are unaffected.
+Conjecture 1 (contractibility, G08) is unaffected. Conjecture 2′ (asymptotic regions) is treated in the [G09 audit](../g09/README.md).
 
 ## Points to check first
 

@@ -121,7 +121,11 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 
 [Raman and Vafa's Conjecture 2](https://arxiv.org/abs/2405.11611v3) asserts at most one geodesic, and exactly one shortest path, between two points of a marked moduli space. Both parts fail near a conifold point of a one-parameter Calabi–Yau family when the vanishing period has a simple zero. The mirror quintic is an example. Put $L=\log(1/\rho)+b(0)$ for two points at coordinate distance $\rho$. For separation angles between $\pi$ and about $\pi+\pi/(2L)$ there are two geodesics on the same sheet of the infinite cover. At one angle $\theta_1>\pi$ a smooth geodesic and the path through the conifold point are both shortest.
 
-The proof writes the geodesic equation as turning equal to $h\,d\theta$ with $h\simeq1/(2\log(1/|z|))$. The conjugate points that result also contradict [Cecotti's sub-conjecture](https://arxiv.org/abs/2407.09866v1) that all Weil–Petersson geodesics on these spaces are stable. Contractibility (G08) and the asymptotic statement (G09) are not affected. External review is pending.
+The proof writes the geodesic equation as turning equal to $h\,d\theta$ with $h\simeq1/(2\log(1/|z|))$. The conjugate points that result also contradict [Cecotti's sub-conjecture](https://arxiv.org/abs/2407.09866v1) that all Weil–Petersson geodesics on these spaces are stable. Contractibility (G08) is not affected. External review is pending.
+
+**G09 · Disproved here (draft).** [PDF](papers/infinite-distance-geodesics.pdf) · [TeX](papers/infinite-distance-geodesics.tex) · [Audit](research/g09/README.md) · [Curve counts](research/g09/curve_counts.py) · [Two-modulus geodesics](research/g09/two_moduli.py) · [Catalog entry G09](#g09)
+
+The asymptotic Conjecture 2′ asks for uniqueness only between points at infinite distance from the interior. The four-dimensional moduli space is locally a product, so the G10 pair can be moved to weak coupling in the hypermultiplet factor. This gives a counterexample for type IIB on the mirror quintic. A second result works inside the vector multiplet space. Near every conifold divisor with any number of moduli, under explicit nondegeneracy conditions, there are pairs of points with two homotopic geodesics. For type IIA on the complete intersection of bidegrees $(1,1),(1,4)$ in $\mathbb P^1\times\mathbb P^4$, the locus where sixteen curves shrink runs into large volume, and such pairs converge to a boundary point at infinite distance by [Monnee's criterion](https://arxiv.org/abs/2610.00470v1). For this family the bound covers paths near the limit point. Five-dimensional examples and theories with more supersymmetry are not affected.
 
 ### Graviphoton theta for rigid Calabi–Yau threefolds
 
@@ -327,11 +331,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 72 |
+| Unsolved | 71 |
 | Debated | 37 |
 | Partial | 36 |
 | Disproved | 6 |
-| Disproved here (draft) | 5 |
+| Disproved here (draft) | 6 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -411,7 +415,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="g06"></a>G06 | [Asymptotic negative curvature (OV 3)](https://arxiv.org/abs/2405.11611v3) | **Disproved** | 8/9/7 | The physical scalar curvature was expected to be negative near infinity in dimension above one. Calabi–Yau examples have positive divergence. |
 | <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/2405.11611v3) | **Debated** | 7/8/6 | A nontrivial loop class should not attain a positive minimum length in the intended physical space. |
 | <a name="g08"></a>G08 | [Contractible marked moduli](https://arxiv.org/abs/2405.11611v3) | **Partial** | 9/9/5 | Marking all observables should give a contractible parameter space. *The cited cases include marked torus moduli.* |
-| <a name="g09"></a>G09 | [Asymptotic geodesic uniqueness](https://arxiv.org/abs/2405.11611v3) | **Unsolved** | 8/8/5 | In the marked asymptotic region two points admit at most one geodesic in the formulation of Conjecture 2′. |
+| <a name="g09"></a>G09 | [Asymptotic geodesic uniqueness](https://arxiv.org/abs/2405.11611v3) | **Disproved here (draft)** | 8/8/5 | Raman and Vafa conjecture (2′) that two marked points asymptotically at infinite distance from the interior are joined by at most one geodesic. A pair near the conifold point of the mirror quintic, moved to infinite distance in the hypermultiplet factor, is a counterexample. A second family lies inside a two-parameter vector multiplet space, where a flop locus of sixteen curves runs into large volume. [Proof](papers/infinite-distance-geodesics.pdf) · [Audit and checks](research/g09/README.md) |
 | <a name="g10"></a>G10 | [Unique shortest path](https://arxiv.org/abs/2405.11611v3) | **Disproved here (draft)** | 9/8/5 | Raman and Vafa conjecture at most one geodesic and exactly one shortest path between any two marked points, allowing passage through finite-distance singularities. Both parts fail near the conifold point of the mirror quintic: on one sheet of the marked cover, points separated by an angle slightly above π are joined by two geodesics, and at one such angle a smooth geodesic ties with the path through the conifold point. [Proof](papers/conifold-geodesics.pdf) · [Audit and checks](research/g10/README.md) |
 | <a name="g11"></a>G11 | [Finitely many massless fields](https://arxiv.org/abs/2509.02632v1) | **Partial** | 9/8/5 | A fixed gravitational effective theory at a regular point has finitely many independent massless fields. *Controlled compactifications with finite cohomology give restricted examples.* |
 | <a name="g12"></a>G12 | [Uniform spectrum bounds](https://arxiv.org/abs/2507.20949v1) | **Partial** | 10/9/5 | For a fixed dimension and supersymmetry class, massless field counts should be bounded across theories. Six-dimensional arguments use extra inputs. *See L03 for two different sets of six-dimensional inputs.* |
