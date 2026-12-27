@@ -131,6 +131,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 
 The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a bound $g\le Ck^{-\alpha}$ with $C$ independent of $N$ is not excluded. A version for at least one $U(1)$ in each theory is not affected. External review is pending.
 
+### Towers and the scalar weak gravity conjecture
+
+**D05 · Partial (draft).** [PDF](papers/tower-scalar.pdf) · [TeX](papers/tower-scalar.tex) · [Audit](research/d05/README.md) · [Checks](research/d05/verify_d05.py) · [Catalog entry D05](#d05)
+
+[Etheredge](https://arxiv.org/abs/2308.01331v1) proposes that at every point of moduli space the closed convex hull of the vectors $-\nabla\log m$ of all towers contains the ball of radius $1/\sqrt{d-2}$. For M-theory on any Calabi–Yau threefold this holds in the vector multiplet directions, with towers of M2-branes on holomorphic curves. If no tower has slope above $s$ in the direction $v$, then $D=v+st$ is pseudo-effective and $t\cdot D\cdot E\ge0$ for all effective $E$. Taking $E=D$ gives $s^2\ge|v|^2/3$. The radius $1/\sqrt3$ is attained at every point of the Kähler cone of a K3 or abelian fibration. The note also proves, within one Kähler cone, that two emergent string boundaries always bound a decompactification face, and it treats strings in six dimensions.
+
+Hypermultiplet directions and quantum BPS indices are not covered. The statement is pointwise and does not follow one tower along a geodesic. Other compactifications remain open. External review is pending in [issue #45](https://github.com/long-mathematics/swampland-conjectures/issues/45).
+
 ### Domain walls and scale separation
 
 **A03 · Disproved here (draft).** [PDF](papers/domain-wall-symmetry.pdf) · [TeX](papers/domain-wall-symmetry.tex) · [Audit](research/a03/README.md) · [Checks](research/a03/verify_a03.py) · [Catalog entry A03](#a03)

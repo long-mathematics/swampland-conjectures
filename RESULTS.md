@@ -131,6 +131,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 
 The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a bound $g\le Ck^{-\alpha}$ with $C$ independent of $N$ is not excluded. A version for at least one $U(1)$ in each theory is not affected. External review is pending.
 
+### Towers and the scalar weak gravity conjecture
+
+**D05 · Partial (draft).** [PDF](papers/tower-scalar.pdf) · [TeX](papers/tower-scalar.tex) · [Audit](research/d05/README.md) · [Checks](research/d05/verify_d05.py) · [Catalog entry D05](#d05)
+
+[Etheredge](https://arxiv.org/abs/2308.01331v1) proposes that at every point of moduli space the closed convex hull of the vectors $-\nabla\log m$ of all towers contains the ball of radius $1/\sqrt{d-2}$. For M-theory on any Calabi–Yau threefold this holds in the vector multiplet directions, with towers of M2-branes on holomorphic curves. If no tower has slope above $s$ in the direction $v$, then $D=v+st$ is pseudo-effective and $t\cdot D\cdot E\ge0$ for all effective $E$. Taking $E=D$ gives $s^2\ge|v|^2/3$. The radius $1/\sqrt3$ is attained at every point of the Kähler cone of a K3 or abelian fibration. The note also proves, within one Kähler cone, that two emergent string boundaries always bound a decompactification face, and it treats strings in six dimensions.
+
+Hypermultiplet directions and quantum BPS indices are not covered. The statement is pointwise and does not follow one tower along a geodesic. Other compactifications remain open. External review is pending in [issue #45](https://github.com/long-mathematics/swampland-conjectures/issues/45).
+
 ### Domain walls and scale separation
 
 **A03 · Disproved here (draft).** [PDF](papers/domain-wall-symmetry.pdf) · [TeX](papers/domain-wall-symmetry.tex) · [Audit](research/a03/README.md) · [Checks](research/a03/verify_a03.py) · [Catalog entry A03](#a03)
@@ -383,9 +391,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 65 |
+| Unsolved | 64 |
 | Debated | 37 |
-| Partial | 39 |
+| Partial | 40 |
 | Disproved | 6 |
 | Disproved here (draft) | 8 |
 | Proved here (draft) | 1 |
@@ -493,7 +501,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d02"></a>D02 | [Refined distance conjecture](https://arxiv.org/abs/2108.00021v2) | **Debated** | 9/8/5 | Exponential lightening becomes effective within order-one Planck distance. A large prefactor can postpone a light tower. |
 | <a name="d03"></a>D03 | [Sharpened distance conjecture](https://arxiv.org/abs/2004.10768v2) | **Partial** | 10/9/6 | Along each qualifying asymptotic geodesic in d dimensions a tower has decay rate at least 1/√(d−2) in canonical units. *Examples and asymptotic bounds depend on the tower and normalization.* |
 | <a name="d04"></a>D04 | [Convex hull distance conjecture](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 9/9/7 | Projected tower gradients must cover the required set of asymptotic directions, constraining curved scalar trajectories. |
-| <a name="d05"></a>D05 | [Tower scalar WGC](https://arxiv.org/abs/2308.01331v1) | **Unsolved** | 9/9/7 | At each point the convex hull of negative log-mass gradients of towers contains a ball of radius 1/√(d−2). |
+| <a name="d05"></a>D05 | [Tower scalar WGC](https://arxiv.org/abs/2308.01331v1) | **Partial** | 9/9/7 | At each point the closed convex hull of negative log-mass gradients of towers contains the ball of radius 1/√(d−2). This holds in the vector multiplet directions for M-theory on every Calabi–Yau threefold, with M2-branes on holomorphic curves, and the radius is attained for K3 and abelian fibrations. *Proved in the vector multiplet directions of M-theory on Calabi–Yau threefolds. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf)* [Proof](papers/tower-scalar.pdf) · [Audit and checks](research/d05/README.md) |
 | <a name="d06"></a>D06 | [Dense infinite-distance directions](https://arxiv.org/abs/2508.18401v1) | **Unsolved** | 8/9/6 | Directions of geodesics reaching infinite distance are dense at each point. |
 | <a name="d07"></a>D07 | [Tower alignment](https://arxiv.org/abs/2308.01331v1) | **Unsolved** | 8/9/6 | One tower maintains the required projected slope everywhere along a given escaping geodesic. |
 | <a name="d08"></a>D08 | [Brane distance conjecture](https://arxiv.org/abs/2407.20316v1) | **Unsolved** | 8/8/5 | For each allowed worldvolume cutoff p, some tower or fundamental brane of dimension at most p lightens with rate at least 1/√(d−p−1). |

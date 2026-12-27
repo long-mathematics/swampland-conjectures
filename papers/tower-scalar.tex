@@ -1,0 +1,160 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Tower scalar weak gravity}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\PP}{\mathbb P}
+\newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
+\DeclareMathOperator{\intr}{int}
+\title{\color{blueink}\bfseries The tower scalar weak gravity conjecture\\ in M-theory on Calabi--Yau threefolds}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={The tower scalar weak gravity conjecture in M-theory on Calabi-Yau threefolds},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The tower scalar weak gravity conjecture says that at every point of moduli space the closed convex hull of the vectors $-\nabla\log m$ of all towers of particles contains the ball of radius $1/\sqrt{d-2}$. We prove this for the vector multiplet directions of M-theory on any Calabi--Yau threefold, at every interior point of the extended K\"ahler cone. The towers are M2-branes on irreducible holomorphic curves whose class has all multiples of the same kind. In five dimensions the radius $1/\sqrt3$ is equivalent to the inequality $t\cdot D^2\ge0$ on a dual cone of divisors, and this inequality follows by pairing a divisor with itself. The bound is attained at every point if the threefold has a K3 or abelian fibration. We also give an exact formula for the radius, prove within one K\"ahler cone a statement of Etheredge et al.\ about several emergent string limits, and treat strings in six dimensions. Hypermultiplet directions and quantum BPS indices are not covered.
+\end{abstract}
+
+\section{Results}
+
+For a particle whose mass $m$ depends on the moduli of a $d$-dimensional theory, let $\alpha=-\nabla\log m$ in Planck units. The conjecture of \cite{ehkqr}, in the form given in \cite{eth}, is the following.
+
+\medskip\noindent\textbf{Tower scalar weak gravity conjecture.} \emph{At every point of moduli space the closed convex hull of the vectors $\alpha$ of the towers of particles contains the ball of radius $1/\sqrt{d-2}$ about the origin.}
+\medskip
+
+It is known for maximal supergravity in many dimensions \cite{ehkqr,eth}. It is a statement about each point and does not follow from the behaviour at infinite distance. Reference \cite{eth} notes that its validity beyond maximal supergravity is unclear, and \cite[\S5.1]{ehkqr} proposes five-dimensional compactifications as a testing ground.
+
+Let $X$ be a smooth projective Calabi--Yau threefold with $h^{2,0}=0$. M-theory on $X$ has a vector multiplet moduli space formed by the classes $t$ of fixed volume in the interior of $\Mov(X)$. Every such $t$ is nef and big on some threefold $X_i$ related to $X$ by flops \cite{kaw}. We call a class $q\in H_2(X_i,\Z)$ a \emph{tower class} if for every $m\ge1$ the class $mq$ contains an irreducible holomorphic curve. An M2-brane on such a curve has mass proportional to $m\,q\cdot t$.
+
+\begin{theorem}\label{main}
+At every point of the vector multiplet moduli space the closed convex hull of the vectors $\alpha$ of tower classes contains the ball of radius $1/\sqrt3$ in the vector multiplet directions.
+\end{theorem}
+
+Let $\Eff$ be the closed cone of effective divisors and
+\[
+ \mathcal D=\{D\in\Eff:\ A\cdot D\cdot E\ge0\ \text{for all ample }A\text{ and all }E\in\Eff\},\qquad \theta_t(D)=\frac{(t\cdot D^2)(t^3)}{(t^2\cdot D)^2}.
+\]
+The cone $\mathcal D$ is taken on $X_i$. It contains $\Nef(X_i)$.
+
+\begin{theorem}\label{radius}
+\begin{enumerate}
+\item[(a)] The largest ball about the origin in the closed convex hull of the vectors of Lemma~\ref{curves} has radius $\rho(t)$ with
+\[
+ \rho(t)^2=\inf_{D\in\mathcal D\setminus\R t}\frac1{3\,(1-\theta_t(D))},\qquad 0\le\theta_t<1 .
+\]
+\item[(b)] If $L\ne0$ is nef on $X_i$ with $L^2=0$, for example the fibre class of a K3 or abelian fibration, then at every $t\in\Nef(X_i)$ as above no M2-brane on a holomorphic curve has a component larger than $1/\sqrt3$ in the direction of $L$. So the constant in Theorem~\ref{main} is attained at all these points.
+\end{enumerate}
+\end{theorem}
+
+In \cite[\S5.1]{ehkqr} it is argued that a five-dimensional theory cannot have several emergent string boundaries without a decompactification boundary, and a proof is called for. There a boundary class $D$ with $D^3=0$ is of emergent string type if $D^2=0$, and of decompactification type if $D^2\ne0$, so that the volume vanishes to first order.
+
+\begin{proposition}\label{two}
+Let $L_1,L_2$ be nef on the same $X_i$, not proportional, with $L_1^2=L_2^2=0$. Then for $a,b>0$ the class $D=aL_1+bL_2$ is nef with $D^3=0$ and $D^2\ne0$. So it is a decompactification boundary.
+\end{proposition}
+
+The assumption of one K\"ahler cone, which is also made in \cite{ehkqr}, is needed. The symmetric flop has $F=\frac13x^3+2x^2y$ \cite[Table~1]{ehkqr}. In the flopped phase, $y<0$, the volume is $F(x+4y,-y)$, which corresponds to 64 flopped curves. So the extended K\"ahler cone has two ends, and both are of emergent string type. This does not contradict Theorem~\ref{main}, since the moduli space has dimension one.
+
+In six dimensions we have a simpler statement for strings. F-theory on an elliptic threefold over a surface $B$ has tensor multiplet scalars $J$ in the ample cone of $B$ with $J^2=1$. D3-branes on curves $C$ give strings of tension proportional to $J\cdot C$. For a string of tension $T$ put $\alpha=-\frac12\nabla\log T$, as is appropriate for excitations with $m\sim\sqrt T$ \cite{eth}.
+
+\begin{proposition}\label{six}
+Let $B$ be a smooth projective rational surface with $h^{1,1}(B)\ge2$. At every $J$ the closed convex hull of the vectors $\alpha$ of D3-branes on irreducible curves contains the ball of radius $\frac12=1/\sqrt{d-2}$ in the tensor multiplet directions, and no larger ball.
+\end{proposition}
+
+\section{Proofs}
+
+\paragraph{Normalization.} Write $t^3$, $t^2D$ and so on for intersection numbers on $X_i$. At fixed $t^3$ the action is \cite{ehkqr,cklw}
+\[
+ \tfrac12\int\sqrt{-g}\,\bigl(R-G(\partial t,\partial t)\bigr),\qquad G=-\tfrac12\,\partial^2\log t^3 .
+\]
+A tangent vector $v$ satisfies $t^2v=0$, and then
+\begin{equation}\label{G}
+ \abs v^2=-3\,\frac{t\,v^2}{t^3}\ .
+\end{equation}
+This is positive by the Hodge index theorem if $t$ is ample. On a flop wall $t$ contracts only curves, and positivity follows from the hard Lefschetz theorem for semismall maps \cite{dcm}. As a check, $F=xyz$ gives $\abs\alpha^2=\frac43=\frac{d-1}{d-2}$ for a curve dual to $x$, which is the Kaluza--Klein value. The mass of an M2-brane on $C$ in Planck units is a constant times $q\cdot t$ with $q=[C]$, so
+\begin{equation}\label{alpha}
+ \alpha_q(v)=-\frac{q\cdot v}{q\cdot t}\ .
+\end{equation}
+The masses do not depend on the hypermultiplets, so these vectors have no other components.
+
+\begin{lemma}\label{curves}
+Let $X_i$ be as above.
+\begin{enumerate}
+\item[(i)] For a birational morphism $\mu:\widetilde X\to X_i$ from a smooth projective threefold and integral ample classes $A_1,A_2$ on $\widetilde X$, a positive multiple of $\mu_*(A_1\cdot A_2)$ is a tower class.
+\item[(ii)] For a prime divisor $E\subset X_i$ and an integral ample class $A$ on $X_i$, a positive multiple of $A\cdot E$ is a tower class.
+\end{enumerate}
+These classes satisfy $q\cdot t>0$.
+\end{lemma}
+\begin{proof}
+(i) Let $nA_1$ and $nA_2$ be very ample. For general $S\in\abs{nA_1}$ and $T\in\abs{mnA_2}$ the curve $S\cap T$ is smooth and irreducible by Bertini's theorem. It is not contained in the exceptional locus of $\mu$, so it maps birationally to an irreducible curve of class $mn^2\mu_*(A_1\cdot A_2)$.
+(ii) Let $nA$ be very ample. For general $S\in\abs{mnA}$ the curve $S\cap E$ is irreducible and reduced by Bertini's theorem, because $E$ is an irreducible surface. Its class is $mnA\cdot E$.
+
+In case (i), $q\cdot t$ is a multiple of $\mu^*t\cdot A_1\cdot A_2>0$. In case (ii) it is a multiple of $A\cdot t\cdot E$, which is positive because $t|_E$ is nef with $t^2E>0$. For the last inequality, suppose $t^2E=0$. Then $t$ contracts $E$, and $E$ is covered by curves $C$ with $t\cdot C=0$. Movable divisors are nonnegative on these curves, so $t$ would lie on the boundary of $\Mov$.
+\end{proof}
+
+\begin{lemma}\label{dual}
+A class $D\in H^2(X_i,\R)$ satisfies $q\cdot D\ge0$ for all $q$ of Lemma~\ref{curves} if and only if $D\in\mathcal D$. In this case $t\cdot D^2\ge0$.
+\end{lemma}
+\begin{proof}
+By the theorem of Boucksom, Demailly, P\u{a}un and Peternell \cite{bdpp} the classes in (i) generate a cone whose closure is dual to $\Eff$. So nonnegativity on (i) means $D\in\Eff$. Nonnegativity on (ii) means $A\cdot D\cdot E\ge0$ for all integral ample $A$ and prime divisors $E$. By linearity and continuity this holds for all ample $A$ and all $E\in\Eff$. Now let $D\in\mathcal D$. The nef class $t$ is a limit of ample classes, so $t\cdot D\cdot E\ge0$ for all $E\in\Eff$. Take $E=D$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+A closed convex set contains the ball of radius $\rho$ if and only if its support function is at least $\rho\abs v$ in every direction $v$. So let $v\neq0$ be tangent and let $s=\sup_q\alpha_q(v)$ over the classes of Lemma~\ref{curves}. If $s=\infty$ there is nothing to prove. Otherwise put $D=v+st$. By \eqref{alpha}, $q\cdot D=(q\cdot t)(s-\alpha_q(v))\ge0$ for all these $q$. By Lemma~\ref{dual}, $D\in\mathcal D$ and $t\cdot D^2\ge0$. Since $t$ is nef and $t^2v=0$,
+\[
+ 0\le t^2D=s\,t^3,\qquad 0\le t\,D^2=t\,v^2+s^2\,t^3=\bigl(s^2-\tfrac13\abs v^2\bigr)t^3 .
+\]
+Hence $s\ge0$ and $s\ge\abs v/\sqrt3$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{radius}]
+(a) By \eqref{alpha} and Lemma~\ref{dual}, $\sup_q\alpha_q(v)$ is the smallest $s$ with $v+st\in\mathcal D$. For $D=v+st$ we have $s=t^2D/t^3$ and, by \eqref{G},
+\[
+ \abs v^2=3\Bigl(s^2-\frac{t\,D^2}{t^3}\Bigr)=3s^2\bigl(1-\theta_t(D)\bigr).
+\]
+Every $D\in\mathcal D\setminus\R t$ is of this form with $v\ne0$ and $s>0$. The square of the radius is the infimum of $s^2/\abs v^2$. The Hodge index theorem gives $\theta_t(D)<1$, and Lemma~\ref{dual} gives $\theta_t(D)\ge0$.
+
+(b) Let $v=L-st$ with $s=t^2L/t^3$. Then $s>0$, and $\abs v^2=3s^2$ since $L^2=0$. For every holomorphic curve $q\cdot L\ge0$, that is $\alpha_q(v)\le s=\abs v/\sqrt3$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{two}]
+All terms of $D^3$ contain $L_1^2$ or $L_2^2$, so $D^3=0$. Suppose $D^2=2ab\,L_1L_2=0$ and let $A$ be ample. Then the quadratic form $A\cdot D^2$ vanishes on the plane spanned by $L_1$ and $L_2$. By the Hodge index theorem it has signature $(1,n)$, so it has no isotropic plane.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{six}]
+The kinetic term is $\frac12(R-\abs{\partial J}^2)$ with $\abs v^2=-v^2$ for $v\cdot J=0$. For $C^2=0$ this gives $\abs{\nabla\log(J\cdot C)}=1$ and $\abs\alpha=\frac12$, the value for a critical string. Let $s$ be the supremum of $-(C\cdot v)/(C\cdot J)$ over irreducible curves and $D=v+sJ$. Then $D\cdot C\ge0$ for all curves, so $D$ is nef and $s=D\cdot J\ge0$. Hence $0\le D^2=s^2-\abs v^2$, and $\alpha$ has support function $\frac12s\ge\frac12\abs v$. A rational surface with $h^{1,1}\ge2$ has a ruling with fibre class $f$, which is nef with $f^2=0$. For $v=f-(f\cdot J)J$ equality holds.
+\end{proof}
+
+\section{Remarks}
+
+\paragraph{Curves in rigid divisors.} The classes in Lemma~\ref{curves}(ii) are needed. Let $X$ be the hypersurface of degree 18 in $\PP(1,1,1,6,9)$, with a rigid divisor $E\cong\PP^2$. The movable curves in (i) lie in the half-space $q\cdot E\ge0$. As $E$ shrinks, $t^2$ approaches the boundary $t^2\cdot E=0$ of this half-space, and the radius obtained from (i) alone tends to zero. The curves in (ii) lie in $E$ and have $q\cdot E<0$. In terms of divisors, $D\in\Eff$ alone does not imply $t\cdot D^2\ge0$, because $t\cdot E^2<0$.
+
+\paragraph{Strings.} An M5-brane on an effective divisor $E$ gives a string of tension proportional to $t^2E$. With $\alpha=-\frac12\nabla\log T$ one finds $\alpha(v)=-(t\cdot E\cdot v)/(t^2E)$, which is \eqref{alpha} for $q=t\cdot E$. So these strings can replace the curves in (ii), and Theorem~\ref{radius}(b) holds for them too. For $L^2=0$ the string from $L$ has $\abs\alpha=1/\sqrt3$ at every point, as expected for the emergent string \cite{llw}.
+
+\paragraph{What is not proved.} The towers consist of M2-branes on holomorphic curves. We do not show that the quantum BPS index of these charges is nonzero. Reference \cite{ghmmr} studied 2062 hypersurfaces with $h^{1,1}\le5$ and found nonzero genus-zero invariants for all tested charges of BPS black holes up to a finite degree. This is evidence for the classes in Lemma~\ref{curves}(i). Classes in (ii) with $q\cdot E<0$ lie outside the region tested there. The full moduli space also contains hypermultiplets. The masses above do not depend on them, and other towers are needed in those directions. Theorem~\ref{main} is a statement at each point. It does not say that one tower works along a whole geodesic, and by itself it does not imply the distance conjecture.
+
+\paragraph{Prior work.} The cones used here and their relation to BPS states are discussed in \cite{ahr,ghmmr}. Infinite-distance limits of five-dimensional supergravity are classified in \cite{klw}, and \cite{cklw} proves positivity of string tensions without assuming a geometric origin. These papers do not consider the convex hull condition. A targeted search on 27 December 2026, including the 24 works that OpenAlex lists as citing \cite{eth}, found no earlier proof. It was not exhaustive.
+
+\paragraph{Checks.} The program \texttt{verify\_d05.py} tests Theorem~\ref{main} in exact arithmetic at 4000 random points and directions for each of six geometries, including two phases related by a flop, with the charges in the dual of $\Eff$ and the classes $t\cdot E$ for rigid $E$. It also checks the formula relating slope and $\theta_t$, equality for K3 fibrations, the symmetric flop, the normalization, and Proposition~\ref{six} for Hirzebruch and del Pezzo bases.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+
+\begin{thebibliography}{99}\small
+\bibitem{ahr} M. Alim, B. Heidenreich and T. Rudelius, \emph{The weak gravity conjecture and BPS particles}, Fortsch. Phys. \textbf{69} (2021), 2100125, \ax{2108.08309}.
+\bibitem{bdpp} S. Boucksom, J.-P. Demailly, M. P\u{a}un and T. Peternell, \emph{The pseudo-effective cone of a compact K\"ahler manifold and varieties of negative Kodaira dimension}, J. Algebraic Geom. \textbf{22} (2013), 201--248, \ax{math/0405285}.
+\bibitem{cklw} V. Cort\'es, L. Kaufmann, D. Lindemann and T. Weigand, \emph{Positivity theorems for 5d supergravities and their role in quantum gravity}, preprint (2026), \ax{2612.27370v1}.
+\bibitem{dcm} M. A. A. de Cataldo and L. Migliorini, \emph{The hard Lefschetz theorem and the topology of semismall maps}, Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{35} (2002), 759--772, \ax{math/0006187}.
+\bibitem{eth} M. Etheredge, \emph{Dense geodesics, tower alignment, and the sharpened distance conjecture}, JHEP \textbf{01} (2024), 122, \ax{2308.01331v1}.
+\bibitem{ehkqr} M. Etheredge, B. Heidenreich, S. Kaya, Y. Qiu and T. Rudelius, \emph{Sharpening the distance conjecture in diverse dimensions}, JHEP \textbf{12} (2022), 114, \ax{2206.04063v1}.
+\bibitem{ghmmr} N. Gendler, B. Heidenreich, L. McAllister, J. Moritz and T. Rudelius, \emph{Moduli space reconstruction and weak gravity}, JHEP \textbf{12} (2023), 134, \ax{2212.10573v2}.
+\bibitem{klw} L. Kaufmann, S. Lanza and T. Weigand, \emph{Asymptotics of 5d supergravity theories and the emergent string conjecture}, JHEP \textbf{06} (2025), 230, \ax{2412.12251}.
+\bibitem{kaw} Y. Kawamata, \emph{Crepant blowing-up of 3-dimensional canonical singularities and its application to degenerations of surfaces}, Ann. of Math. \textbf{127} (1988), 93--163, \DOI{10.2307/1971417}.
+\bibitem{llw} S.-J. Lee, W. Lerche and T. Weigand, \emph{Emergent strings from infinite distance limits}, JHEP \textbf{02} (2022), 190, \ax{1910.01135}.
+\end{thebibliography}
+\end{document}
