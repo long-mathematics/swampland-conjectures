@@ -147,6 +147,14 @@ Hypermultiplet directions and quantum BPS indices are not covered. The statement
 
 If geodesics are reflected at finite-distance boundaries, no failure is shown for the full moduli space. For the first examples that question is equivalent to the one for the hypermultiplet space. External review is pending in [issue #47](https://github.com/long-mathematics/swampland-conjectures/issues/47).
 
+### Finitely many charges for all limits
+
+**D16 · Proved here (draft).** [PDF](papers/finite-towers.pdf) · [TeX](papers/finite-towers.tex) · [Audit](research/d16/README.md) · [Checks](research/d16/verify_d16.py) · [Catalog entry D16](#d16)
+
+With several moduli the tower of the distance conjecture can depend on the path. [Grimm, Li and Palti](https://arxiv.org/abs/1811.02571v3) treat single growth sectors, and [Grimm, Lanza and Li](https://arxiv.org/abs/2206.00697v1) argue for finitely many towers assuming the distance conjecture and tameness. In the complex structure moduli space of any polarized family of Calabi–Yau varieties finitely many integral charges suffice without these assumptions. Near each boundary point one charge $u$, invariant under the unipotent monodromies, satisfies $|Z(u)|\le\|u\|\le Ce^{-\Delta/\sqrt2}$ at every point of a threefold family, for all orders of the limits. The rate is that of the sharpened distance conjecture and is optimal. A second finite list contains the charge of minimal Hodge norm up to a uniform factor.
+
+The theorem concerns charges and central charges. It does not construct stable particles, which is the question [D15](#d15). Hypermultiplets are not covered. External review is pending in [issue #51](https://github.com/long-mathematics/swampland-conjectures/issues/51).
+
 ### Slope of the species scale
 
 **E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
@@ -421,12 +429,12 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 62 |
+| Unsolved | 61 |
 | Debated | 37 |
 | Partial | 41 |
 | Disproved | 6 |
 | Disproved here (draft) | 9 |
-| Proved here (draft) | 1 |
+| Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -542,7 +550,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d13"></a>D13 | [Integral weight](https://arxiv.org/abs/2210.10797v2) | **Unsolved** | 8/9/7 | Along those flows the leading tower mass squared scales as an integral power of tension. The stronger version restricts weights to 1, 2 or 3. |
 | <a name="d14"></a>D14 | [Moduli-space Laplacian spectrum](https://arxiv.org/abs/2607.20603v1) | **Unsolved** | 8/9/6 | Leading light tower masses are proposed asymptotic Laplacian eigenfunctions with quantized eigenvalues. |
 | <a name="d15"></a>D15 | [Stable monodromy towers](https://arxiv.org/abs/1811.02571v3) | **Unsolved** | 9/10/7 | Do infinite light charge orbits in Calabi–Yau degenerations yield infinitely many populated stable one-particle states? |
-| <a name="d16"></a>D16 | [Multi-parameter distance limits](https://arxiv.org/abs/2206.00697v1) | **Unsolved** | 9/10/7 | Can a finite list of towers cover all allowed paths and faces with uniform asymptotic estimates? |
+| <a name="d16"></a>D16 | [Multi-parameter distance limits](https://arxiv.org/abs/2206.00697v1) | **Proved here (draft)** | 9/10/7 | Can a finite list of towers cover all allowed paths and faces with uniform asymptotic estimates? Yes at the level of charges, for the complex structure moduli of Calabi–Yau varieties. Finitely many integral charges have central charge at most C·exp(−Δ/√2) at every point, with the optimal rate for threefolds. A second finite list contains the lightest charge up to a uniform factor. [Proof](papers/finite-towers.pdf) · [Audit and checks](research/d16/README.md) |
 | <a name="d17"></a>D17 | [CFT distance conjecture](https://arxiv.org/abs/2405.00674v2) | **Partial** | 10/8/5 | The higher-dimensional CFT distance conjecture links infinite distance to higher-spin symmetry and exponential gap closure. A two-dimensional analog is proved in the gap-closing direction. *The two-dimensional result concerns a closing operator gap.* |
 | <a name="d18"></a>D18 | [CFT sharp rate at large central charge](https://arxiv.org/abs/2608.28333v2) | **Counterexamples reported** | 8/8/6 | A uniform sharpened rate across all large-central-charge sequences faces reported Class S violations at fixed rank and growing quiver size. |
 | <a name="d19"></a>D19 | [Class S diameter prediction](https://arxiv.org/abs/2610.19707v1) | **Contradicted in preprint** | 9/9/8 | The proposed O(√g) Weil–Petersson diameter is incompatible with Wu’s Ω(√g log g) bound. The physical transfer is D20. [Comparison](NOTES.md#class-s-diameter) |

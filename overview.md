@@ -147,6 +147,14 @@ Hypermultiplet directions and quantum BPS indices are not covered. The statement
 
 If geodesics are reflected at finite-distance boundaries, no failure is shown for the full moduli space. For the first examples that question is equivalent to the one for the hypermultiplet space. External review is pending in [issue #47](https://github.com/long-mathematics/swampland-conjectures/issues/47).
 
+### Finitely many charges for all limits
+
+**D16 · Proved here (draft).** [PDF](papers/finite-towers.pdf) · [TeX](papers/finite-towers.tex) · [Audit](research/d16/README.md) · [Checks](research/d16/verify_d16.py) · [Catalog entry D16](#d16)
+
+With several moduli the tower of the distance conjecture can depend on the path. [Grimm, Li and Palti](https://arxiv.org/abs/1811.02571v3) treat single growth sectors, and [Grimm, Lanza and Li](https://arxiv.org/abs/2206.00697v1) argue for finitely many towers assuming the distance conjecture and tameness. In the complex structure moduli space of any polarized family of Calabi–Yau varieties finitely many integral charges suffice without these assumptions. Near each boundary point one charge $u$, invariant under the unipotent monodromies, satisfies $|Z(u)|\le\|u\|\le Ce^{-\Delta/\sqrt2}$ at every point of a threefold family, for all orders of the limits. The rate is that of the sharpened distance conjecture and is optimal. A second finite list contains the charge of minimal Hodge norm up to a uniform factor.
+
+The theorem concerns charges and central charges. It does not construct stable particles, which is the question [D15](#d15). Hypermultiplets are not covered. External review is pending in [issue #51](https://github.com/long-mathematics/swampland-conjectures/issues/51).
+
 ### Slope of the species scale
 
 **E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)

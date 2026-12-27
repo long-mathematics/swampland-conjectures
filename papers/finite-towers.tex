@@ -1,0 +1,155 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Finite lists of light charges}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\PP}{\mathbb P}
+\newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
+\DeclareMathOperator{\intr}{int}
+\DeclareMathOperator{\im}{im}\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{\color{blueink}\bfseries A finite list of light charges\\ for all infinite-distance limits}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={A finite list of light charges for all infinite-distance limits},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+In a moduli space with several parameters the tower predicted by the distance conjecture can depend on the path. We show that in the complex structure moduli space of polarized Calabi--Yau varieties finitely many integral charges are enough for all paths, all orders of the limits and all boundary strata. Near each boundary point one integral charge, invariant under the unipotent local monodromies, has central charge at most $Ce^{-\Delta/\sqrt2}$ at every point, where $\Delta$ is the distance from a fixed point in the physical metric. The constant $C$ is uniform. The rate $1/\sqrt2=1/\sqrt{d-2}$ is the one of the sharpened distance conjecture and cannot be improved, even if all charges are used. A second finite list contains, at every point, a charge whose Hodge norm is minimal up to a uniform factor. The results concern charges and their central charges. We do not show that the charges are carried by stable particles.
+\end{abstract}
+
+\section{Results}
+
+Grimm, Li and Palti \cite{glp} study light charges near intersections of boundary divisors, for paths in a single growth sector and under conditions on the type of the enhancement. Grimm, Lanza and Li \cite{gll} ask how many towers are needed when all paths are considered. They argue that finitely many suffice if the distance conjecture holds and all masses are tame, and they note that tameness alone does not fix the relation of masses to the distance. We prove a statement of this kind without these assumptions, for the complex structure moduli of Calabi--Yau varieties.
+
+Let $\pi:X\to B$ be a smooth projective family over a connected smooth quasi-projective variety, with connected fibres of dimension $n\ge1$ and trivial canonical bundle, polarized by a relatively ample line bundle. Let $H_{\mathbb Z}$ be the lattice of primitive integral classes in $H^n(X_b)$ modulo torsion, $Q$ the polarization and $\norm\cdot_b$ the Hodge norm. Let $\Omega$ be a holomorphic frame of top forms. The \emph{central charge} of $q\in H_{\mathbb Z}$ is
+\[
+ M_q(b)=\frac{\abs{Q(q,\Omega_b)}}{\norm{\Omega_b}}\le\norm q_b .
+\]
+For $n=3$ this is the mass in Planck units of a BPS state of charge $q$ in type IIB string theory on $X_b$, if such a state exists. Let $d_B$ be the distance of the Weil--Petersson metric $ds^2=\sum g_{j\bar k}\,dz_jd\bar z_k$, $g_{j\bar k}=-\partial_j\partial_{\bar k}\log\norm\Omega^2$. For $n=3$ canonically normalized scalars measure the distance $\Delta=\sqrt2\,d_B$. Fix $o\in B$.
+
+\begin{theorem}\label{one}
+There are finitely many open sets $V_1,\dots,V_m$ covering $B$, nonzero local flat integral sections $u_i$ on $V_i$, each with finitely many branches, and a constant $C$ such that for all $i$ and all $b\in V_i$, on every branch,
+\[
+ M_{u_i}(b)\ \le\ \norm{u_i}_b\ \le\ C\,e^{-d_B(o,b)} .
+\]
+For $n=3$ the right side is $C\,e^{-\Delta(o,b)/\sqrt2}$. The rate cannot be improved: there is a one-parameter family of Calabi--Yau threefolds with $h^{1,0}=h^{2,0}=0$ and unbounded $d_B$, and a constant $c>0$, such that $\norm q_b\ge c\,e^{-d_B(o,b)}$ for all $b$ and all nonzero $q\in H_{\mathbb Z}$.
+\end{theorem}
+
+The bound holds at points, so it holds along every path, including paths that change the order of the limits infinitely often or wind around the boundary. Replacing $d_B$ by a smaller distance, for example the distance in the full polarized moduli space, preserves the upper bound. All multiples of $u_i$ are light as well: $\norm{ku_i}_b\le1$ for $k\le C^{-1}e^{d_B(o,b)}$.
+
+The second result says that a finite list also finds the lightest charges, and not only light ones.
+
+\begin{theorem}\label{two}
+The sets $V_i$ in Theorem~\ref{one} can be divided into finitely many sectors, each with a multivalued flat basis $f_1,\dots,f_N$ of $H_{\mathbb Q}$ consisting of integral sections, such that with a uniform constant $C$
+\[
+ \min_a\norm{f_a}_b\ \le\ C\min_{0\ne q\in H_{\mathbb Z}}\norm q_b
+\]
+for all $b$ in the sector and a suitable branch.
+\end{theorem}
+
+So the answer to the question whether finitely many towers cover all paths and faces with uniform estimates is yes, at the level of charges. The two lists play different roles. A charge that is lightest for one hierarchy can be heavy for another. By Theorem~\ref{one} there is always a charge that is light for all hierarchies near the given boundary point.
+
+\section{Input from Hodge theory}
+
+Choose a smooth projective compactification of $B$ with normal crossings boundary. It is enough to work in small polydiscs, finitely many of which cover the boundary, since on the remaining compact set any nonzero charge satisfies the bound. Let $t_1\cdots t_r=0$ be the boundary in such a polydisc, and let $w$ be the other coordinates. After passing to powers $t_i=s_i^{m_i}$ the monodromies are unipotent, with logarithms $N_i$. A section that is invariant under the unipotent monodromies has finitely many branches in $t$. Put
+\[
+ z_i=\frac{\log s_i}{2\pi i}=x_i+iy_i,\qquad \Omega=e^{\sum z_iN_i}a(s,w),\qquad a_0=a(0,0).
+\]
+For $\varnothing\ne I\subset\{1,\dots,r\}$ let $N_I=\sum_{i\in I}N_i$, let $W^I$ be the weight filtration of $N_I$ centred at $n$, and $d_I=\max\{j:N_I^ja_0\ne0\}$. These filtrations are defined over $\mathbb Q$.
+
+We use the following facts from \cite{sch,cks}. Consider the sector $y_1\ge\dots\ge y_r\ge A$ with $0\le x_i\le1$, for a large constant $A$. The other sectors are obtained by permutations. Put $I_k=\{1,\dots,k\}$, $W^k=W^{I_k}$, $d_k=d_{I_k}$, $y_{r+1}=A$ and $\rho_k=y_k/y_{k+1}\ge1$.
+
+\begin{enumerate}
+\item[(H1)] There is a real splitting $H_{\R}=\bigoplus_lV_l$, $l=(l_1,\dots,l_r)$, with $W^k_m=\bigoplus_{l_k\le m}V_l$ for all $k$, and
+\[
+ \norm v_b^2\ \asymp\ \sum_l\Bigl(\prod_k\rho_k^{\,l_k-n}\Bigr)\abs{v_l}^2
+\]
+uniformly in the sector. Here $\abs\cdot$ is a fixed norm. This is the norm estimate of \cite[Theorem 5.21]{cks}, see also \cite[Theorem 4.8]{bkt}.
+\item[(H2)] For every $I$, $a_0\in W^I_{n+d_I}\setminus W^I_{n+d_I-1}$. Every $W^I_m$ is a sub-mixed Hodge structure of the limiting mixed Hodge structure $(F,W)$ of the full cone.
+\item[(H3)] In the sector, $d_B(o,b)\le\frac12\sum_k\sqrt{d_k}\,\log\rho_k+C$.
+\end{enumerate}
+
+A short proof of (H2) is given in \cite[\S3]{fib}. The estimate (H3) is \cite[Proposition~7]{fib}. It is obtained from a path that lowers the largest $y_i$ together. For one parameter it is the familiar metric $\frac{d}{4y^2}\abs{dz}^2$.
+
+\begin{lemma}\label{U}
+The rational subspace
+\[
+ U=\bigcap_i\ker N_i\ \cap\bigcap_{I\ne\varnothing}W^I_{n-d_I}
+\]
+is not zero.
+\end{lemma}
+\begin{proof}
+It is enough to find a nonzero complex vector in $U\otimes\mathbb C$. The space $F^n$ is spanned by $a_0$. So in the Deligne splitting of $(F,W)$ there is one summand $I^{n,e}$ with first index $n$, and it is spanned by $a_0$. Let $\ell$ be the linear form with $\ell(a_0)=1$ that vanishes on all other summands. Each $N_i$ has type $(-1,-1)$, and no summand has first index $n+1$. Hence $\ell\circ N_i=0$. By (H2) the space $W^I_{n+d_I-1}$ is a direct sum of its intersections with the summands, and it does not contain $a_0$. Hence $\ell$ vanishes on it.
+
+Write $\ell=Q(u,\cdot)$. Since $Q(N_iu,\cdot)=-Q(u,N_i\cdot)=0$, we have $N_iu=0$. The orthogonal complement of $W^I_m$ for $Q$ is $W^I_{2n-1-m}$. With $m=n+d_I-1$ we get $u\in W^I_{n-d_I}$.
+\end{proof}
+
+The vector $u$ in this proof has the properties of the auxiliary charge $N^da_0$ that Monnee \cite{mon} uses to show that such limits have infinite length. He notes that this charge can be replaced by an integral one.
+
+\section{Proofs}
+
+\begin{proof}[Proof of the bound in Theorem~\ref{one}]
+Let $u\ne0$ be an integral vector in $U$. It is invariant under all $e^{N_i}$, so it is a single-valued flat section in the coordinates $s$, and it does not depend on the order of the $y_i$. In the sector above, $u\in\bigcap_kW^k_{n-d_k}$, so only components $u_l$ with $l_k\le n-d_k$ for all $k$ occur. Since $\rho_k\ge1$, (H1) gives
+\begin{equation}\label{u}
+ \norm u_b^2\le C\prod_k\rho_k^{-d_k}.
+\end{equation}
+The integers $d_k$ satisfy $\sqrt{d_k}\le d_k$. By (H3),
+\[
+ \log\norm u_b\le C-\tfrac12\sum_kd_k\log\rho_k\le C-\tfrac12\sum_k\sqrt{d_k}\log\rho_k\le C-d_B(o,b).
+\]
+By invariance the restriction $0\le x_i\le1$ is no loss. There are finitely many orders and finitely many polydiscs. Different branches of $u$ over the same point $b$ are values of $u$ at different points $s$ over $b$, so they satisfy the same bound.
+\end{proof}
+
+\begin{proof}[Proof that the rate is optimal]
+Let $S$ be a K3 surface with a free involution $\sigma$, and let $E_\tau$ be an elliptic curve. The quotient $X_\tau=(S\times E_\tau)/(\sigma,-1)$ is a Calabi--Yau threefold with $h^{1,0}=h^{2,0}=0$. We fix $S$ and vary $\tau$ over a modular curve with level structure. Then
+\[
+ H^3(X_\tau,\mathbb Q)=H^2(S,\mathbb Q)^-\otimes H^1(E_\tau,\mathbb Q),\qquad \Omega=\omega_S\wedge dz .
+\]
+So $\norm\Omega^2$ is a constant times $\Im\tau$, and the metric is $\abs{d\tau}^2/(4(\Im\tau)^2)$. Write $\tau=x+iy$. For a suitable symplectic basis of $H^1(E_\tau)$ and a class $q=v_1\otimes\alpha+v_2\otimes\beta$ we have
+\[
+ \norm q^2=\frac{\norm{v_1+xv_2}_S^2+y^2\norm{v_2}_S^2}{y}
+\]
+with the fixed positive definite Hodge norm on $H^2(S)^-$. The lattice $H_{\mathbb Z}$ is contained in a lattice of the form $L\otimes H^1(E_\tau,\mathbb Z)$. The minimum over the latter is invariant under $\mathrm{SL}_2(\mathbb Z)$, so we may take $\tau$ in the standard fundamental domain, where $y\ge\sqrt3/2$ is the largest height in the orbit. If $v_2\ne0$ then $\norm q^2\ge cy$, and if $v_2=0$ then $\norm q^2\ge c/y$. So $\norm q^2\ge c'/y$. The logarithm of the largest height in the orbit is well defined on the modular curve, and it is Lipschitz with constant $2$, because $\abs{d\log y}\le2\,ds$. Hence $\frac12\log y\le d_B(o,b)+C$, and $\norm q\ge c''e^{-d_B(o,b)}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{two}]
+Fix a sector and the splitting in (H1). For $l=(l_1,\dots,l_r)$ put $U_l=\bigcap_kW^k_{l_k}$, a rational subspace. By (H1), $U_l\otimes\R=\bigoplus_{l'\le l}V_{l'}$ for the componentwise order. For each $l$ choose a rational complement $C_l$ of $\sum_{l'\le l,\,l'\ne l}U_{l'}$ in $U_l$. Its dimension is $\dim V_l$, and the projection $C_l\otimes\R\to V_l$ along the other $V_{l'}$ is an isomorphism. By induction the spaces $C_l$ span $H_{\mathbb Q}$, and by dimension the sum is direct.
+
+Let $f_a$ be a basis of $H_{\mathbb Q}$ consisting of integral vectors, each in some $C_{l(a)}$. Put $R_l=\prod_k\rho_k^{(l_k-n)/2}$. The linear map that sends $\sum_lc_l$, $c_l\in C_l$, to $\sum_l\mathrm{pr}_{V_l}c_l$ is unipotent up to isomorphisms of the graded pieces. It and its inverse only add components in $V_{l'}$ with $l'\le l$. After rescaling by $R$ these components are multiplied by $R_{l'}/R_l\le1$. So
+\[
+ \Bigl\lVert\sum_aq_af_a\Bigr\rVert_b^2\ \asymp\ \sum_aR_{l(a)}^2\abs{q_a}^2
+\]
+uniformly in the sector. If $q=\sum q_af_a$ is integral and not zero, the coefficients are in $\frac1M\mathbb Z$ for a fixed $M$, and some $\abs{q_a}\ge\frac1M$. Hence $\norm q_b\ge cR_{l(a)}\ge c'\norm{f_a}_b$. On the compact part of $B$, and for the finitely many polydiscs, the claim is clear.
+\end{proof}
+
+\section{Remarks}
+
+\paragraph{Example.} Near a point of maximal unipotent monodromy of a threefold, $u$ is the charge of the D3-brane on the vanishing torus, with $Q(u,\Omega)=1$. In the mirror it is the D0-brane. Theorem~\ref{one} says that this one charge is light with rate at least $1/\sqrt2$ in $\Delta$ near the whole corner, also in limits where only a K3 fibration degenerates. In such limits other charges have the same rate. For an enhancement from type II to type III, which \cite{glp} excludes from its general construction because the light orbit there depends on the path, the charge $u$ of Lemma~\ref{U} is still light on all paths. The reason is that $u$ is not required to generate an infinite monodromy orbit.
+
+\paragraph{Relation to the sharpened distance conjecture.} The rate $1/\sqrt{d-2}$ for $d=4$ is known in one-parameter limits and in growth sectors, see \cite{kw} and the references there. What is added here is the uniform constant, the comparison with the distance between endpoints, which can be much smaller than the length of a path, and the finite list. The equality $\norm u\asymp e^{-d_B}$ requires $d_k\in\{0,1\}$ whenever $\rho_k$ is large. In decompactification limits, with $d_k=2,3$, the charge is lighter.
+
+\paragraph{What is not proved.} We do not show that a stable one-particle state of charge $u_i$ or of its multiples exists. This is a separate question about BPS indices and walls of marginal stability. So the theorem gives finitely many \emph{candidate} towers with uniform bounds and not the distance conjecture itself. For $n=3$ the statement covers the vector multiplet moduli space of type IIB string theory, and of type IIA string theory where mirror symmetry applies. Hypermultiplets are not covered. The constants are not effective.
+
+\paragraph{Prior work.} The estimates (H1)--(H3) are taken from \cite{cks,bkt,fib}. The charge in Lemma~\ref{U} is closely related to that of \cite{mon}, where it gives a lower bound for lengths. The finiteness argument in Theorem~\ref{two} is reduction theory for the norm estimate, in the spirit of \cite{bkt}. A targeted search on 27 December 2026 (alphaXiv, and \cite{glp,gll,mon,kw} in detail) did not find Theorem~\ref{one} or~\ref{two}. It was not exhaustive.
+
+\paragraph{Checks.} The program \texttt{verify\_d16.py} treats five cubic forms with two or three parameters near maximal unipotent monodromy. It computes all $W^I$, $d_I$ and $U$ exactly. At random points with $y_i$ up to about $10^{20}$ in all orders it checks $\norm u\,e^{\delta}<12$, where $\delta$ is the sum in (H3), and compares the list of Theorem~\ref{two} with a lower bound for the lattice minimum obtained by lattice reduction. These tests use nilpotent orbits and do not test (H1)--(H3) in general.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+
+\begin{thebibliography}{99}\small
+\bibitem{bkt} B. Bakker, B. Klingler and J. Tsimerman, \emph{Tame topology of arithmetic quotients and algebraicity of Hodge loci}, J. Amer. Math. Soc. \textbf{33} (2020), 917--939, \ax{1810.04801}.
+\bibitem{cks} E. Cattani, A. Kaplan and W. Schmid, \emph{Degeneration of Hodge structures}, Ann. of Math. \textbf{123} (1986), 457--535.
+\bibitem{gll} T. W. Grimm, S. Lanza and C. Li, \emph{Tameness, strings, and the distance conjecture}, JHEP \textbf{09} (2022), 149, \ax{2206.00697v1}.
+\bibitem{glp} T. W. Grimm, C. Li and E. Palti, \emph{Infinite distance networks in field space and charge orbits}, JHEP \textbf{03} (2019), 016, \ax{1811.02571v3}.
+\bibitem{kw} L. Kaufmann and T. Weigand, \emph{Quantum gravity principles for 4d $\mathcal N=2$ supergravity theories and asymptotic Hodge theory}, preprint (2026), \ax{2609.38307v1}.
+\bibitem{fib} C. D. Long, \emph{Fibre diameter and global Weil--Petersson distance in degenerations of Calabi--Yau manifolds}, draft (2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/fibre-diameter.pdf}{repository copy}.
+\bibitem{mon} J. Monnee, \emph{No shortcuts to infinity: Weil--Petersson distance in Calabi--Yau complex structure moduli space}, preprint (2026), \ax{2610.00470v1}.
+\bibitem{sch} W. Schmid, \emph{Variation of Hodge structure: the singularities of the period mapping}, Invent. Math. \textbf{22} (1973), 211--319.
+\end{thebibliography}
+\end{document}
