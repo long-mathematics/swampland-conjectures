@@ -32,6 +32,7 @@ A research catalog of mathematical and physical conjectures about which low-ener
 | <a name="a03"></a> **A03 — Domain walls and scale separation** | **Counterexample to the refined strong AdS distance conjecture of Buratti et al. (draft).** In AdS4 × S7/Z_k domain walls have an exact Z_k symmetry, but the Kaluza–Klein scale stays at the AdS scale for every k. The same holds for the squashed sphere with N = 1. [Derivation](papers/domain-wall-symmetry.pdf) · [Audit](research/a03/README.md) · [Scope](RESULTS.md#a03) |
 | <a name="g05"></a> **G05 — Semisimple duality action** | **Counterexample under geometric duality assumptions (draft).** In the flux-free Schoen model, the string-charge representation has no invariant complement to the fixed null line. The tensor quotient has finite volume. Full moduli volume is a separate question. [Proof](papers/semisimple-duality.pdf) · [Audit](research/g05/README.md) · [Scope](RESULTS.md#g05) |
 | <a name="g07"></a> **G07 — Loops of minimal length** | **Exact counterexample with sixteen supercharges (draft).** For type IIB on (T⁴ × E)/Z₄ the duality group acts on one modulus through exactly Γ₀(4), so the moduli space has a nonabelian free quotient of its fundamental group and shortest nontrivial loops. Cecotti had noted a failure for a Calabi–Yau moduli space. His homology form holds rationally in 32 models if cycles can have several components. [Proof](papers/minimal-loop.pdf) · [Audit](research/g07/README.md) · [Scope](RESULTS.md#g07) |
+| <a name="g08"></a> **G08 — Contractible marked moduli** | **Counterexamples with the marking by charges (draft).** Of the fourteen hypergeometric one-parameter families of Calabi–Yau threefolds, seven have a contractible marked vector multiplet space. For the other seven its fundamental group is free of infinite rank, with explicit loops from pairs of commuting conifold monodromies. In the sextic example D-branes detect the loop. [Proof](papers/marked-moduli.pdf) · [Audit](research/g08/README.md) · [Scope](RESULTS.md#g08) |
 | <a name="g09-diameter"></a> **G09 / D01 — Fibre diameter and distance** | **Global comparison (draft).** In smooth algebraic families of polarized Calabi–Yau manifolds, escape in Weil–Petersson distance is equivalent to divergence of the Ricci-flat fibre diameter. The draft gives a sharp upper distance bound and an exponential bound for scalar frequencies. [Paper](papers/fibre-diameter.pdf) · [Audit and priority](research/g09/fibre-diameter-audit.md) · [Scope](RESULTS.md#d01) |
 | <a name="g09"></a> **G09 — Geodesics at infinite distance** | **Partial (draft).** On the marked polarized quintic, two short geodesics with common endpoints escape every bounded Weil–Petersson ball. The proof controls all paths in this space. The full physical conjecture remains open. [Proof](papers/infinite-distance-geodesics.pdf) · [Audit](research/g09/README.md) · [Scope](RESULTS.md#g09) |
 | <a name="g10"></a> **G10 — Unique shortest paths** | **Counterexample in the marked vector factor (draft).** Near the mirror-quintic conifold two smooth geodesics join a marked pair. At a transition angle a smooth geodesic and the path through the tip tie for shortest in the completed factor. [Proof](papers/conifold-geodesics.pdf) · [Audit](research/g10/README.md) · [Scope](RESULTS.md#g10) |
@@ -48,9 +49,9 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 | --- | ---: |
 | Unsolved | 60 |
 | Debated | 36 |
-| Partial | 41 |
+| Partial | 40 |
 | Disproved | 7 |
-| Disproved here (draft) | 10 |
+| Disproved here (draft) | 11 |
 | Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -70,6 +71,7 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 - Run `python3 research/a03/verify_a03.py` for the exact [A03 checks](research/a03/).
 - Run `python3 research/g05/verify_g05.py` for the exact [G05 checks](research/g05/).
 - Run `python3 research/g07/verify_g07.py` for the [G07 checks](research/g07/).
+- Run `python3 research/g08/verify_g08.py` for the exact [G08 checks](research/g08/).
 - Run `python3 research/g09/check_fibre_diameter.py` for the [G09 distance and spectrum checks](research/g09/fibre-diameter.txt).
 - Run `python3 research/g09/check_estimates.py`, `python3 research/g09/crossing_metric.py`, `python3 research/g09/curve_counts.py` and `python3 research/g09/two_moduli.py` (about ten minutes) for the [G09 checks](research/g09/).
 - Run `python3 research/g10/verify_g10.py` for the [G10 mirror quintic checks](research/g10/).
