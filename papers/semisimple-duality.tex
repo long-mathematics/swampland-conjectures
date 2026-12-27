@@ -10,7 +10,7 @@
 \setlength{\emergencystretch}{2em}
 \newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
 \newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
-\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\PP}{\mathbb P}\newcommand{\OO}{\mathcal O}
+\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\PP}{\mathbb P}\newcommand{\OO}{\mathcal O}
 \title{\color{blueink}\bfseries A duality action that is not semisimple\\ in six-dimensional supergravity}
 \author{Christopher D. Long}
 \date{27 December 2026}
@@ -29,7 +29,7 @@ In a six-dimensional $\mathcal N=(1,0)$ supergravity with $T$ tensor multiplets 
 \begin{equation}\label{anomaly}
  a\cdot a=9-T .
 \end{equation}
-A duality identifies two descriptions of the same theory. It preserves the pairing on $\Lambda$ and all couplings, so it fixes $a$. It cannot act as $-1$ on $a$ because the sign of $a\cdot J$ is fixed. The invariance of $a\cdot J$ under the full duality group is used in the same way in \cite[\S3.2]{kvx}, where $b_0=-a$ in some conventions. We write $\Gamma$ for the image of the duality group in $O(\Lambda)$.
+A duality identifies two descriptions of the same theory. It preserves the pairing on $\Lambda$ and the coupling $a\cdot B\,\mathrm{tr}R^2$ for every value of $B$. As the pairing is nondegenerate, it fixes $a$. It cannot act as $-1$ on $a$ because the sign of $a\cdot J$ is fixed. The invariance of $a\cdot J$ under the full duality group is used in the same way in \cite[\S3.2]{kvx}, where $b_0=-a$ in some conventions. We write $\Gamma$ for the image of the duality group in $O(\Lambda)$.
 
 \begin{theorem}\label{dich}
 Let $\Gamma\subset O(\Lambda)$ fix $a$.
@@ -73,7 +73,11 @@ is the class of the fibre of $\pi\colon B\to\PP^1$. For general $B$ all fibres a
 For every section $P$ of $\pi$, fibrewise translation by $P$ is an automorphism $\tau_P$ of $B$ that fixes the Weierstrass coefficients. It gives a duality of the theory that fixes all hypermultiplet scalars and acts on $\Lambda$ by a transvection \eqref{eichler}. These dualities form a group isomorphic to $E_8\cong\Z^8$.
 \end{proposition}
 \begin{proof}
-Translation preserves each fibre and the holomorphic one-form along it. So it acts trivially on $\PP^1$ and on the sections of $-nK_B$, which are pulled back from $\PP^1$. Hence $\tau_P$ lifts to an automorphism of $X$ over $\PP^1$ that acts as the identity on the factor $B'$. The compactification with K\"ahler class $J$ on $B$ is therefore identical to the one with class $\tau_{P*}J$. The K\"ahler cone is convex, so a path from $J$ to $\tau_{P*}J$ inside it, at fixed complex structure, is a closed loop in the moduli space with monodromy $\tau_{P*}$ on string charges. The class $f$ is fixed. As all fibres are irreducible, $f^\perp/\Z f$ is the group of degree-zero divisor classes on the generic fibre. A translation acts trivially on it, so $\tau_{P*}$ is a transvection. It is nontrivial for $P\ne0$ since it moves the zero section. The map $P\mapsto\tau_{P*}$ is a homomorphism from the Mordell--Weil group $E_8$.
+Translation preserves each fibre and the holomorphic one-form along it. So it acts trivially on $\PP^1$ and on the sections of $-nK_B$, which are pulled back from $\PP^1$. Hence $\tau_P$ lifts to an automorphism of $X$ over $\PP^1$ that acts as the identity on the factor $B'$.
+
+The remaining scalars are the periods of the three-form potential, which take values in the torus $H^3(X,\R)/H^3(X,\Z)$, and the universal ones. We show that $\tau_P$ acts trivially on $H^3(X,\Q)$. Let $p:X\to\PP^1$ be the projection. Translation acts trivially on the cohomology of every fibre of $B\to\PP^1$. This is clear for smooth fibres. On a nodal fibre the group of smooth points is connected, so the translation is isotopic to the identity. Hence $\tau_P$ acts trivially on the sheaves $R^jp_*\Q$, and by the Leray spectral sequence it acts on $H^3(X,\Q)$ by a unipotent map. As $H^1(X)=0$, all of $H^3$ is primitive. An automorphism preserves the cup product and the Hodge decomposition, hence the positive definite Hodge metric on $H^3(X,\R)$ that they define. A unipotent map that preserves a positive definite form is the identity. The volume of $B$ and the axion from the four-form on $B$ are preserved because $\tau_P$ has degree one.
+
+The compactification with K\"ahler class $J$ on $B$ is therefore identical to the one with class $\tau_{P*}J$. The K\"ahler cone is convex, so a path from $J$ to $\tau_{P*}J$ inside it, at fixed complex structure, is a closed loop in the moduli space with monodromy $\tau_{P*}$ on string charges. The class $f$ is fixed. As all fibres are irreducible, $f^\perp/\Z f$ is the group of degree-zero divisor classes on the generic fibre. A translation acts trivially on it, so $\tau_{P*}$ is a transvection. It is nontrivial for $P\ne0$ since it moves the zero section. The map $P\mapsto\tau_{P*}$ is a homomorphism from the Mordell--Weil group $E_8$.
 \end{proof}
 
 The failure of semisimplicity can be seen directly. The line $\C f$ is invariant. An invariant complement would be a hyperplane $v^\perp$ with $v$ an eigenvector of all $t_u$, hence fixed by them. By \eqref{eichler} the common fixed vectors of the $t_u$ are the multiples of $f$. But $f\in f^\perp$ because $f\cdot f=0$. So there is no complement.
@@ -86,7 +90,7 @@ The tensor moduli space metric is the hyperbolic one on $SO(1,9)/SO(9)$. Put $\a
 \[
  D=\{J\in\mathbb H^9:\ J\cdot\alpha_i\ge0\ (0\le i\le8),\ J\cdot e_9\ge0\}.
 \]
-Every $J$ in the K\"ahler cone has $J\cdot f>0$, so it is moved by some $w\in W(E_9)$ into the chamber where all $J\cdot\alpha_i\ge0$. The group $W(E_9)$ fixes $K_B$ and permutes the classes $e$ with $e^2=-1$, $e\cdot K_B=-1$. For general $B$ these are exactly the classes of sections, so $J\cdot e>0$ for all of them is a condition invariant under $W(E_9)$. Therefore $\mathcal K\subset\bigcup_wwD$. The translations have index $\lvert W(E_8)\rvert$ in $W(E_9)=E_8\rtimes W(E_8)$, so the quotient of $\mathcal K$ is covered by $\lvert W(E_8)\rvert$ copies of $D$.
+Every $J$ in the K\"ahler cone has $J\cdot f>0$, so it is moved by some $w\in W(E_9)$ into the chamber where all $J\cdot\alpha_i\ge0$. The group $W(E_9)$ fixes $K_B$ and permutes the classes $e$ with $e^2=-1$, $e\cdot K_B=-1$. For general $B$ these are exactly the classes of sections. Indeed Riemann--Roch gives $\chi(\OO(e))=1$, and $(K_B-e)\cdot f=-1$ excludes sections of $K_B-e$, so $e$ is effective. As fibres are irreducible, $e$ is a section plus $nf$, and $e^2=-1$ gives $n=0$. So $J\cdot e>0$ for all of them is a condition invariant under $W(E_9)$. Therefore $\mathcal K\subset\bigcup_wwD$. The translations have index $\lvert W(E_8)\rvert$ in $W(E_9)=E_8\rtimes W(E_8)$, so the quotient of $\mathcal K$ is covered by $\lvert W(E_8)\rvert$ copies of $D$.
 
 The ten linear forms defining $D$ are independent, so $D$ is a simplex. The vertex where all forms but one vanish, scaled so that the remaining form equals $1$, has norm $1,0,2,6,5,4,3,2,1,0$ as the remaining form runs through $\alpha_0,\dots,\alpha_8,e_9$. All vertices lie in the closed future cone. A hyperbolic simplex whose vertices are interior or ideal points has finite volume. In fact $D$ is Vinberg's fundamental simplex for the full reflection group of $\Lambda$ \cite{vin}.
 \end{proof}
@@ -121,7 +125,7 @@ The physical statement paired with semisimplicity in \cite[\S2.4]{dhrtvx} fails 
 
 \paragraph{Prior work.} The infinite automorphism group and the K\"ahler cone of Schoen's threefolds are treated in \cite{gm}. The physics of the tensor moduli space, its walls and its null charges is taken from \cite{kvx}, and infinitely many E-string generators at $T=9$ are noted in \cite{hkx}. A targeted search on 27 December 2026 found no earlier statement that semisimplicity fails. It was not exhaustive.
 
-\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. An independent AI review (\href{https://github.com/long-mathematics/swampland-conjectures/issues/34}{issue \#34}) pointed out that Proposition~\ref{trans} needs the action on the three-form periods. That argument and the one identifying the section classes are included here. No part of the proof has been checked by a human.
 
 \begin{thebibliography}{99}\small
 \bibitem{bp} W. Barth and C. Peters, \emph{Automorphisms of Enriques surfaces}, Invent. Math. \textbf{73} (1983), 383--411. \DOI{10.1007/BF01388435}.

@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/conifold-geodesics.pdf) · [TeX](../../papers/conifold-geodesics.tex) · [Program](verify_g10.py) · [Output](output.txt) · [Figure](figure.py)
 
-**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the proof. External expert review is pending.
+**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the proof. An [independent AI review](https://github.com/long-mathematics/swampland-conjectures/issues/30) confirmed Lemmas 6, 7 and 9. No human has reviewed the proof. For shortest paths the result is proved in the vector multiplet moduli space. It extends to the full space if that is globally a product.
 
 ## What is settled
 

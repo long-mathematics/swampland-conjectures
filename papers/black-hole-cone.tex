@@ -21,7 +21,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Alim, Heidenreich and Rudelius argued that the charges of BPS black holes in M-theory on a Calabi--Yau threefold fill the dual of the cone of effective divisors. Gendler et al.\ noted that a mathematical proof would be interesting. We point out that the geometric core is a theorem of Lehmann and Xiao on movable curve classes, and give a short proof for threefolds. The map $D\mapsto D^2$ is a $C^1$ diffeomorphism from the interior of the extended K\"ahler cone to the interior of the dual cone. Three consequences follow. For every vacuum, a charge has a static spherical BPS solution whose scalars stay inside the moduli space up to and including a horizon of positive area if and only if it lies in the interior of the dual cone. Such flows cross finitely many flops and never meet a wall where a divisor shrinks. The entropy to the power $2/3$ is a concave function of the charge.
+Alim, Heidenreich and Rudelius argued that the charges of BPS black holes in M-theory on a Calabi--Yau threefold fill the dual of the cone of effective divisors. Gendler et al.\ noted that a mathematical proof would be interesting. We point out that the geometric core is a theorem of Lehmann and Xiao on movable curve classes, and give a short proof for threefolds. The map $D\mapsto D^2$ is a $C^1$ diffeomorphism from the interior of the extended K\"ahler cone to the interior of the dual cone. Three consequences follow. For every vacuum, a charge has a static spherical BPS solution whose scalars stay inside the moduli space up to and including a horizon of positive area if and only if it lies in the interior of the dual cone. Such flows pass through finitely many K\"ahler cones and never meet a wall where a divisor shrinks. The entropy to the power $2/3$ is a concave function of the charge.
 \end{abstract}
 
 \section{The question and the answer}
@@ -62,8 +62,13 @@ where $Y$ is the K\"ahler class of unit volume. The solution makes sense as long
 \begin{theorem}\label{bh}
 Let $q\neq0$ and let $D_\infty\in\U$ be any vacuum.
 \begin{enumerate}
-\item[(a)] If $q\in\intr\cC$, the single-centre solution exists. The scalars stay in $\U$ for all $r\ge0$, including the horizon, and pass through finitely many K\"ahler cones. The horizon is a three-sphere of area $2\pi^2\M(q)>0$, and $Y$ tends there to the class of $\Phi^{-1}(q)$. The same holds at each centre of \eqref{H} if all $q_a\in\intr\cC$.
-\item[(b)] If $q\notin\cC$, there is a prime divisor $E$ with $q\cdot E<0$. The scalars approach the boundary of $\U$ at a positive radius, no smaller than the one at which $H\cdot E=0$.
+\item[(a)] If $q\in\intr\cC$, the single-centre solution exists. The scalars stay in $\U$ for all $r\ge0$, including the horizon, and pass through finitely many K\"ahler cones. The horizon is a three-sphere of area $2\pi^2\M(q)>0$, and $Y$ tends there to the class of $\Phi^{-1}(q)$. The metric extends across this horizon as a nondegenerate $C^2$ metric. For several centres with all $q_a\in\intr\cC$ the scalars also stay in $\U$, and the area and the limit of $Y$ at each centre are the same as for one centre.
+\item[(b)] If $q\notin\cC$, there is a prime divisor $E$ with $q\cdot E<0$. The function $H$ leaves $\intr\cC$ at a radius $r_0>0$, no smaller than the one at which $H\cdot E=0$, and there is no horizon at $r\ge r_0$. Let $H_0$ be the value at $r_0$.
+\begin{itemize}
+\item If $\M(H_0)>0$, then $Y$ tends to a point on a wall of $\Mov$ where a divisor shrinks.
+\item If $H_0\neq0$ and $\M(H_0)=0$, then $Y$ is unbounded.
+\item If $H_0=0$, that is $q=-r_0^2h$, then $Y$ is constant and the metric function $\M(H)$ vanishes at $r_0$.
+\end{itemize}
 \item[(c)] If $q\in\partial\cC$, the scalars stay in $\U$ for $r>0$ but not in the limit $r\to0$. Either $\M(q)=0$ and the horizon area vanishes, or $\M(q)>0$ and the limit of $Y$ lies on a wall of $\Mov$ where a divisor shrinks.
 \end{enumerate}
 \end{theorem}
@@ -112,7 +117,7 @@ The same computation gives $\M(\Phi(D))=\vol(D)$ for $D\in\U$, since the minimum
 \begin{proof}[Proof of Proposition~\ref{smooth}]
 Let $D\in\U$ be nef on $X_i$, with contraction $\varphi:X_i\to Y$ and $D=\varphi^*H$, where $H$ is an ample $\R$-divisor class. If $\varphi$ contracted a prime divisor $E$, then $\Phi(D)\cdot E=0$, against Theorem~\ref{main}. So $\varphi$ is an isomorphism or contracts finitely many curves. Write $H=\sum c_jH_j$ with $c_j>0$ and $H_j$ ample and integral. For large $m$ let $S_j$ be a general member of $|m\varphi^*H_j|$. It is a smooth surface that avoids the exceptional curves.
 
-\emph{The form is well defined.} If $D$ is nef on $X_k$ as well, the two contractions have the same target $Y$, and $X_i$, $X_k$ agree near $S_j$. So $m\,D\cdot a\cdot b=\sum_jc_j(a|_{S_j}\cdot b|_{S_j})$ is the same on both. Near $D$ only finitely many cones $\Nef(X_k)$ occur, all containing $D$, and $\Phi(D+v)=\Phi(D)+2D\cdot v+O(v^2)$ on each. Hence $\Phi$ is $C^1$ with derivative $v\mapsto2D\cdot v$.
+\emph{The form is well defined.} If $D$ is nef on $X_k$ as well, the two contractions have the same target $Y$. To see this, choose a rational class in the relative interiors of both faces that contain $D$. Its section ring does not change under flops and defines both contractions. So $X_i$ and $X_k$ agree near $S_j$. So $m\,D\cdot a\cdot b=\sum_jc_j(a|_{S_j}\cdot b|_{S_j})$ is the same on both. Near $D$ only finitely many cones $\Nef(X_k)$ occur, all containing $D$, and $\Phi(D+v)=\Phi(D)+2D\cdot v+O(v^2)$ on each. Hence $\Phi$ is $C^1$ with derivative $v\mapsto2D\cdot v$.
 
 \emph{It is nondegenerate.} Suppose $D\cdot a=0$ in $N_1$. Then $D|_{S_j}\cdot a|_{S_j}=0$ for all $j$, and $D|_{S_j}^2>0$. By the Hodge index theorem $a|_{S_j}^2\le0$, with equality only if $a|_{S_j}=0$ in $H^2(S_j,\R)$. Since $\sum c_ja|_{S_j}^2=m\,D\cdot a^2=0$, we get $a|_{S_1}=0$. We claim that $H^2(X_i,\R)\to H^2(S_1,\R)$ is injective. Its kernel is a quotient of $H^2_c(V)$ with $V=X_i\setminus S_1$, which is dual to $H^4(V)$. The map $\varphi:V\to W=Y\setminus\varphi(S_1)$ has connected fibres of dimension at most one, and fibres of dimension one over finitely many points. So $\varphi_*\R=\R$, and $R^p\varphi_*\R$ for $p=1,2$ is supported at points. Since $W$ is affine of dimension three, $H^4(W,\R)=0$, and the Leray spectral sequence gives $H^4(V,\R)=0$. Hence $a=0$.
 
@@ -126,7 +131,13 @@ The moduli metric at $D$ is proportional to $-D\cdot a^2$ on $\{a:D^2\cdot a=0\}
 \begin{proof}[Proof of Theorem~\ref{bh}]
 (a) $\intr\cC$ is a convex cone that contains $h$ and all $q_a$. So it contains $H(x)$ for every $x$, and $D(x)=\Phi^{-1}(H(x))\in\U$ by Theorem~\ref{main}. Up to scale, the values of $H$ lie in the convex hull of $h$ and the $q_a$, a compact subset of $\intr\cC$. Its image under $\Phi^{-1}$ is compact in $\U$, so it meets finitely many cones $\Nef(X_i)$. Near a centre $r^2H\to q_a$. Hence $r\,D\to\Phi^{-1}(q_a)$ and $r^2\M(H)^{2/3}\to\M(q_a)^{2/3}$, which is the squared radius of the horizon three-sphere.
 
-(b) $\Eff$ is the closed cone generated by prime divisors, so $q\cdot E<0$ for some prime divisor $E$, while $h\cdot E>0$. The function $H\cdot E=h\cdot E+q\cdot E/r^2$ vanishes at a positive radius. So $H$ leaves $\intr\cC$ at some radius $r_0>0$ no smaller than this one. Since $\Phi$ is a homeomorphism onto $\intr\cC$, $D(r)$ leaves every compact subset of $\U$ as $r\to r_0$.
+For one centre put $s=r^2$ and $f(s)=\M(q+sh)^{2/3}$, a positive $C^2$ function near $s=0$. In terms of $dv=dt+f^{3/2}ds/(2s^2)$ the metric \eqref{metric} is
+\[
+ -s^2f^{-2}dv^2+f^{-1/2}dv\,ds+f\,d\Omega_3^2 ,
+\]
+which is $C^2$ and nondegenerate at $s=0$.
+
+(b) $\Eff$ is the closed cone generated by prime divisors, so $q\cdot E<0$ for some prime divisor $E$, while $h\cdot E>0$. The function $H\cdot E=h\cdot E+q\cdot E/r^2$ vanishes at a positive radius. So $H$ leaves $\intr\cC$ at some radius $r_0>0$ no smaller than this one. As in (c), $\M(H)\to\M(H_0)$ as $r\to r_0$. If $\M(H_0)>0$, the last argument of (c) applies to $H_0$. If $\M(H_0)=0$ and $H_0\ne0$, then $\Phi(Y)=H/\M(H)^{2/3}$ is unbounded, and so is $Y$. If $H_0=0$, then $q=-r_0^2h$ and $H=(1-r_0^2/r^2)h$, so $D$ is a multiple of $D_\infty$ and $Y=D_\infty$. For $r>r_0$ the metric function $\M(H)$ is positive and finite, so there is no horizon.
 
 (c) For $r>0$ the class $h+q/r^2$ is the sum of an interior point and a point of $\cC$, so it lies in $\intr\cC$. The function $\M^{2/3}$ is concave and is an infimum of linear functions. So it is continuous along the segment $q+r^2h$, and the horizon area is $2\pi^2\M(q)$. If $\M(q)>0$, then $q=\Phi(L)$ for a unique $L\in\Mov\cap\Bg$, and $L$ depends continuously on $q$ \cite[Theorems 3.12, 3.15]{lx}. By Theorem~\ref{main} $L\notin\U$, so $L$ lies on a wall of $\Mov$ where a divisor shrinks.
 \end{proof}
@@ -142,17 +153,17 @@ The entropy is the horizon area divided by $4G_5$. By \eqref{M} $\M(q)^{2/3}$ is
  \M(q)=\tfrac18\sqrt{q_2}\,(6q_1-q_2)\ \ (2q_1\ge q_2),\qquad
  \M(q)=\tfrac18\sqrt{4q_1-q_2}\,(2q_1+q_2)\ \ (2q_1\le q_2).
 \]
-With $h\propto(1,1)$ and $q=(3,10)$ the flow crosses the flop wall $H_2=2H_1$ once and ends inside the second K\"ahler cone.
+With $h\propto(1,1)$ and $q=(3,10)$ the flow crosses the flop wall $H_2=2H_1$ once and ends inside the second K\"ahler cone. The charge $q=(1,-1)$ is outside $\cC$. Its flow leaves $\intr\cC$ at a multiple of $(2,0)$, where $\M=0$, and $Y$ is unbounded there.
 
 \paragraph{A wall with enhanced gauge symmetry.} In the threefold of \cite[App.\ C.2]{ghmmr} with $\kappa_{111}=0$, $\kappa_{112}=3$, $\kappa_{122}=7$, $\kappa_{222}=14$, a divisor $E$ with $q\cdot E=q_2-2q_1$ shrinks to a curve at $t^1=0$. There $\cC=\{q_2\ge2q_1\ge0\}$. The charge $(3,4)$ is outside. From $h\propto(1,3)$ its flow reaches the wall where $H\cdot E=0$. The gauge group is $SU(2)$ on this wall, and the Weyl reflection $(q_1,q_2)\mapsto(q_2-q_1,q_2)$ maps the charge to $(1,4)\in\intr\cC$. The flow can be continued on the reflected copy of the moduli space, where it ends on a regular horizon. So at such walls the set of black-hole charges is larger than $\cC$, as was found in \cite{ahr,ghmmr}. Equality with the dual cone holds only for flows that stay in the moduli space, which is the setting of Theorem~\ref{bh}. If $E$ shrinks to a point, the wall carries a strongly coupled theory, and we say nothing about the flow beyond it.
 
 \paragraph{Other limits.} The solutions are those of the two-derivative theory. We do not discuss rotating or non-spherical solutions with a charge outside $\cC$. We also do not address whether BPS particles exist for each charge in $\cC$, which is the subject of the weak gravity conjectures in \cite{ahr}.
 
-\paragraph{Checks.} The program \texttt{verify\_f12.py} solves $\Phi(D)=q$ for several thousand charges in these two examples. It checks the closed form of $\M$, inequality \eqref{M}, superadditivity, and the matching of $\Phi$ and $D\cdot a\cdot b$ on the flop wall. It also follows 1500 flows in the example of \cite[App.\ C.5]{ghmmr} with $h^{1,1}=3$.
+\paragraph{Checks.} The program \texttt{verify\_f12.py} solves $\Phi(D)=q$ for several thousand charges in these two examples. It checks the closed form of $\M$, inequality \eqref{M}, superadditivity, and the matching of $\Phi$ and $D\cdot a\cdot b$ on the flop wall. It also follows 1500 flows in the example of \cite[App.\ C.5]{ghmmr} with $h^{1,1}=3$, and tests the three cases of Theorem~\ref{bh}(b).
 
 \paragraph{Prior work.} Theorem~\ref{main} is due to Lehmann and Xiao in all dimensions. Their paper also contains the function $\M$, its concavity and the description of $\partial\cC$ used here. The physical picture, including straight flows in dual coordinates and convexity, is due to \cite{ahr}. New here, as far as we know, are the link between the two, the proof in terms of flops, Proposition~\ref{smooth} and the complete statement of Theorem~\ref{bh}. A targeted search on 27 December 2026, which included the works citing \cite{lx} and \cite{ghmmr}, found no earlier connection. It was not exhaustive.
 
-\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. An independent AI review (\href{https://github.com/long-mathematics/swampland-conjectures/issues/36}{issue \#36}) found that an earlier version of Theorem~\ref{bh}(b) was false, because the scalars do not move when $q$ is a negative multiple of $h$. It also supplied the coordinates that show regularity of the horizon. Both points are included here. No part of the proof has been checked by a human.
 
 \begin{thebibliography}{99}\small
 \bibitem{ahr} M. Alim, B. Heidenreich and T. Rudelius, \emph{The weak gravity conjecture and BPS particles}, Fortschr. Phys. \textbf{69} (2021), 2100125, \ax{2108.08309v1}.

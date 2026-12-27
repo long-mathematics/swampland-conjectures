@@ -59,7 +59,7 @@ Both parts of Conjecture~2 of \cite{rv} fail for the vector multiplet moduli spa
 The complex structure moduli metric is exact in type IIB. In the coordinate $y=1-\psi^{-5}$ the Picard--Fuchs equation has exponents $0,1,1,2$ at the conifold point $y=0$. The coefficient of $\log y$ is a solution $t=y+\tfrac7{10}y^2+\cdots$, a multiple of the period of the vanishing three-sphere, and $e^{-K}$ has a positive limit \cite{cdgp}. Proposition~\ref{wp} applies. The monodromy $T$ has infinite order and acts faithfully on the charges. Hence the part of the marked moduli space over a small punctured disc around the conifold point is a union of copies of the universal cover, as in \cite[\S6.1]{rv}, with one singular point adjoined to each. Theorem~\ref{main} applies.
 \end{proof}
 
-The hypermultiplet scalars do not change this. The $\mathcal N=2$ moduli space is locally a product. Two geodesics in one factor give two geodesics at a constant point of the other, and a shortest path between points with the same hypermultiplet coordinate is constant in that factor.
+The hypermultiplet scalars do not change the first part. The $\mathcal N=2$ moduli space is locally a product, so two geodesics in one factor give two geodesics at a constant point of the other. The statement about shortest paths extends to the full space if that is globally a product, since a shortest path between points with the same hypermultiplet coordinate is then constant in that factor. We do not prove this global property.
 
 \begin{corollary}\label{stable}
 In the setting of Theorem~\ref{main} there are geodesics in $\U\setminus\{0\}$ with interior conjugate points. In particular some Weil--Petersson geodesics on the moduli space of the mirror quintic are unstable.
@@ -142,7 +142,7 @@ By the intermediate value theorem every value in $(\pi+C\rho,\ \pi+\frac{\pi\eta
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{stable}]
-By the three estimates $\Theta$ has an interior maximum at some $\alpha_*\in(\alpha_0,\pi\eta)$. The exit point $e^{i\Theta(\alpha)}$ is stationary at $\alpha_*$. The variation field of the family at the exit is therefore tangent to $\gamma_{\alpha_*}$. Its normal component is a nonzero Jacobi field that vanishes at $p$ and at the exit. So the exit point is conjugate to $p$. The geodesic continues past it, and any longer arc is unstable by the Jacobi condition.
+By the three estimates $\Theta$ has an interior maximum at some $\alpha_*\in(\alpha_0,\pi\eta)$. The exit point $e^{i\Theta(\alpha)}$ is stationary at $\alpha_*$. Parametrize the family by metric arclength. This changes the variation field only by tangential terms. At the exit the variation field is therefore tangent to $\gamma_{\alpha_*}$. Its normal component is a nonzero Jacobi field that vanishes at $p$ and at the exit. So the exit point is conjugate to $p$. The geodesic continues past it, and any longer arc is unstable by the Jacobi condition.
 \end{proof}
 
 \section{Two shortest paths}
@@ -215,7 +215,7 @@ Theorem~\ref{main} concerns points at finite distance in the interior. It says n
 
 \paragraph{Prior work.} Attraction of geodesics toward the conifold point of the mirror quintic was seen numerically in \cite{bkhw}. Ruehle and Sung \cite{rs} give a heuristic argument for uniqueness from attractor flows and state that it is not a proof. Cecotti \cite{cec} integrates the geodesics of the leading logarithmic metric. A targeted search on 27 December 2026 found no earlier counterexample. It was not exhaustive.
 
-\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. An independent AI review (\href{https://github.com/long-mathematics/swampland-conjectures/issues/30}{issue \#30}) confirmed Lemmas~\ref{sweep}, \ref{limit} and \ref{bypass} and asked for the qualification about hypermultiplets made above. No part of the proof has been checked by a human.
 
 \begin{thebibliography}{9}\small
 \bibitem{bkhw} R. Blumenhagen, D. Kl\"awer, L. Schlechter and F. Wolf, \emph{The refined swampland distance conjecture in Calabi--Yau moduli spaces}, J. High Energy Phys. \textbf{06} (2018), 052, \ax{1803.04989}.
