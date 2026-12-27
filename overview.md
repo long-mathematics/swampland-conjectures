@@ -139,6 +139,14 @@ The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a b
 
 Hypermultiplet directions and quantum BPS indices are not covered. The statement is pointwise and does not follow one tower along a geodesic. Other compactifications remain open. External review is pending in [issue #45](https://github.com/long-mathematics/swampland-conjectures/issues/45).
 
+### Directions of infinite distance
+
+**D06 · Disproved here (draft).** [PDF](papers/dense-directions.pdf) · [TeX](papers/dense-directions.tex) · [Audit](research/d06/README.md) · [Checks](research/d06/verify_d06.py) · [Catalog entry D06](#d06)
+
+[Etheredge](https://arxiv.org/abs/2308.01331v1) conjectures, for maximal supergravity and possibly beyond, that at each point of moduli space the directions of geodesics going to infinite distance are dense. [Baines et al.](https://arxiv.org/abs/2508.18401v1) proved this for locally symmetric spaces. It fails with eight supercharges. If $D^3>0$ for all nonzero classes in a fundamental cone of Kähler classes, the vector multiplet moduli space of M-theory has finite diameter. A complete intersection in $\mathbb P^3\times\mathbb P^3$ with two symmetric flops gives an interval on which all geodesics are complete and none reaches infinite distance. For the degree-18 hypersurface in $\mathbb P(1,1,1,6,9)$, half of all directions in the full moduli space end at finite distance where a $\mathbb P^2$ shrinks. The tower scalar weak gravity conjecture still holds in the vector multiplet directions, by [D05](papers/tower-scalar.pdf), so it does not need dense directions.
+
+If geodesics are reflected at finite-distance boundaries, no failure is shown for the full moduli space. For the first examples that question is equivalent to the one for the hypermultiplet space. External review is pending in [issue #47](https://github.com/long-mathematics/swampland-conjectures/issues/47).
+
 ### Domain walls and scale separation
 
 **A03 · Disproved here (draft).** [PDF](papers/domain-wall-symmetry.pdf) · [TeX](papers/domain-wall-symmetry.tex) · [Audit](research/a03/README.md) · [Checks](research/a03/verify_a03.py) · [Catalog entry A03](#a03)

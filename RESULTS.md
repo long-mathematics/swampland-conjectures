@@ -139,6 +139,14 @@ The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a b
 
 Hypermultiplet directions and quantum BPS indices are not covered. The statement is pointwise and does not follow one tower along a geodesic. Other compactifications remain open. External review is pending in [issue #45](https://github.com/long-mathematics/swampland-conjectures/issues/45).
 
+### Directions of infinite distance
+
+**D06 · Disproved here (draft).** [PDF](papers/dense-directions.pdf) · [TeX](papers/dense-directions.tex) · [Audit](research/d06/README.md) · [Checks](research/d06/verify_d06.py) · [Catalog entry D06](#d06)
+
+[Etheredge](https://arxiv.org/abs/2308.01331v1) conjectures, for maximal supergravity and possibly beyond, that at each point of moduli space the directions of geodesics going to infinite distance are dense. [Baines et al.](https://arxiv.org/abs/2508.18401v1) proved this for locally symmetric spaces. It fails with eight supercharges. If $D^3>0$ for all nonzero classes in a fundamental cone of Kähler classes, the vector multiplet moduli space of M-theory has finite diameter. A complete intersection in $\mathbb P^3\times\mathbb P^3$ with two symmetric flops gives an interval on which all geodesics are complete and none reaches infinite distance. For the degree-18 hypersurface in $\mathbb P(1,1,1,6,9)$, half of all directions in the full moduli space end at finite distance where a $\mathbb P^2$ shrinks. The tower scalar weak gravity conjecture still holds in the vector multiplet directions, by [D05](papers/tower-scalar.pdf), so it does not need dense directions.
+
+If geodesics are reflected at finite-distance boundaries, no failure is shown for the full moduli space. For the first examples that question is equivalent to the one for the hypermultiplet space. External review is pending in [issue #47](https://github.com/long-mathematics/swampland-conjectures/issues/47).
+
 ### Domain walls and scale separation
 
 **A03 · Disproved here (draft).** [PDF](papers/domain-wall-symmetry.pdf) · [TeX](papers/domain-wall-symmetry.tex) · [Audit](research/a03/README.md) · [Checks](research/a03/verify_a03.py) · [Catalog entry A03](#a03)
@@ -405,11 +413,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 64 |
+| Unsolved | 63 |
 | Debated | 37 |
 | Partial | 40 |
 | Disproved | 6 |
-| Disproved here (draft) | 8 |
+| Disproved here (draft) | 9 |
 | Proved here (draft) | 1 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -516,7 +524,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d03"></a>D03 | [Sharpened distance conjecture](https://arxiv.org/abs/2004.10768v2) | **Partial** | 10/9/6 | Along each qualifying asymptotic geodesic in d dimensions a tower has decay rate at least 1/√(d−2) in canonical units. *Examples and asymptotic bounds depend on the tower and normalization.* |
 | <a name="d04"></a>D04 | [Convex hull distance conjecture](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 9/9/7 | Projected tower gradients must cover the required set of asymptotic directions, constraining curved scalar trajectories. |
 | <a name="d05"></a>D05 | [Tower scalar WGC](https://arxiv.org/abs/2308.01331v1) | **Partial** | 9/9/7 | At each point the closed convex hull of negative log-mass gradients of towers contains the ball of radius 1/√(d−2). This holds in the vector multiplet directions for M-theory on every Calabi–Yau threefold, with M2-branes on holomorphic curves, and the radius is attained for K3 and abelian fibrations. *Proved in the vector multiplet directions of M-theory on Calabi–Yau threefolds. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf)* [Proof](papers/tower-scalar.pdf) · [Audit and checks](research/d05/README.md) |
-| <a name="d06"></a>D06 | [Dense infinite-distance directions](https://arxiv.org/abs/2508.18401v1) | **Unsolved** | 8/9/6 | Directions of geodesics reaching infinite distance are dense at each point. |
+| <a name="d06"></a>D06 | [Dense infinite-distance directions](https://arxiv.org/abs/2308.01331v1) | **Disproved here (draft)** | 8/9/6 | At each point the directions of geodesics reaching infinite distance are proposed to be dense. This is true for locally symmetric moduli spaces. It fails with eight supercharges: for some Calabi–Yau threefolds the vector multiplet space of M-theory has finite diameter. In the full moduli space it fails if geodesics end where a P² shrinks at finite distance. [Derivation](papers/dense-directions.pdf) · [Audit and checks](research/d06/README.md) |
 | <a name="d07"></a>D07 | [Tower alignment](https://arxiv.org/abs/2308.01331v1) | **Unsolved** | 8/9/6 | One tower maintains the required projected slope everywhere along a given escaping geodesic. |
 | <a name="d08"></a>D08 | [Brane distance conjecture](https://arxiv.org/abs/2407.20316v1) | **Unsolved** | 8/8/5 | For each allowed worldvolume cutoff p, some tower or fundamental brane of dimension at most p lightens with rate at least 1/√(d−p−1). |
 | <a name="d09"></a>D09 | [Distance beyond moduli](https://arxiv.org/abs/2012.00034v1) | **Debated** | 8/8/4 | Which paths lifted by a potential admit a physical distance and an exponentially light tower? |

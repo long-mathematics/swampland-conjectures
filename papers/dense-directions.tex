@@ -1,0 +1,133 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Dense infinite-distance directions}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\PP}{\mathbb P}
+\newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
+\DeclareMathOperator{\intr}{int}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\MV}{\mathcal M_V}\newcommand{\MH}{\mathcal M_H}
+\DeclareMathOperator{\Bir}{Bir}\DeclareMathOperator{\diam}{diam}
+\title{\color{blueink}\bfseries Infinite-distance directions are not dense\\ in five-dimensional supergravity}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={Infinite-distance directions are not dense in five-dimensional supergravity},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The dense direction conjecture says that at each point of moduli space the directions of geodesics going to infinite distance are dense. It was proposed for maximal supergravity and possibly beyond, and it is a theorem for locally symmetric spaces. We show that it fails for M-theory on Calabi--Yau threefolds. If no nonzero class $D$ in a fundamental cone of K\"ahler classes has $D^3=0$, the vector multiplet moduli space has finite diameter, and no geodesic in it goes to infinite distance. We give two examples. In one all geodesics are complete, because the ends of the K\"ahler cone are symmetric flops. In a third example half of all directions in the full moduli space, hypermultiplets included, run into a finite-distance boundary where a $\mathbb P^2$ shrinks. If geodesics are instead reflected at such boundaries, the question for the full space can depend on the hypermultiplets alone. The tower scalar weak gravity conjecture still holds in the vector multiplet directions of all these theories, so it does not need dense directions.
+\end{abstract}
+
+\section{Results}
+
+Etheredge \cite{eth} proposed the following for maximal supergravity ``and possibly more theories''. A geodesic $\gamma(\tau)$, $\tau\ge0$, of unit speed is an \emph{infinite-distance geodesic} if the distance in moduli space from $\gamma(0)$ to $\gamma(\tau)$ tends to infinity.
+
+\medskip\noindent\textbf{Dense direction conjecture.} \emph{At every point $\varphi$ of moduli space the directions of the infinite-distance geodesics through $\varphi$ are dense in the set of all directions.}
+\medskip
+
+Moduli space here means the quotient by dualities. Baines et al.\ \cite{bcfgw} proved the conjecture for locally symmetric spaces under their assumptions on the duality group. This includes maximal supergravity. For moduli spaces with boundaries, \cite{eth} suggests that it could still hold if geodesics are reflected. We consider theories with eight supercharges.
+
+Let $X$ be a smooth projective Calabi--Yau threefold with $h^{2,0}=0$ and $h^{1,1}\ge2$. The vector multiplet moduli space $\MV$ of M-theory on $X$ is the set of classes $t$ with $t^3=1$ in the interior of the movable cone, modulo the group $\Bir(X)$ of birational automorphisms. This group is a gauge symmetry \cite{bclr}. The metric is the restriction of $-\frac12\partial^2\log t^3$, where $t^3$ is computed on the flop of $X$ on which $t$ is nef. A \emph{fundamental cone} is a finite union $\Pi$ of closed rational polyhedral cones, each contained in the nef cone of some flop of $X$, whose translates under $\Bir(X)$ cover the interior of the movable cone.
+
+\begin{theorem}\label{main}
+Suppose $X$ has a fundamental cone $\Pi$ with $D^3>0$ for all nonzero $D\in\Pi$. Then $\MV$ has finite diameter. At no point of $\MV$ is there an infinite-distance geodesic, whether geodesics end at boundaries, are reflected, or are continued in any other way inside $\MV$.
+\end{theorem}
+
+\begin{proposition}\label{ex}
+The assumption of Theorem~\ref{main} holds in the following two cases with $h^{1,1}=2$.
+\begin{enumerate}
+\item[(a)] A general complete intersection $X$ of degrees $(1,1),(1,1),(2,2)$ in $\PP^3\times\PP^3$. Here $\MV$ is an interval of length $2.1465\ldots$ Both ends are fixed points of dualities, and all geodesics are complete.
+\item[(b)] A small resolution of a general sextic in $\PP(1,1,1,1,2)$ that contains the plane $z_4=z_5=0$. Here $\MV$ is an interval of length $1.2389\ldots$ At one end a $\PP^2$ shrinks to a point, and at the other a del Pezzo surface of degree two.
+\end{enumerate}
+\end{proposition}
+
+So the dense direction conjecture fails for the vector multiplet moduli space. In case (a) this does not depend on any convention about boundaries.
+
+The full moduli space also contains the hypermultiplet space $\MH$. Locally it is a Riemannian product $\MV\times\MH$, and the metric of $\MH$ has quantum corrections that are not known in general. The next two statements do not use this metric.
+
+\begin{theorem}\label{full}
+Let $X$ be the resolved hypersurface of degree $18$ in $\PP(1,1,1,6,9)$. At every point of $\MV\times\MH$ every direction with a component toward the end of $\MV$ where the divisor $E\cong\PP^2$ shrinks gives a geodesic that reaches this end after a finite length. So if geodesics are not continued beyond the boundary, at most half of all directions belong to infinite-distance geodesics, and these directions are not dense.
+\end{theorem}
+
+At this end of $\MV$ there is a superconformal theory with a one-dimensional Coulomb branch \cite{ms}. The contracted space has a singularity $\mathbb C^3/\Z_3$, which has no deformations \cite{sch}. So there is no Higgs branch and no other branch of moduli space on which the geodesic could continue.
+
+\begin{proposition}\label{prod}
+Let geodesics in $\MV$ and in $\MH$ be complete or be continued by reflection.
+\begin{enumerate}
+\item[(i)] If the dense direction conjecture holds for $\MV$ or for $\MH$, it holds for $\MV\times\MH$.
+\item[(ii)] If $\MV$ has finite diameter, it holds for $\MV\times\MH$ if and only if it holds for $\MH$. This remains true for a quotient by a group of dualities that acts on $\MH$ through a finite group.
+\end{enumerate}
+\end{proposition}
+
+In case (a) of Proposition~\ref{ex}, the group $\Bir(X)$ acts on $\MH$ through a group of order at most two. With reflection, the space in Theorem~\ref{full} satisfies the conjecture by (i), since the other end of $\MV$ is at infinite distance. For the threefolds in Proposition~\ref{ex} the full question with reflection is equivalent to that for $\MH$, which we do not decide.
+
+\paragraph{Consequence for towers.} In \cite{eth} the tower scalar weak gravity conjecture is derived from dense directions and the alignment of a tower with every infinite-distance geodesic. In the vector multiplet space of Proposition~\ref{ex} alignment is an empty condition and the first premise fails. The conclusion still holds there. By \cite{tower} the closed convex hull of the vectors $-\nabla\log m$ of M2-branes on holomorphic curves contains the ball of radius $1/\sqrt3$ in the vector multiplet directions for every $X$. So this conjecture is not only a statement about infinite distance.
+
+\section{Proofs}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Let $P$ be one of the closed cones that form $\Pi$, contained in the nef cone of $X_i$. On $X_i$ the form $D^3$ is a cubic polynomial and is positive on $P\setminus\{0\}$. The slice $P_1=\{t\in P:t^3=1\}$ is homeomorphic to the compact polytope obtained by projectivizing $P$. The coefficients of $-\frac12\partial^2\log t^3$ are continuous on a neighbourhood of $P_1$, so they are bounded there. Two points of $P_1$ in the interior of the movable cone are joined by the projection to $P_1$ of the segment between them. The lengths of these paths are bounded. Hence each slice has finite diameter in $\MV$. The finitely many slices cover $\MV$, which is connected, so $\MV$ has finite diameter. The distance between $\gamma(0)$ and $\gamma(\tau)$ is then bounded for every path $\gamma$ in $\MV$.
+\end{proof}
+
+\paragraph{Slices with $h^{1,1}=2$.} Let $f(s)=F(1,s)$ for the cubic form $F(t)=t^3$. The metric on the slice in the coordinate $s$ is
+\begin{equation}\label{slice}
+ g_{ss}=\frac{2f'^2-3ff''}{6f^2} .
+\end{equation}
+At an end with $f\ne0$ it is bounded. At a zero of $f$ of order one or two, $g_{ss}\sim\frac13(s-s_0)^{-2}$ and the end is at infinite distance. That walls with $t^3=0$ lie at infinite distance is noted in \cite{ms}, and the ends for $h^{1,1}=2$ are classified in \cite{bclr2}. The lengths in Proposition~\ref{ex} are numerical integrals of $\sqrt{g_{ss}}$.
+
+\begin{proof}[Proof of Proposition~\ref{ex}]
+(a) Let $H_1,H_2$ be the hyperplane classes. The class of $X$ is $2(H_1+H_2)^3$, so
+\[ F(xH_1+yH_2)=2x^3+18x^2y+18xy^2+2y^3 . \]
+The projection to the first $\PP^3$ has degree $H_1^3=2$. For general $X$ it contracts only finitely many curves \cite{bclr2}, so $H_1$ spans a flop wall. The covering involution $\iota_1$ is a birational automorphism with $H_1\mapsto H_1$ and $H_2\mapsto6H_1-H_2$, because $H_2+\iota_1^*H_2$ is the pullback of a class of degree $H_1^2H_2=6$. One checks that
+\[ F(xH_1+yH_2)-F\bigl(xH_1+y(6H_1-H_2)\bigr)=112\,y^3, \]
+which is the change of the cubic form at the flop. The same holds with $H_1$ and $H_2$ exchanged. So $\iota_1$ and $\iota_2$ map the nef cone of $X$ to its two neighbours, and its translates fill the interior of the movable cone \cite{ogu,bclr}. We take $\Pi=\Nef(X)$, which is generated by $H_1$ and $H_2$. All coefficients of $F$ are positive, so $F>0$ on $\Pi\setminus\{0\}$. On the marked space, which is a line, $\iota_1$ and $\iota_2$ are reflections in the two ends of the slice of $\Pi$. A geodesic of $\MV$ is the image of a unit-speed motion on this line. It is complete and oscillates between the two ends.
+
+(b) The sextic is $z_5P_4+z_4P_5=0$, where the subscripts of $P_4$ and $P_5$ are degrees, $z_4$ has degree one and $z_5$ has degree two. It is singular at the $20$ points of the plane with $P_4=P_5=0$. The small resolution $X$ is a hypersurface in a toric variety. It has a basis $D_6,D_1$ of divisor classes in which the coordinates $z_1,z_2,z_3$ have class $D_1$, the plane has class $E'=2D_1-D_6$, and there is a further toric divisor $E=D_6-D_1$. This is the example of \cite[\S3.5]{ghmmr}. On $X$ the nef cone is generated by $D_6$ and $D_1$, and
+\[ F(xD_6+yD_1)=5x^3+15x^2y+15xy^2+3y^3 . \]
+We have $D_6\cdot E=0$ in $H^4(X)$ and $E^3=2$. So $D_6$ contracts $E$, a del Pezzo surface of degree two, to a point. The class $D_1$ contracts $20$ curves. After their flop the form is $F-20x^3$, and the nef cone is generated by $D_1$ and $D'=5D_1-D_6$. Here $E'\cong\PP^2$, $D'\cdot E'=0$ and $E'^3=9$, so $D'$ contracts $E'$ to a point. Both outer walls contract divisors. So the movable cone is the union $\Pi$ of these two nef cones. In the respective generators both forms have only positive coefficients. For $F-20x^3$ they are
+\[ (uD_1+wD')^3=3u^3+30u^2w+90uw^2+90w^3 . \]
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{full}]
+Let $L$ be the pullback of the line class of $\PP^2$ and $H=3L+E$. The nef cone is generated by $H$ and $L$ and is equal to the closed movable cone, because $H$ contracts $E$ and $L$ defines an elliptic fibration. The form is $F(xH+yL)=9x^3+9x^2y+3xy^2$. At the end $H$ we have $H^3=9$ and by \eqref{slice} this end is at finite distance. At the end $L$ we have $L^3=0$, and it is at infinite distance. So $\MV$ is a half-line $(0,\infty)$ in its arc length $u$. This remains true modulo dualities, since no isometry other than the identity preserves the half-line. A geodesic of $\MV\times\MH$ is a pair of geodesics with constant speeds, so $u(\tau)=u_0+a\tau$. If $a<0$ it reaches $u=0$ after the length $u_0/\abs a$ unless it has already ended in $\MH$. The directions with $a<0$ form an open half of all directions.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prod}]
+A geodesic of the product is $(\gamma_1(a\tau),\gamma_2(b\tau))$ with $a^2+b^2=1$, and squared distances add. If $b\ne0$ and $\gamma_2$ is an infinite-distance geodesic, so is the pair. If the directions of such $\gamma_2$ are dense, the directions of these pairs are dense. The same holds with the factors exchanged. This proves (i).
+
+If $\MV$ has finite diameter, the pair is an infinite-distance geodesic if and only if $b\neq0$ and $\gamma_2$ is one. The map from directions with $b\ne0$ to directions in $\MH$ is open and surjective, so density in the product implies density in $\MH$. For the last statement let a group $\Gamma$ act on the marked space times $\MH$, through a finite group $\Phi$ on $\MH$. Then the distance in the quotient differs by a bounded amount from $\min_{\phi\in\Phi}d(h,\phi h')$. This differs from $d(h,h')$ by at most $\max_\phi d(h,\phi h)$. So the same argument applies.
+\end{proof}
+
+\paragraph{Action on hypermultiplets in case (a).} The involution $\iota_1$ exists for every general member of the family, so it fixes the complex structure. The threeform $\Omega$ is odd under $\iota_1$, since $\PP^3$ has no holomorphic threeform. This holds along the whole family. The derivatives of $\Omega$ and their conjugates span $H^3(X)$, so $\iota_1^*=-1$ on $H^3(X)$, and the same is true for $\iota_2$. The volume is invariant. So the group generated by $\iota_1$ and $\iota_2$ acts on $\MH$ through a group of order at most two, and $\iota_1\iota_2$ acts trivially.
+
+\section{Remarks}
+
+\paragraph{Scope.} The conjecture was stated for maximal supergravity and only suggested for other theories. It is true in the first case \cite{bcfgw}, and Theorems~\ref{main} and~\ref{full} show that it does not extend to all theories with eight supercharges. We do not claim a failure for the full moduli space when geodesics are reflected at finite-distance boundaries. Nor is there a conflict with the conjecture that moduli spaces have infinite diameter, since the hypermultiplet space contains the volume of $X$.
+
+\paragraph{The marked space.} In case (a) the marked vector multiplet space is a line, and both directions go to infinite distance. No tower becomes light there, because the motion is periodic up to duality. Passing to the marked space would restore density but violate the distance conjecture. This is why the quotient is used in \cite{bclr}, and in the ten-dimensional example of \cite{eth}.
+
+\paragraph{Prior work.} That dualities make the space of infinite flop chains finite is due to \cite{bclr}, which also describes the oscillating geodesics. Finite and infinite ends for $h^{1,1}=2$ are treated in \cite{bclr2}. The length in case (a) agrees with the value $4.30$ in \cite{bclr2} up to a factor two in the normalization of distance and rounding. New here are the relation to the dense direction conjecture, the criterion in Theorem~\ref{main}, and the statements on the full moduli space. A targeted search on 27 December 2026, including the titles of the 24 works that OpenAlex lists as citing \cite{eth}, found no earlier counterexample. It was not exhaustive.
+
+\paragraph{Checks.} The program \texttt{verify\_d06.py} derives the cubic forms from the ambient spaces, and checks the flops, the shrinking divisors, positivity and formula \eqref{slice} in exact arithmetic. It computes the lengths numerically.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+
+\begin{thebibliography}{99}\small
+\bibitem{bcfgw} S. Baines, V. Collazuol, B. Fraiman, M. Gra\~na and D. Waldram, \emph{The boundary of symmetric moduli spaces and the swampland distance conjecture}, preprint (2025), \ax{2508.18401v1}.
+\bibitem{bclr} C. R. Brodie, A. Constantin, A. Lukas and F. Ruehle, \emph{Swampland conjectures and infinite flop chains}, Phys. Rev. D \textbf{104} (2021), 046008, \ax{2104.03325v1}.
+\bibitem{bclr2} C. R. Brodie, A. Constantin, A. Lukas and F. Ruehle, \emph{Geodesics in the extended K\"ahler cone of Calabi--Yau threefolds}, JHEP \textbf{03} (2022), 024, \ax{2108.10323v2}.
+\bibitem{eth} M. Etheredge, \emph{Dense geodesics, tower alignment, and the sharpened distance conjecture}, JHEP \textbf{01} (2024), 122, \ax{2308.01331v1}.
+\bibitem{ghmmr} N. Gendler, B. Heidenreich, L. McAllister, J. Moritz and T. Rudelius, \emph{Moduli space reconstruction and weak gravity}, JHEP \textbf{12} (2023), 134, \ax{2212.10573v2}.
+\bibitem{tower} C. D. Long, \emph{The tower scalar weak gravity conjecture in M-theory on Calabi--Yau threefolds}, draft (2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/tower-scalar.pdf}{repository copy}.
+\bibitem{ms} D. R. Morrison and N. Seiberg, \emph{Extremal transitions and five-dimensional supersymmetric field theories}, Nucl. Phys. B \textbf{483} (1997), 229--247, \ax{hep-th/9609070}.
+\bibitem{ogu} K. Oguiso, \emph{Automorphism groups of Calabi--Yau manifolds of Picard number two}, J. Algebraic Geom. \textbf{23} (2014), 775--795, \ax{1206.1649}.
+\bibitem{sch} M. Schlessinger, \emph{Rigidity of quotient singularities}, Invent. Math. \textbf{14} (1971), 17--26, \DOI{10.1007/BF01418741}.
+\end{thebibliography}
+\end{document}
