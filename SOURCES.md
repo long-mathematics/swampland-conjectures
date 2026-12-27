@@ -66,6 +66,7 @@
 - [2104.10181v2](https://arxiv.org/abs/2104.10181v2) · A Gravitino Distance Conjecture
 - [2104.10186v1](https://arxiv.org/abs/2104.10186v1) · Purely non-perturbative AdS vacua and the swampland
 - [2107.00087v2](https://arxiv.org/abs/2107.00087v2) · The Swampland Conjectures: A bridge from Quantum Gravity to Particle Physics
+- [2107.01539v1](https://arxiv.org/abs/2107.01539v1) · Stability of BPS States and Weak Coupling Limits
 - [2107.02814v2](https://arxiv.org/abs/2107.02814v2) · Supersymmetry Breaking and Stability in String Vacua: brane dynamics, bubbles and the swampland
 - [2107.06900v2](https://arxiv.org/abs/2107.06900v2) · The four-dimensional null energy condition as a swampland conjecture
 - [2107.07546v2](https://arxiv.org/abs/2107.07546v2) · Swampland Conjectures for an Almost Topological Gravity Theory

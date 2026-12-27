@@ -155,6 +155,14 @@ With several moduli the tower of the distance conjecture can depend on the path.
 
 The theorem concerns charges and central charges. It does not construct stable particles, which is the question [D15](#d15). Hypermultiplets are not covered. External review is pending in [issue #51](https://github.com/long-mathematics/swampland-conjectures/issues/51).
 
+### Populated and empty charge orbits
+
+**D15 · Disproved here (draft).** [PDF](papers/orbit-population.pdf) · [TeX](papers/orbit-population.tex) · [Audit](research/d15/README.md) · [Checks](research/d15/verify_d15.py) · [Catalog entry D15](#d15)
+
+[Grimm, Palti and Valenzuela](https://arxiv.org/abs/1802.08264v2) obtain the tower of the distance conjecture from an infinite monodromy orbit of light charges, assuming that one member is a BPS state. This assumption is needed. On every Calabi–Yau threefold with $h^{1,1}\ge2$ there are infinite light orbits of D2–D0 charges whose curve class $\beta$ and its negative are both not effective, and no member is a BPS state at large volume. For type IIA on $K3\times E$ the orbit of the Mukai vector $(1,0,3)$ is light when $E$ becomes large and has no BPS state at any point of the moduli space. The distinguished seed $N^2a_0$ behaves better. If $kL$ is very ample, every charge $(0,0,k^2L^2,n)$ is that of a stable sheaf, so this orbit is populated at every step.
+
+[Palti](https://arxiv.org/abs/2107.01539v1) had noted empty D2 charges in one example. Stable non-BPS particles are not excluded, and the large volume chamber can depend on the charge. External review is pending in [issue #53](https://github.com/long-mathematics/swampland-conjectures/issues/53).
+
 ### Slope of the species scale
 
 **E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
@@ -429,11 +437,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 61 |
+| Unsolved | 60 |
 | Debated | 37 |
 | Partial | 41 |
 | Disproved | 6 |
-| Disproved here (draft) | 9 |
+| Disproved here (draft) | 10 |
 | Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -549,7 +557,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d12"></a>D12 | [Distant axionic string](https://arxiv.org/abs/2210.10797v2) | **Unsolved** | 9/9/6 | Every suitable 4D minimal supersymmetric infinite-distance end can be reached by an effective axionic string flow. |
 | <a name="d13"></a>D13 | [Integral weight](https://arxiv.org/abs/2210.10797v2) | **Unsolved** | 8/9/7 | Along those flows the leading tower mass squared scales as an integral power of tension. The stronger version restricts weights to 1, 2 or 3. |
 | <a name="d14"></a>D14 | [Moduli-space Laplacian spectrum](https://arxiv.org/abs/2607.20603v1) | **Unsolved** | 8/9/6 | Leading light tower masses are proposed asymptotic Laplacian eigenfunctions with quantized eigenvalues. |
-| <a name="d15"></a>D15 | [Stable monodromy towers](https://arxiv.org/abs/1811.02571v3) | **Unsolved** | 9/10/7 | Do infinite light charge orbits in Calabi–Yau degenerations yield infinitely many populated stable one-particle states? |
+| <a name="d15"></a>D15 | [Stable monodromy towers](https://arxiv.org/abs/1811.02571v3) | **Disproved here (draft)** | 9/10/7 | Do infinite light charge orbits in Calabi–Yau degenerations yield infinitely many populated stable one-particle states? For BPS states not in general. On every threefold with h¹¹ ≥ 2 some infinite light D2–D0 orbits carry no BPS state at large volume, and for K3 × E some carry none at any point. The orbit whose curve class is a multiple of L² for the ample class L of the limit is populated by stable sheaves at every step. [Proof](papers/orbit-population.pdf) · [Audit and checks](research/d15/README.md) |
 | <a name="d16"></a>D16 | [Multi-parameter distance limits](https://arxiv.org/abs/2206.00697v1) | **Proved here (draft)** | 9/10/7 | Can a finite list of towers cover all allowed paths and faces with uniform asymptotic estimates? Yes at the level of charges, for the complex structure moduli of Calabi–Yau varieties. Finitely many integral charges have central charge at most C·exp(−Δ/√2) at every point, with the optimal rate for threefolds. A second finite list contains the lightest charge up to a uniform factor. [Proof](papers/finite-towers.pdf) · [Audit and checks](research/d16/README.md) |
 | <a name="d17"></a>D17 | [CFT distance conjecture](https://arxiv.org/abs/2405.00674v2) | **Partial** | 10/8/5 | The higher-dimensional CFT distance conjecture links infinite distance to higher-spin symmetry and exponential gap closure. A two-dimensional analog is proved in the gap-closing direction. *The two-dimensional result concerns a closing operator gap.* |
 | <a name="d18"></a>D18 | [CFT sharp rate at large central charge](https://arxiv.org/abs/2608.28333v2) | **Counterexamples reported** | 8/8/6 | A uniform sharpened rate across all large-central-charge sequences faces reported Class S violations at fixed rank and growing quiver size. |
