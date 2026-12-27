@@ -60,7 +60,7 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 - Run `python3 research/a03/verify_a03.py` for the exact [A03 checks](research/a03/).
 - Run `python3 research/g05/verify_g05.py` for the exact [G05 checks](research/g05/).
 - Run `python3 research/g07/verify_g07.py` for the [G07 checks](research/g07/).
-- Run `python3 research/g08/verify_g08.py` for the exact [G08 checks](research/g08/).
+- Run `python3 research/g08/verify_g08.py` and `python3 research/g08/verify_periods.py` for the [G08 checks](research/g08/).
 - Run `python3 research/g09/check_fibre_diameter.py` for the [G09 distance and spectrum checks](research/g09/fibre-diameter.txt).
 - Run `python3 research/g09/check_estimates.py`, `python3 research/g09/crossing_metric.py`, `python3 research/g09/curve_counts.py` and `python3 research/g09/two_moduli.py` (about ten minutes) for the [G09 checks](research/g09/).
 - Run `python3 research/g10/verify_g10.py` for the [G10 mirror quintic checks](research/g10/).
