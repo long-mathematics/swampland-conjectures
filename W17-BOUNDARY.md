@@ -86,6 +86,30 @@ The exterior-square second, third and fourth traces are $7g,5g_3,g_4+3g^2$. The 
 
 This compares the parent with its transverse and orbit modes. Assigning boundary anomalies in the full interval also requires seven-dimensional inflow and the boundary conditions of the fermions. Equation (1) neither derives those conditions nor determines a torsion-valued tensor anomaly.
 
+### A separate two-end inflow test
+
+There is a sharper consistency test at the unbroken $E_8$ end. Keep gravity, R-symmetry and the seven-plane field, setting the external $E_8$ curvatures and $u$ to zero. Let $h$ denote the fundamental second power sum of the seven-plane $SU(3)$ and write $C=c_2(R)=-r^2$. Use the polynomial of [Mekareeya et al., (3.7)–(3.21)](https://arxiv.org/abs/1707.04370), including its Kac-dependent correction. [Zhang, *Perturbative anomaly inflow on orbifolds*](https://doi.org/10.1007/JHEP12(2026)194) reports an inflow derivation for the unflavored A-type orbi-instanton polynomial. We use the explicit earlier formulas here.
+
+In these conventions $p_1(N)=-2C$, $p_2(N)=C^2$, $I_4=(p-2C)/4$ and $J_4=(3-1/3)(4C+p)/48-h/2$. Let $V_7=-K(\mathrm{ad}_{\mathbf3}\,\chi_2/2)$ denote the polynomial of a **six-dimensional** vector for gauging the common seven-plane group. Evaluate the polynomial including $-V_7/2$ at each end. The effective charge is the local gauge number less $4/3$ by (3.15).
+
+- At $Q=4/3$ use $\langle w,w\rangle=8$. Nonzero positive-root values $1,2,3$ have multiplicities $56,28,8$, so $\langle w,\rho\rangle=68$. The result agrees identically with the tensor-branch calculation above using $L=\mathbf9+\mathbf3_{\rm plane}$ and zero external nine-block field, **before** locking R to the pole. In particular the terms containing $h$ are $3h^2/16-3hp/16-3hr^2/2$.
+- At $Q=-4/3$ use zero gauge number, trivial holonomy and $w=0$. This evaluates the **polynomial continuation** to $N_3=-3$. We do not posit a negative-rank SCFT or assume a proof of the inflow formula for a singular pole. The result is
+$
+ I_0=5A_8+\frac3{16}h^2-\frac3{16}hp+\frac52hr^2+
+                  \frac9{16}pr^2+\frac78r^4.
+$
+
+At the pole $h=8r^2$. Thus
+
+$
+ I_0\big|_{\rm pole}=5A_8-\frac{45}{48}pr^2+\frac{789}{24}r^4
+                   =K\big((\chi_4+\chi_6)/2\big). \tag{2}
+$
+
+This is independently the character of the **framed pole interval**. Its complex data are the group and the two-dimensional principal slice. For each principal spin $j=1,2$ in the adjoint the group tangent has shifted grades $-2j,-2j+2,\ldots,2j$, and the lowest-weight slice entry has grade $2+2j$. Subtracting one for the fermion gives the character of dimension $2j+2$. Even the purely gravitational dimension five distinguishes this choice among bare poles: the $[2,1]$ and $[1,1,1]$ intervals have quaternionic dimensions six and eight, from half the sum of eight and their centralizer dimensions. Extra sectors could change this comparison.
+
+Gauging once gives $V_7|_{\rm pole}=-K((\chi_3+\chi_5)\chi_2/2)$. Consequently (2) plus the vector cancels **exactly** the orbit term of (1). Adding the two end polynomials and the vector leaves $54A_8-18pr^2/48+18r^4/24$, as predicted by the twisted tangent at zero nine-block and abelian background. The $h^2$ terms already cancel before locking. This tests both ends with no adjustable coefficient. It does not compute a boundary Dirac determinant, the external $E_8$ terms of the unbroken end, or a global anomaly. In particular it leaves the continuation to the actual pole as a physical question.
+
 ## 4. A compulsory singularity for the unit charge
 
 The regular fixed orbit is $SL_3/(\mu_3\cdot U)$ with $U$ the two-dimensional connected unipotent centralizer. Thus its fundamental group is $\mathbb Z/3$. Here $\mu_3$ denotes the group of cube roots. The compact triplet orbit $PSU(3)$ has the same winding. The two weights
@@ -121,7 +145,7 @@ Here $\mu_3$ is again the real moment. The centre point is fixed by this circle.
 ## 5. Audit and status of W17
 
 - The [quiver derivation](W17-QUIVER.md) checks the nonzero moment component using brackets and a differential test. A Hilbert series with an allowed operator would not alone imply a principal moment.
-- The [script](check_w17_boundary.py) checks all 32,659,200 elementary charge layers of the reduced quiver, its low characters, the transfer recursion at exact rational values, direct background sums through degree nine at four ranks, the nonzero leaf bracket, the polynomial identity with formal backgrounds, the real moment traces and both disks. Run it with Python 3, NumPy and SymPy.
+- The [script](check_w17_boundary.py) checks all 32,659,200 elementary charge layers of the reduced quiver, its low characters, the transfer recursion at exact rational values, direct background sums through degree nine at four ranks, the nonzero leaf bracket, the polynomial identity with formal backgrounds, both inflow evaluations, the real moment traces and both disks. Run it with Python 3, NumPy and SymPy.
 - The orbi-instanton dictionary, the orthogonal spinor spectrum, the principal slice prescription, the twisted matter and the Goldstone anomaly rule have prior sources cited here and in the proof. The application tested here is their simultaneous realization on this particular fixed component and its two centre disks. This is a targeted priority check with no claim of exhaustive priority.
 - The conclusion about forced singularities applies site by site under the local symmetry and bundle assumptions. The compact Wilson line preserves a smaller common group. A solution that excites charged modes, modifies the global bundle, or changes the terminus requires a separate analysis.
 
