@@ -163,6 +163,14 @@ The theorem concerns charges and central charges. It does not construct stable p
 
 [Palti](https://arxiv.org/abs/2107.01539v1) had noted empty D2 charges in one example. Stable non-BPS particles are not excluded, and the large volume chamber can depend on the charge. External review is pending in [issue #53](https://github.com/long-mathematics/swampland-conjectures/issues/53).
 
+### Loops of minimal length
+
+**G07 · Disproved.** [PDF](papers/minimal-loop.pdf) · [TeX](papers/minimal-loop.tex) · [Audit](research/g07/README.md) · [Checks](research/g07/verify_g07.py) · [Catalog entry G07](#g07)
+
+[Ooguri and Vafa](https://arxiv.org/abs/hep-th/0605264v1) conjecture that no nontrivial loop in moduli space has minimal length in its homotopy class. [Cecotti](https://arxiv.org/abs/2004.06929v1) noted that this fails for a Calabi–Yau moduli space and proposed homology classes instead. Our draft gives an example in which the metric on the full scalar space is exact. For type IIB on $(T^4\times E)/\mathbb Z_4$ the exact $R^2$ coupling shows that the duality group acts on the complex structure of $E$ through exactly $\Gamma_0(4)$. This group has no fixed points, and the quotient is a sphere with three cusps. The shortest nontrivial loop that is not contractible at infinite distance has length $\sqrt2\log(3+2\sqrt2)\approx2.49$ in Planck units. For cycles with several components the homology form holds rationally in all 32 cyclic models with sixteen supercharges and trivial level-matching anomaly. For $N=11,14,15$ this depends on [Fricke S-duality](https://arxiv.org/abs/1504.07260v3).
+
+If vacua related by a reflection of space-time are identified as well, the example is no longer a counterexample. External review is pending in [issue #55](https://github.com/long-mathematics/swampland-conjectures/issues/55).
+
 ### Slope of the species scale
 
 **E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
@@ -438,9 +446,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 | Assessment | Entries |
 | --- | ---: |
 | Unsolved | 60 |
-| Debated | 37 |
+| Debated | 36 |
 | Partial | 41 |
-| Disproved | 6 |
+| Disproved | 7 |
 | Disproved here (draft) | 10 |
 | Proved here (draft) | 2 |
 | Challenged | 1 |
@@ -520,7 +528,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="g04"></a>G04 | [Compactifiability](https://arxiv.org/abs/2508.18401v1) | **Unsolved** | 9/9/6 | Metric ball volumes should grow no faster than Euclidean volume in the stated dimension, allowing the proposed subpower slack. |
 | <a name="g05"></a>G05 | [Semisimple duality action](https://arxiv.org/abs/2412.03640v3) | **Disproved here (draft)** | 8/10/7 | Delgado et al. propose semisimple charge representations. At T = 9 with nonzero anomaly vector, an internal duality group preserving the Green–Schwarz coupling has semisimple string-charge action only if the image is finite. In the flux-free Schoen example geometric section translations give infinite image at a fixed neutral background. [Proof](papers/semisimple-duality.pdf) · [Audit and checks](research/g05/README.md) |
 | <a name="g06"></a>G06 | [Asymptotic negative curvature (OV 3)](https://arxiv.org/abs/2405.11611v3) | **Disproved** | 8/9/7 | The physical scalar curvature was expected to be negative near infinity in dimension above one. Calabi–Yau examples have positive divergence. |
-| <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/2405.11611v3) | **Debated** | 7/8/6 | A nontrivial loop class should not attain a positive minimum length in the intended physical space. |
+| <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/hep-th/0605264v1) | **Disproved** | 7/8/6 | No nontrivial loop in moduli space should have minimal length in its homotopy class. Cecotti notes a failure for a Calabi–Yau moduli space and proposes homology classes. Our draft shows failure for type IIB on (T⁴ × E)/Z₄, where the metric is exact and the duality group acts on one modulus through exactly Γ₀(4). For cycles with several components the homology form holds rationally in all 32 cyclic models with sixteen supercharges and λ = 1. [Proof](papers/minimal-loop.pdf) · [Audit and checks](research/g07/README.md) |
 | <a name="g08"></a>G08 | [Contractible marked moduli](https://arxiv.org/abs/2405.11611v3) | **Partial** | 9/9/5 | Marking all observables should give a contractible parameter space. *The cited cases include marked torus moduli.* |
 | <a name="g09"></a>G09 | [Asymptotic geodesic uniqueness](https://arxiv.org/abs/2405.11611v3) | **Partial** | 8/8/5 | Raman and Vafa ask for at most one geodesic between marked points asymptotically at infinite distance from the interior. This fails in the intrinsic Weil–Petersson metric on the full deformation space of smooth polarized quintics. Both arcs escape while their lengths tend to zero. *The full physical version is open. The mirror-quintic product argument is conditional and the two-parameter flop estimate is local. See also the [global diameter theorem](papers/fibre-diameter.pdf) and its [audit](research/g09/fibre-diameter-audit.md).* [Proof](papers/infinite-distance-geodesics.pdf) · [Audit and checks](research/g09/README.md) |
 | <a name="g10"></a>G10 | [Unique shortest path](https://arxiv.org/abs/2405.11611v3) | **Disproved here (draft)** | 9/8/5 | Raman and Vafa ask for at most one geodesic and exactly one shortest path. The marked mirror-quintic vector factor admits two smooth geodesics with the same endpoints. In its completion a smooth geodesic can tie for shortest with a path through the conifold tip. [Proof](papers/conifold-geodesics.pdf) · [Audit and checks](research/g10/README.md) |

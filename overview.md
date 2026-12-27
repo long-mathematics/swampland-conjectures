@@ -163,6 +163,14 @@ The theorem concerns charges and central charges. It does not construct stable p
 
 [Palti](https://arxiv.org/abs/2107.01539v1) had noted empty D2 charges in one example. Stable non-BPS particles are not excluded, and the large volume chamber can depend on the charge. External review is pending in [issue #53](https://github.com/long-mathematics/swampland-conjectures/issues/53).
 
+### Loops of minimal length
+
+**G07 · Disproved.** [PDF](papers/minimal-loop.pdf) · [TeX](papers/minimal-loop.tex) · [Audit](research/g07/README.md) · [Checks](research/g07/verify_g07.py) · [Catalog entry G07](#g07)
+
+[Ooguri and Vafa](https://arxiv.org/abs/hep-th/0605264v1) conjecture that no nontrivial loop in moduli space has minimal length in its homotopy class. [Cecotti](https://arxiv.org/abs/2004.06929v1) noted that this fails for a Calabi–Yau moduli space and proposed homology classes instead. Our draft gives an example in which the metric on the full scalar space is exact. For type IIB on $(T^4\times E)/\mathbb Z_4$ the exact $R^2$ coupling shows that the duality group acts on the complex structure of $E$ through exactly $\Gamma_0(4)$. This group has no fixed points, and the quotient is a sphere with three cusps. The shortest nontrivial loop that is not contractible at infinite distance has length $\sqrt2\log(3+2\sqrt2)\approx2.49$ in Planck units. For cycles with several components the homology form holds rationally in all 32 cyclic models with sixteen supercharges and trivial level-matching anomaly. For $N=11,14,15$ this depends on [Fricke S-duality](https://arxiv.org/abs/1504.07260v3).
+
+If vacua related by a reflection of space-time are identified as well, the example is no longer a counterexample. External review is pending in [issue #55](https://github.com/long-mathematics/swampland-conjectures/issues/55).
+
 ### Slope of the species scale
 
 **E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
