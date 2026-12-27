@@ -171,6 +171,14 @@ The theorem concerns charges and central charges. It does not construct stable p
 
 If vacua related by a reflection of space-time are identified as well, the example is no longer a counterexample. External review is pending in [issue #55](https://github.com/long-mathematics/swampland-conjectures/issues/55).
 
+### Marked moduli spaces
+
+**G08 · Disproved here (draft).** [PDF](papers/marked-moduli.pdf) · [TeX](papers/marked-moduli.tex) · [Audit](research/g08/README.md) · [Checks](research/g08/verify_g08.py) · [Catalog entry G08](#g08)
+
+[Raman and Vafa](https://arxiv.org/abs/2405.11611v3) conjecture that marked moduli spaces are contractible, and for Calabi–Yau compactifications they mark by a basis of the integral middle cohomology. For the fourteen hypergeometric one-parameter families of threefolds the marked vector multiplet space is contractible in seven cases, by the free splittings of [Brav and Thomas](https://arxiv.org/abs/1210.0523v1). In the other seven its fundamental group is free of infinite rank. The reason is that two conifold points on the marked space can have charges with zero symplectic product. Their monodromies commute, and the commutator loop acts trivially on all charges. For the mirror of the sextic in $\mathbb P(1,1,1,1,2)$ these are the points $\psi=\pm1$. This is in conflict with an injectivity theorem for period maps that was used in the argument for eight supercharges.
+
+The result depends on marking by charges. In the sextic example the loop acts nontrivially on the category of D-branes, so a conjecture with a finer marking is not refuted. External review is pending in [issue #57](https://github.com/long-mathematics/swampland-conjectures/issues/57).
+
 ### Slope of the species scale
 
 **E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
@@ -447,9 +455,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 | --- | ---: |
 | Unsolved | 60 |
 | Debated | 36 |
-| Partial | 41 |
+| Partial | 40 |
 | Disproved | 7 |
-| Disproved here (draft) | 10 |
+| Disproved here (draft) | 11 |
 | Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -529,7 +537,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="g05"></a>G05 | [Semisimple duality action](https://arxiv.org/abs/2412.03640v3) | **Disproved here (draft)** | 8/10/7 | Delgado et al. propose semisimple charge representations. At T = 9 with nonzero anomaly vector, an internal duality group preserving the Green–Schwarz coupling has semisimple string-charge action only if the image is finite. In the flux-free Schoen example geometric section translations give infinite image at a fixed neutral background. [Proof](papers/semisimple-duality.pdf) · [Audit and checks](research/g05/README.md) |
 | <a name="g06"></a>G06 | [Asymptotic negative curvature (OV 3)](https://arxiv.org/abs/2405.11611v3) | **Disproved** | 8/9/7 | The physical scalar curvature was expected to be negative near infinity in dimension above one. Calabi–Yau examples have positive divergence. |
 | <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/hep-th/0605264v1) | **Disproved** | 7/8/6 | No nontrivial loop in moduli space should have minimal length in its homotopy class. Cecotti notes a failure for a Calabi–Yau moduli space and proposes homology classes. Our draft shows failure for type IIB on (T⁴ × E)/Z₄, where the metric is exact and the duality group acts on one modulus through exactly Γ₀(4). For cycles with several components the homology form holds rationally in all 32 cyclic models with sixteen supercharges and λ = 1. [Proof](papers/minimal-loop.pdf) · [Audit and checks](research/g07/README.md) |
-| <a name="g08"></a>G08 | [Contractible marked moduli](https://arxiv.org/abs/2405.11611v3) | **Partial** | 9/9/5 | Marking all observables should give a contractible parameter space. *The cited cases include marked torus moduli.* |
+| <a name="g08"></a>G08 | [Contractible marked moduli](https://arxiv.org/abs/2405.11611v3) | **Disproved here (draft)** | 9/9/5 | Marking all observables should give a contractible parameter space. For Calabi–Yau threefolds Raman and Vafa mark by a basis of integral middle cohomology. With this marking the vector multiplet space is contractible for seven of the fourteen hypergeometric one-parameter families. For the other seven, including the mirror sextic in P(1,1,1,1,2), its fundamental group is free of infinite rank. [Proof](papers/marked-moduli.pdf) · [Audit and checks](research/g08/README.md) |
 | <a name="g09"></a>G09 | [Asymptotic geodesic uniqueness](https://arxiv.org/abs/2405.11611v3) | **Partial** | 8/8/5 | Raman and Vafa ask for at most one geodesic between marked points asymptotically at infinite distance from the interior. This fails in the intrinsic Weil–Petersson metric on the full deformation space of smooth polarized quintics. Both arcs escape while their lengths tend to zero. *The full physical version is open. The mirror-quintic product argument is conditional and the two-parameter flop estimate is local. See also the [global diameter theorem](papers/fibre-diameter.pdf) and its [audit](research/g09/fibre-diameter-audit.md).* [Proof](papers/infinite-distance-geodesics.pdf) · [Audit and checks](research/g09/README.md) |
 | <a name="g10"></a>G10 | [Unique shortest path](https://arxiv.org/abs/2405.11611v3) | **Disproved here (draft)** | 9/8/5 | Raman and Vafa ask for at most one geodesic and exactly one shortest path. The marked mirror-quintic vector factor admits two smooth geodesics with the same endpoints. In its completion a smooth geodesic can tie for shortest with a path through the conifold tip. [Proof](papers/conifold-geodesics.pdf) · [Audit and checks](research/g10/README.md) |
 | <a name="g11"></a>G11 | [Finitely many massless fields](https://arxiv.org/abs/2509.02632v1) | **Partial** | 9/8/5 | A fixed gravitational effective theory at a regular point has finitely many independent massless fields. *Controlled compactifications with finite cohomology give restricted examples.* |

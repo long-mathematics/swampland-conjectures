@@ -1,0 +1,146 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Marked moduli spaces}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\PP}{\mathbb P}
+\newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
+\DeclareMathOperator{\intr}{int}
+\DeclareMathOperator{\im}{im}\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\Mh}{\widehat{\mathcal M}}\newcommand{\G}{\mathcal G}\newcommand{\OO}{\mathcal O}\newcommand{\C}{\mathbb C}\newcommand{\Hs}{\operatorname{Hom}^\bullet}
+\title{\color{blueink}\bfseries Marked moduli spaces\\ that are not contractible}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={Marked moduli spaces that are not contractible},pdfauthor={Christopher D. Long}}
+\begin{document}\maketitle\thispagestyle{fancy}
+\begin{abstract}\noindent
+Raman and Vafa conjecture that the marked moduli space of a theory of quantum gravity is contractible. For Calabi--Yau compactifications they define the marking as a basis of the integral middle cohomology. We decide the conjecture for the vector multiplet moduli spaces of the fourteen hypergeometric one-parameter families of Calabi--Yau threefolds. In seven families the marked space is contractible. In the other seven its fundamental group is free of infinite rank. We give an explicit loop in each case. The mechanism is simple: two conifold points on the marked space can have vanishing cycles with intersection number zero, and then the commutator of the two conifold monodromies acts trivially on all charges. For the mirror of the sextic in $\mathbb P(1,1,1,1,2)$ these are the conifold points $\psi=1$ and $\psi=-1$. This contradicts the injectivity theorem on which the argument for eight supercharges was based. In the sextic example the loop is detected by the D-branes themselves, though not by their charges.
+\end{abstract}
+
+\section{Results}
+Raman and Vafa \cite{rv} define the marked moduli space $\Mh$ as the space of vacua with a choice of basis of the observables. For a Calabi--Yau $n$-fold $Y$ a marking is a choice of basis of $H_n(Y,\Z)$ modulo torsion. Their Conjecture 1 says that $\Mh$ is contractible. For type IIB string theory on a threefold $Y$ this concerns the space of marked complex structures, which is the vector multiplet moduli space without the identification by monodromies.
+
+We consider the fourteen families of threefolds with $h^{2,1}=1$ whose periods satisfy a hypergeometric equation with maximal unipotent monodromy at $z=0$, see \cite{dm}. They are mirror to the complete intersections $X$ in Table~\ref{tab}, so the statements also hold for the K\"ahler moduli of type IIA on $X$. The base is $S=\mathbb P^1\setminus\{0,1,\infty\}$. The monodromies are
+\[
+ U\ (z=0),\qquad T\ (z=1),\qquad R=TU\ (z=\infty)\qquad\text{in }Sp_4(\Z).
+\]
+$T$ is the conifold transvection $T(x)=x+\langle x,v\rangle v$ with the vanishing cycle $v$. The eigenvalues of $R$ are $e^{2\pi i\alpha_j}$. Let $k$ be the order of $R$ in $PSp_4(\Z)$, with $k=\infty$ allowed. If $k<\infty$, the point $z=\infty$ is at finite distance and is an orbifold point of order $k$. We put
+\[
+ \G=\langle t\rangle*\langle r\mid r^k=1\rangle\ \cong\ \Z*\Z_k,\qquad \rho\colon\G\to PSp_4(\Z),\quad t\mapsto T,\ r\mapsto R .
+\]
+Then $\Mh$ is the covering of the orbifold with fundamental group $\G$ that belongs to $\ker\rho$. Points with infinite monodromy at finite distance, such as the conifold points, can be added or left out. This does not change the homotopy type (Section~\ref{proofs}). A marking is taken up to sign here. With strict markings the statement is the same (Section~\ref{rem}).
+
+\begin{table}[ht]\centering\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{llcl}\toprule
+$X$&$\alpha$&$k$&$g$ with $\langle v,\rho(g)v\rangle=0$\\\midrule
+$X_{3,4}\subset\mathbb P(1^5,2)$&$\frac14,\frac13,\frac23,\frac34$&$12$&$r^6$\\
+$X_{4,6}\subset\mathbb P(1^3,2^2,3)$&$\frac16,\frac14,\frac34,\frac56$&$12$&$r^6$\\
+$X_6\subset\mathbb P(1^4,2)$&$\frac16,\frac13,\frac23,\frac56$&$6$&$r^3$\\
+$X_{10}\subset\mathbb P(1^3,2,5)$&$\frac1{10},\frac3{10},\frac7{10},\frac9{10}$&$5$&$r\,t^{-1}r^3\,t^{-1}r$\\
+$X_{6,6}\subset\mathbb P(1^2,2^2,3^2)$&$\frac16,\frac16,\frac56,\frac56$&$\infty$&$r^{-5}$\\
+$X_{4,4}\subset\mathbb P(1^4,2^2)$&$\frac14,\frac14,\frac34,\frac34$&$\infty$&$r^{-3}\,t\,r^{-5}$\\
+$X_{3,3}\subset\mathbb P^5$&$\frac13,\frac13,\frac23,\frac23$&$\infty$&$r\,t^{-1}r^{-4}$\\\midrule
+\multicolumn{4}{l}{$X_5,\ X_8,\ X_{2,12},\ X_{2,2,2,2},\ X_{2,2,3},\ X_{2,4},\ X_{2,6}$:\quad no such $g$ exists, $\rho$ is injective \cite{bt}}\\\bottomrule
+\end{tabular}
+\caption{The seven families with a marked moduli space that is not contractible, with an element $g$ that gives an explicit loop $[t,gtg^{-1}]$, and the seven contractible cases.}\label{tab}
+\end{table}
+
+\begin{theorem}\label{main}
+\begin{enumerate}
+\item For the first seven families in Table~\ref{tab} the group $\pi_1(\Mh)$ is free of infinite rank. In particular $\Mh$ is not contractible. For the element $g$ in the table the commutator $[t,gtg^{-1}]$ is a nontrivial element of $\pi_1(\Mh)$.
+\item For the other seven families $\Mh$ is contractible.
+\end{enumerate}
+\end{theorem}
+
+So Conjecture 1 of \cite{rv} is false with the marking defined there for Calabi--Yau compactifications. The two classes are those for which the monodromy group has finite or infinite index in $Sp_4(\Z)$ by \cite{sv,singh} and \cite{bt}. For part (1) we do not need this fact.
+
+\begin{theorem}\label{crit}
+For the fourteen families $\Mh$ is contractible if and only if any two conifold charges $u,u'$ in the orbit of $v$ with $u\ne\pm u'$ have $\langle u,u'\rangle\ne0$.
+\end{theorem}
+
+The orbit consists of the charges of the hypermultiplets that become massless at the conifold points of $\Mh$. So the conjecture fails exactly when two different conifold points on the marked space have mutually local massless particles.
+
+\section{The mirror sextic}
+Let $Y_\psi$ be the mirror family of $X_6\subset\mathbb P(1,1,1,1,2)$, obtained from
+\[
+ x_1^6+x_2^6+x_3^6+x_4^6+x_5^3-c\,\psi\,x_1x_2x_3x_4x_5=0
+\]
+with the constant $c$ for which the conifold points are $\psi^6=1$. The generator $r$ acts by $\psi\mapsto e^{2\pi i/6}\psi$. The vanishing cycle at $e^{2\pi ij/6}$ along the straight path from $\psi=0$ is $v_j=R^jv$, and
+\begin{equation}\label{int}
+ \langle v_0,v_j\rangle=-4,\ 5,\ 0,\ -5,\ 4\qquad(j=1,\dots,5).
+\end{equation}
+These are the coefficients of $(1-q)^4(1-q^2)$ modulo $q^6-1$, as expected for the fractional branes at the Gepner point. The number for $j=3$ is zero. Let $\ell_\pm$ be loops based at $\psi=0$ that run along the real axis and go once around $\psi=\pm1$. Their monodromies $T$ and $R^3TR^{-3}$ are transvections in $v_0$ and $v_3$. They commute because $\langle v_0,v_3\rangle=0$. The loop $\ell_+\ell_-\ell_+^{-1}\ell_-^{-1}$ therefore acts trivially on $H^3(Y,\Z)$ and closes in $\Mh$. It is not contractible in the $\psi$-plane without the six points, and also not in $\Mh$, as we now show.
+
+\section{Proofs}\label{proofs}
+
+\paragraph{Topology of $\Mh$.} The orbifold with fundamental group $\G$ is $S$, together with the point $z=\infty$ if $k<\infty$. Its universal covering is a contractible surface $H$. An element of finite order in $\G$ is conjugate to a power of $r$, and $\rho$ is injective on $\langle r\rangle$. So $K=\ker\rho$ is torsion free, acts freely on $H$, and $\Mh=H/K$ is a surface with $\pi_1(\Mh)=K$. By Kurosh's theorem $K$ is free, since it meets no conjugate of $\langle t\rangle$ or $\langle r\rangle$. Around a point with monodromy of infinite order the covering $\Mh\to S$ is a half-plane, which is contractible. A neighbourhood of the added point is contractible as well. So adding such points does not change the homotopy type.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+(1) With the matrices of \cite{bt} one checks $\langle v,\rho(g)v\rangle=0$ and $\rho(g)v\neq\pm v$ for each $g$ in the table. For the first three families this is part of the list of the numbers $\langle v,R^jv\rangle$. The transvections $T$ and $\rho(g)T\rho(g)^{-1}$ in $v$ and $\rho(g)v$ commute, so $[t,gtg^{-1}]\in K$. Suppose that this commutator is trivial in $\G$. The centralizer of $t$ in the free product is $\langle t\rangle$. Then $gtg^{-1}$ is a power of $t$, and $\rho(g)v$ is a multiple of $v$. This is not the case. So $K\ne1$. The image of $\rho$ is infinite, so $K$ has infinite index. A nontrivial normal subgroup of infinite index in a virtually free group that is not virtually cyclic is not finitely generated. So $K$ has infinite rank.
+
+(2) By Brav and Thomas \cite{bt} the monodromy group is $\langle R\rangle*\langle T\rangle$, or the amalgamated product of $\langle R\rangle$ and $\langle R^k,T\rangle$ over $\langle R^k\rangle=\{\pm1\}$. In the first case the group has trivial center and does not contain $-1$. In both cases $\rho$ is injective. So $\Mh=H$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{crit}]
+If $u=\rho(g)v$ satisfies $\langle v,u\rangle=0$ and $u\neq\pm v$, the argument in (1) shows that $K\neq1$. Conversely, if $K\ne1$ the family is one of the first seven, and the table gives such a pair.
+\end{proof}
+
+\section{Relation to the global Torelli theorem}
+For eight supercharges the argument in \cite[Section 4]{rv} uses results of Liu and Shen \cite{ls}, see also \cite{lst}. Let $Z_m$ be the moduli space of polarized Calabi--Yau manifolds with level $m$ structure, $m\ge3$, let $Z^H_m$ be its completion in the Hodge metric, and let $T^H_m$ be the universal covering of $Z_m^H$. Corollary 3.12 of \cite{ls} states that the extended period map $\Phi\colon T^H_m\to D$ is injective.
+
+\begin{proposition}\label{tor}
+For the mirror sextic the map $\Phi$ is not injective.
+\end{proposition}
+\begin{proof}
+Let $\delta=[t,r^3tr^{-3}]$. The family gives a map from the orbifold with fundamental group $\G$ to the moduli space. This map is \'etale, since the family is a universal deformation at each point. It is proper, since the monodromy at the points that are left out has infinite order. So it is a finite covering of one-dimensional orbifolds, and $\G$ is a subgroup of finite index in the orbifold fundamental group of the moduli space. The lift of $\delta$ to $Sp_4(\Z)$ is a commutator of commuting matrices, hence the identity. So $\delta$ lies in $\pi_1(Z_m)$ for every $m$. The completion adds only points with trivial local monodromy, of which there are none. So $\delta\neq1$ in $\pi_1(Z^H_m)$, and it acts on $T_m^H$ without fixed points. By equivariance $\Phi\circ\delta=\Phi$.
+\end{proof}
+
+The same holds for the other families in the first part of the table for which $Y$ is smooth over $S$. Injectivity of $\Phi$ would imply that the monodromy representation of $\pi_1(Z_m^H)$ is faithful. For a family with arithmetic monodromy group of higher rank over a curve this is impossible, because the fundamental group is virtually free. We do not analyse where the proof in \cite{ls} fails. The remark in \cite{rv} that the difference between the Torelli space, which is $\Mh$, and the Teichm\"uller space, which is the universal covering, is irrelevant does not apply to these families.
+
+\section{Charges and D-branes}
+Definition 2.1 of \cite{rv} speaks of a basis of all observables. We show that in the sextic example the loop is visible in finer data. In type IIA on $X=X_6$ the monodromies act on the category $D^b(X)$ of D-branes. The conifold monodromy is the twist $T_{\OO}$ of Seidel and Thomas \cite{st}, where $T_E(F)$ is the cone of $\Hs(E,F)\otimes E\to F$. Let $\Phi_6=T_{\OO}\circ(\OO(1)\otimes-)$ and $A=\Phi_6^3(\OO)$.
+
+\begin{proposition}\label{cat}
+The graded space $\Hs(\OO,A)$ is $\C^4\oplus\C^4$ in two neighbouring degrees, so $\chi(\OO,A)=0$. The twists $T_{\OO}$ and $T_A$ commute on the numerical $K$-group. There is no integer $s$ with $T_{\OO}T_A\cong T_AT_{\OO}[s]$.
+\end{proposition}
+\begin{proof}
+Since $T_{\OO}(\OO)=\OO[-2]$ we have $\Hs(\OO,\Phi_6F)=H^\bullet(F(1))[-2]$. Let $V=H^0(\OO(1))\cong\C^4$ and $R_n=H^0(\OO(n))$, so $\dim R_2=11$, $\dim R_3=24$. Put $A_1=\Phi_6(\OO)$, the cone of $V\otimes\OO\to\OO(1)$. The map $V\otimes V\to R_2$ has kernel $\Lambda^2V$ and cokernel $\C$. So $H^\bullet(A_1(1))=\Lambda^2V$ in degree $-1$ and $\C$ in degree $0$. The map $V\otimes R_2\to R_3$ is surjective with kernel of dimension $20$, so $H^\bullet(A_1(2))$ is this kernel in degree $-1$. Put $A_2=\Phi_6(A_1)$, the cone of $H^\bullet(A_1(1))\otimes\OO\to A_1(1)$. In degree $-1$ the map $\Lambda^2V\otimes V\to\ker(V\otimes R_2\to R_3)$ is the Koszul map, which is surjective with kernel $\Lambda^3V$. In degree $0$ the map is $V\to0$. So $H^\bullet(A_2(1))$ is $\Lambda^3V$ in degree $-2$ and $V$ in degree $-1$. This gives the first claim for $A=\Phi_6(A_2)$. The class of $T_E(F)$ is $[F]-\chi(E,F)[E]$, which gives the second claim.
+
+Suppose that $T_{\OO}T_A\cong T_AT_{\OO}[s]$, and let $B=T_{\OO}(A)$. Applied to $A$ this gives $T_A(B)\cong B[-2-s]$. Also $\Hs(A,T_AB)=\Hs(A,B)[-2]$. If $\Hs(A,B)=0$, the triangle $\Hs(\OO,A)\otimes\OO\to A\to B$ gives $\Hs(\OO,A)\otimes\Hs(A,\OO)\cong\Hs(A,A)$, which has dimensions $64$ and $2$. So $\Hs(A,B)\ne0$ and $s=0$. The map $B\to T_A(B)\cong B[-2]$ is zero, because $\operatorname{Hom}^{-2}(B,B)=0$. Hence $\Hs(A,B)\otimes A\cong B\oplus B[-3]$, and $B\cong A[n]$ for some $n$, since $A$ and $B$ are indecomposable. From $\Hs(\OO,B)=\Hs(\OO,A)[-2]$ we get $n=-2$. The map $A\to B\cong A[-2]$ is again zero, so $\Hs(\OO,A)\otimes\OO\cong A\oplus A[-3]$ and $A\cong\OO[m]$. Then $\Hs(\OO,A)$ would have dimension $2$ and not $8$.
+\end{proof}
+
+So after the loop some brane returns as a different brane of the same charge. The two conifold branes have four massless strings of each chirality between them at the Gepner point, and the charges see only the difference. If the D-brane category is included in the marking, the loop is no longer closed. For the quintic Brav and Thomas \cite{bt} show that the group acts on the category with no relations other than those for shifts. Whether this holds in all seven families of the first kind is a natural question, and a refined conjecture could be based on it. We do not answer it.
+
+\section{Remarks}\label{rem}
+
+\paragraph{Strict and larger markings.} With strict markings $K$ is replaced by a subgroup of index at most two, or is unchanged if $-1$ is induced by an automorphism of $Y$, as for $X_8$, $X_{2,12}$ and $X_{10}$. The group of monodromies on $H^2(Y,\Z)$ preserves an ample class $L$ and the form $D\cdot D'\cdot L$, which is negative definite on the primitive part. So it is finite. If the marking contains all integral cohomology of $Y$ modulo torsion, $K$ is replaced by a subgroup of finite index. In all these cases the first seven families still give a free group of infinite rank.
+
+\paragraph{Hypermultiplets.} The theorems concern the vector multiplet factor. Loops in $K$ that act trivially on $H^{\rm even}(Y,\Z)$ close at fixed hypermultiplets. They give closed curves in the marked space of all scalars whose projection to the vector multiplet factor is not contractible.
+
+\paragraph{Other forms of the conjecture.} For theories with more than eight supercharges and in five dimensions the arguments of \cite{rv} are not affected. For one-parameter families the universal covering of the moduli space is contractible for trivial reasons. Conjecture 2 of \cite{rv}, which according to \cite{rv} implies Conjecture 1, fails for the first seven families as well.
+
+\paragraph{Duality acting trivially on charges.} The element $\delta$ preserves the charges and central charges of all BPS states. The suggestion in \cite{rv} that completeness of the spectrum gives a faithful action of the duality group on a basis of observables therefore needs more than the lattice of particle charges.
+
+\paragraph{Prior work.} Brav and Thomas list relations in five of the first seven cases that show that the monodromy group does not split. For $X_{3,4}$, $X_{4,6}$ and $X_6$ their relation is $[t,gtg^{-1}]$ with the $g$ in our table. In two rows of their table in \ax{1210.0523v1} the values of $d$ and $k$ for $X_{3,4}$ and $X_{4,6}$ appear interchanged. Arithmeticity is due to Singh and Venkataramana. New here are the consequences for marked moduli spaces, the uniform description by pairs of conifold charges, the explicit elements for $X_{3,3}$ and $X_{4,4}$, and Propositions~\ref{tor} and~\ref{cat}. A targeted search on 27 December 2026 (alphaXiv, and \cite{rv,bt,singh,ls,lst} in detail) did not find these statements. It was not exhaustive.
+
+\paragraph{Checks.} The program \texttt{verify\_g08.py} checks the characteristic polynomials and orders for all fourteen groups, finds the elements $g$, verifies the relations in $Sp_4(\Z)$ and the nontriviality of the reduced words in $\G$, and confirms the ranks used in Proposition~\ref{cat}. For the seven contractible cases it finds no pair of mutually local conifold charges among short words, in agreement with \cite{bt}.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+
+\begin{thebibliography}{99}\small
+\bibitem{bt} C. Brav and H. Thomas, \emph{Thin monodromy in $Sp(4)$}, Compositio Math. \textbf{150} (2014), 333--343, \ax{1210.0523v1}.
+\bibitem{dm} C. F. Doran and J. W. Morgan, \emph{Mirror symmetry and integral variations of Hodge structure underlying one-parameter families of Calabi--Yau threefolds}, in Mirror Symmetry V, AMS/IP Stud. Adv. Math. \textbf{38} (2006), 517--537, \ax{math/0505272}.
+\bibitem{ls} K. Liu and Y. Shen, \emph{Hodge metric completion of the moduli space of Calabi--Yau manifolds}, preprint, \ax{1305.0231v6}.
+\bibitem{lst} K. Liu, Y. Shen and A. Todorov, \emph{A global Torelli theorem for Calabi--Yau manifolds}, preprint, \ax{1112.1163v6}.
+\bibitem{rv} S. Raman and C. Vafa, \emph{Swampland and the geometry of marked moduli spaces}, preprint (2024), \ax{2405.11611v3}.
+\bibitem{st} P. Seidel and R. Thomas, \emph{Braid group actions on derived categories of coherent sheaves}, Duke Math. J. \textbf{108} (2001), 37--108, \ax{math/0001043}.
+\bibitem{singh} S. Singh, \emph{Arithmeticity of four hypergeometric monodromy groups associated to Calabi--Yau threefolds}, Int. Math. Res. Not. (2015), \DOI{10.1093/imrn/rnu217}, \ax{1308.4039v6}.
+\bibitem{sv} S. Singh and T. N. Venkataramana, \emph{Arithmeticity of certain symplectic hypergeometric groups}, Duke Math. J. \textbf{163} (2014), \ax{1208.6460}.
+\end{thebibliography}
+\end{document}

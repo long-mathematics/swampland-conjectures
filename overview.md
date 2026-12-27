@@ -171,6 +171,14 @@ The theorem concerns charges and central charges. It does not construct stable p
 
 If vacua related by a reflection of space-time are identified as well, the example is no longer a counterexample. External review is pending in [issue #55](https://github.com/long-mathematics/swampland-conjectures/issues/55).
 
+### Marked moduli spaces
+
+**G08 · Disproved here (draft).** [PDF](papers/marked-moduli.pdf) · [TeX](papers/marked-moduli.tex) · [Audit](research/g08/README.md) · [Checks](research/g08/verify_g08.py) · [Catalog entry G08](#g08)
+
+[Raman and Vafa](https://arxiv.org/abs/2405.11611v3) conjecture that marked moduli spaces are contractible, and for Calabi–Yau compactifications they mark by a basis of the integral middle cohomology. For the fourteen hypergeometric one-parameter families of threefolds the marked vector multiplet space is contractible in seven cases, by the free splittings of [Brav and Thomas](https://arxiv.org/abs/1210.0523v1). In the other seven its fundamental group is free of infinite rank. The reason is that two conifold points on the marked space can have charges with zero symplectic product. Their monodromies commute, and the commutator loop acts trivially on all charges. For the mirror of the sextic in $\mathbb P(1,1,1,1,2)$ these are the points $\psi=\pm1$. This is in conflict with an injectivity theorem for period maps that was used in the argument for eight supercharges.
+
+The result depends on marking by charges. In the sextic example the loop acts nontrivially on the category of D-branes, so a conjecture with a finer marking is not refuted. External review is pending in [issue #57](https://github.com/long-mathematics/swampland-conjectures/issues/57).
+
 ### Slope of the species scale
 
 **E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
