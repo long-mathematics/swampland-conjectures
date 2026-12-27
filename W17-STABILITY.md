@@ -4,6 +4,8 @@ Research note, 21 December 2026. AI-generated; internal audit only, no external 
 
 > **Update, 26 December.** The [torsion fivebrane note](papers/w17-torsion-fivebranes.pdf) finds a long-lived tube in a smooth relative of the Reece–Rudelius model whose splitting is zero. Proposition 3 below needs a massless size mode, which depends on the holonomies at the brane. The suggestion in §6 is therefore withdrawn. The results for W24 stand. [Audit](W17-TORSION-AUDIT.md).
 
+> **Analytic follow-up, 26 December.** A [smooth equivariant family](W17-WALL-SPREADING.md) now proves strict Yang–Mills descent from the opposite-unit limit in the root sector. The [open cap](W17-WALL-CAP.md) permits a pair of opposite exteriors at uniformly bounded gauge and real three-form energy if the return region may grow sublinearly with separation. This leaves open other starting configurations, the physical conversion and any distinct local minimum. See [the audit](W17-SPREADING-AUDIT.md).
+
 **Strong form tested.** *Whenever the lattice WGC fails at a charge $q$, there is a long-lived flux tube ending on a fractional monopole $m$ with $m\cdot q\notin\mathbb Z$.* The published papers present a pattern and do not state it this sharply.
 
 **Result.** In the Reece–Rudelius $T^4/\mathbb Z_3$ model and in W24, at large radius:

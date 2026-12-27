@@ -8,6 +8,8 @@ There are two distinct issues at the Wilson wall. A filling preserving the entir
 
 In all statements the bulk magnetic source remains prescribed. The word smooth here refers to the wall field avoiding the singular target and being regular in local gauge frames. The ten-dimensional dynamical wall and the six simultaneous sites are not identified with six independent planar gauge theories.
 
+**Follow-up.** The [ten-dimensional wall calculation](W17-WALL-SPREADING.md) realizes these six planar traces with one smooth connection and gives strict descent for a specified finite-width moment coupling. The [degree-flag argument](W17-WALL-FLAG.md) extends the ideal sign test to a holomorphic wall with internal curvature. The regulator qualifications in that note matter.
+
 ## 1. Model and square identity
 
 Use [the slab energy and notation](W17-CORE.md). Assume the compact flavour action on the cone is $SU(12)/\mu_3$, with the diagonal cube root in $SU(3)\times SU(9)$ acting trivially. At the wall take a nine-block connection $A^9$, and use it also in $Dq$. Write $F^9=F^9_{12}$ and let $R_9$ be the traceless real nine-block moment. Add
