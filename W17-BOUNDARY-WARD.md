@@ -2,6 +2,8 @@
 
 27 December 2026 · [Boundary model](W17-BOUNDARY.md) · [Slab fields](W17-CORE.md) · [Magnetic completion](W17-SUSY-COMPLETION.md) · [Tensor link](W17-TENSOR-LINK.md) · [Audit](W17-SUSY-AUDIT.md)
 
+**Follow-up.** The [nonlinear response](W17-NONLINEAR-RESPONSE.md) derives a conditional cubic using normal rotation and compares it with an [exact matter calculation at integer flux](W17-PAULI-RESPONSE.md).
+
 At the proposed Wilson end one can determine part of the response without a weakly coupled Lagrangian at the origin of the Higgs branch. The six-dimensional parent has flavour coefficient $\tau=162$ in the normalization below. Supersymmetry pairs its quadratic magnetic response with an auxiliary source. The two values cancel on a BPS source, but the derivative with respect to the auxiliary source is nonzero and has a fixed scale anomaly. This distinguishes a cancellation of energy from a solution of the boundary equation.
 
 The same tensor-branch calculation gives a unit-flux anomaly including the Green–Schwarz contribution. It supplies a test of possible defect spectra. Neither computation assumes that isolated localized matter accounts for the whole compact anomaly.

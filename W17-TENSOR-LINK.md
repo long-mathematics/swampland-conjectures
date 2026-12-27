@@ -2,6 +2,8 @@
 
 27 December 2026 · [Background transport](W17-TRANSPORT.md) · [Endpoint index](W17-DEFECT.md) · [Rotation probe](W17-TENSOR-PROBE.md) · [Wall response](W17-BOUNDARY-WARD.md) · [Audit](W17-SUSY-AUDIT.md)
 
+**Follow-up.** The [half-index calculation](W17-TENSOR-INDEX.md) evaluates the mixed phase in the invariant extension and checks its dependence on the shifted background.
+
 There are two tensors in these tests. The wrapped M5 has a chiral tensor whose **intrinsic** flat source is at issue. The candidate six-dimensional wall theory has a tensor on its tensor branch with a calculable Green–Schwarz coupling. No identification of the two tensor fields is assumed.
 
 We compute the angular self-product on the actual normal representation of the interior germ. We then give a single test for the mixed flat phase under a smooth spin-background hypothesis. Finally we show that a particular attempt to carry an extra stabilizer action all the way to the Wilson wall is incompatible with the principal pole. This last obstruction concerns an additional group action. The ordinary correlated projective flux of the [boundary calculation](W17-BOUNDARY-WARD.md) passes its separate integrality test.

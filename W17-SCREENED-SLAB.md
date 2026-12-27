@@ -2,6 +2,8 @@
 
 27 December 2026 · [Parent current response](W17-BOUNDARY-WARD.md) · [Slab and energy convention](W17-CORE.md) · [Magnetic contact](W17-SUSY-COMPLETION.md) · [Audit](W17-SUSY-AUDIT.md)
 
+**Follow-up.** The [magnetic transfer calculation](W17-TRANSFER-ENERGY.md) minimizes the contact energy at fixed radial trace and gives a sharp bound for a quadratic wall even when the profile varies with the cutoff.
+
 **Result.** Feeding the quadratic supersymmetric response back into the boundary condition can change the near-wall limit completely. In the model specified below there is a solution at each interior height with the noncommuting pole, the nonlinear wall moment and either unit winding. As $\ell=H-a\downarrow0$ the Wilson-wall magnetic field stays uniformly bounded and keeps its flux. The regular scalar at the source has leading image term **$+P/(4\ell)$**. With the original moment condition it was $-P/(4\ell)$. The renormalized excess with the full variational subtraction is zero in both models. In the responding model the limit still carries $2\pi P$ through a small hemisphere, with twice the interior coefficient of the surface divergence (§6).
 
 The new input is the quadratic kernel (1) or the unshifted logarithm with a local kinetic term (10). The coefficient of its high-momentum logarithm follows from the parent if the matching in [the current calculation](W17-BOUNDARY-WARD.md) applies. Its use as an additive Gaussian response at all momenta on the Higgs background is a model choice. The result is a test of a proposed completion. Adding the entire parent response to the Higgs theory could double count low-energy modes. There is no assumption that the microscopic compact theory is Gaussian.
