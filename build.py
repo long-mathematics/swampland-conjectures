@@ -124,6 +124,8 @@ for area,k in zip(sections,counts):
             desc+=' [Proof](papers/black-hole-cone.pdf) · [Audit and checks](research/f12/README.md)'
         if ident=='G05':
             desc+=' [Proof](papers/semisimple-duality.pdf) · [Audit and checks](research/g05/README.md)'
+        if ident=='G07':
+            desc+=' [Proof](papers/minimal-loop.pdf) · [Audit and checks](research/g07/README.md)'
         if ident=='G09':
             desc+=' [Proof](papers/infinite-distance-geodesics.pdf) · [Audit and checks](research/g09/README.md)'
         if ident=='G10':

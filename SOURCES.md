@@ -5,6 +5,7 @@
 - [0906.0987v4](https://arxiv.org/abs/0906.0987v4) · String Universality in Six Dimensions
 - [1110.5916v3](https://arxiv.org/abs/1110.5916v3) · Constraints on 6D Supergravity Theories with Abelian Gauge Symmetry
 - [1402.2287v2](https://arxiv.org/abs/1402.2287v2) · Naturalness and the Weak Gravity Conjecture
+- [1504.07260v3](https://arxiv.org/abs/1504.07260v3) · Fricke S-duality in CHL models
 - [1509.06374v2](https://arxiv.org/abs/1509.06374v2) · Sharpening the Weak Gravity Conjecture with Dimensional Reduction
 - [1606.08437v3](https://arxiv.org/abs/1606.08437v3) · Evidence for a Lattice Weak Gravity Conjecture
 - [1610.01533v3](https://arxiv.org/abs/1610.01533v3) · Non-supersymmetric AdS and the Swampland

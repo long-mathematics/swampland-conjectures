@@ -1,0 +1,17 @@
+n = 4: fixed points [4, 16, 0], eta product {1: -4, 2: 6, 4: 4}
+n = 6: fixed points [1, 9, 16, 0], eta product {1: -4, 2: 5, 3: 4, 6: 1}
+  Gamma_0(4) cusp 1/1: width 4, order 0, A = 0.00390625, A/o^k = 0.0
+  Gamma_0(4) cusp 1/2: width 1, order 1/2, A = 0.0625, A/o^k = 0.5
+  Gamma_0(4) cusp 1/4: width 1, order 1, A = 1.0, A/o^k = 1.0
+  no elliptic points, genus 0, 3 inequivalent cusps, area 6*pi/3: the duality group acting on tau is Gamma_0(4)
+  Gamma_0(6) cusp 1/1: width 6, order 0, A = 0.0138888888889, A/o^k = 0.0
+  Gamma_0(6) cusp 1/2: width 3, order 1, A = 0.111111111111, A/o^k = 0.111111111111
+  Gamma_0(6) cusp 1/3: width 2, order 1, A = 0.125, A/o^k = 0.125
+  Gamma_0(6) cusp 1/6: width 1, order 1, A = 1.0, A/o^k = 1.0
+  no elliptic points, genus 0, 4 inequivalent cusps, area 12*pi/3: the duality group acting on tau is Gamma_0(6)
+shortest closed geodesic: hyperbolic length 3.5254943 , in canonical Planck units 2.492901
+models with lambda = 1: 32 ; positive genus of X_1(N): [(11, 1), (14, 1), (15, 1)]
+N = 11: the Fricke involution acts by -1 on the holomorphic one-form, so the quotient has genus 0
+N = 14: the Fricke involution acts by -1 on the holomorphic one-form, so the quotient has genus 0
+N = 15: the Fricke involution acts by -1 on the holomorphic one-form, so the quotient has genus 0
+all checks passed
