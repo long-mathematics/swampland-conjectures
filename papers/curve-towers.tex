@@ -1,0 +1,128 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Curves in every black-hole charge direction}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\Q}{\mathbb Q}\newcommand{\OO}{\mathcal O}
+\newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
+\newcommand{\U}{\mathcal U}\newcommand{\cC}{\mathcal C}\newcommand{\dra}{\dashrightarrow}
+\DeclareMathOperator{\intr}{int}
+\title{\color{blueink}\bfseries Holomorphic curves in every black-hole\\ charge direction of a Calabi--Yau threefold}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={Holomorphic curves in every black-hole charge direction of a Calabi-Yau threefold},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Alim, Heidenreich and Rudelius translated the tower weak gravity conjecture for M-theory on a Calabi--Yau threefold $X$ into geometry. Every integral class $q$ in the dual of the effective cone should have a multiple that contains a holomorphic curve. We prove this for every $q$ in the interior of the dual cone, which are the charges of BPS black holes with a regular horizon inside the moduli space. All multiples of some $Nq$ are classes of smooth connected curves, which are intersections of two divisors and move in families that cover $X$. The sublattice version asks for one multiple that works for all $q$. We prove it, with connected curves, on every closed cone inside the interior, and on the whole dual cone if $X$ is a Mori dream space. The results concern curves. They do not show that a BPS index is nonzero.
+\end{abstract}
+
+\section{Statements}
+
+Let $X$ be a smooth projective Calabi--Yau threefold with $h^1(\OO_X)=0$. Let $\Eff\subset H^2(X,\R)$ be the closed cone of effective divisors, $\Mov$ the closed movable cone, and
+\[
+ \cC=\{q\in H_2(X,\R):\ q\cdot E\ge0\ \text{for all }E\in\Eff\}.
+\]
+In M-theory on $X$ an M2-brane on a holomorphic curve of class $q$ is a BPS particle of charge $q$. The BPS bound and the extremality bound for black holes are argued to agree for charges in $\cC$, so the weak gravity conjecture demands BPS particles there. Alim, Heidenreich and Rudelius \cite[\S6]{ahr} formulate two geometric conjectures.
+\begin{itemize}
+\item \emph{Tower version.} For each nontrivial $q\in\cC\cap H_2(X,\Z)$ there is a holomorphic curve in the class $kq$ for some $k\ge1$.
+\item \emph{Sublattice version.} One $k$ works for all such $q$.
+\end{itemize}
+They and Gendler et al.\ \cite{ghmmr} confirmed both in many examples, up to finite degree, by computing Gopakumar--Vafa invariants. For the interior of $\cC$ the physical argument is firm. These are exactly the charges with a static spherical BPS flow that stays in the moduli space and ends on a regular horizon \cite{f12}.
+
+\begin{theorem}\label{tower}
+Let $q\in H_2(X,\Z)$ have its real class in $\intr\cC$. There is an integer $N\ge1$ such that for every $m\ge1$ the class $mNq$ contains a smooth connected curve $C_m\subset X$. The curves $C_m$ move in families that cover $X$, and their normal bundles are sums of two line bundles of positive degree.
+\end{theorem}
+
+So the tower version holds for all charges of regular BPS black holes, with infinitely many multiples along each ray and one connected curve in each.
+
+\begin{theorem}\label{sub}
+\begin{enumerate}
+\item[(a)] Let $K$ be a closed cone with $K\setminus0\subset\intr\cC$. There is a $k\ge1$ such that for every $q\in H_2(X,\Z)$ with nonzero class in $K$, the class $kq$ is represented by an effective one-cycle with connected support.
+\item[(b)] If $X$ is a Mori dream space, the same holds with $K=\cC$. So the sublattice version, and the tower version including the boundary of $\cC$, hold for $X$.
+\end{enumerate}
+\end{theorem}
+
+In general the boundary of $\cC$ stays open, and so does a uniform $k$ for charges that approach it.
+
+\section{Smooth curves on every interior ray}
+
+Let $\U=\intr\Mov$. By Kawamata \cite{kaw} every $D\in\U$ is nef on some threefold $X_i$ obtained from $X$ by flops. Only finitely many cones $\Nef(X_i)$ meet a small neighbourhood of $D$, and all of these contain $D$. We use two facts, proved in \cite[Theorem 1, Proposition 2]{f12}. The first is a case of a theorem of Lehmann and Xiao \cite[Theorem 1.8]{lx}.
+\begin{itemize}
+\item[(i)] The map $\U\to\intr\cC$, $D\mapsto D^2$, is a homeomorphism, where $D^2$ is computed on any $X_i$ on which $D$ is nef.
+\item[(ii)] For $D\in\U$ the linear map $D\,\cdot:H^2(X,\R)\to H_2(X,\R)$, computed on such an $X_i$, does not depend on $X_i$ and is invertible.
+\end{itemize}
+
+\begin{lemma}\label{factor}
+Let $q\in\intr\cC$ be rational. There are $X_k$ and rational classes $A,B\in\U$, both nef on $X_k$, with $A\cdot B=q$.
+\end{lemma}
+\begin{proof}
+By (i) $q=L^2$ with $L\in\U$, but $L$ need not be proportional to a rational class. Let $L$ be nef on $X_i$, and let $\varphi:X_i\to Y$ be the contraction of the face of $\Nef(X_i)$ whose relative interior contains $L$. This face is $\varphi^*\Nef(Y)$ near $L$, and it is rational. So there are rational classes $A=\varphi^*H$ with $H$ ample on $Y$ arbitrarily close to $L$. By (ii) the equation $A\cdot B=q$ has a unique solution $B$. It is rational because $A$ and $q$ are, and $B\to L$ as $A\to L$. For $A$ close enough to $L$ we have $B\in\U$, and $B$ is nef on some $X_k$ with $L\in\Nef(X_k)$. The class $L$ defines the same contraction target $Y$ on $X_k$. So $A$ is the pullback of $H$ to $X_k$ and is nef there as well. By (ii) the product $A\cdot B$ is the same on $X_i$ and $X_k$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{tower}]
+Take $A,B$ and $X_k$ from Lemma~\ref{factor}. Both classes are nef and big on $X_k$, and $K_{X_k}=0$. By the base-point-free theorem there is an $n\ge1$ such that $nA$ and $nB$ are classes of line bundles whose multiples are all generated by global sections. Let $S\in|nA|$ be general. It is a smooth connected surface. Let $T\in|mnB|$ be general. The system $|mnB|$ restricted to $S$ has no base points, and its self-intersection on $S$ is $m^2n^3A\cdot B^2$. This is positive, since $A\cdot B^2=q\cdot B$, $q\in\intr\cC$ and $B\in\Eff\setminus0$. So $C_m=S\cap T$ is smooth and connected by Bertini's theorem.
+
+The birational map $X_k\dra X$ is an isomorphism between open sets $V\subset X_k$ and $V\subset X$ whose complements are finite unions of curves. Since $|nA|$ has no base points, a general $S$ contains none of these curves, and $S\setminus V$ is finite. A general $T$ avoids these points. Hence $C_m\subset V$, and we may regard it as a curve in $X$. Its intersection number with a divisor is the same on $X$ and on $X_k$, so its real class is $mn^2q$.
+
+For the integral class, compare $C_m$ with $C'=\bigcup_jS\cap T_j$, where $T_1,\dots,T_m\in|nB|$ are general. Both are members of $|mnB|$ restricted to $S$, and both avoid the finite set $S\setminus V$. In the pencil that they span, only finitely many members meet this set. So $C_m$ and $C'$ are joined by a path of members inside $S\cap V$, and they are homologous in $V$, hence in $X$. The same argument shows that all $S\cap T_j$ are homologous to $C_1$. So $[C_m]=m[C_1]$ in $H_2(X,\Z)$. Write $[C_1]=n^2q+t$ with $t$ torsion of order $\tau$. Then $[C_{m\tau}]=m\tau n^2q$. Put $N=\tau n^2$ and rename the curves.
+
+The curves cover a dense open set because both systems are base-point-free. The normal bundle is $\OO(S)|_{C}\oplus\OO(T)|_{C}$. Its summands have degrees proportional to $A\cdot q$ and $B\cdot q$, which are positive.
+\end{proof}
+
+\section{A uniform index}
+
+\begin{proof}[Proof of Theorem~\ref{sub}(a)]
+Choose a rational polyhedral cone $K'$ with $K\subset K'$ and $K'\setminus0\subset\intr\cC$. By Theorem~\ref{tower} each extremal ray of $K'$ is spanned by the class of an irreducible curve $\Gamma_j$ that moves in a family covering $X$, $j=1,\dots,s$. We use only this property of the $\Gamma_j$.
+
+Let $\Lambda$ be $H_2(X,\Z)$ modulo torsion. A nonzero $q\in K'\cap\Lambda$ is $\sum c_j\Gamma_j$ with rational $c_j\ge0$, where the $\Gamma_j$ with $c_j\ne0$ can be taken linearly independent. So $c_j\in\frac1{k_0}\Z$, where $k_0$ is a common multiple of the finitely many indices of the lattices spanned by independent subsets of the $\Gamma_j$ in their saturations. Hence $k_0q=\sum n_j\Gamma_j$ in $\Lambda$ with integers $n_j\ge0$. Multiplying by the exponent $\tau$ of the torsion subgroup gives the same identity in $H_2(X,\Z)$, so $k=k_0\tau$ works for the class.
+
+Fix a point $x\in X$. The family of $\Gamma_j$ covers $X$, and the space of effective cycles of bounded degree is proper. So some limit $\Gamma_j(x)$ of members passes through $x$, and it has connected support. The cycle $\sum_j\tau n_j\Gamma_j(x)$ has class $kq$ and connected support.
+\end{proof}
+
+\begin{lemma}\label{mds}
+Let $X$ be a Mori dream space. Then $\cC$ is rational polyhedral, and each extremal ray is spanned by an irreducible curve that moves in a family covering $X$.
+\end{lemma}
+\begin{proof}
+$\Eff$ is rational polyhedral \cite{hk}, and so is $\cC$. Let $R$ be an extremal ray of $\cC$, let $F=\Eff\cap R^\perp$ be the corresponding facet, and let $e$ be a rational class in its relative interior. By \cite[Proposition 1.11]{hk} there are a birational map $g:X\dra X'$ to a normal projective variety, whose inverse contracts no divisor, and a decomposition $e=g^*P+E$ with $P$ semiample on $X'$ and $E\ge0$ supported on the divisors contracted by $g$. Let $\psi:X'\to Z$ be the fibration defined by $P$. Since $e$ is on the boundary of $\Eff$, it is not big. So $P$ is not big and $\dim Z\le2$.
+
+There are open sets $V\subset X$ and $V'\subset X'$ that $g$ identifies, such that $X'\setminus V'$ has dimension at most one and $V$ does not meet the divisors contracted by $g$. Let $G$ be a general fibre of $\psi$, and let $\Gamma$ be $G$ if $\dim G=1$, and otherwise a general complete intersection of very ample divisors in $G$. Then $\Gamma$ is irreducible and lies in $V'$. For $\dim G=1$ this holds because $\psi(X'\setminus V')$ is not dense in the surface $Z$. For $\dim G\ge2$ it holds because $G\setminus V'$ has codimension at least two in $G$. So $\Gamma$ is a curve in $X$. It moves in a family that covers $X$, so $\Gamma\in\cC$. Also $\Gamma\cdot e=\Gamma\cdot P+\Gamma\cdot E=0$. As $\Gamma$ is nonnegative on $F$ and vanishes at a point of its relative interior, it vanishes on $F$. So $\Gamma$ spans $R$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{sub}(b)]
+Repeat the proof of (a) with $K'=\cC$ and the curves of Lemma~\ref{mds}.
+\end{proof}
+
+\section{Scope}
+
+\paragraph{Curves and states.} The conjectures of \cite{ahr} are about holomorphic curves, and these are what we produce. An M2-brane on a smooth connected curve is a single BPS object classically. Whether it gives a quantum BPS state depends on the cohomology of the moduli space of such objects, and we do not compute that. In particular we do not show that a Gopakumar--Vafa invariant is nonzero.
+
+The difference is real. There are Calabi--Yau threefolds with $h^1(\OO_X)=0$ that are quotients of abelian threefolds by free group actions \cite{os}. They contain no rational curves, so all their genus-zero invariants vanish, and the genus-zero test used in \cite{ahr,ghmmr} detects nothing. Theorem~\ref{tower} still gives smooth curves in every interior direction. For the same reason, positivity of all genus-zero invariants in the movable cone, conjectured in \cite{vwx}, fails for these quotients unless they are excluded from the definition of a Calabi--Yau threefold.
+
+\paragraph{The boundary.} If $q$ lies on the boundary of $\cC$, the black-hole argument does not apply directly, since the horizon either has zero area or sits where a divisor shrinks \cite{f12}. The curve statement on the boundary is related to the open question whether nef classes on Calabi--Yau threefolds are effective.
+
+\paragraph{Checks.} The program \texttt{verify\_f13.py} finds $A$ and $B$ in exact arithmetic for several thousand charges in three examples from \cite{ahr,ghmmr}, including charges whose attractor lies on a flop wall. In the example of \cite[App.\ C.2]{ghmmr} it confirms that $21q$ is a nonnegative integral combination of $D_1^2$ and $D_2^2$ for all integral $q$ in a large part of $\cC$, where $D_1$, $D_2$ generate the K\"ahler cone.
+
+\paragraph{Prior work.} Lehmann and Xiao \cite{lx} showed that rays of irreducible movable curves are dense in $\cC$. Wu \cite{wu} proved the same for smooth curves with ample normal bundle on any smooth projective variety, and obtained every rational interior ray for certain blowups. For Calabi--Yau threefolds the asymptotic weak gravity conjecture was established in weak-coupling limits by Fierro Cota, Mininno, Weigand and Wiesner \cite{cmww}. We found no earlier statement of Theorem~\ref{tower} or Theorem~\ref{sub} in a targeted search on 27 December 2026. It was not exhaustive.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft. The proof relies on \cite{f12}, which has the same status.
+
+\begin{thebibliography}{99}\small
+\bibitem{ahr} M. Alim, B. Heidenreich and T. Rudelius, \emph{The weak gravity conjecture and BPS particles}, Fortschr. Phys. \textbf{69} (2021), 2100125, \ax{2108.08309v1}.
+\bibitem{cmww} C. Fierro Cota, A. Mininno, T. Weigand and M. Wiesner, \emph{The asymptotic weak gravity conjecture in M-theory}, JHEP \textbf{08} (2023), 057, \ax{2212.09758v3}.
+\bibitem{ghmmr} N. Gendler, B. Heidenreich, L. McAllister, J. Moritz and T. Rudelius, \emph{Moduli space reconstruction and weak gravity}, JHEP \textbf{12} (2023), 134, \ax{2212.10573v2}.
+\bibitem{hk} Y. Hu and S. Keel, \emph{Mori dream spaces and GIT}, Michigan Math. J. \textbf{48} (2000), 331--348, \DOI{10.1307/mmj/1030132722}.
+\bibitem{kaw} Y. Kawamata, \emph{On the cone of divisors of Calabi--Yau fiber spaces}, Internat. J. Math. \textbf{8} (1997), 665--687, \ax{alg-geom/9701006}.
+\bibitem{lx} B. Lehmann and J. Xiao, \emph{Positivity functions for curves on algebraic varieties}, Algebra Number Theory \textbf{13} (2019), 1243--1279, \ax{1607.05337}.
+\bibitem{f12} C. D. Long, \emph{BPS black holes and movable curves on Calabi--Yau threefolds}, draft (2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/black-hole-cone.pdf}{long-mathematics/swampland-conjectures}.
+\bibitem{os} K. Oguiso and J. Sakurai, \emph{Calabi--Yau threefolds of quotient type}, Asian J. Math. \textbf{5} (2001), 43--77, \ax{math/9909175}.
+\bibitem{vwx} C. Vafa, D. H. Wu and K. Xu, \emph{On BPS branes}, preprint (2026), \ax{2606.09996v1}.
+\bibitem{wu} J. Wu, \emph{Movable curves and ample normal bundles}, preprint (2026), \ax{2610.33724v2}.
+\end{thebibliography}
+\end{document}
