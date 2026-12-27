@@ -16,7 +16,7 @@ assert all(u=='https://arxiv.org/abs/'+k and re.fullmatch(r'(?:hep-th/\d{7}|\d{4
            or (k=='Moore' and u.startswith('https://github.com/long-mathematics/')) for u,k in labels.items())
 assert len(set(r[0] for r in rows))==len(set(r[4] for r in rows))==len(rows)
 assert set(labels)=={url for r in rows for url in r[-1].split()}
-states=['Open','Debated','Partial','Disproved','Disproved here (draft)','Challenged',
+states=['Open','Debated','Partial','Disproved','Disproved here (draft)','Proved here (draft)','Challenged',
         'Counterexamples reported','Contradicted in preprint']
 counts=Counter()
 md=['# Swampland research catalog','', '[Project home](README.md) · [Guide and ratings](GUIDE.md) · [Detailed results](RESULTS.md) · [First investigations](NOTES.md) · [Source titles](SOURCES.md)','',
@@ -75,7 +75,7 @@ register=[' · '.join(f'[{a}](#area-{k.lower()})' for a,k in zip(sections,counts
     '', 'The three scores in each row give **importance / research fit / approachability**, each out of 10. A 10 for importance means a breakthrough. Approachability rates a first check. Click a title for its source, or see the [full catalog](CATALOG.md) for all references.']
 primary={
     'S01':'1810.05338v2', 'S04':'1810.05338v2', 'W06':'2201.08380v2',
-    'F01':'2112.06995v3', 'F10':'2010.09769v2', 'F15':'2009.12650v2',
+    'F01':'2112.06995v3', 'F10':'2010.09769v2', 'F12':'2108.08309v1', 'F15':'2009.12650v2',
     'G05':'2412.03640v3', 'G09':'2405.11611v3', 'G10':'2405.11611v3', 'G18':'2210.10057v2', 'A01':'1906.05225v2', 'C03':'1810.05506v2',
 }
 for area,k in zip(sections,counts):
@@ -104,6 +104,8 @@ for area,k in zip(sections,counts):
             desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) · [Six terms and minimum charge](research/referee-f06.md)'
         if ident=='F07':
             desc+=' [Non-isolation theorem](papers/fermat-curve.pdf)'
+        if ident=='F12':
+            desc+=' [Proof](papers/black-hole-cone.pdf) · [Audit and checks](research/f12/README.md)'
         if ident=='G05':
             desc+=' [Proof](papers/semisimple-duality.pdf) · [Audit and checks](research/g05/README.md)'
         if ident=='G09':
