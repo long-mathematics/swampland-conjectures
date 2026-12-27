@@ -1,0 +1,6 @@
+slice metric formula; ends with F = 0 lie at infinite distance
+P3xP3: form 2,6,6,2; F - F(iota) = 112 y^3; fundamental interval of length 2.1465009
+P(1,1,1,1,2)[6]: ends with D^3 = 5 (degree two del Pezzo) and 90 (P2); total length 1.238934
+t^3 > 0 on both closed fundamental cones: finite diameter
+P(1,1,1,6,9)[18]: distance from H+L to the P2 end 0.14509645 ; other end logarithmic with 1/sqrt(3)
+all checks passed
