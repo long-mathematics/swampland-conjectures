@@ -1,0 +1,5 @@
+1. K(CP^3): NS5 on CP^2 emits (k,a) in (D4,D2) charge; torsion Z_gcd(k,a); a=0 gives Z_k. k<=40
+2. fibre^2=1: Ric=6g, first S^4 eigenvalue 16, m^2 L^2=4, m^2/|Lambda|=4/3, Lichnerowicz bound 7
+2. fibre^2=1/5: Ric=6g, first S^4 eigenvalue 80/9, m^2 L^2=20/9, m^2/|Lambda|=20/27, Lichnerowicz bound 7
+3. Calabi-Yau orientifold couplings: torsion |p||m|^h with H flux, at most |m|^h without, for 432 random F4 fluxes up to 10^6
+all checks passed
