@@ -7,7 +7,7 @@ W01	The perturbative bosonic string argument is restricted to its worldsheet ass
 W02	The December derivation assumes a gravitational path-integral positivity condition.
 W05	The cited orbifold admits twice every vector.
 W06	Follows for each example satisfying W05, including the even-sublattice example.
-W17	Paper I establishes the electric bound in the stated class. Paper II gives smooth source identities and an obstruction to ordinary compact membrane networks under a specified tensor equation. Microscopic inflow, wall endpoints, stability and the physical magnetic lattice remain open. In two CHL models the fixed-charge one-string test excludes central quotients. The order-seven interaction assumes prescribed defects. [Scope and priority](W17-CHL-AUDIT.md)
+W17	Paper I establishes the electric bound in the stated class. Paper II gives smooth source identities and an obstruction to ordinary compact membrane networks under a specified tensor equation. Microscopic inflow, wall endpoints, stability and the physical magnetic lattice remain open. In two CHL models the fixed-charge one-string test excludes central quotients. The order-seven interaction assumes prescribed defects. [Scope and priority](W17-CHL-AUDIT.md) The [capped pair](W17-CHL-CAPS-AUDIT.md) has finite energy in a signed defect model. Smooth end trials require extra gauge fields.
 W22	The projected single-charge bound holds under the stated moduli-space hypotheses.
 G03	Finite volume holds in arithmetic locally symmetric examples.
 G08	The cited cases include marked torus moduli.
