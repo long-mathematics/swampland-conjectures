@@ -187,6 +187,20 @@ Conjecture 2′ asks for uniqueness when both endpoints escape every bounded bal
 
 [Review #32](https://github.com/long-mathematics/swampland-conjectures/issues/32) identified the gap in the original mirror-quintic argument. Its application to the full physical space still requires a global distance bound. The two-parameter type IIA flop gives a bound within a neighborhood of the crossing. Neither example settles uniqueness for mutually diverging endpoints or minimizing arcs at infinity. See the [combined AI audit](research/review-2026-12-27.md).
 
+### Fibre diameter, infinite distance and the scalar spectrum
+
+**G09 / D01 · Geometric result (draft).** [PDF](papers/fibre-diameter.pdf) · [TeX](papers/fibre-diameter.tex) · [Adversarial audit and priority](research/g09/fibre-diameter-audit.md) · [Exact checks](research/g09/check_fibre_diameter.py)
+
+Fix a smooth projective polarized family with connected fibres of complex dimension $n$ and trivial canonical bundle over a smooth complex quasi-projective base. Let $D$ denote the Ricci-flat fibre diameter in the polarization class. The follow-up gives
+
+$$
+ c_n|\log(D/D_0)|-C\le d_{\rm pol}\le d_B\le\sqrt n\log(D/D_0)+C .
+$$
+
+Here $d_B$ is the Weil–Petersson distance from a fixed point in the base and $d_{\rm pol}$ permits paths through other smooth polarized charts. The upper coefficient is attained by products of elliptic curves. An unrestricted marked cover can have additional escape from changes of marking.
+
+At a normal crossings boundary, $D^2$ is comparable to one plus the largest logarithmic radius among the divisors whose monodromy logarithm acts nontrivially on the limiting top form. This holds at arbitrary relative rates. The completed metric quotient of the base is proper. Ordered scalar frequencies satisfy $\sqrt{\lambda_k}\le Ck\exp(-d_B/\sqrt n)$ in the paper's metric convention. This treats the classical unwarped spectrum at fixed polarization. Stability of quantum states and the full physical versions of [D01](#d01) and [G09](#g09) remain open.
+
 ### Graviphoton theta for rigid Calabi–Yau threefolds
 
 **G21 III · Proposed counterexample to the universal reality conjecture.** [Hexagon 2612.08270](https://hexagonmath.org/2612.08270) (submitted) · [PDF](papers/graviphoton-kummer.pdf) · [TeX](papers/graviphoton-kummer.tex) · [Source ZIP](papers/graviphoton-kummer-source.zip) · [Audit and deposit](research/g21-iii-audit.md) · [Reproducible checks](research/g21-iii/)

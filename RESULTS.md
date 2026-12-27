@@ -187,6 +187,20 @@ Conjecture 2′ asks for uniqueness when both endpoints escape every bounded bal
 
 [Review #32](https://github.com/long-mathematics/swampland-conjectures/issues/32) identified the gap in the original mirror-quintic argument. Its application to the full physical space still requires a global distance bound. The two-parameter type IIA flop gives a bound within a neighborhood of the crossing. Neither example settles uniqueness for mutually diverging endpoints or minimizing arcs at infinity. See the [combined AI audit](research/review-2026-12-27.md).
 
+### Fibre diameter, infinite distance and the scalar spectrum
+
+**G09 / D01 · Geometric result (draft).** [PDF](papers/fibre-diameter.pdf) · [TeX](papers/fibre-diameter.tex) · [Adversarial audit and priority](research/g09/fibre-diameter-audit.md) · [Exact checks](research/g09/check_fibre_diameter.py)
+
+Fix a smooth projective polarized family with connected fibres of complex dimension $n$ and trivial canonical bundle over a smooth complex quasi-projective base. Let $D$ denote the Ricci-flat fibre diameter in the polarization class. The follow-up gives
+
+$$
+ c_n|\log(D/D_0)|-C\le d_{\rm pol}\le d_B\le\sqrt n\log(D/D_0)+C .
+$$
+
+Here $d_B$ is the Weil–Petersson distance from a fixed point in the base and $d_{\rm pol}$ permits paths through other smooth polarized charts. The upper coefficient is attained by products of elliptic curves. An unrestricted marked cover can have additional escape from changes of marking.
+
+At a normal crossings boundary, $D^2$ is comparable to one plus the largest logarithmic radius among the divisors whose monodromy logarithm acts nontrivially on the limiting top form. This holds at arbitrary relative rates. The completed metric quotient of the base is proper. Ordered scalar frequencies satisfy $\sqrt{\lambda_k}\le Ck\exp(-d_B/\sqrt n)$ in the paper's metric convention. This treats the classical unwarped spectrum at fixed polarization. Stability of quantum states and the full physical versions of [D01](#d01) and [G09](#g09) remain open.
+
 ### Graviphoton theta for rigid Calabi–Yau threefolds
 
 **G21 III · Proposed counterexample to the universal reality conjecture.** [Hexagon 2612.08270](https://hexagonmath.org/2612.08270) (submitted) · [PDF](papers/graviphoton-kummer.pdf) · [TeX](papers/graviphoton-kummer.tex) · [Source ZIP](papers/graviphoton-kummer-source.zip) · [Audit and deposit](research/g21-iii-audit.md) · [Reproducible checks](research/g21-iii/)
@@ -476,7 +490,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="g06"></a>G06 | [Asymptotic negative curvature (OV 3)](https://arxiv.org/abs/2405.11611v3) | **Disproved** | 8/9/7 | The physical scalar curvature was expected to be negative near infinity in dimension above one. Calabi–Yau examples have positive divergence. |
 | <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/2405.11611v3) | **Debated** | 7/8/6 | A nontrivial loop class should not attain a positive minimum length in the intended physical space. |
 | <a name="g08"></a>G08 | [Contractible marked moduli](https://arxiv.org/abs/2405.11611v3) | **Partial** | 9/9/5 | Marking all observables should give a contractible parameter space. *The cited cases include marked torus moduli.* |
-| <a name="g09"></a>G09 | [Asymptotic geodesic uniqueness](https://arxiv.org/abs/2405.11611v3) | **Partial** | 8/8/5 | Raman and Vafa ask for at most one geodesic between marked points asymptotically at infinite distance from the interior. This fails in the intrinsic Weil–Petersson metric on the full deformation space of smooth polarized quintics. Both arcs escape while their lengths tend to zero. *The full physical version is open. The mirror-quintic product argument is conditional and the two-parameter flop estimate is local.* [Proof](papers/infinite-distance-geodesics.pdf) · [Audit and checks](research/g09/README.md) |
+| <a name="g09"></a>G09 | [Asymptotic geodesic uniqueness](https://arxiv.org/abs/2405.11611v3) | **Partial** | 8/8/5 | Raman and Vafa ask for at most one geodesic between marked points asymptotically at infinite distance from the interior. This fails in the intrinsic Weil–Petersson metric on the full deformation space of smooth polarized quintics. Both arcs escape while their lengths tend to zero. *The full physical version is open. The mirror-quintic product argument is conditional and the two-parameter flop estimate is local. See also the [global diameter theorem](papers/fibre-diameter.pdf) and its [audit](research/g09/fibre-diameter-audit.md).* [Proof](papers/infinite-distance-geodesics.pdf) · [Audit and checks](research/g09/README.md) |
 | <a name="g10"></a>G10 | [Unique shortest path](https://arxiv.org/abs/2405.11611v3) | **Disproved here (draft)** | 9/8/5 | Raman and Vafa ask for at most one geodesic and exactly one shortest path. The marked mirror-quintic vector factor admits two smooth geodesics with the same endpoints. In its completion a smooth geodesic can tie for shortest with a path through the conifold tip. [Proof](papers/conifold-geodesics.pdf) · [Audit and checks](research/g10/README.md) |
 | <a name="g11"></a>G11 | [Finitely many massless fields](https://arxiv.org/abs/2509.02632v1) | **Partial** | 9/8/5 | A fixed gravitational effective theory at a regular point has finitely many independent massless fields. *Controlled compactifications with finite cohomology give restricted examples.* |
 | <a name="g12"></a>G12 | [Uniform spectrum bounds](https://arxiv.org/abs/2507.20949v1) | **Partial** | 10/9/5 | For a fixed dimension and supersymmetry class, massless field counts should be bounded across theories. Six-dimensional arguments use extra inputs. *See L03 for two different sets of six-dimensional inputs.* |
@@ -497,7 +511,7 @@ The three scores in each row give **importance / research fit / approachability*
 
 | ID | Question or conjecture | Status | Scores | Statement and scope |
 | --- | --- | --- | --- | --- |
-| <a name="d01"></a>D01 | [Swampland distance (OV 2)](https://arxiv.org/abs/2508.18401v1) | **Partial** | 10/10/6 | At infinite geodesic distance in moduli space a tower has characteristic mass falling exponentially in Planck distance with positive rate. *Locally symmetric results assume compactifiability and spectrum conditions.* |
+| <a name="d01"></a>D01 | [Swampland distance (OV 2)](https://arxiv.org/abs/2508.18401v1) | **Partial** | 10/10/6 | At infinite geodesic distance in moduli space a tower has characteristic mass falling exponentially in Planck distance with positive rate. *Locally symmetric results assume compactifiability and spectrum conditions. The [G09 follow-up](papers/fibre-diameter.pdf) gives an exponential bound for ordered scalar eigenfrequencies in fixed-polarization algebraic families. Quantum stability remains open.* |
 | <a name="d02"></a>D02 | [Refined distance conjecture](https://arxiv.org/abs/2108.00021v2) | **Debated** | 9/8/5 | Exponential lightening becomes effective within order-one Planck distance. A large prefactor can postpone a light tower. |
 | <a name="d03"></a>D03 | [Sharpened distance conjecture](https://arxiv.org/abs/2004.10768v2) | **Partial** | 10/9/6 | Along each qualifying asymptotic geodesic in d dimensions a tower has decay rate at least 1/√(d−2) in canonical units. *Examples and asymptotic bounds depend on the tower and normalization.* |
 | <a name="d04"></a>D04 | [Convex hull distance conjecture](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 9/9/7 | Projected tower gradients must cover the required set of asymptotic directions, constraining curved scalar trajectories. |

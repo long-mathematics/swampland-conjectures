@@ -4,6 +4,12 @@
 
 **Status.** Revised draft, unsubmitted. Claude (Anthropic) developed the first draft, local construction and numerical programs and contributed the [parallel revision](https://github.com/long-mathematics/swampland-conjectures/pull/42). ChatGPT (OpenAI) reviewed the draft, revised the proofs and supplied the global argument for polarized quintics. Separate AI reviewers checked the new argument. No independent human verification is claimed.
 
+## Follow-up on global distance
+
+[Fibre diameter and global Weil–Petersson distance](../../papers/fibre-diameter.pdf) · [TeX](../../papers/fibre-diameter.tex) · [Audit and priority check](fibre-diameter-audit.md) · [Program](check_fibre_diameter.py) · [Output](fibre-diameter.txt)
+
+The companion draft generalizes Section 4 to smooth projective polarized families of arbitrary dimension with trivial fibre canonical bundle over smooth quasi-projective bases. It compares global distance with log diameter, gives a sharp upper coefficient and proves a uniform diameter law at crossings. The scalar spectral gap gives a second proof of the global lower distance estimate. This work leaves the question of extra physical branches open.
+
 ## Which distance is controlled?
 
 [Raman and Vafa, Conjecture 2′](https://arxiv.org/abs/2405.11611v3) asks for uniqueness of a geodesic when both marked endpoints are asymptotically at infinite distance from the interior. We take this to mean escape from every bounded ball about a fixed interior point. We use geodesic in the Riemannian sense.

@@ -1,0 +1,4 @@
+Elliptic tensor models: 343 matrices, 8232 ordered rate tests
+Inactive fastest coordinate in 162 of 2058 sectors
+Log simplex convolution tests: 80 including empty free blocks
+Diagonal products: sharp normalization checked in dimensions 1 to 16

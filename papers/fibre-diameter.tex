@@ -1,0 +1,390 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{ink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{ink}Fibre diameter and Weil--Petersson distance}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\WP}{\mathrm{WP}}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{i\partial\bar\partial}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\Vol}{\operatorname{Vol}}
+\setlength{\emergencystretch}{2em}
+\title{\color{ink}\bfseries Fibre diameter and global Weil--Petersson distance\\ in degenerations of Calabi--Yau manifolds}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={Fibre diameter and global Weil--Petersson distance in degenerations of Calabi--Yau manifolds},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a smooth projective polarized family with trivial fibre canonical bundle over a smooth complex quasi-projective base we compare the Weil--Petersson distance from a fixed point with the logarithm of the Ricci-flat fibre diameter, up to multiplicative and additive constants. The lower bound allows competing paths outside the family in polarized moduli. At a normal crossings boundary the squared diameter is comparable to the largest logarithmic radius among the divisors acting nontrivially on a generator of the limiting top Hodge line. No restriction on relative rates is imposed. For fibres of complex dimension $n$ the optimal general coefficient in the upper distance bound is $\sqrt n$ in our normalization. We deduce properness of the completed metric quotient and exponentially many small scalar eigenvalues. We prove the lower distance bound by controlling the mean square variation of log pair distances. For the diameter estimates we exhibit a product of logarithmic rectangles of positive probability with side lengths prescribed by an ordered sequence of Hodge weights. This extends the one-parameter diameter estimates of Li and Tosatti.
+\end{abstract}
+
+\section{Results and scope}
+
+Let $\pi:X\to B$ be a smooth projective morphism over a connected smooth complex quasi-projective variety, with connected fibres of dimension $n\ge1$, $K_{X_b}\simeq\mathcal O_{X_b}$, and a relatively ample line bundle $L$. Write $g_b$ for the Ricci-flat K\"ahler metric in $c_1(L_b)$ \cite{yau}, $\mu_b$ for Riemannian probability and $D(b)$ for diameter. The Weil--Petersson form is
+\[
+ -\dd\log E,\qquad E=i^{n^2}\int_{X_b}\Omega_b\wedge\overline{\Omega_b}
+\]
+for a local holomorphic frame of top forms. We take $ds^2=\sum g_{j\bar k}dz_jd\bar z_k$, with $g_{j\bar k}=-\partial_j\partial_{\bar k}\log E$. Use the length pseudodistance $d_B$ of its associated metric. Zero directions are allowed. Write $d_{\rm pol}$ for the infimum of lengths of paths in smooth polarized moduli, using local families and polarized isomorphisms. In particular this permits changes of deformation chart and paths leaving the given family.
+
+\begin{theorem}\label{global}
+Fix $o\in B$. There are $c_n>0$ and $C\ge1$ such that for all $b\in B$
+\begin{equation}\label{main}
+ c_n\left|\log\frac{D(b)}{D(o)}\right|-C
+ \ \le\ d_{\rm pol}(X_o,X_b)\ \le\ d_B(o,b)\
+ \le\ \sqrt n\,\log\frac{D(b)}{D(o)}+C.
+\end{equation}
+The additive constant may depend on the polarized family and $o$. The coefficient $\sqrt n$ cannot be decreased for the stated class of families. In particular for arbitrary sequences, escape from every bounded ball for either pseudodistance is equivalent to $D\to\infty$.
+\end{theorem}
+
+In a smooth projective compactification with simple normal crossings boundary, take local coordinates $(t_1,\ldots,t_r,w)$ at a boundary point, with complement $t_1\cdots t_r\ne0$. Take local powers to make monodromies unipotent. On the primitive middle variation write
+\begin{equation}\label{nil}
+ \Omega=e^{\sum_j z_j N_j}a(t,w),\qquad
+ z_j=\frac{\log t_j}{2\pi i},\quad y_j=\Im z_j,\quad a_0=a(0,0),
+\end{equation}
+where $N_j$ are monodromy logarithms and $a$ is a frame of the extended top line. We call $j$ active if $N_j a_0\ne0$. Set
+\[
+ Y=1+\max\big(\{y_j:j\ \text{active}\}\cup\{0\}\big).
+\]
+Passing to powers only changes the scales by fixed factors. The notation $f\asymp g$ denotes two positive constant bounds for $f/g$, uniform in a sufficiently small chart.
+
+\begin{theorem}\label{diam}
+On such a chart, including all angular and spectator variables,
+\begin{equation}\label{law}
+ D^2\asymp Y,\qquad 1+d_B(o,b)\asymp 1+d_{\rm pol}(X_o,X_b)\asymp 1+\log Y .
+\end{equation}
+In particular arbitrarily fast approach to an inactive divisor cannot enlarge the scale. Activity agrees with the generic transverse one-variable test along the divisor.
+\end{theorem}
+
+For example, if only $t_2$ is active, the path $y_1=\exp(y_2^2)$ still gives $D\asymp\sqrt{y_2}$. The estimates concern distance between endpoints. The length of an oscillatory path can be much greater. The lower bound survives passage to marked covers and metric completion. The upper bound concerns the algebraic base and the unmarked polarized space. An unrestricted marking can introduce additional escape. On the upper half-plane of marked elliptic curves the points $i+k$ have constant fibre geometry and diverge in the hyperbolic metric. Adding other physical branches with new paths is a different change to the problem.
+
+\paragraph{Relation to previous results.}
+Wang \cite{wang} gives the one-parameter Hodge criterion. Tosatti and Zhang \cite{tos,zhang} relate finite distance, canonical models and metric limits. Li and Tosatti \cite[Theorem 1.1]{lt} prove the sharp square-root logarithm diameter law for a one-parameter degeneration with positive-dimensional essential skeleton. Our geometric estimates adapt their rectangle and trace arguments. Monnee \cite[Theorems 1.1 and 3.1]{mon} proves the arbitrary-codimension infinite-length criterion for effective polarized variations with a one-dimensional top line. His auxiliary charge estimate is closely related to Lemma~\ref{dual} below. We use the Hodge theory of \cite{sch,cks,bkt}. Our comparison is uniform over all relative rates, connects the actual diameter and global endpoint distance, and applies across the entire algebraic family. The log-distance estimate strengthens the mean-distance argument for quintics in \cite{g09}.
+
+\section{A global estimate from pairs of points}
+
+For a Riemannian probability space $(M,g,\mu)$ as above put
+\[
+ H(M)=\int_{M^2}\log d_g(x,y)\,d\mu(x)d\mu(y).
+\]
+The diagonal has zero mass. We use the intrinsic distance of the smooth fibre in this definition.
+
+\begin{proposition}\label{pairs}
+Along a piecewise smooth polarized path one can transport fibre points preserving probability so that, writing $d_0,d_1$ in this identification,
+\[
+ \norm{\log d_1-\log d_0}_{L^2(\mu^2)}
+ \le C_n\,\mathrm{length}_{\WP}.
+\]
+Consequently $H$ is $C_n$-Lipschitz for $d_{\rm pol}$, extends to the metric completion, and $0\le \log D-H\le C_n$.
+\end{proposition}
+
+\begin{proof}
+First take any compact Ricci-nonnegative Riemannian manifold of real dimension $m$. For the almost everywhere unique constant-speed minimizing segment $\gamma_{xy}:[0,1]\to M$ and $f\ge0$,
+\begin{equation}\label{segment}
+ \int_{M^2}\int_0^1 f(\gamma_{xy}(s))\,ds\,d\mu^2
+ \le 2^m\int_M f\,d\mu.
+\end{equation}
+Indeed, for $s\ge1/2$ fix $x$ and use polar coordinates to the cut time. The density ratio under $r\mapsto sr$, including the radial Jacobian, is bounded by $s^{-m}$ by Ricci comparison. Reverse the endpoints for $s\le1/2$. This is the fractional-time form of the segment argument of Cheeger and Colding \cite{cc}.
+
+For any $x$ some point is at least $D/2$ away. On a minimizing segment from $x$ towards it, take $p$ at distance $D/2$. For $0<r<D/4$ the ball $B(x,r)$ lies in the annulus about $p$ with radii $D/2\pm r$. Bishop--Gromov comparison gives $\mu B(x,r)\le C_m r/D$. Integrating this exponential tail for $\log(D/d)$ gives the asserted mean bound and a uniform second moment.
+
+Choose a smooth trivialization along the path in which the infinitesimal complex structure is represented by the harmonic Kodaira--Spencer tensor $\beta$. Indeed the difference from the harmonic representative is $\bar\partial$ of a vector field, and one integrates the corresponding real fields. The Ricci-flat forms vary smoothly by the elliptic implicit function theorem. Smooth choice of the correction uses the Green operator on vector fields, whose kernel dimension $h^{n-1,0}$ is locally constant by contraction with the volume form and Hodge theory.
+
+Here are the gauge details, including the case of irregular varieties. The form $\chi=\beta\lrcorner\Omega$ is harmonic by parallelism. Its class is primitive because $[\omega]\wedge[\Omega]=0$ differentiates with $[\omega]$ flat. Thus $\omega\wedge\chi=0$ by the K\"ahler identities. Contracting $\omega\wedge\Omega=0$ yields $\beta\lrcorner\omega=0$ (automatic in dimension one). Hence $\dot\omega$ is exact and of type $(1,1)$. Also $\dot\Omega$ is $\pm\chi$ plus a closed top form, hence a constant multiple of $\Omega$ in its top component. Differentiating normalized volume using $i^{n^2}\Omega\wedge\bar\Omega$ gives $\dot\mu=0$. The fixed total volume now gives primitivity of $\dot\omega$. A closed primitive $(1,1)$-form is harmonic by the star formula, so exactness implies $\dot\omega=0$. In dimension one the volume equality alone gives this conclusion. It follows that
+\[
+ |\dot g|_g\le C_n|\beta|,\qquad
+ \int|\beta|^2\,d\mu=\frac{\norm{\chi}_2^2}{\norm{\Omega}_2^2}
+ \asymp_n \|\dot b\|_{\WP}^2 ,
+\]
+by the primitive period formula, allowing for the convention for real speeds.
+
+First variation off the cut locus gives
+$|\partial_\tau\log d(x,y)|\le\frac12\int_0^1|\partial_\tau g|_g(\gamma_{xy}(s))\,ds$.
+Difference quotients of log distances are locally uniformly bounded off the diagonal by smooth metric comparison. Apply Jensen, \eqref{segment} to $|\partial_\tau g|^2$, Fubini and the integral triangle inequality in $L^2$. Isomorphisms at joins preserve both the metric and probability. Integrating over pairs proves the claim for $H$.
+\end{proof}
+
+In particular all log distances between finitely many independent random points admit a simultaneous coupling, with the same bound for each pair. The estimate uses neither a noncollapse nor an injectivity radius hypothesis. It proves the left side of \eqref{main}.
+
+\section{Hodge weights and the cost of a path}
+
+We use the primitive variation of weight $n$ and its polarization $Q$. Work on a small power cover as in \eqref{nil}, taking $y_i\ge1$. For $I\subset\{1,\ldots,r\}$ put
+\[
+ N_I=\sum_{i\in I} N_i,\qquad d_I=\max\{j:N_I^ja_0\ne0\},\qquad d_\varnothing=0.
+\]
+We record the precise Hodge inputs and give the weight argument, since losing a power in a sector with widely separated rates would affect the diameter estimate.
+
+For nonempty $I$ write $W^I=W(N_I)$ centred at $n$. By the nilpotent orbit and polarized mixed Hodge structure theorems \cite{sch,cks}, $W^I$ is unchanged by positive coefficients on that face. The limiting filtration $F$ at the corner, translated by $\exp(iA\sum_{j\notin I}N_j)$ for fixed sufficiently large $A$, gives a polarized limiting mixed Hodge structure for $N_I$. Indeed the translated orbit restricted to $I$ is a nilpotent orbit. Its top line lies in one Deligne summand of type $(n,e)$. Effectivity and the monodromy isomorphism on graded pieces give $N_I^{e+1}=0$ on this line and $N_I^e\ne0$ there. Translation commutes with $N_I$ and preserves $W^I$. Thus $e=d_I$ and
+\begin{equation}\label{top}
+ a_0\in W^I_{n+d_I}\setminus W^I_{n+d_I-1}.
+\end{equation}
+The same argument works with any positive coefficients. Also $N_I a_0=0$ exactly when every $N_i$ in $I$ kills $a_0$, since vanishing is then independent of the positive coefficients, by \eqref{top}.
+
+\begin{lemma}\label{dual}
+In a sector ordered as $y_1\ge\cdots\ge y_r$, put $I_k=\{1,\ldots,k\}$, $d_k=d_{I_k}$, $y_{r+1}=1$. Then
+\begin{equation}\label{lower}
+ E(t,w)\ \ge\ c\prod_{k=1}^r (y_k/y_{k+1})^{d_k}.
+\end{equation}
+In particular $E$ is bounded below on the whole smaller chart.
+\end{lemma}
+\begin{proof}
+This is the dual weight estimate underlying \cite[Lemma 3.2]{mon}. Here is a proof using the dual functional. In the full limiting mixed Hodge structure let $\ell$ be one on $a_0$ and zero on all other Deligne summands. The full top filtration has dimension one. Each $N_j$ acts with bidegree $(-1,-1)$, so $\ell N_j=0$. Every $W^I_m$ is a sub-mixed Hodge structure for the full limit. Indeed $N_I$ is a morphism with Tate twist, and its weight filtration is built from sums and intersections of kernels and images of powers. Explicitly $W^I_{n+k}$ is the sum of $\ker N_I^{a+1}\cap\operatorname{im} N_I^b$ over $a,b\ge0$ with $a-b=k$. Consequently these spaces split by the full Deligne decomposition. By \eqref{top}, $\ell$ annihilates $W^I_{n+d_I-1}$. This puts $\ell$ in dual weight at most $-n-d_I$ for every prefix.
+
+The flat norm growth theorem \cite[Theorem 5.21]{cks}, in the sector form of \cite[Theorem 4.8]{bkt}, gives
+$\|\ell\|^2\le C\prod_k(y_k/y_{k+1})^{-d_k}$.
+Indeed one splits the prefix filtrations simultaneously and sums the bounds for the finitely many allowed weights. Real parts are bounded on a choice of branches, and spectators range in a smaller polydisc. Now $\ell(\Omega)=\ell(a(t,w))$ stays bounded away from zero. Duality and $\|\Omega\|^2=E$ give \eqref{lower}. There are finitely many orders.
+\end{proof}
+
+\begin{lemma}[Restriction to a face]\label{face}
+For generic fixed complementary punctured coordinates and spectators, the degree of growth of $E$ along $t_i=e^{-2\pi R}$, $i\in I$, as $R\to\infty$, is $d_I$. In particular if $d_{\{i\}}=0$, then $N_i a|_{t_i=0}=0$ identically.
+\end{lemma}
+\begin{proof}
+The one-parameter nilpotent orbit formula gives the degree as the greatest $j$ for which $N_I^ja(0_I,t_{I^c},w)\ne0$. Translation by the complementary exponentials does not change that integer. The leading coefficient is positive by primitive polarization. Thus the generic degree $m$ is at least $d_I$.
+
+For the reverse bound choose a small product of circles in all remaining variables on which the degree is $m$. A nonzero scalar component of $N_I^m a(0_I,\cdot)$ is nonvanishing on such a torus. Indeed choose radii $\epsilon^{b_j}$ with positive rationally independent $b_j$ and take $\epsilon$ small, so a unique lowest weighted Taylor monomial dominates. Uniformly on this torus $E\ge cR^m$. Since $\log E$ is separately superharmonic and bounded below by Lemma~\ref{dual}, the minimum principle gives the same lower bound throughout the smaller product. At a puncture this follows by removing the bounded-above singularity of $-\log E$ as a subharmonic function.
+
+Evaluate there at $w=0$, $y_i=R$ for $i\in I$ and $y_j=R^\delta$ otherwise, with all angles zero and $0<\delta<1/(n+1)$. In \eqref{nil}, moving the exponentials across $Q$ gives a polynomial in $y$ of degree at most $n$ with real analytic coefficients in $(t,w,\bar t,\bar w)$. The degree bound follows by the nilpotence theorem for positive integral combinations and polynomial identity. Replacing $a$ by $a_0$ makes an exponentially small error on this particular path. The degree in the common $R$ from $I$ is at most $d_I$, so $E=O(R^{d_I+n\delta})$. This proves $m\le d_I$. The last assertion follows by holomorphicity.
+\end{proof}
+
+The same proof with $y_i=b_i R$ on $I$, for arbitrary positive integers $b_i$, works because \eqref{top} is independent of the coefficients. Thus on $t_I=0$ every product of more than $d_I$ operators from $I$ annihilates the restricted $a$, by expansion and polynomial identity.
+
+\begin{corollary}\label{upper}
+On every ordered sector $E\asymp \prod_k(y_k/y_{k+1})^{d_k}$.
+\end{corollary}
+\begin{proof}
+In the polynomial expression for $E$, the coefficient of $y^\alpha$ vanishes on $t_{I_k}=0$ if $\sum_{i\le k}\alpha_i>d_k$, by the preceding observation and commutativity. Indeed, up to a fixed factor the pairing is $Q(\exp(2i\sum y_j N_j)a,\bar a)$, so all operators can be placed on the same side. For the first such $k$, it is $O(e^{-2\pi y_k})$. In the ratio expansion of $y^\alpha$ the factors before $k$ are bounded by the corresponding target factors. The remaining product is at most $y_k^n$, absorbed by the exponential. If there is no such $k$, direct telescoping suffices. Apply Lemma~\ref{dual} for the lower bound. This argument avoids replacing the analytic coefficients by their central values at unrestricted rates.
+\end{proof}
+
+\begin{proposition}\label{path}
+Choose $A\ge1$ large and restrict to $y_r\ge A$. With $y_{r+1}=A$ in this formula only,
+\[
+ d_B(o,b)\le \tfrac12\sum_{k=1}^r\sqrt{d_k}\log(y_k/y_{k+1})+O(1)
+ \le \tfrac{\sqrt n}{2}\log Y+O(1).
+\]
+\end{proposition}
+\begin{proof}
+Keep the real parts and spectators fixed. Lower the largest logarithmic radii together, joining each successive radius when reached. At step $k$, set $y_1=\cdots=y_k=u$ and hold the rest fixed. Write $M=y_{k+1}$ and $d=d_k$. By Corollary~\ref{upper}, $E\asymp B_* u^d$ for all $u\ge M$, with $B_*>0$ independent of $u$ and $B_* M^d\ge1$. Freeze the analytic coefficients at $t_{I_k}=0$. This gives a polynomial $P(u)$ of degree at most $d$, since $N_{I_k}^{d+1}$ kills the restricted frame. The error and its derivatives through order two in $u$ and in the common real translation of the first $k$ variables are $O((1+u)^n e^{-2\pi u})$. Indeed all remaining $y_j\le u$ and the real translation enters only the analytic coefficients.
+
+The leading coefficient of $P$ is comparable to $B_*$ by taking $u\to\infty$. Interpolating $P(Mv)/(B_*M^d)$ at $v=1,\ldots,d+1$ bounds every coefficient by a uniform constant. Consequently for $u\ge M$,
+\[
+ \frac{P'(u)}{E}=\frac d u+O(M/u^2),\qquad
+ \frac{P''(u)}{E}=\frac{d(d-1)}{u^2}+O(M/u^3).
+\]
+For instance subtract $dP/u$ from $P'$ before dividing, so no lower bound on $P$ near $M$ is needed. The exponentially small errors obey the same bounds since $E$ is bounded below. On the complex line of common translation the metric is minus one quarter of the real Laplacian of $\log E$. The squared speed is therefore
+\[
+ \frac{d}{4u^2}+O(M/u^3).
+\]
+The square root is at most $\sqrt d/(2u)+C\sqrt M/u^{3/2}$. The error costs $O(1)$ over the whole step, even for $d=0$. The final points are in a compact subset of the smooth base, at bounded distance from $o$. The path on the power cover projects with unchanged length. Degrees before the first active index vanish, and all subsequent degrees are at most $n$, proving the second bound.
+\end{proof}
+
+\section{Rectangles carrying a fixed fraction of the volume}
+
+We first prove the diameter assertion on a suitable alteration. We detail why modifications of the smooth fibres cause no difficulty.
+
+\subsection{The model and the top form}
+
+Choose a projective extension over the given compactification, shrinking the open base if needed to trivialize the top line algebraically. Apply Abramovich--Karu weak semistable reduction \cite[Theorems 0.3 and 2.1, \S\S3--5]{ak}. Include the inverse image of the discarded base locus and the original boundary in the prescribed closed set. Its divisorial preimage is vertical, so removing horizontal boundary components does not remove it. We obtain a projective alteration of the base, with smooth base and strict normal crossings boundary, and a projective toroidal model over it, equidimensional, with reduced fibres and no horizontal boundary. Use strict toroidal embeddings as in \cite[\S1.3]{ak}. Make the source cones simplicial by a projective triangulation without introducing rays (compatible pulling triangulations with one ordering of the rays). The morphism still has these properties. Each ray maps to a primitive base ray, and a face maps onto the cone spanned by its image rays. The lattice maps on faces are surjective since the base cones are regular and each generator in the image has a primitive lift. These are the equidimensionality and reducedness criteria of \cite[Lemmas 4.1 and 5.2]{ak}.
+
+Denote the new base locally again by $(t,w)$ and the total model by $Z$. We identify the old family over the new open base with its pullback. Over this open base the fibres $Z_b$ are smooth and the map $p_b:Z_b\to X_b$ to the original fibre is birational. Indeed the morphism over the open base is smooth and proper, its generic fibre is connected, and degree one persists by integration of the pulled-back polarization. We allow exceptional loci even there. Write $\omega=p_b^*\omega_b$ on $Z_b$. Integrals for the original metric can be computed on $Z_b$ with this semipositive form. We never assert that $Z_b$ is Calabi--Yau.
+
+Here and below a finite number of charts about the compact central fibre suffice, using slightly smaller boxes for estimates. On finite diagonal quotient charts the map has form
+\begin{equation}\label{blocks}
+ t_i=\prod_{\alpha\in B_i}x_\alpha\quad(1\le i\le r),\qquad w=w,
+\end{equation}
+with disjoint nonempty blocks and remaining smooth fibre coordinates $u$. To see this, pass to the sublattice generated by the primitive rays in the span of a simplicial cone and split off the orbit torus. The smooth cover is unramified in codimension one. Pullback multiplicities are one by reducedness. Units in the products can be absorbed in one coordinate per block. The map on the stratum is submersive, giving $w$ and $u$ as the remaining coordinates. The finite group acts trivially on the stratum coordinates and preserves each product. Equivalently, the monomials follow from the boundary divisors and the remaining coordinates from the analytic inverse function theorem. On the open fibres these covers are locally unramified with uniformly bounded multiplicity.
+
+Take a rational top form furnishing a frame on the chosen open set and pull back. As a relative logarithmic form it has no horizontal poles. For each base component subtract the smallest order on the divisors over it by multiplying by a power of $t_i$. In \eqref{blocks} it is now, up to sign,
+\begin{equation}\label{density}
+ f(x,u,w)\prod_i\bigwedge_{\alpha\in B_i\setminus\{\alpha_i\}}
+       \frac{dx_\alpha}{x_\alpha}\ \wedge\bigwedge du ,
+\end{equation}
+with one omitted variable $\alpha_i$ per block. The expression means the wedge of all indicated factors. The coefficient $f$ is holomorphic by the divisorial orders and normality on the smooth covers. It may vanish on exceptional divisors. The norm integral $E$ is computed with density a fixed multiple of $|f|^2$ times ordinary Lebesgue measure in the free log coordinates and $u$.
+
+This normalized frame differs from the extended frame of \eqref{nil} by a holomorphic unit after local powers. Here is a verification. At general points over each single boundary divisor, the integral in \eqref{density} grows at most polynomially in $y_i$ by boundedness of $f$ and the simplex of logarithmic radii. It is bounded below there by a positive constant on a transverse disc through a generic base point, using an open patch of the component with minimal order, away from the other divisors and the zeros of its coefficient. The extended Hodge frame has the one-variable polynomial bounds with nonzero leading term. Thus the ratio and its inverse grow at most logarithmically to a fixed power, and extend as units by removability. This holds on a dense open part of each divisor, with local uniformity there. Equivalently, the negative Laurent coefficients of either ratio vanish there and hence identically along the smooth part of the divisor. Hartogs extension handles intersections. We can therefore use Lemmas~\ref{dual} and \ref{face} for the normalized integral. In formulas on the model we retain the original $y_i$ of \eqref{blocks}, with a common power change for all variables in Hodge computations. Its constant scale factors are harmless.
+
+\subsection{Matching the logarithmic powers}
+
+Fix a chart and expand $f$ by the exact set $P$ of $x$ variables occurring with positive exponent in a Taylor monomial:
+\[
+ f=\sum_P x_P f_P(x_P^{\rm var},u,w),\qquad
+ x_P=\prod_{\alpha\in P}x_\alpha,\quad
+ x_P^{\rm var}=(x_\alpha)_{\alpha\in P}.
+\]
+There are finitely many summands, bounded after division by $x_P$ on smaller boxes. Discard identically zero summands. For a summand put
+\[
+ J_i=B_i\setminus P,\qquad p_i=(|J_i|-1)_+ .
+\]
+Writing $\rho_\alpha=-\log |x_\alpha|$ and taking chart radii less than one, we have $\sum_{\alpha\in B_i}\rho_\alpha=2\pi y_i$. The squared norm integral of the summand is at most
+\begin{equation}\label{mono}
+ C\prod_i y_i^{p_i}\prod_{\{i:J_i=\varnothing\}}e^{-2\pi y_i}.
+\end{equation}
+In a block with $J_i\ne\varnothing$ eliminate a variable in $J_i$. All radii in $P$ have integrable exponential weights and the remaining free simplex has volume $O(y_i^{p_i})$. In an empty block of free indices the full product contributes $e^{-4\pi y_i}$ before absorption of the simplex volume. Cauchy--Schwarz over the finite sum gives an upper bound for $E$ by the sum of \eqref{mono} over the charts.
+
+\begin{lemma}\label{degree}
+Every retained summand satisfies $\sum_{i\in I}p_i\le d_I$ for every subset $I$.
+\end{lemma}
+\begin{proof}
+It suffices first to take $I$ with $p_i>0$ for all $i\in I$. Set the variables in $J_i$ for $i\in I$ equal to zero. The restriction of the \emph{full} coefficient $f$ is nonzero as a germ, since the chosen Taylor support survives. Choose a point of nonvanishing with all other $x$ coordinates nonzero. This gives an open set of values of the complementary base parameters, by submersivity of their product maps. Choose them generic in this open set, so Lemma~\ref{face} applies.
+
+Keep the remaining nonzero coordinates in small boxes near the chosen values, eliminating one per complementary block. For $i\in I$ take $y_i=R$ and distribute the remaining logarithmic size among the $J_i$ variables, in a small fixed relative box about equal shares, eliminating one such variable. Each free radius then varies over a length comparable to $R$ and all $J_i$ variables tend to zero. Give the free angles fixed small intervals. The density factor $|f|^2$ stays bounded below, so $E\ge c R^{\sum_{i\in I}p_i}$. The claimed inequality follows by Lemma~\ref{face}. For arbitrary $I$ discard its zero terms and use monotonicity $d_J\le d_I$ for $J\subset I$. To see this monotonicity, every positive combination on $I$ has degree $d_I$ by \eqref{top}. Let the coefficients on $I\setminus J$ tend to zero in its $(d_I+1)$st power applied to $a_0$.
+\end{proof}
+
+\begin{proposition}\label{boxes}
+Fix an ordering $y_1\ge\cdots\ge y_r$. Put $d_0=0$, $m_i=d_i-d_{i-1}$, $P_*(y)=\prod y_i^{m_i}$. Then $E\asymp P_*(y)$. There is a chart and a choice of free sets $J_i$ with $|J_i|=m_i+1$ in which $f|_{x_{J}=0,w=0}$ is not identically zero, where $x_J=0$ means that all variables in $\bigcup J_i$ vanish.
+\end{proposition}
+\begin{proof}
+The monomial $P_*$ equals the product on the right of \eqref{lower}. The reverse bound follows from \eqref{mono} and Lemma~\ref{degree} by telescoping in the ordered ratios. To force a single support, put $w=0$ and $y_i=R^{r+1-i}$. All ratios are $R$. Every summand with any strict prefix inequality loses at least one power of $R$, and one with a missing free block is exponentially suppressed. A summand vanishing identically at $w=0$ contributes nothing. By \eqref{lower} some remaining summand must attain \emph{every} prefix equality. This implies $p_i=m_i$ for each $i$. Its Taylor terms survive the restriction in the statement, proving the claim.
+\end{proof}
+
+For each ordering, now use this one chart for \emph{all} rates in the sector. Choose small fixed boxes for $u$ and the nonzero $x$ coordinates in $P$ about a point where the restricted coefficient does not vanish. The other coordinates are small on the following rectangle $R_b$. In each $J_i$ eliminate one coordinate. For each of the $m_i$ others choose a real logarithmic interval of length $\epsilon y_i$ centred at $2\pi y_i/(m_i+1)$ for $\rho_\alpha$, and a fixed angular interval of length less than $\pi$. The eliminated logarithmic radius is comparable to $y_i$ when $\epsilon$ is small, including when $m_i=0$. Take the nonzero coordinate boxes rectangular in their logarithms. Work on a smaller base so that $|f|\asymp1$ on the entire rectangle. It has Euclidean volume comparable to $P_*$ in these coordinates and its normalized Lebesgue measure is comparable to the pullback of $\mu_b$. The covering multiplicity is bounded, so its image has probability bounded below. For the lower diameter bound we can split any long radial interval into two subintervals with length and separation a fixed fraction of its length. Both resulting images still have uniformly positive probability.
+
+\section{Comparison with the fibre diameter}
+
+We use the following elementary features of the projective model. Choose a projective embedding of $Z$ and denote its Fubini--Study form by $\eta$. Every vertical prime divisor $A$ is $\mathbb Q$-Cartier on the simplicial model. For an integer $k$ making $kA$ Cartier choose a smooth Hermitian metric induced by a difference of very ample bundles. On $Z_b$ put
+\[
+ l_A=-k^{-1}\log |s_{kA}| ,
+\]
+for the canonical section. Add constants so $l_A\ge0$. For $A$ over $t_i=0$, we have
+\begin{equation}\label{logs}
+ l_A\le C y_i,\qquad -C\eta\le\dd l_A\le C\eta .
+\end{equation}
+Indeed the sum over the components of the pullback of the divisor equals $-\log|t_i|+O(1)$ by reducedness and local compactness. The curvature bound follows by choosing the bundle metrics with curvature bounded by $C\eta$, for instance using a large power of the embedding bundle and a globally generated twist. On a quotient chart $l_A=\rho_\alpha+O(1)$ for the corresponding component, with the smooth error having bounded derivatives on the cover. Strictness ensures distinct prime divisors for distinct rays in a chart.
+
+All mixed integrals $\int_{Z_b}\omega^a\eta^{n-a}$ are bounded independently of $b$. The classes come from the two fixed line bundles on the smooth family over the open base. They are locally constant in cohomology, so the integrals are constant. This avoids any extension assumption about the Ricci-flat metric itself.
+
+\subsection{Lower bound}
+
+Suppose there is an active coordinate, and take the first one in the order. For every preceding prefix the degree is zero, while this prefix has positive degree by \eqref{top}. Thus $m_i>0$ at this index and $y_i\asymp Y$. Split a free interval in this block as above. The global function $l_A$ for its ray takes values separated by at least $cY$ on the two pieces for $Y$ sufficiently large. Hence its variance for the pulled-back probability is at least $cY^2$. On the other hand integration by parts and \eqref{logs} give
+\[
+ \int_{Z_b} i\partial l_A\wedge\bar\partial l_A\wedge\omega^{n-1}
+ \le C Y \int_{Z_b}\eta\wedge\omega^{n-1}\le C'Y.
+\]
+This is a Dirichlet bound on the original fibre off the exceptional image. For clarity, the bounded function for each fixed $b$ extends there as a Sobolev function. The birational map is an isomorphism off a proper analytic subset. Such a subset has zero $W^{1,2}$ capacity in a smooth compact manifold: on relatively compact smooth strata use a cutoff linear in log normal radius between $\epsilon^2$ and $\epsilon$, of energy $O(1/|\log\epsilon|)$ or smaller. Exhaust each stratum by countably many compact pieces and use countable subadditivity. Boundedness and finite energy give the extension by these cutoffs. Thus the Poincar\'e estimate obtained from Cauchy--Schwarz and \eqref{segment} applies by smooth approximation:
+\[
+ 2\operatorname{Var}_{\mu_b} l_A
+ \le 2^{2n}D^2\int |\nabla l_A|^2 d\mu_b .
+\]
+This proves $D^2\ge cY$. For bounded $Y$ the fixed positive volume and Ricci comparison give a uniform positive lower bound.
+
+\subsection{Upper bound}
+
+On the rectangle take the flat comparison form $\beta$ giving coefficient $1/y_i$ to each free complex logarithmic coordinate of $J_i$ and coefficient one to all other free coordinates. Its volume on the rectangle is comparable to one, its normalized measure is the normalized Lebesgue measure, and the squared speed of any affine segment on the time interval $[0,1]$ is at most $CY$. We claim there is a global semipositive form $\Theta$ on $Z_b$ satisfying
+\begin{equation}\label{trace}
+ \beta\le C\Theta\text{ on the rectangle},\qquad
+ \int_{Z_b}\omega\wedge\Theta^{n-1}\le C .
+\end{equation}
+
+Here the quotient charts require care, since $\eta$ need not be positive in every coordinate direction after ramified pullback. Use
+\[
+ \Theta=C_0\eta+\sum_{A}\frac{\dd(l_A^2)}{y_{i(A)}},
+\]
+summing over all vertical components above the local boundary. By \eqref{logs}, for sufficiently large $C_0$ this dominates $\eta+\sum_A i\partial l_A\wedge\bar\partial l_A/y_{i(A)}$, and the integral follows by cohomology. To verify domination on the rectangle, let $v$ be a complex tangent vector, $U$ the norm of its $u$ and nonvanishing-coordinate components and $V^2=\sum |d\log x_\alpha(v)|^2/y_i$ over the free small coordinates. In ordinary cover coordinates the total size of the small components, including eliminated ones, is at most
+\[
+ C\sum_i e^{-c y_i}(U+\sqrt{y_i}V)\le \delta(U+V)
+\]
+with arbitrarily small $\delta$ on shrinking the chart in the base. This follows by differentiating the product constraints. On the stratum where the small coordinates vanish the map to the embedded quotient is immersive in the remaining directions: the finite stabilizer fixes the nonvanishing and stratum directions pointwise, and the quotient map on that stratum is locally a covering. Hence $U\le C|v|_\eta+C\delta(U+V)$ on the rectangle by continuity. From $\partial l_A=-\tfrac12 d\log x_\alpha$ plus a smooth bounded error on the cover we likewise get
+\[
+ V\le C\left(\sum_A|\partial l_A(v)|^2/y_{i(A)}\right)^{1/2}
+       +C\delta(U+V)
+\]
+after increasing the lower threshold for all $y_i$. Absorption proves \eqref{trace}.
+
+Write $\nu$ for normalized Lebesgue measure on the rectangle. By \eqref{trace} and bounded covering degree,
+$\int\operatorname{tr}_\beta\omega\,d\nu\le C$.
+The distance downstairs between images of two points is bounded by the length of the projected straight segment. Its squared length is at most $CY$ times the time integral of $\operatorname{tr}_\beta\omega$ on the segment. For independent $\nu$-distributed endpoints the distribution at each time is bounded by $2^{2n}\nu$, by changing the variable with larger affine coefficient. Thus the mean squared distance is $O(Y)$. Some ball of radius $C\sqrt Y$ in the original fibre has probability at least $c>0$, by averaging, Markov's inequality and bounded multiplicity. The annulus estimate in Proposition~\ref{pairs} now yields $D\le C'\sqrt Y$. This completes the two-sided bound on the alteration.
+
+\section{Descent and consequences}
+
+\begin{proof}[Proof of Theorems~\ref{global} and \ref{diam}]
+Let $s_j$ be boundary coordinates upstairs at a point over the given corner. Downstairs boundary equations pull back as $t_i=u_i\prod s_j^{a_{ij}}$ with $u_i$ units, $a_{ij}\ge0$. We can take compatible common powers locally. Substitution in \eqref{nil} gives upstairs logarithms $\sum_i a_{ij}N_i$ and the limiting top vector is changed by a nonzero scalar and an exponential commuting with all $N_i$, from the units. By \eqref{top} an upstairs divisor is active exactly when its column meets a downstairs active row. Hence $1+\max_{\rm active}(-\log|t_i|)$ and its upstairs counterpart are comparable, since the matrix is nonnegative and every relevant row has a positive entry. Empty columns add no active directions. Properness gives a finite collection of such charts above the point covering the preimage of a smaller neighborhood. This comparison holds over a dense open subset of the original base and extends to its smooth points by continuity of the Ricci-flat metrics. Thus the diameter law holds downstairs without any alteration in its statement.
+
+Proposition~\ref{path} gives the upper distance bound, and Proposition~\ref{pairs} the lower. Cover the compactification by finitely many such neighborhoods and a compact interior region. Absorbing constants gives \eqref{main} and \eqref{law}. The final activity assertion is Lemma~\ref{face}.
+\end{proof}
+
+More explicitly, Proposition~\ref{path} and $D^2\asymp Y$ give $d_B\le\sqrt n\log D+O(1)$. Sharpness in the class considered follows by taking the $n$-fold fibre product of the universal elliptic curve over a fine modular curve with product principal polarization. At a cusp $\tau=x+iy$, the Hodge norm in the standard frame is a constant times $y^n$. Thus $ds^2=n|d\tau|^2/(4y^2)$. In an embedded cusp neighborhood every path from outside must cross the bottom horocycle, and the vertical path gives the matching upper bound up to a bounded cost. For bounded $x$ the unit-area elliptic factor has diameter comparable to $\sqrt y$ by projection to the vertical circle and a fundamental parallelogram. Hence
+\[
+ d_B(o,b)=\tfrac{\sqrt n}{2}\log y+O(1)=\sqrt n\,\log D+O(1).
+\]
+This example uses the inclusion of abelian varieties in our hypotheses. It does not assert optimality for a fixed restricted holonomy class.
+
+\begin{corollary}\label{proper}
+The metric completion of the zero-distance quotient of $(B,d_B)$ is proper. The same holds for the completion of its image with the restricted polarized distance.
+\end{corollary}
+\begin{proof}
+Take a bounded sequence for either distance. Its diameters are bounded. Pass to a convergent subsequence in the algebraic compactification. At a boundary limit all coordinates must be inactive by Theorem~\ref{diam}. In such a chart, whenever $u$ is the largest radius, the squared speed of lowering any tied group together is $O((1+u)^n e^{-2\pi u})$. Indeed the frozen polynomial in Proposition~\ref{path} is constant for each such group. For any large $R$, truncating all radii above $R$ therefore costs at most $Cr\int_R^\infty(1+u)^n e^{-\pi u}du$. The truncated points are in a compact interior set for fixed $R$. This yields a Cauchy subsequence by total boundedness. An interior limit needs only local continuity. Approximating each point of a bounded sequence in the completion within $1/j$ by an original point gives the assertion there as well.
+\end{proof}
+
+\begin{corollary}[Scalar spectrum]\label{spectral}
+Order the eigenvalues of the positive scalar Laplacian of $g_b$ with multiplicity, starting at $\lambda_0=0$. There are constants $c,C>0$ and $C_n$ such that for every $k\ge1$
+\begin{equation}\label{spectrum}
+ c\,e^{-C_n d_{\rm pol}(X_o,X_b)}
+ \ \le\ \sqrt{\lambda_1(b)}\ \le\ \sqrt{\lambda_k(b)}
+ \ \le\ C k\, e^{-d_B(o,b)/\sqrt n}.
+\end{equation}
+For fixed $k$ in a boundary chart $\lambda_k\asymp_k Y^{-1}$. For each fixed threshold $\Lambda>0$, at least $\lfloor c\Lambda e^{d_B/\sqrt n}\rfloor$ positive eigenfrequencies are at most $\Lambda$, after decreasing $c$ if needed.
+\end{corollary}
+\begin{proof}
+For completeness the elementary versions of the classical Ricci comparison bounds suffice. The Poincar\'e estimate above gives $\lambda_1\ge c_n/D^2$. Along a diameter geodesic place $k+1$ disjoint balls of radius $D/(3k)$. Use functions equal to one on their concentric half balls, decreasing linearly to zero at their boundaries. Bishop--Gromov bounds each Rayleigh quotient by $C_n k^2/D^2$, so the min--max principle gives the upper bound for $\lambda_k$. Substitute \eqref{main} and \eqref{law}. The elliptic product also attains the exponential rate for the first frequency, by the lower bound in terms of diameter.
+\end{proof}
+
+\subsection{A spectral check on global distance}
+
+Here is an independent way to get the lower distance bound after the infinitesimal metric comparison of Section~2. It avoids first variation of pair distances and gives individual Lipschitz functions, including at spectral crossings.
+
+\begin{proposition}\label{eigen}
+For each $k\ge1$ there is $C(n,k)$ such that
+\[
+ |\log\lambda_k(X)-\log\lambda_k(X')|
+   \le C(n,k)\,d_{\rm pol}(X,X')
+\]
+for any path-connected polarized fibres as above.
+\end{proposition}
+\begin{proof}
+Write $\Delta=\operatorname{div}\nabla$. A real eigenfunction with $\Delta f=-\lambda f$ satisfies
+\[
+ \Delta(|\nabla f|^2+2\lambda f^2)
+ \ge 2\lambda|\nabla f|^2-4\lambda^2 f^2
+\]
+by Bochner's formula. At a maximum of the quantity on the left inside parentheses, $|\nabla f|^2\le 2\lambda\|f\|_\infty^2$. Hence $\|\nabla f\|_\infty\le2\sqrt\lambda\,\|f\|_\infty$. For $0<\lambda\le\lambda_k$, a ball of radius $c_nD/k$ around a point of maximum absolute value has $|f|\ge\|f\|_\infty/2$ by the upper eigenvalue bound just proved. Bishop--Gromov gives this ball probability at least $(c_n/k)^{2n}$. Thus for $\|f\|_2=1$ in probability measure, $\|f\|_\infty\le C_n k^n$.
+
+At a fixed time take an orthonormal basis for the span of the constant and the first $k$ eigenfunctions, making any choice at a tie. Every unit vector $v$ in this span satisfies $\|\nabla v\|_\infty\le C_n k^{n+1/2}\sqrt{\lambda_k}$ by Cauchy--Schwarz. Transport the subspace in the probability-preserving gauge. The absolute derivative of the energy of any such fixed vector at that instant is bounded by
+\[
+ \int|\dot g|\,|\nabla v|^2 d\mu
+ \le \|\dot g\|_2\|\nabla v\|_\infty\|\nabla v\|_2
+ \le C(n,k)\|\dot b\|_{\WP}\lambda_k.
+\]
+The Taylor remainder is uniform on the unit sphere of the fixed finite-dimensional subspace. Min--max gives the forward upper derivative bound, and time reversal gives the other bound at differentiability points. Ordered eigenvalues are locally Lipschitz along smooth paths by uniform metric comparison and min--max. Integrating the bound for the logarithm proves the proposition.
+\end{proof}
+
+In particular $\log\lambda_1=-2\log D+O_n(1)$ by the elementary comparisons in Corollary~\ref{spectral}. This recovers the first inequality of \eqref{main}. No choice of an eigenbasis along the path is required.
+
+\subsection{Interpretation}
+
+The frequencies in \eqref{spectrum} belong to the classical scalar Laplacian in a fixed polarization. They describe an unwarped scalar Kaluza--Klein spectrum in fixed units. For a numerical study on the quintic see \cite{ar}. Cao \cite{cao} studies small eigenvalues for induced background metrics on one-parameter degenerations. Here the metric solves the Ricci-flat equation on each smooth fibre. These estimates alone imply neither stability of quantum states nor an identification of the physical distance after varying other fields. They control ordered eigenvalues and make no assertion about the continuation of a labelled eigenfunction through crossings. Rescaling the Weil--Petersson line element by a constant rescales the displayed rates inversely.
+
+\paragraph{Provenance.}
+This draft extends the global estimate in the revised G09 manuscript \cite{g09}. ChatGPT (OpenAI) developed the extension, wrote the text, checked the literature and carried out an adversarial proof review and finite checks. The review is an AI self-audit. Independent human verification remains outstanding.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
+\bibitem{ak} D. Abramovich and K. Karu, \emph{Weak semistable reduction in characteristic 0}, \ax{alg-geom/9707012}.
+\bibitem{ar} A. Ashmore and F. Ruehle, \emph{Moduli-dependent KK towers and the swampland distance conjecture on the quintic Calabi--Yau manifold}, \ax{2103.07472}.
+\bibitem{bkt} B. Bakker, B. Klingler and J. Tsimerman, \emph{Tame topology of arithmetic quotients and algebraicity of Hodge loci}, \ax{1810.04801}.
+\bibitem{cao} J. Cao, \emph{Asymptotics of small eigenvalues on degenerations of K\"ahler manifolds}, \ax{2605.08023}.
+\bibitem{cks} E. Cattani, A. Kaplan and W. Schmid, \emph{Degeneration of Hodge structures}, Ann. of Math. \textbf{123} (1986), 457--535.
+\bibitem{cc} J. Cheeger and T. H. Colding, \emph{Lower bounds on Ricci curvature and the almost rigidity of warped products}, Ann. of Math. \textbf{144} (1996), 189--237.
+\bibitem{lt} Y. Li and V. Tosatti, \emph{Diameter bounds for degenerating Calabi--Yau metrics}, \ax{2006.13068}.
+\bibitem{g09} C. D. Long, \emph{Geodesics are not unique at infinite distance in moduli space}, \href{https://github.com/long-mathematics/swampland-conjectures/blob/6816439e76d714efe99ece694a264ca9bd5267cc/papers/infinite-distance-geodesics.pdf}{G09 draft}, 27 December 2026.
+\bibitem{mon} J. Monnee, \emph{No Shortcuts to Infinity: Weil--Petersson Distance in Calabi--Yau Complex Structure Moduli Space}, \ax{2610.00470v1}.
+\bibitem{sch} W. Schmid, \emph{Variation of Hodge structure: the singularities of the period mapping}, Invent. Math. \textbf{22} (1973), 211--319.
+\bibitem{tos} V. Tosatti, \emph{Families of Calabi--Yau manifolds and canonical singularities}, \ax{1311.4845}.
+\bibitem{wang} C.-L. Wang, \emph{On the incompleteness of the Weil--Petersson metric along degenerations of Calabi--Yau manifolds}, Math. Res. Lett. \textbf{4} (1997), 157--171.
+\bibitem{yau} S.-T. Yau, \emph{On the Ricci curvature of a compact K\"ahler manifold and the complex Monge--Ampère equation, I}, Comm. Pure Appl. Math. \textbf{31} (1978), 339--411.
+\bibitem{zhang} Y. Zhang, \emph{Completion of the moduli space for polarized Calabi--Yau manifolds}, \ax{1410.2979}, and \emph{Note on equivalences for degenerations of Calabi--Yau manifolds}, \ax{1711.00503}.
+\end{thebibliography}
+\end{document}

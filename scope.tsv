@@ -15,7 +15,7 @@ G11	Controlled compactifications with finite cohomology give restricted examples
 G12	See L03 for two different sets of six-dimensional inputs.
 G14	Definable period maps give a class of examples.
 G18	The perturbative result treats each fixed loop order in renormalizable theories.
-D01	Locally symmetric results assume compactifiability and spectrum conditions.
+D01	Locally symmetric results assume compactifiability and spectrum conditions. The [G09 follow-up](papers/fibre-diameter.pdf) gives an exponential bound for ordered scalar eigenfrequencies in fixed-polarization algebraic families. Quantum stability remains open.
 D03	Examples and asymptotic bounds depend on the tower and normalization.
 D11	The Kähler limits studied include M-theory and type IIA on Calabi–Yau threefolds.
 D17	The two-dimensional result concerns a closing operator gap.
@@ -37,4 +37,4 @@ F23	Zheng v1 claims very general Dwork sextics; assuming its generic surface com
 D05	Proved in the vector multiplet directions of M-theory on Calabi–Yau threefolds. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf)
 F13	The general boundary and the existence of quantum BPS states remain open.
 F14	Uniformity up to the boundary of a general threefold remains open. [Proof](papers/curve-towers.pdf)
-G09	The full physical version is open. The mirror-quintic product argument is conditional and the two-parameter flop estimate is local.
+G09	The full physical version is open. The mirror-quintic product argument is conditional and the two-parameter flop estimate is local. See also the [global diameter theorem](papers/fibre-diameter.pdf) and its [audit](research/g09/fibre-diameter-audit.md).
