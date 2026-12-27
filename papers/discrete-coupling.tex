@@ -1,0 +1,90 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Large discrete symmetry at fixed gauge coupling}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{proposition}{Proposition}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\Z}{\mathbb Z}\newcommand{\C}{\mathbb C}
+\title{\color{blueink}\bfseries A large discrete gauge symmetry\\ does not force weak gauge couplings}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={A large discrete gauge symmetry does not force weak gauge couplings},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The $\Z_k$ Weak Coupling Conjecture of Buratti, Calder\'on, Mininno and Uranga says that in quantum gravity with a $\Z_k$ gauge symmetry the coupling of a $U(1)$ gauge symmetry scales as $g\sim k^{-\alpha}$ with $\alpha>0$ for large $k$. It was tested for isometries of $AdS_5\times S^5/\Z_k$. We add an O7-plane with four D7-branes to the same backgrounds. The $\Z_k$ carried by wrapped D3-branes survives. The coupling of the seven-brane gauge fields is $1/g^2=N/(2\pi^2L)$, where $L$ is the AdS radius and $N$ the number of colours. It does not depend on $k$. In five-dimensional Planck units $g^2M_5=(2\pi^2)^{2/3}(k/N)^{1/3}$, so $g$ grows as $k^{1/6}$ at fixed $N$. The normalization agrees with the current two-point function in the dual quiver theory, where each flavour sees a single gauge node.
+\end{abstract}
+
+\section{The conjecture and the result}
+
+The conjecture reads as follows \cite[\S2.1.3]{bcmu}. In a quantum gravity theory with a discrete $\Z_k$ gauge symmetry and a $U(1)$ gauge symmetry with coupling $g$, the coupling scales as $g\sim k^{-\alpha}$ for large $k$, with $\alpha$ a positive coefficient of order one. The argument combines black-hole evaporation with the weak gravity conjecture and is said to be most reliable with supersymmetry.
+
+The main test in \cite[\S3]{bcmu} is type IIB on $AdS_5\times S^5/\Z_k$ with $N$ units of flux. There $\Z_k\subset SU(3)$ acts freely on $S^5$, and D3-branes on the torsion cycle $S^3/\Z_k$ carry $\Z_k$ charge. For the $U(1)$ symmetries from isometries of $S^5$ the authors find, in units of the five-dimensional Planck mass, $g M_5^{1/2}\sim N^{-2/3}k^{-1/3}$.
+
+Not all gauge fields come from isometries. We consider seven-branes on the same space. We take $k$ odd and
+\begin{equation}\label{action}
+ (z_1,z_2,z_3)\mapsto(\omega^{a}z_1,\omega^{b}z_2,\omega^{c}z_3),\qquad \omega=e^{2\pi i/k},\quad a+b+c=0,
+\end{equation}
+with $a,b,c$ prime to $k$, and we add an O7-plane and four D7-branes at $z_3=0$. The seven-brane charge cancels locally, so the dilaton is constant. The near-horizon geometry of D3-branes at the origin is $AdS_5\times S^5/\Z_k$ divided by the orientifold action, and the seven-branes fill $AdS_5\times S^3/\Z_k$. They carry an $SO(8)$ gauge theory. For $k=1$ this is the background of \cite{fs,afm}. A flat connection on $S^3/\Z_k$ can break $SO(8)$ to $U(4)$, or to $U(1)^4$ for $k\ge9$.
+
+\begin{proposition}\label{main}
+Let the $D3$-brane flux be such that the covering space $S^5$ carries $2Nk$ units. To leading order in large $N$:
+\begin{enumerate}
+\item[(a)] A Cartan $U(1)$ of the seven-brane gauge group, normalized so that the strings between D3- and D7-branes have charge $\pm1$, has $1/g^2=N/(2\pi^2L)$ for every $k$.
+\item[(b)] With $M_5^3=1/8\pi G_5$ one has $g^2M_5=(2\pi^2)^{2/3}(k/N)^{1/3}$.
+\item[(c)] The theory has a $\Z_k$ gauge symmetry under which D3-branes wrapped on $S^3/\Z_k$ are charged and all Kaluza--Klein modes and open strings are neutral.
+\end{enumerate}
+So $gM_5^{1/2}\sim k^{+1/6}$ at fixed $N$, and in units of the AdS radius $g$ is independent of $k$. Neither has the form $k^{-\alpha}$ with $\alpha>0$.
+\end{proposition}
+
+In the same backgrounds the isometry $U(1)$s still have $gM_5^{1/2}\sim N^{-2/3}k^{-1/3}$. The conjecture may therefore hold for one $U(1)$ and fail for another in one theory. It cannot be a statement about every $U(1)$.
+
+\section{Derivation}
+
+\paragraph{Gauge coupling.} The radius is fixed by $L^4=4\pi g_s\alpha'^2(2Nk)$. A D7-brane has gauge kinetic term $\frac14 T_7(2\pi\alpha')^2g_s^{-1}F^2$ with $T_7=(2\pi)^{-7}\alpha'^{-4}$, and $S^3/\Z_k$ has volume $2\pi^2L^3/k$. Therefore
+\[
+ \frac1{g^2}=\frac{(2\pi\alpha')^2}{(2\pi)^7\alpha'^4g_s}\cdot\frac{2\pi^2L^3}{k}=\frac{1}{16\pi^3}\,\frac{L^3}{g_s\alpha'^2k}=\frac{N}{2\pi^2L}.
+\]
+The factor $1/k$ from the volume cancels the factor $k$ in $L^4$.
+
+\paragraph{Planck mass.} The internal volume is $\pi^3L^5/2k$, where the factor two is due to the orientifold. With $16\pi G_{10}=(2\pi)^7g_s^2\alpha'^4$ this gives $L^3/G_5=4kN^2/\pi$, that is, central charge $a=\pi L^3/8G_5=kN^2/2$. Hence $(M_5L)^3=kN^2/2\pi^2$, and (b) follows.
+
+\paragraph{Field theory check of (a).} The dual quiver has nodes $i\in\Z_k$ with $i\sim-i$. Node $0$ is $USp(2N)$ and the other nodes are $SU(N_i)$ with $N_i=2N+O(1)$ at fixed $k$. The bifundamentals are $X^v_i:\ i\to i+v$ for $v=a,b,c$. The $SO(8)$ flavours are chiral multiplets in the representation $(2N,\mathbf 8_v)$ of one single node and $SO(8)$. A Cartan $U(1)$ gives charge $\pm1$ to $4N$ of them. A free chiral multiplet of charge one contributes $3/4\pi^4$ to the coefficient $C_J$ of the current two-point function, so $C_J=3N/\pi^4$. A gauge field in $AdS_5$ gives $C_J=6L/\pi^2g^2$ \cite{fmmr}. With (a) this is again $3N/\pi^4$. At leading order the flavour fields have $R$-charge $2/3$, and the coefficient is fixed by the anomaly $-3\,\mathrm{Tr}\,R\,T^2$, so it does not depend on the string coupling. The reason for (a) is now simple. A flavour sees one node, and the number of nodes does not matter.
+
+\paragraph{The discrete symmetry.} For odd $k$ the orientifold involution $z_3\mapsto-z_3$ is isotopic to the identity on $S^5/\Z_k$. It acts trivially on $H_3(S^5/\Z_k,\Z)=\Z_k$, and the four-form potential is even. So the $\Z_k$ charge of wrapped D3-branes is unchanged. (The $\Z_k$ charges of wrapped strings are odd under the orientifold and do not survive. The Heisenberg group of \cite{grw,bcmu} is reduced to its centre.) A D3-brane inside the seven-branes can dissolve into an instanton of the seven-brane gauge theory, which carries the same charge.
+
+In the quiver this is the group of phase rotations that preserve the superpotential, have no mixed anomaly with a gauge group, and act trivially on all mesons, including those with flavours, modulo rotations that act trivially on all gauge-invariant operators. The program \texttt{verify\_s12.py} computes it from the full anomaly and superpotential data and finds exactly $\Z_k$ in all $19$ cases tested, with $3\le k\le13$. As in \cite{bcmu}, the $\Z_k$ charge is correlated with isometry charges, since $k$ wrapped D3-branes can decay to Kaluza--Klein modes.
+
+\paragraph{Consistency of the quiver.} The cubic anomaly at node $i$ is
+\[
+ \sum_{v}(N_{i+v}-N_{i-v})+\sum_v 4\epsilon_v(\delta_{2i,-v}-\delta_{2i,v})+F_{i-c/2}-F_{i+c/2}=0,\qquad \epsilon_a=\epsilon_b=-1,\ \epsilon_c=1,
+\]
+with indices in $\Z_k$ and $F_m=F_{-m}$ flavours, $\sum F_m=8$. The middle term comes from the antisymmetric ($v=a,b$) and symmetric ($v=c$) tensors where $X^v_i$ is its own image. In all cases tested there is an integral solution, unique up to the overall rank, and an anomaly-free $R$-symmetry under which all fields have $R=2/3+O(1/N)$ at fixed $k$. The $U(1)$ in $U(4)$ and all four $U(1)$s in $U(1)^4$ are free of mixed anomalies after mixing with the bifundamentals and isometries with coefficients of order $1/N$. For $SO(8)$ no mixing is needed.
+
+\section{Range of validity and meaning}
+
+\paragraph{Regime.} The supergravity derivation needs $L^4\gg\alpha'^2$ and a large circle, $L/k\gg\sqrt{\alpha'}$, that is $1\ll k\ll(g_sN)^{1/3}$. This is the regime of \cite{bcmu}. Inside this window $g^2M_5$ is small because $N$ is large, but it increases with $k$. So what fails here is the claimed scaling in $k$. The weaker bound $g\le Ck^{-\alpha}$ with a constant independent of $N$ is not contradicted inside the window, because $k/N\lesssim g_s\,k^{-2}$ there.
+
+\paragraph{Beyond the window.} The quantities $a$ and $C_J$ are fixed by anomalies, so the relation $g^2M_5\propto(k/N)^{1/3}$ can be followed to larger $k$ in the field theory. The anomaly equation makes the ranks vary between nodes. For weights $(1,1,-2)$ the variation is about $k$, so $N$ must exceed a multiple of $k$. If the fixed point persists for $N=Ck$ with $C$ large and fixed, then the central charge and the order of $\Z_k$ grow without bound while $g^2M_5$ tends to a constant of order $C^{-1/3}$. This would exclude the weaker bound as well. The size of the numbers fits an M-theory dual. For a compactification of size $L$ to five dimensions one has $M_5\sim L^2/\ell_p^3$, and gauge fields from singularities along a surface have $1/g^2\sim L^2/\ell_p^3$, so $g^2M_5$ is of order one. We have not constructed this dual, and Proposition~\ref{main} does not depend on it.
+
+\paragraph{The black-hole argument.} The argument in \cite{bcmu} assumes that the particles that satisfy the weak gravity bound for the $U(1)$ also carry the $\Z_k$ charge. Here the seven-brane $U(1)$ has charged vector multiplets that are neutral under $\Z_k$, and the $\Z_k$-charged D3-branes are BPS with respect to isometries. The two charges belong to different sectors. The authors note a similar loophole, but only for theories without supersymmetry. The present backgrounds preserve $\mathcal N=1$ supersymmetry of the dual theory.
+
+\paragraph{What may survive.} The conjecture could hold for at least one $U(1)$ in each theory, for instance one under which the $\Z_k$-charged BPS particles are charged. We have nothing against this version.
+
+\paragraph{Prior work.} We searched alphaXiv and OpenAlex on 27 December 2026, including the titles of $50$ of the works citing \cite{bcmu}, and found no earlier counterexample. The search was not exhaustive. Large-$N$ orientifolds with O7-planes and D7-branes, and the $\Z_k$ symmetries of $S^5/\Z_k$, are standard \cite{fs,afm,grw}.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part has been independently checked by a human at the time of this draft.
+
+\begin{thebibliography}{99}\small
+\bibitem{afm} O. Aharony, A. Fayyazuddin and J. Maldacena, \emph{The large $N$ limit of $\mathcal N=2,1$ field theories from threebranes in F-theory}, JHEP \textbf{07} (1998), 013, \ax{hep-th/9806159}.
+\bibitem{bcmu} G. Buratti, J. Calder\'on, A. Mininno and \'A. M. Uranga, \emph{Discrete symmetries, weak coupling conjecture and scale separation in AdS vacua}, JHEP \textbf{06} (2020), 083, \ax{2003.09740v2}.
+\bibitem{fs} A. Fayyazuddin and M. Spali\'nski, \emph{Large $N$ superconformal gauge theories and supergravity orientifolds}, Nucl. Phys. B \textbf{535} (1998), 219--232, \ax{hep-th/9805096}.
+\bibitem{fmmr} D. Z. Freedman, S. D. Mathur, A. Matusis and L. Rastelli, \emph{Correlation functions in the CFT$_d$/AdS$_{d+1}$ correspondence}, Nucl. Phys. B \textbf{546} (1999), 96--118, \ax{hep-th/9804058}.
+\bibitem{grw} S. Gukov, M. Rangamani and E. Witten, \emph{Dibaryons, strings, and branes in AdS orbifold models}, JHEP \textbf{12} (1998), 025, \ax{hep-th/9811048}.
+\end{thebibliography}
+\end{document}
