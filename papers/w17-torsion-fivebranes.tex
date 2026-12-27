@@ -28,7 +28,9 @@ charges are strings wound on a torsion cycle. Their confining tube is a
 fivebrane at one fixed point of a two-torus and an antifivebrane at
 another. Each brane is pinned by the twist. For a suitable circle
 holonomy the instanton size mode is gapped on both walls, and no smooth
-$E_8$ field has the energy of a single brane at any size. The pair is
+$E_8$ field has the energy of a single brane at any size. A second
+derivation from M-theory on K3 gives the same gap condition and shows that
+the vacua of a single brane form a compact set. The pair is
 then a classical local minimum with finite-energy endpoints, and its
 decay is exponentially slow at weak coupling and large volume. At the
 undeformed holonomies the same holds on the second wall in the
@@ -62,8 +64,9 @@ brane. We remove it.
 We use three inputs. (H1) The tree-level extremality criterion of
 Heidenreich, Reece and Rudelius~\cite{HRR}. (H2) The standard low-energy
 theory of one $E_8\times E_8$ fivebrane, recalled in
-Section~\ref{size}. (H3) Semiclassical decay rates. Table~\ref{status}
-separates what follows from what does not.
+Section~\ref{size}. (H3) Semiclassical decay rates. Section~\ref{test}
+derives the key consequence of H2 again from a different input.
+Table~\ref{status} separates what follows from what does not.
 
 \begin{table}[ht]
 \centering\small
@@ -74,6 +77,7 @@ Step & Status\\
 LWGC fails at the wound charges, passes at the unwound ones & proved, given H1\\
 Tube class, phase and absence of a worldvolume obstruction & proved\\
 Branes pinned, size mode gapped, no smooth field of equal energy & proved, given H2\\
+Same gap condition, and compact vacua for one brane & derived from M-theory on K3 without H2, and checked numerically\\
 Pair is a classical local minimum at large volume & derived, given H2\\
 Sign of the size energy in Yang--Mills theory & lattice test, agrees on two of three torus sizes\\
 Finite-energy endpoint & proved for the classical fields\\
@@ -334,6 +338,128 @@ size does not test the trap. With $r$ read from the peak density, the twist
 energy on the two larger tori is $0.7$ to $0.9$ of the expected
 $(\pi t/\ell)^2r^2$ per brane.
 
+\section{A test of the fivebrane step}\label{test}
+
+Theorem~\ref{gap} is the step on which the tube depends, and it uses H2. We
+now derive the gap condition without $E_8$ instantons and list every vacuum
+of one wrapped brane. Compactify one tube direction on a circle $S^1_r$ of
+radius $r$, with a Wilson line $m$ in the Cartan subalgebra of
+$E_8\times E_8$. The input is a duality (H4). The heterotic string on
+$T_2\times S^1_r$ is M-theory on a K3 surface $S$~\cite{W2}, and a fivebrane
+wrapped on $T_2\times S^1_r$ is an M2-brane at a point of $S$~\cite{SW3,GMS}.
+
+The element $g$ acts on $H^2(S;\Z)=U\oplus U\oplus(U\oplus E_8\oplus E_8)$.
+It rotates the first two summands, which come from $T_2$, and fixes the
+rest. It is therefore induced by an automorphism $\psi$ of order three that
+rotates the holomorphic two-form, and
+\[
+ S:\quad \mathsf y^2=\mathsf x^3+t^5(t-t_1)(t-t_2),\qquad
+ \psi(\mathsf x)=\omega\mathsf x .
+\]
+The coordinate $t$ combines $y$ with its periodic partner. The walls are the
+fibres of type II$^*$ at $t=0$ and $t=\infty$. Each root $\beta$ of $E_8$ is
+the class of curves in that fibre. The Wilson line $m$ sets their areas, and
+$2\pi\beta\cdot u$ is the period of the three-form on $\beta$ and the twisted
+circle. For generic $m$ the surface is smooth. This includes the points over
+$t_1$ and $t_2$, where the fibre has a cusp. An M2-brane on the twisted
+circle has least energy at the fixed points of $\psi$.
+
+\begin{thm}\label{vacua}
+Assume H4 and let $m$ be generic. At fixed $x$ the vacua of one fivebrane on
+$D_f\times S^1_r$ form the compact set consisting of\\
+{\rm(1)} the zero section of $S$, a sphere with coordinate $t$,\\
+{\rm(2)} the curve $\mathsf x=0$, of genus one, a double cover of that sphere,\\
+{\rm(3)} two more spheres and four isolated points at each wall
+(Figure~\ref{fibre}).
+\end{thm}
+\begin{proof}
+On a smooth fibre $\psi$ fixes the point at infinity and the two points with
+$\mathsf x=0$. The double cover in (2) branches at $0,\infty,t_1,t_2$. Near a
+wall $S$ is the resolution of $\C^2/G$, with $G$ the binary icosahedral
+group, and $\psi$ is multiplication by a cube root of unity on $\C^2$. It
+fixes the central curve pointwise. The other curves form arms of one, two and
+four curves. The $k$-th curve of an arm has tangent weights $\pm k$ at its two
+fixed points, so it is fixed pointwise only for $k=3$. The curve
+$\mathsf x=0$ starts at the end of the arm of two. Four isolated points
+remain. As a check, the two Lefschetz formulas for the action on $H^2(S;\Z)$
+give eight isolated points in all, and $\sum(1-\text{genus})=5$ for the fixed
+curves, in agreement with~\cite{AS}.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=.98,every node/.style={font=\small}]
+ \draw (0,0)--(9,0); \draw (6,0)--(6,1);
+ \foreach \x/\m in {1/1,2/2,4/4,5/5,7/4,8/2}
+   {\draw[fill=white] (\x,0) circle (3.6pt); \node[below=4pt] at (\x,0) {\m};}
+ \foreach \x/\m in {3/3,6/6} {\fill (\x,0) circle (3.6pt); \node[below=4pt] at (\x,0) {\m};}
+ \draw[fill=white] (6,1) circle (3.6pt); \node[right=4pt] at (6,1) {3};
+ \foreach \x in {1.5,4.5,7.5} {\draw[thick] (\x-.09,.09)--(\x+.09,-.09) (\x-.09,-.09)--(\x+.09,.09);}
+ \draw[thick] (5.91,1.44)--(6.09,1.26) (5.91,1.26)--(6.09,1.44);
+ \fill (-.1,-.1) rectangle (.1,.1); \fill (8.9,-.1) rectangle (9.1,.1);
+ \node[left=4pt] at (0,0) {zero section}; \node[right=4pt] at (9,0) {$\mathsf x=0$};
+\end{tikzpicture}
+\caption{A wall fibre. Circles are its nine spheres with their
+multiplicities, and lines are intersections. Filled circles are fixed
+pointwise by $\psi$, crosses are isolated fixed points. The squares are the two
+fixed curves that continue to the other wall.}\label{fibre}
+\end{figure}
+
+Over a general $t$ there are thus three vacua, the three flat two-form fields
+on $D_f\times S^1_r$. The special points $t_1$ and $t_2$ hide nothing. The
+surface is smooth there, and two of the three vacua meet. The vacua in (3) do
+add to the naive count, by Euler number eight at each wall. They stay at
+the wall and are compact, so the brane cannot spread along them.
+
+\begin{thm}\label{gap2}
+Assume H4. As $m\to0$ the vacua near a wall with holonomy $u$ stay in a compact
+set if and only if $\delta(u)>0$.
+\end{thm}
+\begin{proof}
+For a root $\beta$ let $\zeta_\beta$ be $e^{2\pi i\beta\cdot u}$ times the
+exponential of the area of $\beta$, with $|\zeta_\beta|=1$ when the area
+vanishes. The surface $S$ is compact, so a vacuum can escape only by leaving
+$S$. That needs a curve of zero area, hence $|\zeta_\beta|=1$ for some $\beta$.
+The vacuum equations are algebraic in the $\zeta_\beta$, and the set of
+parameters at which solutions of such a family escape is empty or a
+hypersurface~\cite{J}. A hypersurface on which $|\zeta_\beta|=1$ has
+$\zeta_\beta$ constant, and at a general point of it only $\pm\beta$ shrinks.
+There the M2-brane sits at an $A_1$ point. Its theory is $U(1)$ with two
+charged hypermultiplets. The Higgs branch is the $A_1$ surface and the
+Coulomb branch is the moduli space of one $SU(2)$ instanton~\cite{IS}. On the
+twisted circle the vacuum equation is \cite{NS,GK}
+\[
+ (\vartheta\xi-b_1)(\vartheta\xi-b_2)
+ =\zeta_\beta(\xi-\vartheta b_1)(\xi-\vartheta b_2),\qquad
+ \vartheta^2=\omega,\quad \xi\in\C^*,
+\]
+where $b_1,b_2$ depend on how $\psi$ rotates the surface. The coefficients of
+$\xi^2$ and $\xi^0$ are $\omega-\zeta_\beta$ and
+$b_1b_2(1-\omega\zeta_\beta)$. A solution escapes to $\infty$ or $0$ exactly
+when $\zeta_\beta=\omega^{\pm1}$. At zero area this is
+$\beta\cdot u\equiv\pm\frac13$.
+\end{proof}
+
+This is the condition of Theorem~\ref{gap}. It does not involve $r$, so it also
+applies to the uncompactified tube. The escaping vacuum is the brane dissolving
+into an instanton.
+
+\paragraph{Direct check.} At an $E_8$ singularity the M2-brane is described by
+the affine $E_8$ quiver theory~\cite{IS}. We solved its 29 vacuum equations
+numerically. There are nine vacua, the Euler number of the resolved
+singularity. We followed them to $m=0$ and twist $\omega$ from three directions. On
+the second wall, and on the first with \eqref{v} at every fibre, they converge to
+limits that do not depend on the direction. On the first wall with $a=0$ they do not.
+For four single roots of different heights, exactly one vacuum escapes at
+$\beta\cdot u=\pm\frac13$ and none at $0$ or $\frac12$.
+
+\paragraph{A version without the size mode.} With $S^1_r$ present the mode of
+$\beta$ also has mass $|\beta\cdot m|/r$. For generic $m$ it is gapped at every
+$a$, including the RR holonomies $a=0$. When $S$ is large and smooth the tube
+is an M2-brane and an anti-M2-brane on a smooth seven-manifold, and there is no
+size mode. A separate note~\cite{flux} treats that regime without H1 or H2 and
+computes the decay exponent.
+
 \section{The pair}
 
 Massless exchange between parallel branes of opposite charge gives, per
@@ -348,16 +474,16 @@ field contribute equally. For equal charges they cancel.
 Fix the ratios $R:\ell:\sqrt{A_2}$ and a modulus $a$ with positive gaps on the
 first wall. For $R^2/\alpha'$ large the pair $D_f\cup\Db_{f'}$ at a common
 point $x$ is a classical local minimum of the energy, up to translations
-and the compact moduli $y,\sigma$ of the two branes.
+and the compact set of vacua of the two branes.
 \end{thm}
 \begin{proof}
 At leading order the branes are independent and individually supersymmetric.
-By Theorem~\ref{gap} their massless modes are $x$, $y$ and $\sigma$, and the
-other modes have mass squared of order $1/R^2$. The interval and
-the periodic scalar are compact, and there is no Higgs branch at either end.
-The vacuum has no other modes that couple linearly except bulk moduli,
-treated below. Interactions are suppressed by $\alpha'/R^2$, so their
-effect on the gapped modes, of order $\alpha'/R^4$, cannot change a sign.
+At fixed $x$ the vacua of each are compact. The interval and the periodic
+scalar are compact, and by Theorems~\ref{gap} and~\ref{gap2} there is no way
+out at either wall. Moving away from this set by a distance or size of order
+$R$ costs a fixed fraction of the tension. The vacuum has no other modes that
+couple linearly except bulk moduli, treated below. Interactions are smaller by
+$\alpha'/R^2$. They select positions in the compact set but cannot open a way out of it.
 In the relative position $x$ the function $G$ has its strict maximum at $x=0$,
 as the heat kernel shows, so $U$ binds the pair. At large $|x|$ the
 attraction grows logarithmically, because each brane alone is a vortex of
@@ -491,12 +617,13 @@ $D=10$. Here the splitting itself is zero, since only finitely many sites fail a
 in~\cite{stab} that long-lived tubes require a nonzero splitting.
 
 \paragraph{The RR orbifold.} We do not prove that the tube survives $\ell\to0$.
-Two facts support it. First, the brane on a single fibre is supersymmetric,
-with tension fixed by its volume. Second, after a small resolution of $T^4/\Z_3$ the
+Two facts support it. First, the brane on a single fibre is supersymmetric
+and carries the least charge of its kind, so it cannot decay at any $\ell$. Second, after a small resolution of $T^4/\Z_3$ the
 fibre becomes a rational curve with normal bundle $\mathcal O(-2)$, which
 is rigid. On a wall with trivial bundle its size modes would be sections of
-$\mathcal O(-2)\otimes\e$, and there are none. The unresolved issue is the
-state of the fivebrane at the fixed points.
+$\mathcal O(-2)\otimes\e$, and there are none. On a further circle with a
+generic Wilson line the size modes are gapped on both walls for every $\ell$.
+The unresolved issue is the state of the fivebrane at the fixed points.
 
 \paragraph{W24.} The same count gives a different answer in the
 four-dimensional $T^6/\Z_3$ model. On each of the 39 fibres, both walls have between 9 and 30 free
@@ -510,12 +637,12 @@ momentum-type failures are large. We expect the same construction in the
 T-dual frame, but have not checked its gaps. Intermediate radii are not
 controlled.
 
-\paragraph{What to check first.} Theorem~\ref{gap}(2) and
-Theorem~\ref{weak} rest on the low-energy theory of one fivebrane wrapped
-on a flat three-manifold with a normal twist. Twisted $E_8$ fivebranes on
-three-tori can have extra vacua \cite{KS}. Here the holonomies on $D_f$
-commute and lie in one torus, so we do not expect any, but an independent
-derivation would be the most useful test.
+\paragraph{What is assumed.} The gap condition follows from H2 and, separately,
+from H4. Keurentjes and Sethi~\cite{KS} found extra components for coincident
+$E_8$ fivebranes on three-tori. Theorem~\ref{vacua} lists the extra vacua here,
+and they are compact. We did not compute the effect of the antibrane on the
+strongly coupled theory of a brane at the wall. It is suppressed by
+$\alpha'/R^2$. No specialist has checked the argument.
 
 \paragraph{Relation to earlier work.} That minimal monopole charges are
 multiples of the Dirac unit in such models goes back to Wen and
@@ -524,13 +651,13 @@ standard, see~\cite{BG} and Polchinski's discussion of when such strings can
 spread~\cite{P}. Long-lived confining tubes were already found in other
 string vacua in~\cite{E}, including tubes from wrapped fivebranes. New here, as far as a limited search shows, are the
 identification of a tube in the Wilson-line class of~\cite{RR}, the pinning
-and gap criterion, and Theorem~\ref{none}.
+and gap criterion with both derivations, and Theorem~\ref{none}.
 
 \paragraph{Provenance.} AI-generated research draft. The repository contains
-two scripts that test the lattice data, homology and potential by different
-methods, \texttt{check\_w17\_torsion.py} and
-\texttt{audit\_w17\_torsion.py}. The first also searches the spectrum at
-sample charges. They do not verify H1--H3. No external review is implied.
+scripts for the lattice data, homology and potential
+(\texttt{check\_w17\_torsion.py}, \texttt{audit\_w17\_torsion.py}) and for
+Section~\ref{test} (\texttt{check\_w17\_dual.py},
+\texttt{audit\_w17\_dual.py}). They do not verify H1--H4. No external review is implied.
 
 \raggedright
 \begin{thebibliography}{99}\small\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
@@ -554,11 +681,30 @@ tensionless non-critical strings}, \arx{hep-th/9602120}.
 six dimensions}, \arx{hep-th/9603003}.
 \bibitem{KS} A.~Keurentjes and S.~Sethi, \emph{Twisting $E_8$ five-branes},
 \arx{hep-th/0205162}.
+\bibitem{W2} E.~Witten, \emph{String theory dynamics in various dimensions},
+\arx{hep-th/9503124}.
+\bibitem{SW3} N.~Seiberg and E.~Witten, \emph{Gauge dynamics and
+compactification to three dimensions}, \arx{hep-th/9607163}.
+\bibitem{GMS} O.~Ganor, D.~Morrison and N.~Seiberg, \emph{Branes, Calabi--Yau
+spaces, and toroidal compactification of the $N=1$ six-dimensional $E_8$
+theory}, \arx{hep-th/9610251}.
+\bibitem{AS} M.~Artebani and A.~Sarti, \emph{Non-symplectic automorphisms of
+order 3 on K3 surfaces}, Math. Ann. 342 (2008) 903--921, \arx{0801.3101}.
+\bibitem{J} Z.~Jelonek, \emph{The set of points at which a polynomial map is not
+proper}, Ann. Polon. Math. 58 (1993) 259--266.
+\bibitem{IS} K.~Intriligator and N.~Seiberg, \emph{Mirror symmetry in three
+dimensional gauge theories}, \arx{hep-th/9607207}.
+\bibitem{NS} N.~Nekrasov and S.~Shatashvili, \emph{Supersymmetric vacua and
+Bethe ansatz}, \arx{0901.4744}.
+\bibitem{GK} D.~Gaiotto and P.~Koroteev, \emph{On three dimensional quiver gauge
+theories and integrability}, \arx{1304.0779}.
 \bibitem{two} Long Mathematics, \emph{Wrapped fivebranes and local anomaly
 matching in heterotic orbifolds}, research draft (2026),
 \href{https://github.com/long-mathematics/swampland-conjectures}{repository}.
 \bibitem{cap} Long Mathematics, \emph{A capacity obstruction to static
 heterotic flux tubes}, research note (2026), same repository.
+\bibitem{flux} Long Mathematics, \emph{Confined monopoles from torsion flux in
+M-theory}, research note (2026), same repository.
 \bibitem{end} Long Mathematics, W17 endpoint note, same repository.
 \bibitem{stab} Long Mathematics, W17 stability note, same repository.
 \end{thebibliography}
