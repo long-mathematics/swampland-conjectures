@@ -155,6 +155,14 @@ With several moduli the tower of the distance conjecture can depend on the path.
 
 The theorem concerns charges and central charges. It does not construct stable particles, which is the question [D15](#d15). Hypermultiplets are not covered. External review is pending in [issue #51](https://github.com/long-mathematics/swampland-conjectures/issues/51).
 
+### Populated and empty charge orbits
+
+**D15 · Disproved here (draft).** [PDF](papers/orbit-population.pdf) · [TeX](papers/orbit-population.tex) · [Audit](research/d15/README.md) · [Checks](research/d15/verify_d15.py) · [Catalog entry D15](#d15)
+
+[Grimm, Palti and Valenzuela](https://arxiv.org/abs/1802.08264v2) obtain the tower of the distance conjecture from an infinite monodromy orbit of light charges, assuming that one member is a BPS state. This assumption is needed. On every Calabi–Yau threefold with $h^{1,1}\ge2$ there are infinite light orbits of D2–D0 charges whose curve class $\beta$ and its negative are both not effective, and no member is a BPS state at large volume. For type IIA on $K3\times E$ the orbit of the Mukai vector $(1,0,3)$ is light when $E$ becomes large and has no BPS state at any point of the moduli space. The distinguished seed $N^2a_0$ behaves better. If $kL$ is very ample, every charge $(0,0,k^2L^2,n)$ is that of a stable sheaf, so this orbit is populated at every step.
+
+[Palti](https://arxiv.org/abs/2107.01539v1) had noted empty D2 charges in one example. Stable non-BPS particles are not excluded, and the large volume chamber can depend on the charge. External review is pending in [issue #53](https://github.com/long-mathematics/swampland-conjectures/issues/53).
+
 ### Slope of the species scale
 
 **E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)

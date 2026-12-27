@@ -1,0 +1,6 @@
+P2xP2[3,3]: L.beta = 1, orbit (beta, n + m), light, no effective representative
+P(1,1,2,2,2)[8]: L.beta = 1, orbit (beta, n + m), light, no effective representative
+P(1,1,1,6,9)[18]: L.beta = 1, orbit (beta, n + m), light, no effective representative
+elliptic over F0: L.beta = 1, orbit (beta, n + m), light, no effective representative
+K3: v^2 is constant on orbits; index zero exactly for v^2 < -2; indices [0, 1, 24, 324, 3200]
+all checks passed

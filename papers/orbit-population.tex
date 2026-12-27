@@ -1,0 +1,130 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Populated and empty charge orbits}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\PP}{\mathbb P}
+\newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
+\DeclareMathOperator{\intr}{int}
+\DeclareMathOperator{\im}{im}\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{\color{blueink}\bfseries Populated and empty charge orbits\\ at large volume}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={Populated and empty charge orbits at large volume},pdfauthor={Christopher D. Long}}
+\begin{document}\maketitle\thispagestyle{fancy}
+\begin{abstract}\noindent
+The monodromy around an infinite-distance point of a Calabi--Yau moduli space generates infinite orbits of light charges. Do such orbits always carry stable BPS particles? At large volume the answer is no. On every Calabi--Yau threefold with $h^{1,1}\ge2$ there are infinite light orbits of D2--D0 charges for which no member is the charge of a limit semistable object, because the curve class and its negative are both not effective. For $\mathrm{K3}\times E$ there are infinite light orbits without any BPS state at any point of the moduli space. In contrast, the orbit used in the distance conjecture, whose curve class is a multiple of $L^2$ for the ample class $L$ of the limit, is populated by stable sheaves at every step. The enumerative index of D2--D0 charges is constant along orbits. So infinite light orbits do not suffice for a tower, but the distinguished orbit does.
+\end{abstract}
+
+\section{Results}
+Let $X$ be a smooth projective Calabi--Yau threefold with $H^1(\mathcal O_X)=0$. We consider type IIA string theory on $X$ near large volume, or type IIB on the mirror near the point of maximal unipotent monodromy. A charge is $\mathrm{ch}(E)$ for an object $E\in D^b(X)$. For $t=B+i\omega$ its central charge is
+\begin{equation}\label{Z}
+ Z_t(E)=-e^{K/2}\int_X e^{-t}\,\mathrm{ch}(E)\sqrt{\mathrm{td}_X},\qquad e^{-K}=\tfrac43\,\omega^3 .
+\end{equation}
+D2--D0 charges are $(0,0,\beta,n)$ with $\beta\in H_2(X,\mathbb Z)$ and $n\in\mathbb Z$. For these $Z_t=e^{K/2}(t\cdot\beta-n)$.
+
+Fix an ample class $L$ and the limit $t=B+i\lambda L$, $\lambda\to\infty$, with $B$ bounded. Its monodromy $T_L$ is the tensor product with a line bundle of class $L$. It acts by
+\begin{equation}\label{T}
+ T_L^m(0,0,\beta,n)=(0,0,\beta,\,n+m\,L\cdot\beta).
+\end{equation}
+The orbit is infinite if and only if $L\cdot\beta\ne0$. Every member is light, since $\abs{Z_t}\le C(\lambda+1)\lambda^{-3/2}$. In the notation of Grimm, Palti and Valenzuela \cite{gpv} this is the case $d=3$ (type IV in \cite{glp}), and the charges with $L\cdot\beta\neq0$ are of type I. They generate an infinite quotient monodromy orbit.
+
+Near large volume the BPS states of a given charge are taken to be the limit stable objects of Toda \cite{toda}. This is Bayer's polynomial stability \cite{bayer} for one perversity function. For each fixed charge it describes the chamber $\lambda\gg0$, where the bound on $\lambda$ can depend on the charge. We call a charge \emph{populated} if it or its negative is the charge of a limit stable object for the given $B$ and $\omega=L$, and \emph{empty} if neither is the charge of a limit semistable object.
+
+\begin{theorem}\label{empty}
+Let $h^{1,1}(X)\ge2$ and let $L$ be ample. There are classes $\beta\in H_2(X,\mathbb Z)$ with $L\cdot\beta>0$ such that neither $\beta$ nor $-\beta$ is effective. For such $\beta$ and every $n$ the orbit \eqref{T} is infinite and light, and all its members are empty.
+\end{theorem}
+
+\begin{theorem}\label{full}
+Let $L$ be ample and let $k\ge1$ be such that $kL$ is very ample. For every $n\in\Z$ the charge $(0,0,k^2L^2,n)$ is the charge of a sheaf which is limit stable for all $B$ and all ample $\omega$. In particular the infinite orbits with $\beta=k^2L^2$ are populated at every step.
+\end{theorem}
+
+The second orbit is the one that appears in the distance conjecture. For one-parameter limits with $d=3$, \cite{glp} proposes a seed with leading part proportional to $N^2a_0$, where $N$ is the logarithm of the monodromy and $a_0$ is the leading term of the period vector. At large volume $N$ is the product with $L$ and $a_0$ has leading component $1\in H^0(X)$. So the seed has curve class proportional to $L^2$.
+
+\begin{theorem}\label{index}
+Let $\overline{DT}(\beta,n)$ be the generalized Donaldson--Thomas invariant that counts one-dimensional semistable sheaves of class $(0,0,\beta,n)$, with $\beta\neq0$. It is constant on every orbit \eqref{T}. If it is nonzero for one member, then every member is the charge of a semistable sheaf. For the classes $\beta$ of Theorem~\ref{empty} it is zero.
+\end{theorem}
+
+This is a consequence of a theorem of Joyce and Song \cite{js}.
+
+The bound on $\lambda$ in the large volume chamber depends on the charge. The next example has no such restriction.
+
+\begin{theorem}\label{k3}
+Let $S$ be a projective K3 surface with ample class $L$, let $E$ be an elliptic curve, and let $v=(1,0,3)$ in the Mukai lattice of $S$. In type IIA on $S\times E$ consider the D-branes on $S\times\{\mathrm{pt}\}$ of charge
+\[
+ T_L^mv=\bigl(1,\,mL,\,3+\tfrac12m^2L^2\bigr),\qquad m\in\Z.
+\]
+These charges are pairwise different. All of them become light when the area of $E$ goes to infinity at fixed moduli of $S$. No charge in the orbit is that of a stable object in $D^b(S)$, for any Bridgeland stability condition, and none is the charge of a BPS state at any point of the $\mathcal N=4$ moduli space.
+\end{theorem}
+
+\section{Proofs}
+
+\begin{proof}[Proof of Theorem~\ref{empty}]
+Since $h^{1,1}\ge2$ there is an ample integral class $H$ that is not proportional to $L$. The linear map $(L,H)\colon H_2(X,\mathbb Q)\to\mathbb Q^2$ is surjective, so some integral $\beta$ has $L\cdot\beta>0>H\cdot\beta$. An ample class is positive on every nonzero effective class. Hence neither $\beta$ nor $-\beta$ is effective.
+
+Limit semistable objects are, up to shift, objects of the heart $\mathcal A^p$ of \cite{toda}. An object $E\in\mathcal A^p$ has only the cohomology sheaves $F=\mathcal H^{-1}(E)$ and $Q=\mathcal H^0(E)$. Here $\dim\operatorname{Supp}Q\le1$, and $F$ has no nonzero subsheaf with support of dimension at most one. Suppose that $\mathrm{ch}_0(E)=\mathrm{ch}_1(E)=0$. Then $F$ has rank $0$ and $c_1(F)=0$. The first Chern class of a torsion sheaf is the class of the effective divisor formed by the two-dimensional part of its support with multiplicities. This is zero only if the support has dimension at most one. So $F=0$, and $E=Q$ is a sheaf with $\mathrm{ch}_2(Q)$ effective or zero.
+
+Therefore the charge of a limit semistable object with $\mathrm{ch}_0=\mathrm{ch}_1=0$ is $\pm(0,0,\beta',n')$ with $\beta'$ effective or zero. By \eqref{T} all members of the orbit have the same $\beta$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{full}]
+Let $C$ be the intersection of two general members of $\abs{kL}$. By Bertini's theorem it is a smooth connected curve, and its class is $k^2L^2$. Let $M$ be a line bundle on $C$. By Riemann--Roch and $c_1(X)=0$ the sheaf $i_*M$ has $\mathrm{ch}=(0,0,k^2L^2,\chi(M))$. The number $\chi(M)=\deg M+1-g(C)$ takes every integer value.
+
+For sheaves with support of dimension at most one, subobjects in $\mathcal A^p$ are subsheaves, and limit stability is stability for the slope \cite{toda}
+\[
+ \mu(G)=\frac{\mathrm{ch}_3(G)-B\cdot\mathrm{ch}_2(G)}{\omega\cdot\mathrm{ch}_2(G)} .
+\]
+A nonzero proper subsheaf $G\subset i_*M$ is the push-forward of $M(-D)$ with an effective divisor $D\ne0$ on $C$. So $\mathrm{ch}_2(G)=\mathrm{ch}_2(i_*M)$ and $\mathrm{ch}_3(G)=\mathrm{ch}_3(i_*M)-\deg D$. Hence $\mu(G)<\mu(i_*M)$ for all $B$ and $\omega$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{index}]
+Theorem 6.16 of \cite{js} states that $\overline{DT}(\beta,n)$ does not depend on the polarization and that $\overline{DT}(\beta,n)=\overline{DT}(\beta,n+D\cdot\beta)$ for every $D\in H^2(X,\mathbb Z)$. The reason is that the Euler form vanishes on sheaves with support of dimension at most one, so there is no wall-crossing among them. With $D=mL$ this is the claim. A nonzero invariant requires a semistable sheaf, whose class $\beta$ is effective.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{k3}]
+We use $v=(r,D,s)$ and $v^2=D^2-2rs$. The tensor product with $L^m$ preserves this form, so $(T_L^mv)^2=v^2=-6$. The second components $mL$ are pairwise different.
+
+By \eqref{Z}, $\abs{Z}^2=\abs{Z_S(T_L^mv)}^2/(8\,\mathrm{vol}(S)\,\mathrm{vol}(E))$, where $Z_S$ depends only on the moduli of $S$. So each mass goes to zero like $\mathrm{vol}(E)^{-1/2}$.
+
+If $G$ is a stable object of $D^b(S)$, then $\operatorname{Hom}(G,G)=\mathbb C$ and $\operatorname{Hom}^{<0}(G,G)=0$. By Serre duality $\operatorname{Ext}^2(G,G)=\mathbb C$ and $\operatorname{Ext}^{>2}(G,G)=0$. So
+\[
+ v(G)^2=-\chi(G,G)=\dim\operatorname{Ext}^1(G,G)-2\ge-2 .
+\]
+This excludes $v^2=-6$.
+
+For the physical statement we use the duality with the heterotic string on $T^6$. Charges of D-branes on $S\times\{\mathrm{pt}\}$ are electric there. A purely electric charge cannot be that of a quarter-BPS state, because this needs electric and magnetic charges that are not parallel. The half-BPS states of a primitive electric charge $v$ are the states of Dabholkar and Harvey \cite{dh}, with left-moving oscillator number $N_L=\frac12v^2+1$. They exist if and only if $N_L\ge0$. The charges in the orbit are primitive, since $r=1$, and $\frac12v^2+1=-2$. The index of these half-BPS states is the coefficient of $q^{v^2/2}$ in $\eta(q)^{-24}$, which is constant on the moduli space.
+\end{proof}
+
+\section{Remarks}
+
+\paragraph{Examples.} For the bicubic hypersurface in $\mathbb P^2\times\mathbb P^2$ and for the hypersurfaces of degree $8$ in $\mathbb P(1,1,2,2,2)$ and of degree $18$ in $\mathbb P(1,1,1,6,9)$, let $H_1,H_2$ generate the nef cone and let $\beta$ satisfy $H_1\cdot\beta=1$, $H_2\cdot\beta=-1$. With $L=2H_1+H_2$ we get $L\cdot\beta=1$. The orbit consists of all charges $(0,0,\beta,n)$, $n\in\mathbb Z$, and all are empty.
+
+\paragraph{Relation to the seed assumption.} The argument of \cite{gpv} assumes one BPS state in the orbit and concludes that the others exist. Theorems~\ref{empty} and~\ref{k3} do not contradict this. They show that the assumption is necessary and is not implied by the conditions on the charge. Theorem~\ref{full} shows that it holds for the distinguished seed at large volume, so there the tower exists without an assumption on the spectrum other than the identification of BPS states with limit stable objects. For general charge orbits \cite{glp} leaves the population open.
+
+\paragraph{Calibrations.} At weak coupling Theorem~\ref{empty} has a direct explanation. A BPS D2-brane is calibrated by $\omega$ up to a phase, so it wraps a holomorphic or an antiholomorphic curve. A class such as $\beta$ needs curves of both kinds.
+
+\paragraph{What is not proved.} The theorems concern BPS states. A stable non-BPS particle can carry an empty charge. Long, Sheshmani, Vafa and Yau \cite{lsvy} study such non-holomorphic cycles. In Theorems~\ref{empty} and~\ref{full} the large volume chamber can depend on the charge, so at a fixed point of the moduli space they give information on finitely many members at a time. Theorem~\ref{full} gives nonempty moduli spaces of stable sheaves and not a nonzero index: by \cite{js}, sheaves on one embedded smooth curve of positive genus contribute zero. We do not show which light orbits are populated at limits that have no large volume description, for example K-points. $S\times E$ has holonomy $\mathrm{SU}(2)$ and is a Calabi--Yau threefold only in the wider sense.
+
+\paragraph{Prior work.} The parts are known. Palti \cite{palti} notes for the degree-8 hypersurface that not all electric charges are populated and that wrapping numbers of opposite sign give no BPS state. He also supports the statement that one populated member implies the whole orbit. Toda observes that the curve classes of his rank-one objects are effective. The invariance in Theorem~\ref{index} is due to Joyce and Song. What we add is the statement for complete infinite light orbits on every threefold with $h^{1,1}\ge2$, the example that is uniform in the moduli, and the population of the distinguished orbit for all $n$. A targeted search on 27 December 2026 (alphaXiv, and \cite{gpv,glp,palti} in detail) did not find these statements. It was not exhaustive.
+
+\paragraph{Checks.} The program \texttt{verify\_d15.py} confirms, for four intersection forms with $h^{1,1}=2,3$, that the charges of Theorem~\ref{empty} lie in the second step of the weight filtration, generate infinite orbits and pair with nef classes with both signs. It checks that $N^2a_0$ has curve class $L^2$ and that the orbit steps are $L^3$. For Theorem~\ref{k3} it checks the invariance of $v^2$ and the coefficients of $\eta^{-24}$. It does not test the statements about stable objects.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+
+\begin{thebibliography}{99}\small
+\bibitem{bayer} A. Bayer, \emph{Polynomial Bridgeland stability conditions and the large volume limit}, Geom. Topol. \textbf{13} (2009), 2389--2425, \DOI{10.2140/gt.2009.13.2389}.
+\bibitem{dh} A. Dabholkar and J. A. Harvey, \emph{Nonrenormalization of the superstring tension}, Phys. Rev. Lett. \textbf{63} (1989), 478, \DOI{10.1103/physrevlett.63.478}.
+\bibitem{glp} T. W. Grimm, C. Li and E. Palti, \emph{Infinite distance networks in field space and charge orbits}, JHEP \textbf{03} (2019), 016, \ax{1811.02571v3}.
+\bibitem{gpv} T. W. Grimm, E. Palti and I. Valenzuela, \emph{Infinite distances in field space and massless towers of states}, JHEP \textbf{08} (2018), 143, \ax{1802.08264v2}.
+\bibitem{js} D. Joyce and Y. Song, \emph{A theory of generalized Donaldson--Thomas invariants}, Mem. Amer. Math. Soc. \textbf{217} (2012), no. 1020, \ax{0810.5645v6}.
+\bibitem{lsvy} C. Long, A. Sheshmani, C. Vafa and S.-T. Yau, \emph{Non-holomorphic cycles and non-BPS black branes}, Commun. Math. Phys. \textbf{399} (2023), 1991, \ax{2104.06420}.
+\bibitem{palti} E. Palti, \emph{Stability of BPS states and weak coupling limits}, preprint (2021), \ax{2107.01539v1}.
+\bibitem{toda} Y. Toda, \emph{Limit stable objects on Calabi--Yau 3-folds}, Duke Math. J. \textbf{149} (2009), 157--208, \ax{0803.2356v3}.
+\end{thebibliography}
+\end{document}
