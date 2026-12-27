@@ -45,9 +45,9 @@ The pair starts as a zero mode at $t=0$, so $t$ is the phase mismatch at both fi
 
 ## What a referee should test first
 
-- The spectrum of one $E_8$ fivebrane on a flat three-manifold with normal twist and commuting holonomies, including the point where it meets the wall.
+- The strongly coupled theory of a brane at the wall in the field of the antibrane. The vacua of a single brane have since been derived a second way, see the [test and its audit](W17-DUAL-AUDIT.md). They are compact, and they include extra vacua at the wall that the first draft did not expect.
 - The step from the RR quotient to the orbifold limit $\ell\to0$.
-- The bounce coefficient. Only its scaling is derived.
+- The bounce coefficient at weak coupling. Only its scaling is derived here. In M-theory at large volume it is [computed](papers/w17-torsion-flux.pdf).
 
 ## Priority
 

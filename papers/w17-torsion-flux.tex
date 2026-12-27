@@ -1,0 +1,336 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tikz}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{thm}{Theorem}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\setlength{\emergencystretch}{2em}
+\title{Confined monopoles from torsion flux in M-theory}
+\author{W17 research note \quad $\cdot$ \quad long-mathematics}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Known failures of the lattice weak gravity conjecture come with fractional
+monopoles confined by flux tubes. We show that a flat three-form field in a
+torsion class produces both in M-theory on a closed seven-manifold $Y$.
+M5-branes on torsion cycles carry fractional electric charge. M5-branes on
+other cycles must have M2-branes ending on them. The two effects are dual
+under the linking form of $Y$, so the membrane charge lattice is exactly the
+dual of all monopole charges, confined ones included. At large volume the
+conjecture fails at every fractional charge in a range that grows with the
+volume. The flux tubes are M2-branes on torsion one-cycles. They are shortest
+in their class and break only by nucleating M5-branes, with an exponent that
+grows as the ninth power of the length scale. One example is flat with sixteen
+supercharges. Another is dual to a heterotic vacuum with the gauge data of
+Reece and Rudelius.
+\end{abstract}
+
+\section{Result}
+
+The lattice weak gravity conjecture (LWGC) asks for a superextremal particle
+at every site of the charge lattice. It fails in some vacua. Etheredge et
+al.~\cite{E} observed that the known failures come with fractional monopoles
+confined by flux tubes, and Reece and Rudelius (RR)~\cite{RR} extended this to
+nonabelian gauge groups. Most of the evidence consists of examples, with a general
+argument for theories obtained by Higgsing~\cite[Sec.~7]{E}. In~\cite[Sec.~8]{E} a
+generalized Freed--Witten anomaly is suggested as a common cause. We show that
+it is the cause in one broad class.
+
+\paragraph{Setting.} Let $Y$ be a closed spin seven-manifold with a Ricci-flat
+metric and a parallel spinor. Consider M-theory on $\R^{3,1}\times Y$ with a
+flat three-form field $C$, whose class $\xi\in\Tor H^4(Y;\Z)$ has odd order.
+The half-integral shifts in flux quantization~\cite{Wf} and in the five-brane
+anomaly~\cite{Wb,Mo} are of order two and play no role for such $\xi$. Write
+$\TT^k=\Tor H^k(Y;\Z)$ and let
+\[
+ L:\ \TT^k\times\TT^{8-k}\to\Q/\Z
+\]
+be the linking form, which is perfect. We assume that $Y$ with $\xi=0$ is a
+vacuum and that $L(\xi,\xi)=0$. Otherwise the field equation for $C$ requires an
+external four-form flux. Expanding $C$ in two-forms gives gauge group
+$U(1)^{b_2(Y)}$. We use three standard rules.
+
+(B1) An M2-brane on a closed surface is a particle. Its charge is its class in
+$\Gamma_2=H_2(Y;\Z)/\text{torsion}$.
+
+(B2) An M5-brane on a five-cycle $\Sigma$ dual to $\omega\in H^2(Y;\Z)$ is a
+monopole of charge $[\omega]\in\Gamma_m=H^2(Y;\Z)/\TT^2$. Its worldvolume
+three-form $h$ trivializes the class of $C$ on $\Sigma$, away from the ends of
+M2-branes. So M2-branes must end on it along a one-cycle of $\Sigma$ dual to
+$\xi|_\Sigma$.
+
+(B3) If $\omega=\eta$ is torsion and no M2-brane is attached, the M5-brane is a
+particle without magnetic charge. The periods of $h$ agree with those of $C$
+modulo integers, and $\int_\Sigma h\wedge\omega_i$ is its electric charge under
+the gauge field of $\omega_i$.
+
+\begin{thm}[Charges]\label{charges}
+{\rm(1)} The M2-branes attached to a monopole of class $\omega$ have total class
+dual to $\xi\cup\omega\in\TT^6\cong\Tor H_1(Y;\Z)$. A monopole of the same charge
+exists without them if and only if $\xi\cup\omega\in\xi\cup\TT^2$. Let
+$\Gamma_m^0\subset\Gamma_m$ be the lattice of these free monopoles.\\
+{\rm(2)} A particle of torsion class $\eta$ has electric charge $q$ with
+$q\cdot\omega\equiv L(\xi\cup\omega,\eta)$ modulo $\Z$. Let $\Gamma_e$ be
+the lattice of all electric charges.\\
+{\rm(3)} $\Gamma_e=(\Gamma_m^0)^\vee$ and $\Gamma_2=(\Gamma_m)^\vee$. The groups
+$\Gamma_e/\Gamma_2$ and $\Gamma_m/\Gamma_m^0$ are dual to each other, of order
+$|\xi\cup H^2(Y;\Z)|\,/\,|\xi\cup\TT^2|$.
+\end{thm}
+
+So fractional electric charges exist exactly when confined monopoles do, with
+the same index. RR conjecture that superextremal particles fill the dual of the
+confined magnetic lattice~\cite[Eq.~(55)]{RR}. Here that dual is $\Gamma_2$, the
+lattice of M2-brane charges.
+
+\begin{thm}[Large volume]\label{large}
+Give $Y$ the metric $t^2g$ and suppose $\Gamma_e\ne\Gamma_2$. Let $l$ be the
+eleven-dimensional Planck length.\\
+{\rm(1)} The LWGC fails at every $q\in\Gamma_e\setminus\Gamma_2$ with $|q|$ less
+than a constant times $(t/l)^3$.\\
+{\rm(2)} The flux tube of a confined monopole consists of M2-branes on closed
+geodesics. Its least tension is $T=T_{M2}\lambda t$, where $\lambda>0$ is the
+least length in $g$ of a one-cycle in the classes dual to
+$\xi\cup(\omega+\TT^2)$.\\
+{\rm(3)} The tube can break only by nucleating M5-branes. If the monopole wraps a
+five-cycle of volume $v$ in $g$, the decay exponent is
+\begin{equation}
+ B=\frac{\pi M^2}{T}=\frac{T_{M2}^3}{4\pi}\,\frac{v^2}{\lambda}\,t^9
+ \Big(1+O\big((l/t)^3\big)\Big).\label{B}
+\end{equation}
+{\rm(4)} $\kappa_4^2T=O((l/t)^6)$. An M5-brane particle of mass $m$ on a
+five-cycle of volume $v'$ in $g$ obeys
+\begin{equation}
+ m\,\kappa_4^2T=\frac{\pi\,\lambda\,v'}{t\,\vol(Y,g)} .\label{prod}
+\end{equation}
+\end{thm}
+
+Two opposite confined monopoles at distance $D$ thus have energy close to
+$T D+2M$, for a time that is exponentially long in $(t/l)^9$. The tube is a
+local minimum and not a global one. Flux spread over the noncompact plane
+carries the same Aharonov--Bohm phase at small energy. An M5-brane is needed to
+pass from one to the other.
+
+The coarseness is the least $n$ such that $nq$ is superextremal for every charge
+$q$. By (1) it is, at large volume, a multiple of the exponent of
+$\Gamma_e/\Gamma_2$. The examples in~\cite{HRR} have coarseness at most three.
+Which exponents occur for vacua of the present kind is a question in topology that
+we leave open.
+
+\section{Proofs}
+
+\begin{proof}[Proof of Theorem~\ref{charges}]
+(1) Pushing the dual of $\xi|_\Sigma$ forward to $Y$ gives the dual of
+$\xi\cup\omega$. Adding $\eta\in\TT^2$ to $\omega$ leaves the four-dimensional
+charge unchanged and changes the class by $\xi\cup\eta$. If the class vanishes,
+the one-cycle bounds a surface in $Y$ and the M2-branes close off on it.
+(2) Let $\tilde\xi\in H^3(Y;\Q/\Z)$ be the holonomy of $C$. By (B3)
+$q\cdot\omega$ is $\int_Y\tilde\xi\cup\omega\cup\eta$ modulo $\Z$, which is
+$L(\xi\cup\omega,\eta)$.
+(3) For $\omega,\eta\in\TT^2$ one has $L(\xi\cup\omega,\eta)=L(\xi\cup\eta,\omega)$.
+So the classes without attached M2-branes,
+$K=\{\eta\in\TT^2:\xi\cup\eta=0\}$, are the annihilator of $\xi\cup\TT^2$. As $L$
+is perfect, the annihilator of $K$ is $\xi\cup\TT^2$. A charge $[\omega]$ pairs
+integrally with $\Gamma_e$ if and only if $L(\xi\cup\omega,\eta)=0$ for all
+$\eta\in K$, which means $\xi\cup\omega\in\xi\cup\TT^2$. This is the first
+identity. The second is Poincar\'e duality. Finally $\omega\mapsto\xi\cup\omega$
+identifies $\Gamma_m/\Gamma_m^0$ with $(\xi\cup H^2)/(\xi\cup\TT^2)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{large}]
+(1) A state of charge $q\notin\Gamma_2$ without magnetic charge contains
+M5-branes whose total class is torsion and nonzero. The least volume in these
+classes is positive and scales as $t^5$. So its mass is at least a constant
+times $T_{M5}t^5$. In the two-derivative theory the extremal mass is homogeneous
+of degree one in $q$ and scales as $T_{M2}t^2$. The ratio grows as
+$(t/l)^3/|q|$.
+(2) M2-branes end only on M5-branes, so their class in $\Tor H_1(Y;\Z)$ is
+conserved until an M5-brane appears. A cycle of least length in a homology class
+exists and is a union of closed geodesics.
+(3) Nucleating a pair of monopoles opens a hole in the tube. For a string of
+tension $T$ ending on particles of mass $M$ the exponent is $\pi M^2/T$
+\cite{Vi,PV}. Here $M=T_{M5}vt^5$ and $T_{M5}=T_{M2}^2/2\pi$. The critical
+radius $M/T$ exceeds the size of $Y$ by a factor of order $(t/l)^3$, so the
+four-dimensional estimate applies.
+(4) Use $\kappa_4^2=\kappa_{11}^2/t^7\vol(Y,g)$ and
+$\kappa_{11}^2T_{M2}T_{M5}=\pi$.
+\end{proof}
+
+\paragraph{Type IIA.} Let $Y=Z\times S^1$ and $\xi=h\cup[S^1]^*$ with
+$h\in\Tor H^3(Z;\Z)$. This is type IIA string theory on $Z$ with a flat $B$-field
+of class $h$. The condition $L(\xi,\xi)=0$ is automatic. The monopoles are D4-branes with $h|_\Sigma\ne0$, which have a
+Freed--Witten anomaly~\cite{FW}. The tubes are D2-branes on torsion one-cycles,
+ending on them as in~\cite{MMS}.
+
+\section{A flat example with sixteen supercharges}
+
+Let $\rho=e^{2\pi i/3}$, let $T_1=\C/2\pi R\,\Z[\rho]$, let $T_a$ be another
+hexagonal torus and $T_b$ any flat two-torus. Put $Y=T_b\times X$ with
+\[
+ X=(T_a\times T_1\times\R)/\langle g\rangle,\qquad
+ g:(z_a,z_1,s)\mapsto(\bar\rho z_a,\rho z_1,s+\ell).
+\]
+The action is free and the holonomy is $\Z_3\subset SU(2)$. Let
+$e\in\Tor H^2(X;\Z)$ be the class of the flat line bundle with holonomy $\rho$ on
+both generators of $T_1$, and let $\xi=[T_b]^*\cup e$. So $C$ has period $\frac13$
+on $T_b$ times either generator. Then $L(\xi,\xi)=0$ because $[T_b]^*$ has square
+zero.
+
+The rotation of $T_1$ fixes three points $z_f$, $f\in\F_3$. They give closed
+geodesics $c_f=(\{0\}\times\{z_f\}\times\R)/\langle g\rangle$ of length $\ell$, and
+$[c_1]-[c_0]$ is torsion of order three. Let $\theta\in H^2(X;\Z)$ be dual to
+$(\{0\}\times T_1\times\R)/\langle g\rangle$, so $\int_{T_a}\theta=1$. Then
+$\xi\cup\theta$ is dual to $\pm([c_1]-[c_0])$, and all objects are explicit
+(Table~\ref{objects}).
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lll}
+\toprule
+Object & Brane and cycle & Mass or tension\\
+\midrule
+light charge $1$ under $\theta$ & M2 on $T_a$ & $T_{M2}A_a$\\
+charge $\pm\frac13$ under $\theta$ & M5 on $T_a\times T_b\times\gamma$ & $2\pi R\,T_{M5}A_aA_b$\\
+confined monopole & M5 on $T_b\times(\{0\}\times T_1\times\R)/\langle g\rangle$ & $M=T_{M5}A_bA_1\ell$\\
+flux tube, $\ell<\pi R$ & M2 on $c_1$ and anti-M2 on $c_0$ & $T=2T_{M2}\ell$\\
+flux tube, $\ell>\pi R$ & M2 on $\gamma$ & $T=2\pi R\,T_{M2}$\\
+\bottomrule
+\end{tabular}
+\caption{The flat example. $A_a,A_b,A_1$ are the areas of the tori and $\gamma$ is
+a shortest closed geodesic of $T_1$.}\label{objects}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=.95,every node/.style={font=\small}]
+ \draw[thick] (0,0) ellipse (1.75 and 1.05);
+ \fill (-1.0,-.2) circle (2.6pt) node[below=3pt]{$c_0$};
+ \draw[thick,fill=white] (1.0,-.2) circle (2.6pt) node[below=3pt]{$c_1$};
+ \fill[gray] (0,.6) circle (1.6pt) node[right=1pt,gray]{$c_2$};
+ \node at (0,-1.5){$T_1/\Z_3$: positions of the branes};
+ \begin{scope}[xshift=5.2cm]
+  \draw[very thick] (0,.07)--(5,.07); \draw[very thick,dashed] (0,-.09)--(5,-.09);
+  \fill (0,0) circle (5pt); \draw[thick,fill=white] (5,0) circle (5pt);
+  \node[below=6pt] at (0,0){M5}; \node[below=6pt] at (5,0){anti-M5};
+  \node[above=3pt] at (2.5,.07){M2 on $c_1$ and anti-M2 on $c_0$};
+  \node at (2.5,-1.5){a confined pair in four dimensions, energy $TD+2M$};
+ \end{scope}
+\end{tikzpicture}
+\caption{The two membranes cannot meet, since each is pinned at a fixed point of
+the rotation. The gap for leaving it is $2\pi/3\ell$.}\label{fig}
+\end{figure}
+
+The two membranes attract each other in the noncompact plane and along $T_b$. In
+$T_1$ they stay apart, and $\lambda t=\min(2\ell,2\pi R)$. By \eqref{B}
+\[
+ B=\frac{T_{M2}^3}{4\pi}\,\frac{(A_bA_1\ell)^2}{\min(2\ell,2\pi R)} .
+\]
+Here $\TT^2=\F_3^2$, $\xi\cup\TT^2=0$ and $|\xi\cup H^2|=9$. The other factor of
+three comes from two-forms with one leg on $T_a$ and one on $T_1$.
+
+Along $\theta$ the failure can be checked in a dual string theory. Reduce on one
+circle of $T_b$, T-dualize the other circle and $T_a$, and apply S-duality. The
+M2-brane on $T_a$ becomes a fundamental string wound on a circle of length $L$ in a
+flat six-manifold, where each generator of $T_1$ is combined with a shift by $L/3$.
+Integral windings are half-BPS and extremal. A string of winding $n\in\frac13\Z$
+and no other charge has
+\[
+ M^2\ \ge\ (nLT_{F1})^2+(2\pi RT_{F1})^2\qquad(n\notin\Z),
+\]
+since it must also wind on $T_1$. The extremal value is $(nLT_{F1})^2$. At tree
+level the LWGC thus fails at every $n\notin\Z$ and holds at every $n\in\Z$.
+
+The lightest field with a twist has mass $m_\gamma=2\pi/3\ell$. For the charge
+$\frac13$ particle in Table~\ref{objects}, \eqref{prod} gives
+\[
+ \frac{m\,\kappa_4^2T}{m_\gamma}=\min\Big(\frac{\sqrt3\,\ell}{\pi R},\sqrt3\Big),
+\]
+which is bounded, as proposed for general vacua in~\cite[Sec.~9]{E}.
+
+\section{A K3 example and the heterotic string}
+
+Let $S$ be a K3 surface with the order-three automorphism $\psi$ of
+\cite[Sec.~5]{tf}. It acts trivially on $N=U\oplus E_8\oplus E_8\subset
+H^2(S;\Z)$ and rotates the holomorphic two-form. Put
+\[
+ Y=(S\times T_1\times\R)/\langle g\rangle,\qquad g=(\psi,\rho,s+\ell).
+\]
+This is smooth with holonomy in $SU(3)$, and it preserves eight supercharges. Take
+$\xi=w\cup e$ with $w\in N$. Then $\TT^2=\F_3$, $\xi\cup\TT^2=0$ and
+$L(\xi,\xi)=\pm w^2/3$. So $\xi$ is allowed when $w^2\in6\Z$. If $w\notin3N$ the
+index in Theorem~\ref{charges} is three, and a monopole $m\in N$ is confined
+exactly when $w\cdot m\notin3\Z$.
+
+By heterotic/M-theory duality this is the $E_8\times E_8$ string on the flat
+five-manifold of~\cite{tf} times a circle, with holonomy $W=w/3$ on both generators
+of $T_1$. The condition $w^2\in6\Z$ is level matching, $3W^2\in2\Z$. The choice
+$w=(0,0,1,1,2,0,0,0)$ in the first $E_8$ is the Wilson line of the RR model. The heterotic string is an
+M5-brane on $S$ and the wrapped heterotic fivebrane is an M2-brane. The strings
+wound on $T_1$ with charge in $\Lambda\pm W$ are M5-branes on $S\times\gamma$ with
+fractional M2 charge. The confined monopoles are M5-branes on
+$(E\times T_1\times\R)/\langle g\rangle$, for $\psi$-invariant curves $E\subset S$
+with $w\cdot E\notin3\Z$.
+
+In the heterotic description the tube can spread if a fivebrane dissolves into an
+$E_8$ instanton. In~\cite{tf} this is prevented by a condition on the holonomy
+along the twisted circle. In M-theory the process needs a curve of $S$ to shrink.
+On a smooth $S$ at large volume there is no nonabelian gauge field to dissolve
+into, and Theorem~\ref{large} applies with no condition on that holonomy.
+
+\section{Limits}
+
+The statements hold at large volume. They do not cover orbifold points, where
+curves shrink and branes can dissolve, and they do not settle the RR orbifold. We do
+not show that every site of $\Gamma_2$ has a superextremal particle, except along
+$\theta$ in the flat example. Failures without torsion flux, such as the
+seven-dimensional example of~\cite[Sec.~6]{E}, are not covered. For $\xi$ of even order the
+half-integral shifts must be included. The inputs are eleven-dimensional
+supergravity, (B1)--(B3), and semiclassical decay.
+
+Branes on torsion cycles as Aharonov--Bohm strings are standard~\cite{BG}, and so
+is the anomaly that forces branes to end on others~\cite{FW,MMS,Wb}. A limited
+search found no earlier version of Theorem~\ref{charges} or~\ref{large}.
+
+\paragraph{Provenance.} AI-generated research draft. The script
+\texttt{check\_w17\_dual.py} computes the torsion groups, products and linking
+forms of both examples, tests Theorem~\ref{charges}(3) on random finite data, and checks
+the lengths, constants and dual string bound. No external review is implied.
+
+\raggedright
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{E} M.~Etheredge, B.~Heidenreich, N.~Pittman, S.~Rauch, M.~Reece and
+T.~Rudelius, \emph{Confined monopoles and failure of the Lattice Weak Gravity
+Conjecture}, JHEP 10 (2025) 186, \arx{2502.14951}.
+\bibitem{RR} M.~Reece and T.~Rudelius, \emph{Nonabelian Lattice Weak Gravity
+Conjecture and monopole confinement}, JHEP 11 (2026) 222, \arx{2603.04494}.
+\bibitem{HRR} B.~Heidenreich, M.~Reece and T.~Rudelius, \emph{Evidence for a
+sublattice weak gravity conjecture}, JHEP 08 (2017) 025, \arx{1606.08437}.
+\bibitem{Wf} E.~Witten, \emph{On flux quantization in M-theory and the effective
+action}, J. Geom. Phys. 22 (1997) 1--13, \arx{hep-th/9609122}.
+\bibitem{Wb} E.~Witten, \emph{Five-brane effective action in M-theory}, J. Geom.
+Phys. 22 (1997) 103--133, \arx{hep-th/9610234}.
+\bibitem{Mo} S.~Monnier, \emph{Global gravitational anomaly cancellation for
+five-branes}, \arx{1310.2250}.
+\bibitem{Vi} A.~Vilenkin, \emph{Cosmological evolution of monopoles connected by
+strings}, Nucl. Phys. B 196 (1982) 240--258.
+\bibitem{PV} J.~Preskill and A.~Vilenkin, \emph{Decay of metastable topological
+defects}, Phys. Rev. D 47 (1993) 2324--2342, \arx{hep-ph/9209210}.
+\bibitem{FW} D.~Freed and E.~Witten, \emph{Anomalies in string theory with
+D-branes}, Asian J. Math. 3 (1999) 819--851, \arx{hep-th/9907189}.
+\bibitem{MMS} J.~Maldacena, G.~Moore and N.~Seiberg, \emph{D-brane instantons and
+K-theory charges}, JHEP 11 (2001) 062, \arx{hep-th/0108100}.
+\bibitem{BG} M.~Berasaluce-Gonz\'alez et al., \emph{Non-Abelian discrete gauge
+symmetries in 4d string models}, JHEP 09 (2012) 059, \arx{1206.2383}.
+\bibitem{tf} Long Mathematics, \emph{Long-lived confined monopoles in a heterotic
+Wilson-line vacuum}, research note (2026),
+\href{https://github.com/long-mathematics/swampland-conjectures}{repository}.
+\end{thebibliography}
+\end{document}
