@@ -1,0 +1,23 @@
+t = y + 0.7 y^2 + ...   (simple zero)
+metric = a^2 (log 1/|y| + b),  a^2 = 0.0025153399 (E(0)=1),  b(0) = 2.538369
+integrator against Clairaut quadrature: 7.0e-11
+
+mirror quintic, |y| = 0.01: largest sweep pi + 0.127707 at alpha = 0.00604
+  q at pi + 0.05: alpha = 1.510281e-11  sweep-pi = 0.0500000116  length = 0.002857638461  min|y| = 7.094e-14
+  q at pi + 0.05: alpha = 5.895219e-02  sweep-pi = 0.0500000000  length = 0.002853917510  min|y| = 4.990e-04
+  q at pi + 0.1: alpha = 7.681999e-05  sweep-pi = 0.1000000000  length = 0.002857665407  min|y| = 5.000e-07
+  q at pi + 0.1: alpha = 3.010735e-02  sweep-pi = 0.1000000000  length = 0.002856948669  min|y| = 2.457e-04
+  tie with the path through the conifold point: sweep = pi + 0.124777, both lengths 0.002857684362, difference 9.3e-17
+
+mirror quintic, |y| = 0.001: largest sweep pi + 0.104479 at alpha = 0.00398
+  q at pi + 0.05: alpha = 1.530511e-10  sweep-pi = 0.0499999981  length = 0.000323851773  min|y| = 8.248e-14
+  q at pi + 0.05: alpha = 4.082227e-02  sweep-pi = 0.0500000000  length = 0.000323645496  min|y| = 3.516e-05
+  q at pi + 0.1: alpha = 9.498412e-04  sweep-pi = 0.1000000000  length = 0.000323852824  min|y| = 7.157e-07
+  q at pi + 0.1: alpha = 1.004593e-02  sweep-pi = 0.1000000000  length = 0.000323848676  min|y| = 8.198e-06
+  tie with the path through the conifold point: sweep = pi + 0.102483, both lengths 0.000323852102, difference 1.6e-16
+
+asymptotics in the logarithmic model
+  eta = 1e-01: (sweep-pi)/(pi eta/2) = 0.60575 at alpha=eta^2 (limit 1), -3.22927 at alpha=pi eta (limit -3); bypass gain/eta^2 = -0.29341 (limit -0.61685)
+  eta = 1e-02: (sweep-pi)/(pi eta/2) = 0.91270 at alpha=eta^2 (limit 1), -3.04253 at alpha=pi eta (limit -3); bypass gain/eta^2 = -0.55364 (limit -0.61685)
+  eta = 1e-03: (sweep-pi)/(pi eta/2) = 0.98626 at alpha=eta^2 (limit 1), -3.00655 at alpha=pi eta (limit -3); bypass gain/eta^2 = -0.60757 (limit -0.61685)
+  eta = 1e-04: (sweep-pi)/(pi eta/2) = 0.99815 at alpha=eta^2 (limit 1), -3.00089 at alpha=pi eta (limit -3); bypass gain/eta^2 = -0.61564 (limit -0.61685)
