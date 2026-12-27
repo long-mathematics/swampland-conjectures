@@ -212,6 +212,58 @@ def anomaly():
     print("SU(9), U(1), diagonal R, colour and gravity polynomial OK")
 
 
+def inflow():
+    # MOTZ (3.7)-(3.21) on external backgrounds with E8 fields set to zero.
+    # At the empty E8 end this tests polynomial continuation only.
+    from itertools import product
+    w = (1, -1, 1, 1, 2, 0, 0, 0)
+    vals = [a*w[i]+b*w[j] for i, j in combinations(range(8), 2)
+            for a, b in product((-1, 1), repeat=2)]
+    vals += [sum(x*y for x, y in zip(w, R))//2
+             for R in product((-1, 1), repeat=8) if sum(R) % 4 == 0]
+    pos = [x for x in vals if x > 0]
+    assert len(vals) == 240 and Counter(pos) == {1: 56, 2: 28, 3: 8}
+    k = sp.Integer(3)
+    r, p, v, h = sp.symbols('r p1 p2 h')
+    c = -r**2
+    A = (7*p**2-4*v)/5760
+    vec = -A-r**4/24+p*r**2/48
+    I4 = (p-2*c)/4
+    J4 = (k-1/k)*(4*c+p)/48-h/2
+    I8 = (c**2+v-(-2*c-p)**2/4)/48
+    V = 8*vec-9*h**2/24+p*6*h/48-6*h*r**2/4
+
+    def end(Q, norm, roots):
+        rho = sum(roots)/sp.Integer(2)
+        P0 = (-88*c*c+32*c*p-5*p*p+4*v)/384
+        P2 = (k*k*(2512*c*c-760*c*p+157*p*p-124*v)/11520
+              +(15*norm-k*rho)*(112*c*c-40*c*p+7*p*p-4*v)/5760)
+        P4 = (-(9*norm**2+15*k*k*norm-2*k**4-k*sum(x**3 for x in roots))
+              *(4*c*c-c*p)/288)
+        P6 = (5*norm**3+15*k*k*norm**2-5*k**4*norm+k**6-k*sum(x**5 for x in roots))*c*c/240
+        return (Q**3*k**2*c*c/6-Q**2*k*c*I4/2+Q*(I4**2/2-I8)
+                +(I4-Q*k*c)*J4-V/2+(P0+P2+P4+P6)/k+vec/2)
+
+    occupied = end(4/k, sum(x*x for x in w), pos)
+    empty = end(-4/k, 0, [])
+    scft = (57*A+3*h*h/16-3*p*h/16-3*r*r*h/2+7*p*r*r/48-7*r**4/24
+            +(6*r*r+p/2)**2/8-p*p/32)
+    assert sp.expand(occupied-scft) == 0
+    expected = 5*A+3*h*h/16-3*h*p/16+5*h*r*r/2+9*p*r*r/16+7*r**4/8
+    assert sp.expand(empty-expected) == 0
+
+    def half_character(dims):
+        weights = [v for d in dims for v in range(1, d, 2)]
+        return len(weights)*A-p*r*r*sum(v*v for v in weights)/48+r**4*sum(v**4 for v in weights)/24
+
+    pole = half_character([4, 6])
+    orbit = half_character([2, 4])
+    assert sp.expand(empty.subs(h, 8*r*r)-pole) == 0
+    assert sp.expand(V.subs(h, 8*r*r)+pole+orbit) == 0
+    assert sp.expand((empty+occupied+V).subs(h, 8*r*r)-54*A+18*p*r*r/48-18*r**4/24) == 0
+    print("Both formal inflow polynomials, pole modes, and interval sum OK")
+
+
 def fields():
     z, a, b = sp.symbols('z a b', real=True)
     N = sp.sqrt(2)*sp.Matrix([[0, 1, 0], [0, 0, 1], [0, 0, 0]])
@@ -238,4 +290,5 @@ if __name__ == '__main__':
     bare_tests()
     charges()
     anomaly()
+    inflow()
     fields()
