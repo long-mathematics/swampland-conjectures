@@ -2,4 +2,5 @@ A: all 1830 integral charges with q1<=30 factor as A.B; largest denominator used
 B: all 1464 charges tested factor as A.B; largest denominator used 16
 C: 300 random charges with h11=3 factor as A.B; largest denominator used 101
 B: 21 q is a sum of the classes D1^2=(0,3) and D2^2=(7,14) for every integral q in the closed dual cone
+B: top Chern number for fibre lines = 177
 all checks passed

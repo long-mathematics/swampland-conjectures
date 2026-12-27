@@ -34,5 +34,6 @@ L06	The physical deduction uses the six-dimensional spectrum bounds.
 A05	The holographic bound applies to a class of superconformal spectra.
 C13	The logarithmic estimate uses the species cutoff and emergent string inputs.
 F23	Zheng v1 claims very general Dwork sextics; assuming its generic surface comparisons, our supported-projector specialization covers the rank-2600 noninvariant summand at every smooth fibre. The possible invariant Hodge line remains open. External proof audit incomplete.
-F14	Proved here for Mori dream spaces, and for all Calabi–Yau threefolds on closed cones inside the interior (draft). The general case near the boundary is open. Nonzero BPS indices are not established. [Proof](papers/curve-towers.pdf)
-G09	A pair near the conifold point of the mirror quintic is a counterexample if the moduli space is globally a product and the hypermultiplet factor has infinite diameter, which is expected but not proved. Without these assumptions, pairs with two geodesics converge to infinite distance in a two-parameter vector multiplet space, with a distance bound for nearby paths only.
+F13	The general boundary and the existence of quantum BPS states remain open.
+F14	Uniformity up to the boundary of a general threefold remains open. [Proof](papers/curve-towers.pdf)
+G09	The full physical version is open. The mirror-quintic product argument is conditional and the two-parameter flop estimate is local.

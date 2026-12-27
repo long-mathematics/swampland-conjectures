@@ -74,10 +74,10 @@ def main():
     M=[[A[i][j]-I[i][j] for j in range(N)] for A in T for i in range(N)]
     assert rank(M)==9; v=nullvec(M); c=v[0]/f[0]; assert all(x==c*y for x,y in zip(v,f))
     print('common fixed space = span(f); f.f = 0, so f lies in every invariant hyperplane: no invariant complement')
-    # translations are products of reflections: t_a = s_{a'} s_a with a'=f-a
+    # translations are products of reflections: t_{-a} = s_{a'} s_a with a'=f-a
     refl=lambda a: mat(lambda x: add(x,a,dot(x,a)))
     for a in fin:
-        P=mul(refl(add(f,a,-1)),refl(a)); assert P in (trans(a),trans(tuple(-x for x in a)))
+        P=mul(refl(add(f,a,-1)),refl(a)); assert P == trans(tuple(-x for x in a))
     # fundamental simplex: J.alpha_i>=0, J.O>=0
     F=alpha+[O]; verts=[]
     for k in range(N):

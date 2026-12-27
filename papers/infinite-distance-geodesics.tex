@@ -6,6 +6,7 @@
 \usepackage[colorlinks=true,allcolors=blueink]{hyperref}
 \pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Geodesics at infinite distance}\rhead{\small Christopher D. Long}\cfoot{\thepage}
 \newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{globaltheorem}{Main theorem}
 \theoremstyle{remark}\newtheorem*{remark}{Remark}
 \setlength{\emergencystretch}{2em}
 \newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
@@ -19,29 +20,33 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Raman and Vafa conjecture that two points of a marked moduli space that are asymptotically at infinite distance from its interior are joined by at most one geodesic. We study two ways in which this can fail in four-dimensional $\mathcal N=2$ theories. First, in a product of two factors a pair of geodesics near a conifold point in the first factor can be moved to infinite distance in the second. For type IIB string theory on the mirror quintic this refutes the conjecture if the moduli space is globally a product of vector and hypermultiplet factors and the second has infinite diameter. Both are standard expectations, but we do not prove them. Second, we look inside the vector multiplet space, where these assumptions are not needed. We extend the conifold argument to any number of moduli and show that nonuniqueness occurs near every point of a conifold divisor satisfying mild conditions. Such a divisor can run into a boundary at infinite distance. This happens for type IIA string theory on the complete intersection of bidegrees $(1,1)$ and $(1,4)$ in $\PP^1\times\PP^4$, along the locus where sixteen curves shrink at large volume. There we bound lengths only for paths near the limit point, so this does not settle the global form of the conjecture. The five-dimensional examples of Raman and Vafa, which have no instanton corrections, are not affected.
+We construct pairs of points escaping every bounded ball of the marked Weil--Petersson space of smooth polarized quintic threefolds, each pair joined by two homotopic geodesics of arbitrarily small length. This gives a counterexample to the intrinsic vector-multiplet version of Raman and Vafa's asymptotic uniqueness conjecture. Two estimates make the global conclusion possible. Near a conifold divisor the two-geodesic construction persists under coupling to all tangential moduli. On polarized moduli the logarithm of the mean distance in the Ricci-flat fibre is Lipschitz for the Weil--Petersson metric. We prove that this mean diverges uniformly on smoothings near a family of nodal quintics. A second, two-parameter example gives a local distance estimate at a flop. Extending the conclusion to a larger physical space requires control of paths leaving the vector sector.
 \end{abstract}
 
 \section{Results}
 
-The marked moduli space $\M$ parametrizes a theory with a basis of its observables. Raman and Vafa \cite{rv} make two geometric conjectures about it. Conjecture~2 says that two points are joined by at most one geodesic and by exactly one shortest path. Conjecture~2$'$ is the asymptotic form: if two points both lie asymptotically at infinite distance from the interior of $\M$, then at most one geodesic connects them. Conjecture~2 fails near a conifold point \cite{long}. Raman and Vafa note that Conjecture~2$'$ would survive a counterexample near a singular point at finite distance \cite[\S6]{rv}. We show that it fails under a standard assumption on the hypermultiplet factor. We also show that pairs of points with two geodesics occur arbitrarily close to a boundary point at infinite distance, without this assumption.
+The marked moduli space $\M$ parametrizes a theory with a basis of its observables. Raman and Vafa \cite{rv} ask in Conjecture~2 for at most one geodesic and exactly one shortest path between two marked points. Their Conjecture~$2'$ retains geodesic uniqueness for points asymptotically at infinite distance from the interior. We use geodesic in the Riemannian sense, without requiring global minimization. We study the interpretation in which both endpoints escape every bounded ball about a fixed interior point. Their mutual distance need not diverge.
+
+\begin{globaltheorem}
+On the marked complex-structure moduli space of smooth polarized quintic threefolds, with its intrinsic Weil--Petersson distance, there exist pairs $p_j\ne q_j$ joined by two geodesics with different initial directions, homotopic relative to their endpoints. The lengths of both arcs tend to zero, while the distance of every point on either arc from a fixed interior point tends to infinity. The distance conclusion remains valid in the metric completion.
+\end{globaltheorem}
+
+The proof in Section~\ref{global} uses the ordinary quintic and its full deformation space of dimension $101$. For type IIB the complex-structure metric is the vector-multiplet metric. A product argument, useful also for the mirror quintic, has a different global hypothesis.
 
 \begin{theorem}\label{product}
 Let $\M=V\times H$ with a product metric. Suppose $V$ contains two points $p\neq q$ joined by two different geodesics, and $H$ contains points $h_j$ whose distance from a fixed $h_0$ tends to infinity. Then $(p,h_j)$ and $(q,h_j)$ are joined by two different geodesics, and their distance from $V\times B$ tends to infinity for every bounded set $B\subset H$.
 \end{theorem}
 
 \begin{corollary}\label{iib}
-Consider type IIB string theory on the mirror quintic. Suppose that its moduli space is a quotient of a global product of a vector and a hypermultiplet factor by a group that preserves the product, and that the quotient of the second factor has infinite diameter. Then Conjecture~2$'$ fails.
+Suppose the conifold geodesics of the mirror quintic \cite{long} lift at fixed hypermultiplet coordinates $h_j$ in local product charts of a marked space. If a Lipschitz function on the whole space tends to infinity at one endpoint of these lifted pairs, they violate asymptotic geodesic uniqueness there.
 \end{corollary}
 
-Supersymmetry gives the product structure locally. The hypermultiplet factor contains the region of weak string coupling, which is expected to be at infinite distance, and Raman and Vafa use infinite distances in this factor themselves. A proof would need a lower bound on lengths that is uniform in all other hypermultiplet scalars, which we do not have.
-
-So for theories of this kind Conjecture~2$'$ is not weaker than part one of Conjecture~2. It implies that statement for each factor whenever the other factor has infinite diameter.
+The global hypothesis holds for a metric product as in Theorem~\ref{product}, with height given by distance in the second factor. More generally, for a quotient by a group $\Gamma$ of factor-preserving isometries, projection to the metric quotient $H/\Gamma_H$ by its second-factor image is $1$-Lipschitz. Indeed the distance in $H$ is bounded by the product distance before taking the infimum over translates. Thus if that quotient has infinite diameter and the local lifts of the two arcs exist at the chosen heights, distance from a fixed point of the quotient supplies the required function. We do not deduce it for the full quantum hypermultiplet space from its weak-coupling metric at fixed spectator fields.
 
 One may ask for a counterexample inside the vector multiplet moduli space. Consider a polarized variation of Hodge structure of Calabi--Yau threefold type on the complement of a divisor in a complex manifold, with Weil--Petersson metric $\partial\bar\partial K$, $e^{-K}=E=i\langle\Omega,\overline\Omega\rangle$. We call a smooth point $c$ of the divisor a \emph{conifold point} if the following hold near $c$, where $C$ is the component through $c$.
 \begin{enumerate}
 \item[(C1)] The monodromy around $C$ is $Tv=v+\varepsilon\langle v,\delta\rangle\delta$ with $\varepsilon\ne0$, $\delta\neq0$.
-\item[(C2)] For a holomorphic frame $\Omega$ whose single-valued part is nonzero on $C$, the period $t=\langle\Omega,\delta\rangle$ vanishes on $C$ to first order.
+\item[(C2)] For a frame $\Omega$ of the extended Hodge line whose untwisted section is holomorphic and nonzero on $C$, the period $t=\langle\Omega,\delta\rangle$ vanishes on $C$ to first order.
 \item[(C3)] $E$ has a positive limit at $c$, the metric is positive definite near $c$ off $C$, and its limit on the tangent space of $C$ is positive definite.
 \end{enumerate}
 
@@ -53,7 +58,7 @@ Every neighborhood of a conifold point $c$ contains points $p,q\notin C$ joined,
 Let $X$ be a smooth complete intersection of bidegrees $(1,1)$ and $(1,4)$ in $\PP^1\times\PP^4$, with complexified K\"ahler moduli $(t_1,t_2)$. In the vector multiplet moduli space of type IIA string theory on $X$ there are points $p_j,q_j$, each pair joined by two different geodesics in $\M$, that converge to a boundary point $p_\infty$ which every path of finite length fails to reach. More precisely, $p_\infty$ has a neighborhood $W$ such that for each compact $K\subset W$ in the moduli space, the length of a path in $W$ from $K$ to $p_j$ or $q_j$ tends to infinity.
 \end{theorem}
 
-The limit is $\im t_2\to\infty$ with $t_1\to0$, where sixteen rational curves shrink. Theorem~\ref{iia} controls paths that stay near $p_\infty$. We do not exclude shorter routes that pass through other infinite-distance limits. Theorem~\ref{product} has no such restriction, but its application rests on the assumptions in Corollary~\ref{iib}. So we have no counterexample to the global form of Conjecture~2$'$ that is free of assumptions.
+The limit is $\im t_2\to\infty$ with $t_1\to0$. Theorem~\ref{iia} controls paths near this crossing. The main theorem uses a different threefold family and controls every competing path on the polarized moduli space.
 
 \paragraph{Relation to the earlier evidence.} The asymptotic examples in \cite[\S5, App.~C]{rv} use a cubic prepotential. They study nearby geodesics along paths that run into a locus of divergent curvature. At a flop wall the instanton term $\Li_3(e^{2\pi it_1})$ is of order one however large $\im t_2$ is. It produces the logarithm that bends geodesics. In five dimensions these instantons are absent, and we make no claim there. For infinite distance in the hypermultiplet direction the authors use the overall volume themselves \cite[footnote~11]{rv}.
 
@@ -64,8 +69,10 @@ If $\gamma$ is a geodesic in $V$, then $(\gamma,h_j)$ is a geodesic of the produ
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{iib}]
-The complex structure factor contains two points $p,q$ joined by two geodesics that have the same lift to the marked space \cite[Thm.~1(a), Cor.~3]{long}. These lie near the conifold point but not at it, so no charged hypermultiplet is massless there. Let $h_j$ be points of the hypermultiplet factor whose images in its quotient have unbounded distance from a base point. For every $j$ the two geodesics at constant $h_j$ join the same two points of the marked moduli space. The projection to the quotient of the hypermultiplet factor is well defined on the marked space and does not increase lengths. So the points lie at unbounded distance from every subset that is bounded in the hypermultiplet direction, as in Theorem~\ref{product}.
+Local splitting preserves the geodesic equation for constant hypermultiplet coordinates. The two endpoints stay a bounded distance apart along the lifted arcs, so the height tends to infinity at both. The Lipschitz bound forces their distances from a fixed interior point to diverge.
 \end{proof}
+
+For instance, let $\phi$ be the four-dimensional dilaton on an end. A uniform inequality $ds\ge c|d\phi|$ throughout the end and a lower bound on $\phi$ at every exit give the required distance estimate as $\phi\to-\infty$, by integrating up to the first exit. Estimates uniform only on compact sets of the other fields do not suffice. A competing path might change those fields before changing $\phi$. The proof for polarized quintics instead supplies a height defined on the entire smooth polarized space.
 
 \section{Conifold divisors with any number of moduli}
 
@@ -129,10 +136,13 @@ where $\ell(\alpha)$ is the length of the $w$-component, for $\eta^4\le\alpha\le
 \subsection{Stability}
 
 \begin{lemma}\label{stab}
-Let $\Phi$ be the map defined like $\Phi_0$ with the metric $G_0+R$. For small $\rho$ it is defined and continuous on $\eta^4\le\alpha\le\pi\eta$, $\abs v\le\frac12$, and $\abs{\Phi-\Phi_0}\le\rho^{1/3}$.
+For $G_0+R$ use the same initial coordinate velocity as for $G_0$ and continue in affine time. Let $\Phi$ record the lifted angle and $y$ at first exit. For small $\rho$ it is defined and continuous on $\eta^4\le\alpha\le\pi\eta$, $\abs v\le\frac12$, and $\abs{\Phi-\Phi_0}\le\rho^{1/3}$.
 \end{lemma}
 \begin{proof}
-On this range the model geodesics satisfy $\abs w\ge\frac12\eta^4$ and $\abs y\le2$. Cover the path by dyadic annuli $\abs w\sim2^{-k}$, with $k\le C\log\frac1\eta$. In each, substitute $w=2^{-k}w'$ and $y=y_*+2^{-k}y'$ and divide the metric by $2^{-2k}$. The model becomes $(1+\eta(k\log2+\log\frac1{\abs{w'}}))\abs{dw'}^2+\abs{dy'}^2$, whose coefficients and their derivatives are bounded uniformly in $k$ and $\eta$. By Lemma~\ref{normal} the perturbation is $O(\rho^{1/2})$ in $C^1$ in these coordinates. By convexity of $\abs w^2$ the model geodesic crosses each annulus in at most two intervals, of bounded rescaled length. Use these time intervals for both paths, with time rescaled along with position. On slightly larger annuli the geodesic vector field of the model is uniformly Lipschitz. By Gr\"onwall's inequality the difference of initial data is, on each interval, multiplied by at most a constant $C$ and increased by at most $C\rho^{1/2}$, as long as the perturbed path stays in the larger annulus. The error bound below shows that it does. After $O(\log\frac1\eta)$ intervals the total error is at most $\eta^{-C}\rho^{1/2}\le\rho^{1/3}$. The exit from $\abs w<1$ is transversal, with a bound independent of $\rho$, so the exit data obey the same estimate.
+On this range the model geodesics satisfy $\abs w\ge\frac12\eta^4$ and $\abs y\le2$. Cover the path by dyadic annuli $\abs w\sim2^{-k}$, with $k\le C\log\frac1\eta$. In each, substitute $w=2^{-k}w'$ and $y=y_*+2^{-k}y'$ and divide the metric by $2^{-2k}$. The model becomes $(1+\eta(k\log2+\log\frac1{\abs{w'}}))\abs{dw'}^2+\abs{dy'}^2$, whose coefficients and their derivatives are bounded uniformly in $k$ and $\eta$.
+
+For the comparison, use the time intervals cut out by the \emph{model} trajectory on these annuli. Its affine time is arclength for its $w$ component and is uniformly comparable to Euclidean arclength there. Convexity of $\abs w^2$ in Euclidean arclength gives at most two intervals per annulus, each of length $O(2^{-k})$. Also rescale affine time by $2^{-k}$ and take $y_*$ at the start of the interval. On a slightly larger annulus and a bounded velocity set the model geodesic vector field has uniformly bounded first derivatives. Lemma~\ref{normal} bounds the difference of the two vector fields by $C\rho^{1/2}$ there, since only first derivatives of the metric enter. Gr\"onwall up to first exit thus multiplies the error in position and velocity by a bounded factor and adds at most $C\rho^{1/2}$ on each interval. The change to an adjacent rescaling costs a further factor at most two. After $O(\log(1/\eta))$ steps the rescaled error is at most $\eta^{-C}\rho^{1/2}=o(\rho^{1/3})$. This closes the first-exit argument since the enlarged charts have a fixed margin around the model in rescaled coordinates and $|w|\ge\eta^4/2$ along the model. The relative error in $w$ is small, so its lifted argument stays on the continuous branch of the model. The inward initial speed and outward exit speed in the radial direction are bounded away from zero, and away from these endpoint intervals the model stays uniformly inside the circle. Transversality gives the same bound for the first exit data. Smooth dependence for each fixed $\rho$ gives continuity.
+
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{local}]
@@ -142,10 +152,122 @@ Let $\sigma=1/(8\sqrt{2m+1})$ and consider the two boxes
 \]
 Write $\Phi-(\theta_\eta,0)=(\Phi^\theta,\Phi^1,\dots,\Phi^{2m})$. By \eqref{signs} and Lemma~\ref{stab}, $\Phi^\theta$ has opposite signs on the two faces of $Q_1$ where $\alpha$ is extremal, and likewise for $Q_2$, because $\rho^{1/3}$ is much smaller than $\lambda$. By \eqref{phi}, $\Phi^i$ has the sign of $v_i$ on the faces $v_i=\pm\sigma$, because $\ell\sigma\ge\sigma>\rho^{1/3}$. The Poincar\'e--Miranda theorem gives a zero of $\Phi-(\theta_\eta,0)$ in each box. On the common face $\alpha=\eta^2$ there is no zero, so the two zeros have different $\alpha$.
 
-These are two geodesics from $p=(z,\zeta)=(\rho,0)$ to $q=(\rho e^{i\theta_\eta},0)$ with different initial directions. Both avoid $C$, and on both $\arg z$ changes by the same amount $\theta_\eta$. Near $c$ the complement of $C$ has fundamental group $\mathbb Z$, detected by $\arg z$, so they are homotopic. They lift to geodesics in $\M$ with the same end points. As $\rho\to0$ they shrink to $c$.
+In the sheared coordinates of Lemma~\ref{normal} these are two geodesics from $p=(z,\zeta)=(\rho,0)$ to $q=(\rho e^{i\theta_\eta},0)$ with different initial directions. Both avoid $C$, and on both $\arg z$ changes by the same amount $\theta_\eta$. Near $c$ the complement of $C$ has fundamental group $\mathbb Z$, detected by $\arg z$, so they are homotopic. They lift to geodesics in $\M$ with the same end points. As $\rho\to0$ they shrink to $c$.
 \end{proof}
 
 For $m=0$ this is the first part of the theorem in \cite{long}, for one value of $\theta$.
+
+\section{A global distance estimate on polarized moduli}\label{global}
+
+Consider smooth polarized Calabi--Yau threefolds with trivial canonical bundle and $h^{1,0}=0$, equipped with their intrinsic Weil--Petersson distance. All estimates descend under polarized isomorphisms and pull back to marked covers. For a fibre $M$, let $g$ be its Ricci-flat K\"ahler metric in the polarization class \cite{yau}, $\mu$ its Riemannian probability measure, and put
+\[
+ A(M)=\int_{M\times M}d_g(x,y)\,d\mu(x)d\mu(y),\qquad D(M)=\operatorname{diam}(M,g).
+\]
+Averaging lets us compare the line integral in the first variation of distance with the volume integral in the moduli metric.
+
+\begin{proposition}\label{average}
+There are absolute constants $c,C>0$ such that $cD\le A\le D$ and
+\[
+ |\log A(M_1)-\log A(M_0)|\le C\,d_{\rm WP}(M_0,M_1).
+\]
+The height $\log A$ extends with the same Lipschitz bound to the metric completion.
+\end{proposition}
+\begin{proof}
+Use real dimension $d=6$. By Bishop--Gromov comparison the balls of radius $D/4$ about diameter endpoints have measure at least $4^{-d}$ each. Points in opposite balls are at least $D/2$ apart. This proves comparability.
+
+For a nonnegative function $f$ the segment inequality of Cheeger--Colding \cite{cc} gives
+\begin{equation}\label{segment}
+ \int_{M^2}\int_0^{d_g(x,y)} f(\gamma_{xy}(s))\,ds\,d\mu(x)d\mu(y)
+ \le 2^dD\int_M f\,d\mu ,
+\end{equation}
+where the minimizing unit-speed segment is unique for almost every pair. Indeed, fix $x$ and use polar coordinates $y=(r,\xi)$ up to the cut time. On $r/2\le s\le r$ the radial volume density at $r$ is at most $2^{d-1}$ times that at $s$ by Ricci comparison. Interchange $s,r$, bounding the remaining $r$-interval by $D$. Reverse the endpoints for the other half.
+
+The Ricci-flat representatives vary smoothly locally by the elliptic implicit function theorem on mean-zero potentials. At a given time on a smooth polarized path, change the differentiable trivialization so that its Kodaira--Spencer tensor $\beta$ is harmonic. Changing by a real vector field changes the representative by the $\bar\partial$ of its $(1,0)$ part, up to sign. Let $\Omega$ be a varying holomorphic volume form and $\omega$ the Ricci-flat K\"ahler form at that time. Contraction with the parallel $\Omega$ takes $\beta$ to a harmonic $(2,1)$-form $\chi$, primitive since $H^{3,2}=0$. Consequently $\beta\lrcorner\,\omega=0$, by contracting $\omega\wedge\Omega=0$. Thus $\dot\omega$ has type $(1,1)$ and is exact because the polarization is fixed. In the same gauge $\dot\Omega$ is the sum of $\pm\chi$ and a $(3,0)$-form. The latter is closed, hence a constant multiple of $\Omega$. Differentiating the equality of the normalized measures from $\omega^3$ and $i\Omega\wedge\bar\Omega$ gives $\dot\mu=0$. The total volume is fixed, so $\dot\omega$ is primitive. It is harmonic by the Hodge star formula for closed primitive $(1,1)$-forms. Exactness now gives $\dot\omega=0$.
+
+It follows from $g=\omega(\cdot,J\cdot)$ that $|\dot g|\le C|\beta|$ pointwise. The Weil--Petersson period formula gives
+\[
+ \|\dot M\|_{\rm WP}^2=\frac{\|\chi\|_{L^2}^2}{\|\Omega\|_{L^2}^2}
+ =\int_M|\beta|^2d\mu
+\]
+up to a fixed convention for real speeds. Indeed the complex Hessian of $-\log i\int\Omega\wedge\bar\Omega$ removes the component parallel to $\Omega$ and the primitive Hodge norm gives the quotient. The second equality uses parallelism.
+
+Since $A$ is invariant under diffeomorphisms we can use this gauge separately at every time. Smooth metric variation gives locally uniform bounds on difference quotients of distances on the compact fibre. At each fixed time the cut locus has product measure zero by Fubini. First variation away from it, differentiation under the integral and \eqref{segment} yield
+\[
+ |\dot A|\le 2^{d-1}D\int_M|\dot g|\,d\mu\le C A\|\dot M\|_{\rm WP}.
+\]
+Integrate and take the infimum over paths. A Lipschitz function extends to the metric completion.
+\end{proof}
+
+In particular a sequence with $D\to\infty$ escapes every bounded Weil--Petersson ball, even if competing paths leave the charts used to construct the sequence. Enlarging the space by other branches with a new path metric is a separate operation.
+
+\subsection{Nodal quintics in the full deformation space}
+
+We work with smooth quintics in $\PP^4$ polarized by the hyperplane class. Embedded deformations give the full complex-structure deformation space by the normal and Euler sequences. We use local slices to projective changes of coordinates, or their marked lifts. A marking includes a flat integral basis of middle homology modulo torsion. Below we choose a pencil avoiding stabilizers near each selected nodal member.
+
+\begin{lemma}\label{nodal}
+A quintic with trivial projective stabilizer, a single ordinary double point and no other singularities gives a conifold point satisfying {\rm(C1)--(C3)} in the full local moduli space.
+\end{lemma}
+\begin{proof}
+Moving the value of the equation at the node smooths it. The parametric holomorphic Morse lemma gives a smooth discriminant and local equation $\sum_{j=1}^4 z_j^2=s$ transverse to it. The residue form has a nonvanishing holomorphic numerator in these coordinates. Scaling $z_j=\sqrt{s}\,u_j$ on the vanishing sphere gives its period as $s$ times a holomorphic unit (the constant numerator integrates to a nonzero multiple of the round volume, and odd terms integrate to zero). In particular the sphere is nonzero in homology. Picard--Lefschetz gives (C1) and this period gives (C2).
+
+For tangential positivity take a small analytic resolution $P$ of the node, choosing one ruling locally along the equisingular locus. The simultaneous construction follows from the same Morse coordinates, replacing the node by the usual small resolution of $xy=zw$ and gluing over its smooth part. The residue extends to a nowhere vanishing three-form by crepancy. Blowing up the exceptional line gives the projective blowup of the singular quintic at its node. Thus $P$ is Moishezon, satisfies the $\partial\bar\partial$ lemma \cite{dgms}, and its degree-three Hodge structure and pairing agree with those of the projective blowup by the blowup formula ($H^1(\PP^1)=0$).
+
+Let $U$ be the common exterior of the local surgery and let $\delta$ denote the vanishing cycle. The link $S^2\times S^3$ maps isomorphically on $H_3$ to the smoothing piece and on $H_2$ to the resolution piece. Mayer--Vietoris over $\R$ therefore identifies $H_3(U)$ with a subspace of codimension at most one in the smoothing. It lies in $\delta^\perp$, hence equals it. Passing instead to $P$ quotients by the image of the link in degree three, namely $\R\delta$. The intersection forms agree on exterior representatives. The same sequences give $H^1(P)=0$ since the smoothing has vanishing $H^1$. Hence degree three on the projective blowup is primitive.
+
+Periods on exterior cycles converge to those of $P$ by smooth variation there. For clarity about the frame, the residue volume integral is bounded near the node. In the model $xy=zw+s$, integration in $x$ gives at most a constant times $1+\log^+(1/|zw+s|)$, uniformly integrable in $z,w$ by first integrating in $w$ and using integrability of $|\log|z||$. Here $\log^+ r=\max(0,\log r)$. By the unipotent Hodge norm bounds \cite{schmid}, the norm of a local generator of the extended top Hodge line is bounded below by an inverse power of $|\log|s||$. The residue divided by that generator therefore has a removable singularity on each transverse disc. This is joint extension, since all negative Laurent coefficients in $s$ vanish identically as functions of the tangential parameters. Its limiting multiplier is nonzero since some exterior period is nonzero. Thus the untwisted periods extend, and the one dual period has at most a logarithm. In the symplectic pairing this period multiplies the vanishing one. The restriction of $E_0$ in \eqref{E} to the discriminant is exactly the positive Hodge norm squared of the volume form on $P$. In particular the limiting tangential metric is the period metric of this equisingular family.
+
+Its Kodaira--Spencer map is injective. If the resolved first-order deformation were trivial, so would be the pullback of the hyperplane bundle, since $H^1(P,\mathcal O)=0$. Its five sections from $\PP^4$ form a basis by normality of the quintic and the hypersurface sequence. On a trivial first-order deformation those sections thus change only by a projective coordinate change. Their map recovers the quintic, so the embedded deformation is zero on our slice. Finally contraction with the volume form identifies $H^1(P,T_P)$ with $H^1(P,\Omega_P^2)$, and gives the derivative of the period line modulo that line. The $\partial\bar\partial$ lemma identifies this group with the $(2,1)$ summand. Primitive Hodge positivity on the projective blowup proves strict tangential positivity. Smooth quintics have positive metric by the same infinitesimal Torelli argument. This proves (C3).
+\end{proof}
+
+\subsection{A degeneration with a uniform diameter bound from below}
+
+Fix $p=[0:0:1:1:1]$. Take a general quintic $G$ vanishing to order at least two at $p$, and a quintic $H$ nonzero at $p$. Consider
+\begin{equation}\label{pencil}
+ M_{t,b}=\{ X_0 X_1 X_2 X_3 X_4+t(G+bH)=0\}\subset\PP^4 .
+\end{equation}
+Outside $p$ the system for $G$ is base-point-free. Bertini on the finitely many coordinate strata makes its zeros there transverse, and $G$ is nonzero at the coordinate vertices. Its quadratic part along the plane $X_0=X_1=0$ at $p$ is nondegenerate, since these jets are unrestricted.
+
+\paragraph{Avoiding stabilizers.}
+We can also take all sufficiently small nonzero nodal members to have trivial projective stabilizer, and work in a free open neighborhood of each. Here are details. In the $126$-dimensional space of quintic forms each eigenspace of a nonscalar diagonal operator on the variables has dimension at most $80$. Choose two eigenvalues that differ and fix the monomial in the other three variables, of degree $d$. Of the $6-d$ possibilities in the two chosen variables, adjacent ones have different eigenvalues, so at least $\lfloor(6-d)/2\rfloor$ are excluded. Summing with weights $\binom{d+2}{2}$ excludes at least $46$. There are only finitely many monomial subsets, and changing coordinates adds at most $24$ dimensions. A nonidentity unipotent stabilizer instead fixes a form in the kernel of its nilpotent logarithm. In Jordan coordinates a diagonal conjugation can scale all but one Jordan arrow to zero in the limit. The kernel dimension can only increase, and the kernel of $X_0\partial_{X_1}$ has dimension $56$. There are finitely many Jordan types. By Jordan decomposition these cases cover all nontrivial stabilizers, so the closure of their locus has projective dimension at most $103$.
+
+Forms singular at the prescribed $p$ form a projective space of dimension $120$. Thus the member at $t=1,b=0$ for general $G$ avoids that closure. The pencil $b=0$ meets it only finitely often. Each remaining member admits a transverse slice in coefficient space, since the projective orbit has dimension $24$. Its discriminant is smooth at a one-node member since changing the value at the node is transverse to the discriminant and the orbit is tangent. Polarized isomorphisms on the smooth locus are projective by the complete hyperplane system.
+
+\begin{lemma}\label{diam}
+For $0<|t|\ll1$ and $|b|$ sufficiently small, $M_{t,0}$ has only the node at $p$, and $M_{t,b}$ is smooth for $b\ne0$. In the hyperplane class the smooth members satisfy
+\[
+ D(M_{t,b})\ge c\sqrt{\log(1/|t|)}
+\]
+with $c>0$ independent of both parameters.
+\end{lemma}
+\begin{proof}
+Write $L_t=\log(1/|t|)$. We first show that the mass of the projective residue form, with the equation normalized as in \eqref{pencil}, is comparable to $L_t^3$. Work in finitely many bounded coordinate boxes about the central fibre. All analytic changes of coordinates below have Jacobians bounded above and away from zero after shrinking the boxes.
+
+Away from $p$, at an intersection of $r$ coordinate hyperplanes ($1\le r\le4$), the equation reduces to $x_1\cdots x_r=t$ up to units when $G$ does not vanish, by absorbing a unit into one variable. At a transverse zero of $G$ on that stratum it reduces to $x_1\cdots x_r=tz$ using another coordinate $z$ ($r\le3$). Both models are smooth for $t\ne0$. Solving for $x_r$ gives residue density comparable to the product of $d^2x_i/|x_i|^2$ for $i<r$ and ordinary area in the remaining variables. The exceptional set where the elimination fails has measure zero. The bound on $x_r$ makes the integral over these $r-1$ logarithmic radii $O((1+L_t)^{r-1})$, with $L_t$ replaced by $L_t+|\log|z||$ in the second model. Integrating in $z$ preserves the bound.
+
+Near $p$ write the equation $xy+t g(x,y,z,w,b)=0$. The parametric Morse lemma first in $x,y$ gives $XY+t h(z,w,t,b)=0$ with $h(z,w,0,b)=g(0,0,z,w,b)$. The same lemma in $z,w$ gives
+\[
+ XY+t(ZW+c(t,b))=0,\qquad c(t,0)=0,\qquad \partial_b c(0,0)\ne0.
+\]
+Indeed the origin stays critical with value zero at $b=0$, and $H(p)\ne0$. This proves the singularity assertions by compactness. The residue contribution is $O(1+L_t)$, by integrating $d^2X/|X|^2$ over $|X|\gtrsim |t|\,|ZW+c(t,b)|$ and applying the uniform logarithmic integral above. Explicitly, for $Z\ne0$ the logarithmic singularity is bounded by $\log^+(1/|Z|)+\log^+(1/|W+c/Z|)$. The integral of the second term in $W$ is bounded independently of the translation.
+
+For a lower bound use the vertex $[0:0:0:0:1]$ and the first model with $r=4$, absorbing the unit into the last variable. In the affine chart $X_4=1$ keep $x_1=X_0$. The logarithmic coordinates $a_i=-\log|x_i|/L_t$ satisfy $\sum a_i=1$. Choose two fixed compact boxes with positive three-dimensional volume inside the open simplex, with separated ranges of $a_1$. Both regions have residue mass at least $cL_t^3$ from the three free logarithmic radii. By Ricci flatness the normalized residue measure is exactly $\mu$. Thus each region has probability bounded below uniformly.
+
+Consider the smooth function
+\[
+ \phi=\log\left(\frac{|X_0|^2}{\sum_{j=0}^4|X_j|^2}+|t|^2\right).
+\]
+On the two boxes it equals $-2a_1L_t+O(1)$, so $\operatorname{Var}_\mu\phi\ge cL_t^2$. On the other hand $i\partial\bar\partial\phi\ge -C\omega_{\rm FS}$, since the numerator after clearing the denominator is a sum of squared holomorphic norms. Write $\omega$ for the Ricci-flat form. The signed measure $i\partial\bar\partial\phi\wedge\omega^2$ has zero total mass and uniformly bounded negative mass since $\int\omega_{\rm FS}\wedge\omega^2$ is fixed. Integration by parts and $\|\phi\|_\infty=O(L_t)$ give $\int|\nabla\phi|^2\,d\mu\le C L_t$. Cauchy--Schwarz along segments and \eqref{segment} imply
+\[
+ 2\operatorname{Var}_\mu\phi
+ =\int_{M^2}(\phi(x)-\phi(y))^2\,d\mu(x)d\mu(y)
+ \le 2^d D^2\int_M|\nabla\phi|^2d\mu.
+\]
+This gives the claimed bound.
+\end{proof}
+
+\begin{proof}[Proof of the main theorem]
+Take $t_j>0$ tending to zero. The nodal point $M_{t_j,0}$ lies at finite local distance by the logarithmic normal form, and is the limit of the smoothings in \eqref{pencil}. By Proposition~\ref{average} and Lemma~\ref{diam}, the extended height at that point is at least $\frac12\log\log(1/t_j)-C$. By Lemma~\ref{nodal} and Theorem~\ref{local}, choose the two geodesics in the full smooth moduli space arbitrarily close to this point, of lengths less than $1/j$ and with both endpoints at distance less than $1/j$ from it. The height bound applies to both curves throughout. Their homotopy in the punctured chart gives common lifted endpoints. To see that these endpoints are distinct even globally, take an exterior cycle $\gamma$ with nonzero limiting period $c$. Along $\zeta=0$ the marked period ratio for $\delta$ and $\gamma$ is $z/c+O(z^2)$. For each fixed $j$ the two values at the constructed endpoints have ratio tending to $-1$ as $\rho\to0$, so take $\rho$ sufficiently small. Initial directions remain distinct under the local period immersion. Projection of any path on the marked cover preserves its length, so the same diverging lower bound, up to a constant factor and additive constant, holds for distance from a fixed interior point there.
+\end{proof}
 
 \section{A conifold divisor reaching infinite distance}
 
@@ -153,7 +275,7 @@ Let $X\subset\PP^1\times\PP^4$ be as in Theorem~\ref{iia}, with hyperplane class
 \[
  J_2^3=5,\qquad J_1J_2^2=4,\qquad J_1^2=0,\qquad h^{1,1}=2,\qquad \chi=-168 .
 \]
-The map to $\PP^4$ contracts sixteen curves of class $(1,0)$ to the nodes of a quintic $\ell_1f_1=\ell_2f_2$ with $\deg\ell_i=1$, $\deg f_i=4$. This is the classical conifold transition to the quintic \cite{gms}. Write $q_i=e^{2\pi it_i}$.
+For a general member the map to $\PP^4$ contracts sixteen curves of class $(1,0)$ to the nodes of a quintic $\ell_1f_1=\ell_2f_2$ with $\deg\ell_i=1$, $\deg f_i=4$. This is the classical conifold transition to the quintic \cite{gms}. Write $q_i=e^{2\pi it_i}$.
 
 \begin{lemma}\label{pre}
 Near $(q_1,q_2)=(1,0)$ the prepotential is
@@ -163,13 +285,33 @@ Near $(q_1,q_2)=(1,0)$ the prepotential is
 up to a real quadratic polynomial, where $f$ is holomorphic at $(1,0)$ and vanishes for $q_2=0$.
 \end{lemma}
 \begin{proof}
-Near large volume the instanton part of $F$ is a sum over classes of $J_1$-degree $d\ge0$ and $J_2$-degree $k\ge0$ whose coefficients are the genus-zero Gromov--Witten invariants $N_{d,k}$. By mirror symmetry \cite{giv} it converges absolutely for $\abs{q_1},\abs{q_2}\le r$ with some $r>0$. The classes with $k=0$ are contracted by $J_2$. These are the sixteen isolated curves and their multiple covers, which contribute $16\Li_3(q_1)$.
-
-Let $k\ge1$ and $N_{d,k}\neq0$. Classes that are not multiples of $(1,0)$ have the same invariants on the flop $X'$ of the sixteen curves \cite[Cor.~A.1]{lr}. So the class $(d,k)$ is effective on $X'$. An ample class on $X'$ has the form $aJ_2-bJ_1$ with $a,b>0$. Hence $ak-bd\ge0$, that is $d\le(a/b)k$. For $R\ge r$ and $\abs{q_1}\le R$ this gives
+The mirror periods are governed by the series $\sum\frac{(n_1+4n_2)!\,(n_1+n_2)!}{n_1!^2\,n_2!^5}z_1^{n_1}z_2^{n_2}$ \cite{hkty}. Put $u=1-z_1$ and $x=z_2/u^5$. Euler's transformation gives
 \[
- \abs{N_{d,k}q_1^dq_2^k}\le\abs{N_{d,k}}\,r^d\,\bigl((R/r)^{a/b}\abs{q_2}\bigr)^k .
+ \sum_n\frac{(n+4N)!\,(n+N)!}{n!^2}z_1^n=\frac{(4N)!\,N!\;{}_2F_1(-4N,-N;1;z_1)}{u^{1+5N}},
 \]
-So the sum over $k\ge1$ converges uniformly for $\abs{q_1}\le R$ and $\abs{q_2}\le r(r/R)^{a/b}$. With $R=2$ its limit $f$ is holomorphic near $(1,0)$, and it vanishes for $q_2=0$.
+with a polynomial numerator equal to $(5N)!$ at $u=0$. Thus $u$ times the fundamental period restricts to $\sum(5N)!x^N/(N!)^5$ there.
+
+We first check the two logarithmic periods, since the leading terms along $x=0$ alone do not give coordinates across the other axis. Write $D=z_1\partial_{z_1}$ and
+\[
+ P_N(n)=\frac{(n+4N)!\,(n+N)!}{(n!)^2(N!)^5},\qquad H_n=\sum_{j=1}^n1/j .
+\]
+Here $P_N$ is a polynomial in $n$ of degree $5N$. In the Frobenius expansion \cite{hkty,giv}, the two periods divided by the fundamental period give $\log q_i$. Before division, subtract $\log z_i$ times the fundamental period. Differentiating the factorial quotients gives coefficients at $z_1^nz_2^N$ equal respectively to
+\[
+ P'_N(n),\qquad P_N(n)(4H_{n+4N}+H_{n+N}-5H_N).
+\]
+In the first sum multiplication by $u^{5N+1}$ leaves a polynomial divisible by $u$, since the coefficients have degree at most $5N-1$ in $n$ (zero for $N=0$). The second coefficient minus $5H_nP_N(n)$ is polynomial of degree at most $5N$ by cancellation of the denominators $n+j$. The harmonic part sums to $5P_N(D)(-\log u/u)$. Its logarithm cancels the term $5\log u$ in $\log z_2=\log x+5\log u$. After scaling by $u^{5N+1}$ the remaining terms are polynomials of degree $O(N+1)$ in $z_1$. All these scaled numerators have at most exponential size in $N$ on $|z_1|\le2$. Indeed on $|z_1|=1/16$ this follows before cancellation from $P_N(n)\le 2^{n+N}5^{n+4N}$ and the harmonic number bounds, and then on the larger disc by the Cauchy coefficient estimates for the polynomials. Thus the series in $x$ converge normally near $(u,x)=(0,0)$. The scaled fundamental period is a unit there. It follows that
+\[
+ \log q_1=\log(1-u)+ux\,a(u,x),\qquad q_2=x\exp(x\,b(u,x))
+\]
+with $a,b$ holomorphic. In particular $q_1-1$ and $q_2$ are $u$ and $x$ times units, respectively.
+
+For the regular part of the prepotential one can work directly with the curve series. Near large radius the genus-zero instanton series converges absolutely on a small bidisc by the toric mirror theorem \cite{giv}. More explicitly, the same multinomial estimate bounds the hypergeometric series and its first three Frobenius coefficients by exponential majorants up to polynomial factors. After extracting the logarithms, division by the unit period and inversion of the mirror map preserve convergence. The coefficients of the prepotential follow from those of its logarithmic derivatives by division by a nonzero degree in each nonconstant term.
+For a general complete intersection, the terms with $q_2$-degree zero come from the sixteen disjoint $(-1,-1)$ curves and their multiple covers. They give $16\Li_3(q_1)$. For a class $(d,k)$ with $k>0$, the genus-zero invariants agree under the flop \cite[Cor.~A.1]{lr}. A nonzero coefficient therefore requires effectivity on both sides. Choose an ample class $aJ_2-bJ_1$ on the flop, where $b>0$ since the exceptional ray reverses. Then $0\le d\le ak/b$. Take a closed bidisc of absolute convergence of radius $0<r<1$. For $|q_1|\le R$ with $R>1$ every nonzero term of degree $k>0$ satisfies
+\[
+ |N_{d,k}q_1^dq_2^k|\le |N_{d,k}|\,r^d\big((R/r)^{a/b}|q_2|\big)^k .
+\]
+Here $N_{d,k}$ denotes the coefficient in the instanton series, with multiple covers included. Thus the series converges normally for $|q_1|\le R$, $|q_2|\le r(r/R)^{a/b}$. This proves the assertion about $f$. The invariants are unchanged by smooth deformation.
+
 \end{proof}
 
 The invariants computed from the mirror series \cite{hkty} support this. For $J_2$-degree $0$, $1$ and $2$ the genus-zero invariants, listed by $J_1$-degree starting from $0$, are
@@ -186,20 +328,23 @@ All further entries computed, up to $J_1$-degree nine, vanish. The last two rows
 For $\im t_2$ large, the points $(t_1,t_2)=(0,t_2)$ are conifold points with $\abs\varepsilon=16$.
 \end{lemma}
 \begin{proof}
-In the frame $(1,t_i,\partial_iF,2F-t_i\partial_iF)$ only $\partial_1F$ and $2F-t_i\partial_iF$ are multivalued near $t_1=0$. Since $\Li_2(e^x)=\frac{\pi^2}6-x\log(-x)+\cdots$, the monodromy adds $\pm16t_1$ to $\partial_1F$ and fixes $1,t_1,t_2,\partial_2F$. It also fixes $2F-t_i\partial_iF$, where the changes $\pm16t_1^2$ cancel. This is (C1) with $\langle\Omega,\delta\rangle=t_1$ up to sign, which gives (C2). At $t_1=0$ equation \eqref{F} gives $E=\frac{20}3Y^3+O(1)$ with $Y=\im t_2$. So $E>0$, and the limiting metric along the locus is $\frac{3}{4Y^2}(1+o(1))\abs{dt_2}^2$. Finally $g_{1\bar1}=\frac{16}{\pi E}\log\frac1{\abs{t_1}}+O(1)$ while $g_{1\bar2}$ stays bounded, so the metric is positive definite near the locus. This is (C3).
+In the frame $(1,t_i,\partial_iF,2F-t_i\partial_iF)$ the possible multivalued terms near $t_1=0$ occur in $\partial_1F$ and $2F-t_i\partial_iF$. Since $\Li_2(e^x)=\frac{\pi^2}6-x\log(-x)+\cdots$, the monodromy adds $\pm16t_1$ to $\partial_1F$ and fixes $1,t_1,t_2,\partial_2F$. It also fixes $2F-t_i\partial_iF$, where the changes $\pm16t_1^2$ cancel. This is (C1) with $\langle\Omega,\delta\rangle=t_1$ up to sign, which gives (C2). At $t_1=0$ equation \eqref{F} gives $E=\frac{20}3Y^3+O(1)$ with $Y=\im t_2$. So $E>0$, and the limiting metric along the locus is $\frac{3}{4Y^2}(1+o(1))\abs{dt_2}^2$. Finally $g_{1\bar1}=\frac{16}{\pi E}\log\frac1{\abs{t_1}}+O(1)$ while $g_{1\bar2}$ stays bounded, so the metric is positive definite near the locus. This is (C3).
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{iia}]
-Let $p_\infty$ be the point $(q_1,q_2)=(1,0)$ and let $Y=\im t_2$. By \eqref{F}, $E=\frac{20}3Y^3+16\,\im t_1\,Y^2+O(1)$. Differentiating $-\log E$ gives, uniformly for small $\abs{t_1}$,
-\begin{equation}\label{cross}
- Y^2(g_{i\bar\jmath})=\begin{pmatrix}\frac{36}{25}&\frac35\\[2pt]\frac35&\frac34\end{pmatrix}+\begin{pmatrix}\frac{16Y^2}{\pi E}\log\frac1{\abs{t_1}}&0\\0&0\end{pmatrix}+O(\abs{t_1}+Y^{-1}).
-\end{equation}
-The first matrix has determinant $\frac{18}{25}$ and is positive definite, and the second is nonnegative. So there are constants $c_0,r_0,Y_0>0$ such that on $W=\{0<\abs{t_1}<r_0,\ Y>Y_0\}$ the length element satisfies $ds\ge c_0\abs{d\log Y}$. A path that approaches $p_\infty$ has $Y\to\infty$, so its length is infinite. This is a case of a general theorem of Monnee \cite{mon}.
+Work directly in the chart $(q_1-1,q_2)$ from Lemma~\ref{pre}. For $|t_1|$ small and $Y=\im t_2$ large the norm has leading terms
+\[
+ E=\tfrac{20}3Y^3+16(\im t_1)Y^2+O(1).
+\]
+The logarithmic contribution is $(16/\pi)|t_1|^2\log |t_1|$. After its removal the remaining error has bounded derivatives of order at most two, with derivatives involving $t_2$ exponentially small up to powers of $Y$. This follows by expanding the trilogarithm at $1$ and differentiating the normally convergent regular part. Thus, keeping the full denominator of the unbounded term,
+\[
+ Y^2g=\begin{pmatrix}36/25&3/5\\3/5&3/4\end{pmatrix}
+ +\operatorname{diag}\left(\frac{16Y^2}{\pi E}\log\frac1{|t_1|},0\right)+O(Y^{-1}).
+\]
+The constant matrix is positive definite with determinant $18/25$. The extra term is nonnegative, so $ds\ge c|d\log Y|$ throughout a sufficiently small neighborhood $W$ of the crossing. This gives the stated bound by integration from any compact subset. Every path converging to the crossing eventually stays in $W$. This is also consistent with the local mass estimate of \cite{mon}.
 
-Choose $c_j$ with $t_1=0$ and $c_j\to p_\infty$. By Theorem~\ref{local} and Lemma~\ref{con} choose $p_j,q_j$ so close to $c_j$ that $p_j,q_j\to p_\infty$. On a compact set $K\subset W$ the function $Y$ is bounded, and $Y(p_j),Y(q_j)\to\infty$. This gives the last statement. Points of $\M$ are distinguished by a marking on which the conifold monodromy acts with infinite order, and the two geodesics of Theorem~\ref{local} have the same lift of end points.
+Choose $c_j=(0,iY_j)$ with $Y_j\to\infty$ in $(t_1,t_2)$ coordinates. By Theorem~\ref{local} and Lemma~\ref{con} we can choose both geodesics so close to $c_j$ that they stay inside $W$ and converge to the crossing. The homotopy gives the same lifted endpoints.
 \end{proof}
-
-By Theorem~\ref{local} both geodesics from $p_j$ to $q_j$ can be kept as close to $c_j$ as desired. The whole configuration, and not only its end points, moves to $p_\infty$.
 
 \section{Numerical check}
 
@@ -220,15 +365,20 @@ $Y$ & $L$ & $\theta-\pi$ & starting angle $\alpha$ & length & $\min\lvert t_1\rv
 \end{table}
 
 \begin{remark}
-A corrected asymptotic statement for $\mathcal N=2$ theories in four dimensions must at least exclude neighborhoods of conifold divisors, by Theorem~\ref{local}, and pairs whose separation lies in a factor that stays in the interior, by Theorem~\ref{product}. We do not know whether such a statement holds. Theories with more supersymmetry, where the moduli space is locally symmetric, and the contractibility conjecture are not affected.
+The distinction between the three conclusions matters. Our polarized quintic pairs are globally far from a fixed interior point in the intrinsic Weil--Petersson distance. The flop example above controls paths in its chart. The constant-hypermultiplet construction gives a conclusion on the full space only under the additional global hypothesis of Corollary~\ref{iib}. None of these results requires the two endpoints to separate from each other. Uniqueness for pairs whose mutual distance diverges, or for minimizing segments alone at infinity, is a different question.
 \end{remark}
 
-\paragraph{Prior work.} Positive curvature that diverges at infinite distance, tied to field theory sectors decoupling from gravity, was found in \cite{mmw}. A targeted search on 27 December 2026 found no earlier counterexample to Conjecture~2$'$. It was not exhaustive.
+\paragraph{Related work.} Curvature divergences associated with decoupling limits were studied in \cite{mmw}. For polarized one-parameter degenerations with positive-dimensional essential skeleton, Li and Tosatti \cite{lit} prove sharp diameter bounds of order $\sqrt{|\log |t||}$ in the unscaled class. Our direct lower bound is uniform in a second parameter tending to a node. Proposition~\ref{average} converts it into an intrinsic distance bound without a restriction on the intervening path.
 
-\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the programs, wrote the text and searched the literature. An independent AI review (\href{https://github.com/long-mathematics/swampland-conjectures/issues/32}{issue \#32}) pointed out that an earlier version of Corollary~\ref{iib} assumed the global product without saying so, and that the proof of Lemma~\ref{pre} was incomplete. It suggested the convergence estimate in Lemma~\ref{pre}, equation \eqref{cross} and the wording of Lemma~\ref{stab} used here. No part of the proof has been checked by a human. The paper relies on \cite{long}, which has the same status, for Corollary~\ref{iib} and for equation \eqref{model}.
+\paragraph{Provenance.} Claude (Anthropic) developed the first draft, local construction and numerical programs and contributed corrections after \href{https://github.com/long-mathematics/swampland-conjectures/issues/32}{review \#32}. ChatGPT (OpenAI) independently reviewed the draft, revised the arguments and supplied the global polarized-quintic proof. We use the companion draft \cite{long} for Corollary~\ref{iib} and the planar calculation \eqref{model}. Neither paper has independent human verification.
 
-\begin{thebibliography}{9}\small
-\bibitem{giv} A. Givental, \emph{A mirror theorem for toric complete intersections}, in: Topological field theory, primitive forms and related topics, Progr. Math. \textbf{160} (1998), 141--175, \ax{alg-geom/9701016}.
+\begin{thebibliography}{99}\small
+\bibitem{cc} J. Cheeger and T. H. Colding, \emph{Lower bounds on Ricci curvature and the almost rigidity of warped products}, Ann. of Math. \textbf{144} (1996), 189--237, \DOI{10.2307/2118589}.
+\bibitem{dgms} P. Deligne, P. Griffiths, J. Morgan and D. Sullivan, \emph{Real homotopy theory of K\"ahler manifolds}, Invent. Math. \textbf{29} (1975), 245--274, \DOI{10.1007/BF01389853}.
+\bibitem{giv} A. Givental, \emph{A mirror theorem for toric complete intersections}, in \emph{Topological Field Theory, Primitive Forms and Related Topics}, Progr. Math. \textbf{160} (1998), 141--175, \ax{alg-geom/9701016}.
+\bibitem{lit} Y. Li and V. Tosatti, \emph{Diameter bounds for degenerating Calabi--Yau metrics}, \ax{2006.13068}.
+\bibitem{schmid} W. Schmid, \emph{Variation of Hodge structure: the singularities of the period mapping}, Invent. Math. \textbf{22} (1973), 211--319.
+\bibitem{yau} S.-T. Yau, \emph{On the Ricci curvature of a compact K\"ahler manifold and the complex Monge--Amp\`ere equation, I}, Comm. Pure Appl. Math. \textbf{31} (1978), 339--411.
 \bibitem{gms} B. R. Greene, D. R. Morrison and A. Strominger, \emph{Black hole condensation and the unification of string vacua}, Nucl. Phys. B \textbf{451} (1995), 109--120, \ax{hep-th/9504145}.
 \bibitem{hkty} S. Hosono, A. Klemm, S. Theisen and S.-T. Yau, \emph{Mirror symmetry, mirror map and applications to complete intersection Calabi--Yau spaces}, Nucl. Phys. B \textbf{433} (1995), 501--552, \ax{hep-th/9406055}.
 \bibitem{lr} A.-M. Li and Y. Ruan, \emph{Symplectic surgery and Gromov--Witten invariants of Calabi--Yau 3-folds}, Invent. Math. \textbf{145} (2001), 151--218, \ax{math/9803036}.

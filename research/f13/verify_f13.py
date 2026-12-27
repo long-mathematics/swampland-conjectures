@@ -58,6 +58,23 @@ pos=lambda v:all(x>0 for x in v)
 KA=tensor(2,{(0,0,0):2,(0,0,1):4}); KB=tensor(2,{(0,0,1):3,(0,1,1):7,(1,1,1):14})
 # T_a of (C.40) is half of D^2: D^2=2T
 KC=tensor(3,{(0,1,2):1,(1,1,2):2,(0,2,2):2,(1,2,2):4,(2,2,2):8})
+def fibre_line_chern_number():
+    """Example B. Extract c4 from the symmetric cube with base hyperplane twist."""
+    # Set h=1 in the homogeneous degree-four polynomial and interpolate in x.
+    # The pairs of twisted roots have products (h+3a)(h+3b)
+    # and (h+2a+b)(h+a+2b), where a,b are the Chern roots of the quotient.
+    def value(x):
+        c1, c2 = 2 + x, x*(2+x)
+        return (1+3*c1+9*c2)*((1+c1)**2 + (1+c1)*c1 + c2)
+    # Check a quartic at five points before imposing h^3=0 and x^3=-2 h x^2.
+    coefficients = [105, 406, 429, 180, 27]
+    for x in range(-2, 3):
+        assert value(x) == sum(c*x**j for j, c in enumerate(coefficients))
+    result = sum(c*(-2)**(j-2) for j, c in enumerate(coefficients) if j >= 2)
+    assert result == 177
+    return result
+
+
 def main():
     # C.40 as printed: T1=bc+c^2, T2=ac+2bc+2c^2, T3=ab+b^2+2ac+4bc+4c^2 with D^2=2T
     for t in ((1,2,3),(4,1,5)):
@@ -88,5 +105,6 @@ def main():
             if (q1,q2)==(0,0): continue
             y=Q(21*q1,7); x=(Q(21*q2)-14*y)/3; assert x.denominator==y.denominator==1 and x>=0 and y>=0
     print('B: 21 q is a sum of the classes D1^2=(0,3) and D2^2=(7,14) for every integral q in the closed dual cone')
+    print('B: top Chern number for fibre lines =', fibre_line_chern_number())
     print('all checks passed')
 main()

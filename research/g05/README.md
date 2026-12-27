@@ -2,31 +2,33 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/semisimple-duality.pdf) · [TeX](../../papers/semisimple-duality.tex) · [Program](verify_g05.py) · [Output](output.txt)
 
-**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the proof. An [independent AI review](https://github.com/long-mathematics/swampland-conjectures/issues/34) found one missing step, the action on the three-form scalars in Proposition 3. It has been added. No human has reviewed the proof.
+**Status.** Revised draft, not submitted. Claude (Anthropic) produced the original argument, program and text. ChatGPT (OpenAI) [reviewed the draft in issue #34](https://github.com/long-mathematics/swampland-conjectures/issues/34#issuecomment-8123925699) and identified the missing argument for the three-form periods in Proposition 3. This version combines [Claude’s parallel revision in PR #42](https://github.com/long-mathematics/swampland-conjectures/pull/42) on the coupling, periods and section classes with ChatGPT’s expanded proofs, checks and physical qualifications. There has been no independent human sign-off.
 
-## What is settled
+## Results
 
-[Delgado et al.](https://arxiv.org/abs/2412.03640v3), section 2.4, propose that the charge lattice of objects of codimension greater than two is a semisimple representation of the duality group. Strings in six dimensions have codimension four.
+[Delgado et al., §2.4](https://arxiv.org/abs/2412.03640v3) propose that the duality group acts semisimply on the complexified charge lattice of objects of codimension greater than two. Strings in six dimensions have codimension four. Their compactifiability condition in Eq. (4.2) is $\operatorname{Vol}(B_D)\ll_\epsilon D^{n+\epsilon}$ for every $\epsilon>0$ in real dimension $n$.
 
-- **Dichotomy (Theorem 1).** With eight supercharges and T tensor multiplets every duality fixes the anomaly vector a, and a·a = 9 − T. For T ≤ 8 the group acting on string charges is finite. For T = 9 and a ≠ 0 the action is semisimple exactly when it is finite. This bounds the full duality group, so unknown dualities cannot restore semisimplicity.
-- **Example (Theorem 2).** F-theory on a general rational elliptic surface has an infinite group. It contains the E₈ lattice of Mordell–Weil translations, realized by closed loops in the tensor moduli space at fixed hypermultiplets. The tensor moduli space has finite volume.
+- **Theorem 1.** An internal duality preserving the tensor pairing and the full Green–Schwarz coupling fixes the anomaly vector a by comparison of the curvature coefficients for every tensor field. Since a·a = 9 − T, the charge image is finite for T ≤ 8. For T = 9 with a ≠ 0, semisimplicity is equivalent to finiteness. A single nonidentity transvection in the image rules out an invariant complement to the fixed null line.
+- **Theorem 2.** On a general rational elliptic surface B the section translations realize the full rank-eight lattice of E₈ transvections. Every larger charge group fixing the canonical class of B still fails semisimplicity. The unit Kähler cone modulo translations has finite hyperbolic volume.
+
+## The flux-free model
+
+Take the Schoen threefold X formed from two general rational elliptic surfaces with section and disjoint sets of singular values. The physical conclusion assumes that the fibration-preserving identifications act as dualities, that continuous fields transform by geometric pullback without extra axion shifts, and that discrete background data are trivial. With those assumptions and the Green–Schwarz invariance above, the example violates the proposed semisimplicity of the full internal duality action on string charges.
+
+In **Proposition 3**, each section translation preserves the Weierstrass coefficients pulled back from the projective line and lifts to X by the identity on the other surface. To check the neutral hypermultiplets, the proof also treats the three-form periods. The lift acts trivially on the cohomology of every fibre of X over the common projective line, including nodal fibres. Proper base change and the Leray filtration imply unipotence on H³(X, ℚ). All of H³ is primitive, so the preserved Hodge metric forces the action to be the identity. This fixes the 40 continuous three-form periods. The chosen complex structure supplies 38 real coordinates. The base volume and the axion obtained by integrating the four-form over B account for the remaining two. See [Bonetti and Grimm, Eq. (4.6) and §5.1](https://arxiv.org/abs/1112.1082).
+
+Riemann–Roch and irreducibility of the fibres realize every numerical section class in the proof of the translation description. In **Proposition 4**, reducing modulo the translation lattice and then using the finite E₈ Weyl group gives a cover by finitely many hyperbolic simplices with two ideal vertices each. The Weyl group is used only for this covering argument.
 
 ## Limits
 
-- The four-dimensional Calabi–Yau vector multiplet case follows from Deligne's theorem and is not in question. An earlier review of this repository had noted that this case was already settled.
-- Finite volume is proved for the tensor factor. The hypermultiplet factor is not examined.
-- For T = 9 with a = 0 (Enriques) there is no obstruction. For T ≥ 10 the argument gives no conclusion.
-
-## Points to check first
-
-1. **Invariance of a.** It uses that a duality preserves the Green–Schwarz coupling a·B tr R². [Kim, Vafa and Xu](https://arxiv.org/abs/2411.19155v3) use the same invariance for the function b₀·J in section 3.2.
-2. **Translations are dualities (Proposition 3).** The Weierstrass coefficients are pulled back from the base of the elliptic fibration, so translation fixes them. It extends to Schoen's threefold as the identity on the other factor. The three-form scalars are fixed because the action on H³ is unipotent and preserves the positive definite Hodge metric.
-3. **Volume (Proposition 4).** The quotient is covered by finitely many copies of Vinberg's simplex, which has two ideal vertices.
+- The volume proof concerns the tensor quotient at fixed neutral hypermultiplet values. Compactifiability of the full moduli space and the implication from that stronger hypothesis remain open here.
+- The argument gives no obstruction when T = 9 and a = 0, or when T ≥ 10.
+- Deligne’s semisimplicity theorem for polarized variations over smooth quasi-projective bases concerns a separate representation.
 
 ## Checks
 
-`verify_g05.py` uses integer and rational arithmetic only. It confirms the affine E₈ relations, eight commuting unipotent isometries with trace ten, their one-dimensional fixed space, the vertex norms of the simplex, and H − V = 12 = 273 − 29T.
+`verify_g05.py` uses integer and rational arithmetic only. Its output was reproduced exactly during the AI review. It confirms the affine E₈ relations, eight commuting unipotent isometries with trace ten, their one-dimensional fixed space, the signed reflection identity $s_{f-r}s_r=t_{-r}$ for each simple root $r$, the vertex norms of the simplex, and H − V = 12 = 273 − 29T.
 
-The matter content of the model agrees with [Morrison, Park and Taylor](https://arxiv.org/abs/1610.06929): eight Abelian vector multiplets and no charged matter.
+The model has eight Abelian vector multiplets and no charged matter, in agreement with [Morrison, Park and Taylor](https://arxiv.org/abs/1610.06929).
 
 Searches on alphaXiv, OpenAlex (36 citing works listed) and the web on 27 December 2026, and of this repository and our earlier discussions, found no earlier statement that semisimplicity fails. They were not exhaustive.

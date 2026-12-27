@@ -1,34 +1,28 @@
 # G09 · Geodesics at infinite distance
 
-27 December 2026 · Christopher D. Long · [PDF](../../papers/infinite-distance-geodesics.pdf) · [TeX](../../papers/infinite-distance-geodesics.tex) · [Curve counts](curve_counts.py) ([output](curve_counts.txt)) · [Two-modulus geodesics](two_moduli.py) ([output](two_moduli.txt))
+27 December 2026 · Christopher D. Long · [PDF](../../papers/infinite-distance-geodesics.pdf) · [TeX](../../papers/infinite-distance-geodesics.tex) · [Review #32](https://github.com/long-mathematics/swampland-conjectures/issues/32#issuecomment-8124107874) · [Revision audit](../review-2026-12-27.md)
 
-**Status.** Draft, not submitted. The argument, programs and text were produced by Claude (Anthropic). No human has independently checked the proof. An [independent AI review](https://github.com/long-mathematics/swampland-conjectures/issues/32) found two gaps in an earlier version. One is repaired and the other is stated as an assumption below. No human has reviewed the proof. The first counterexample uses the [G10 theorem](../g10/README.md), which has the same status.
+**Status.** Revised draft, unsubmitted. Claude (Anthropic) developed the first draft, local construction and numerical programs and contributed the [parallel revision](https://github.com/long-mathematics/swampland-conjectures/pull/42). ChatGPT (OpenAI) reviewed the draft, revised the proofs and supplied the global argument for polarized quintics. Separate AI reviewers checked the new argument. No independent human verification is claimed.
 
-## What is settled
+## Which distance is controlled?
 
-[Raman and Vafa](https://arxiv.org/abs/2405.11611v3), Conjecture 2′: two marked points asymptotically at infinite distance from the interior are joined by at most one geodesic. The draft gives one counterexample that rests on two standard assumptions, and one without these assumptions whose distance estimate is local. It has no counterexample to the global statement that is free of assumptions, so the catalog lists G09 as partial.
+[Raman and Vafa, Conjecture 2′](https://arxiv.org/abs/2405.11611v3) asks for uniqueness of a geodesic when both marked endpoints are asymptotically at infinite distance from the interior. We take this to mean escape from every bounded ball about a fixed interior point. We use geodesic in the Riemannian sense.
 
-1. **Product (Theorem 1).** The mirror quintic pair of G10 is held fixed in the vector factor and moved to infinity in the hypermultiplet factor. This refutes the conjecture if the moduli space is globally a quotient of a product and the hypermultiplet factor has infinite diameter. Supersymmetry gives the product locally. Neither assumption is proved here.
-2. **Vector multiplets only (Theorems 3 and 4).** Nonuniqueness holds near every conifold divisor satisfying (C1)–(C3), with any number of moduli. In type IIA on the complete intersection of bidegrees (1,1) and (1,4) in P¹×P⁴ such a divisor reaches infinite distance.
+**Main theorem.** On the full 101-dimensional complex-structure moduli space of smooth polarized quintic threefolds with its intrinsic Weil–Petersson metric, both endpoints and both entire arcs escape every bounded ball. The geodesics have different initial directions and are homotopic relative to the endpoints. Both lengths tend to zero. This disproves uniqueness in that space, including with distance measured in its metric completion. It leaves open formulations requiring the endpoints to separate from each other, or requiring both arcs to minimize length.
 
-## Limits
+The earlier product argument needed a global hypothesis. Theorem 1 treats an actual metric product. For the mirror quintic, Corollary 2 requires a Lipschitz height on the whole space in addition to the local lift of the [G10 arcs](../g10/README.md). A global quotient by factor-preserving isometries with a hypermultiplet quotient of infinite diameter is sufficient when the indicated local lifts exist. Behavior at weak coupling with spectator fields fixed cannot by itself rule out shorter routes. Theorem 4 on the two-parameter flop bounds paths in a neighborhood of the crossing. A new branch of the physical moduli space could change the path metric. This is why the broader G09 entry remains partial. The paper leaves G08, five-dimensional theories and cases with more supersymmetry unchanged.
 
-- In the second example every path that approaches the limit point has infinite length, and lengths of paths inside a fixed neighborhood tend to infinity. A shorter route through other infinite-distance limits is not excluded. The first example has no such restriction but needs the assumptions above.
-- Someone may read Conjecture 2′ as a statement about vector multiplet spaces alone, or about pairs separated in the direction that goes to infinity. The first example does not address those readings. The second addresses the first of them, with the limit above.
-- Five-dimensional theories have no instanton terms at a flop wall. Nothing is claimed there, or for more than eight supercharges, or about contractibility (G08).
+## Proof checks
 
-## Points to check first
+1. **Local multiplicity, §3.** A linear shear removes the limiting mixed terms. Compare the two geodesic equations with identical initial coordinate velocities. On each rescaled annulus the model vector field has bounded first derivatives, while the error of the two vector fields only needs a first derivative estimate on the metric. A first-exit argument along the model trajectory costs a power of the logarithm over all annuli. Two shooting boxes have no zero on their common face. Both solutions hit the same lifted angle and tangential endpoint in the sheared chart.
+2. **Global control, §4.** The logarithm of the mean distance between two independent volume-distributed points of a polarized Ricci-flat fibre is Lipschitz for the Weil–Petersson metric. Harmonic gauge fixes the volume measure to first order. Almost-everywhere first variation and the segment inequality bound the averaged derivative by the period norm times the diameter. Bishop–Gromov comparison makes mean distance comparable to diameter. This controls paths through other charts.
+3. **The node.** The residue period vanishes simply. The analytic small resolution need not be projective. The projective blowup supplies positivity for its middle cohomology, and the pullback of the hyperplane system detects first-order equisingular deformations. A dimension estimate avoids stabilizers in the chosen pencil.
+4. **Uniformity in the smoothing.** With $L = \log(1/|t|)$, two separated boxes near a coordinate vertex each retain positive probability. The residue mass is comparable to L³ even as the smoothing parameter tends to zero. The regularized logarithm of a coordinate has variance at least cL² and energy at most CL. The resulting diameter bound c√L gives a height of at least ½ log L − C near the selected nodes. The arcs may be chosen separately at each node, so no uniform radius of the conifold chart is needed.
+5. **The flop, §5.** Both logarithmic periods are checked after the change of variables. Effectivity on both sides gives a linear degree bound for the nonexceptional terms, permitting normal convergence after shrinking the second radius. The scaled cubic metric has determinant 18/25 and the singular logarithm adds a nonnegative term.
 
-1. **Stability (Lemma 7).** Errors grow by a constant factor per dyadic annulus. There are only about log(1/η) annuli, so the total factor is a power of 1/η, while the perturbation is exponentially small in 1/η.
-2. **Normal form (Lemma 5).** The mixed metric coefficient has a nonzero limit and must be removed by a linear change of the coordinates along the divisor. Otherwise it is suppressed only by a power of η.
-3. **Sweep bounds (Lemma 6).** The target angle lies between the values at starting angles η⁴ and η², which differ at order η² log(1/η).
-4. **Prepotential at the flop wall (Lemma 8).** Uses invariance of Gromov–Witten invariants under the flop and an ample class on the flop, which bound the degree in J₁ by a multiple of the degree in J₂.
-5. **Distance (Theorem 4).** Uses the explicit leading metric at the crossing.
+## Reproducible checks
 
-## Checks
-
-- Intersection numbers 5, 4, 0 and Euler number −168 were computed separately with computer algebra. `crossing_metric.py` ([output](crossing_metric.txt)) compares the leading metric at the crossing with numerical derivatives.
-- `curve_counts.py` (exact rational arithmetic) gives 16 curves in degree 0, and polynomials in degrees 1 and 2 with sums 2875 and 609250, the quintic numbers.
-- `two_moduli.py` integrates the full two-modulus metric at Im t₂ = 2, 10 and 30. It finds a pair of geodesics with equal end points in each case. The coefficient of the logarithm agrees with 16/(πE). Floating point, not part of the proof.
-
-A search on alphaXiv, OpenAlex and the web on 27 December 2026 found no earlier counterexample. It was not exhaustive.
+- [check_estimates.py](check_estimates.py) uses exact rationals to check the symmetry dimension count, cubic metric and the two logarithmic cancellations through degree ten. The text proves the all-degree statements.
+- [crossing_metric.py](crossing_metric.py) compares the scaled crossing metric with numerical second derivatives at 20 points. The rerun matched the [recorded output](crossing_metric.txt).
+- [curve_counts.py](curve_counts.py) reproduces the degree sums 16, 2875 and 609250 by exact arithmetic. See [output](curve_counts.txt).
+- [two_moduli.py](two_moduli.py) and [output](two_moduli.txt) illustrate two geodesics at each of Y = 2, 10 and 30 with the instanton series truncated after first order in the second variable. The revision audit reproduced the table using an independently evaluated geodesic right-hand side and the original shooting method. These floating-point results are illustrative.

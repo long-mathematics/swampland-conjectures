@@ -1,7 +1,8 @@
 """Checks for F12. Standard library only. Exact where stated, otherwise double precision.
 
 Conventions: vol(D)=D^3, Phi(D)=D^2, so q=Phi(D) has components (1/3) d vol / d t_a.
-Intersection numbers are taken from the published examples named below.
+Intersection numbers are taken from the published examples named below. For a positive
+rescaling of h, the inverse squared radius u rescales with h at the same projective point.
 """
 from fractions import Fraction as Q
 from math import sqrt
@@ -39,7 +40,7 @@ def exampleA():
     # exact: value, Phi and the form D.a.b agree on the flop wall Y=0; the form is nondegenerate there
     w=(Q(1),Q(0)); assert phi(KI,w)==phi(KII,w) and form(KI,w)==form(KII,w)
     f=form(KI,w); assert f[0][0]*f[1][1]-f[0][1]**2==-16
-    # exact: D^2=0 on both walls of the movable cone, so neither is at finite distance
+    # exact: D^2=0 on both outer walls of the movable cone
     assert phi(KI,(0,1))==[0,0] and phi(KII,(4,-1))==[0,0]
     lo=hi=0
     for _ in range(4000):
@@ -55,18 +56,111 @@ def exampleA():
             s=(a+q2[0],b+q2[1]); assert MA(s)**(2/3)>=(MA((a,b))**(2/3)+MA(q2)**(2/3))*(1-1e-12)
     print(f'A: 4000 charges solved, {hi} attractors in phase I and {lo} in phase II; closed form of M, minimum and superadditivity hold')
     # a flow that crosses the flop: h in phase I, q in phase II
-    h=(1.,1.); q=(3.,10.); prev=None
+    h=(1.,1.); q=(3.,10.); prev=None; crossings=[]
     for k in range(4001):
         s=k/4000; H=((1-s)*h[0]+s*q[0],(1-s)*h[1]+s*q[1]); t=inverseA(H)
         assert t[0]>0 and t[0]+4*t[1]>0
-        if prev and prev[1]>0>=t[1]: cross=s
+        if prev and prev[1]>0>=t[1]: crossings.append(s)
         prev=t
-    print(f'A: flow h=(1,1) -> q=(3,10) crosses the flop wall once, at r^2 = {(1-cross)/cross:.3f} (exact value 4)')
+    assert len(crossings)==1
+    cross=crossings[0]
     assert abs((1-cross)/cross-4)<.02
+    assert 1+Q(10,4)==2*(1+Q(3,4))
+    print('A: flow h=(1,1) -> q=(3,10) crosses the flop wall once, at r^2 = 4')
 
 # ---------------------------------------------------------------- example B: a divisorial wall
 # hypersurface with kappa_112=3, kappa_122=7, kappa_222=14 (arXiv:2212.10573, appendix C.2)
 KB=tensor(2,{(0,0,1):3,(0,1,1):7,(1,1,1):14})
+
+def exit_regressions():
+    """Theorem 3(b). Compute the first zero of a defining form in exact arithmetic."""
+    walls_a=((0,1),(4,-1))
+    walls_b=((1,0),(-2,1))
+
+    def ray(h,q,u):
+        return tuple(Q(x)+u*y for x,y in zip(h,q))
+
+    def exit_point(h,q,walls):
+        assert all(dot(h,e)>0 for e in walls)
+        zeros=[-Q(dot(h,e))/dot(q,e) for e in walls if dot(q,e)<0]
+        u=min(zeros)  # u=1/r^2 increases inward
+        assert u>0 and all(1/u>=1/z for z in zeros)
+        assert min(dot(ray(h,q,u/2),e) for e in walls)>0
+        H0=ray(h,q,u)
+        assert min(dot(H0,e) for e in walls)==0
+        assert min(dot(ray(h,q,2*u),e) for e in walls)<0
+        return u,H0
+
+    def ma_squared(H):
+        a,b=H
+        return b*(6*a-b)**2/64 if 2*a>=b else (4*a-b)*(2*a+b)**2/64
+
+    # Unit-volume vacuum, integral charge on the opposite ray. Use 1-2u=t^2.
+    vacuum=(Q(1,2),Q(1,4))
+    assert volA(vacuum)==1
+    h=phiA(vacuum); q=(-3,-2)
+    u0,H0=exit_point(h,q,walls_a)
+    assert u0==Q(1,2) and H0==(0,0) and ma_squared(H0)==0
+    for k in range(1,12):
+        t=Q(1,2**k); H=ray(h,q,(1-t*t)/2)
+        D=tuple(t*x for x in vacuum)
+        assert tuple(phiA(D))==H and volA(D)==t**3
+        assert ma_squared(H)==t**6 and tuple(x/t for x in D)==vacuum
+    print('3(b) apex: q=(-3,-2), r^2=2, H0=0, Y stays at the unit-volume vacuum (exact)')
+
+    # Nonzero exit of zero volume, even with positive central charge.
+    h=(1,1); q=(1,-1)
+    u0,H0=exit_point(h,q,walls_a)
+    assert u0==1 and H0==(2,0) and ma_squared(H0)==0
+    vacuum_ray=(Q(1,2),Q(1,8))
+    assert phiA(vacuum_ray)==list(h) and dot(vacuum_ray,q)>0
+    last=Q(0)
+    for k in range(1,12):
+        t=Q(1,2**k); b=t*t; H=ray(h,q,1-b)
+        D=(t/2,(4-3*b)/(8*t))
+        assert tuple(phiA(D))==H and volA(D)**2==ma_squared(H)
+        # Y_2^6 = D_2^6 / vol(D)^2. Its exact expression grows as b^(-4).
+        sixth=D[1]**6/volA(D)**2
+        assert sixth==(4-3*b)**6/(4096*b**4*(12-7*b)**2) and sixth>last
+        last=sixth
+    # Both forms can have positive roots. The earliest root gives the larger radius.
+    u0,H0=exit_point(h,(-2,-1),walls_a)
+    assert u0==Q(3,7)<1 and H0==(Q(1,7),Q(4,7)) and ma_squared(H0)==0
+    print('3(b) zero-volume nonzero exits: H0=(2,0) with divergent Y, and (1/7,4/7) with two competing roots (exact)')
+
+    # Positive-volume divisorial exit in B: H0=(5/14)*Phi(0,1).
+    h=(1,3); q=(3,4)
+    u0,H0=exit_point(h,q,walls_b)
+    wall=(0,1); scale=Q(5,14)
+    assert u0==Q(1,2) and H0==tuple(scale*x for x in phi(KB,wall))
+    assert scale**3*vol(KB,wall)**2==Q(125,14)>0
+    # A positive-area boundary charge can have an invertible chamber Jacobian:
+    # metric extension alone does not certify an interior limiting scalar.
+    jacobian=[[2*x for x in row] for row in form(KB,wall)]
+    assert jacobian==[[6,14],[14,28]]
+    assert jacobian[0][0]*jacobian[1][1]-jacobian[0][1]*jacobian[1][0]==-28
+    reflect=lambda v:(v[1]-v[0],v[1])
+    assert reflect(H0)==H0 and reflect(q)==(1,4)
+    assert all(dot(reflect(q),e)>0 for e in walls_b)
+    print('3(b) positive-volume exit: H0=(5/2,5), M(H0)^2=125/14, Weyl reflection fixes H0 (exact)')
+    print('3(c) boundary charge (7,14): chamber Jacobian determinant -28 at (0,1) (exact)')
+
+def outside():
+    """PR #42 near-exit checks with the analytic inverse in A and wall class in B."""
+    def normalized(q,u):
+        H=(1+u*q[0],1+u*q[1])
+        m=MA(H)
+        return m,[x/m**(1/3) for x in inverseA(H)]
+
+    _,y0=normalized((-1,-1),0)
+    m,y=normalized((-1,-1),1-1e-9)
+    assert m<1e-12 and close(y,y0,1e-6)
+    m,y=normalized((1,-1),1-1e-9)
+    assert m<1e-3 and max(map(abs,y))>1e3
+    H0=(Q(5,2),Q(5))
+    assert H0[1]==2*H0[0] and tuple(H0[0]*x/7 for x in phi(KB,(0,1)))==H0
+    print('Near first exit: constant scalar for q=-h, growing scalar for q=(1,-1), finite wall in B')
+
 def exampleB():
     # wall t1=0: a divisor E with q.E = q2-2q1 shrinks to a curve; wall t2=0: D^2 is proportional to (0,1)
     p=phi(KB,(Q(0),Q(1))); assert p==[7,14] and p[1]-2*p[0]==0 and phi(KB,(Q(1),Q(0)))==[0,3]
@@ -112,13 +206,4 @@ def exampleC():
         n+=1
     print(f'C: {n} flows from one vacuum stay in the open cone and end at the attractor')
 
-def outside():
-    """Theorem 3(b) in example A with h=(1,1): the three ways to leave the dual cone"""
-    def Y(q,s):
-        H=(1+s*q[0],1+s*q[1]); m=MA(H); return m,[x/m**(1/3) for x in inverseA(H)]
-    m0,y0=Y((-1,-1),0); m,y=Y((-1,-1),1-1e-9); assert m<1e-12 and close(y,y0,1e-6)      # H_0=0: scalar constant
-    m,y=Y((1,-1),1-1e-9); assert m<1e-3 and max(map(abs,y))>1e3                          # H_0=(2,0), M=0: unbounded
-    # example B, h=(1,3), q=(3,4): H_0 is proportional to (1,2)=2*(1/14)(7,14), M(H_0)>0: finite wall t1=0
-    H0=(Q(5,2),Q(5)); assert H0[1]==2*H0[0]; c=H0[0]/7; assert [c*x for x in phi(KB,(Q(0),Q(1)))]==list(H0)
-    print('outside the dual cone: constant scalar for q=-h, unbounded scalar for q=(1,-1), finite wall in example B')
-exampleA(); exampleB(); outside(); exampleC(); print('all checks passed')
+exampleA(); exampleB(); exit_regressions(); outside(); exampleC(); print('all checks passed')

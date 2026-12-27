@@ -18,21 +18,27 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Delgado, van de Heisteeg, Raman, Torres, Vafa and Xu propose that charge lattices in quantum gravity are semisimple representations of the duality group, and relate this to finite volume of the moduli space. We show that this fails for the string charge lattice of six-dimensional $\mathcal N=(1,0)$ supergravity with nine tensor multiplets. Every duality fixes the gravitational anomaly vector $a$, which satisfies $a\cdot a=9-T$. For $T\le8$ the duality group acts through a finite group. For $T=9$ and $a\neq0$ the vector $a$ is null, and the action is semisimple only if it is finite. F-theory on a general rational elliptic surface has an infinite duality group containing the lattice $E_8$ of Mordell--Weil translations, which act unipotently. Its tensor moduli space has finite volume. The duality group is not a lattice in $O(1,9)$ because the moduli space ends at finite distance on walls where E-strings become tensionless.
+Delgado, van de Heisteeg, Raman, Torres, Vafa and Xu propose that duality groups act semisimply on charge lattices in quantum gravity. For string charges in six-dimensional $\mathcal N=(1,0)$ supergravity we find an obstruction. Internal dualities preserving the Green--Schwarz coupling fix the gravitational anomaly vector $a$, with $a^2=9-T$ for $T$ tensor multiplets. Their image is finite for $T\le8$. For $T=9$ and $a\ne0$ the action is semisimple exactly when the image is finite. On a general rational elliptic surface the Mordell--Weil translations act by a lattice of transvections of rank eight. Their lifts to the Schoen threefold act trivially on its third rational cohomology. With the usual flux-free geometric identifications in F-theory these give a counterexample at fixed neutral hypermultiplet scalars. The tensor quotient has finite hyperbolic volume. We leave compactifiability of the full moduli space open.
 \end{abstract}
 
 \section{The proposal and the result}
 
-Let $\Gamma$ be the duality group of a theory of quantum gravity and $\Lambda_k$ the lattice of charges of objects of codimension $k>2$. Delgado et al.\ \cite[\S2.4]{dhrtvx} argue that $\Lambda_k\otimes\C$ is a semisimple representation of $\Gamma$, that is, a direct sum of irreducible ones. They also argue that this follows from compactifiability of the moduli space, meaning that its volume grows no faster than that of Euclidean space \cite[\S4]{dhrtvx}. For vector multiplets of four-dimensional $\mathcal N=2$ theories from Calabi--Yau threefolds the statement holds by Deligne's theorem on polarized variations of Hodge structure. Their examples do not include six-dimensional theories with eight supercharges.
+Let $\Gamma$ be the duality group of a theory of quantum gravity and $\Lambda_k$ the lattice of charges of objects of codimension $k>2$. Delgado et al.\ \cite[\S2.4]{dhrtvx} argue that $\Lambda_k\otimes\C$ is a semisimple representation of $\Gamma$, that is, a direct sum of irreducible ones. They propose a link to compactifiability, expressed for real dimension $n$ by $\operatorname{Vol}(B_D)\ll_\epsilon D^{n+\epsilon}$ for balls of large radius $D$ and every $\epsilon>0$ \cite[Eq.~(4.2)]{dhrtvx}. Their argument in \S4.2 for the Calabi--Yau case uses algebraic compactifiability. In four-dimensional Calabi--Yau examples with a polarized variation of Hodge structure over a smooth quasi-projective base, Deligne's theorem gives semisimplicity of the corresponding monodromy representation \cite{del}. Here we examine the tensor branch of a six-dimensional theory with eight supercharges.
 
-In a six-dimensional $\mathcal N=(1,0)$ supergravity with $T$ tensor multiplets the strings have codimension four. Their charges form a unimodular lattice $\Lambda$ of signature $(1,T)$. The tensor multiplet scalars form a vector $J\in\Lambda\otimes\R$ with $J\cdot J=1$, and the tension of a string of charge $Q$ is proportional to $J\cdot Q$. The Green--Schwarz term contains $a\cdot B\,\mathrm{tr}R^2$ with a vector $a\in\Lambda$. Cancellation of the gravitational anomaly requires
+In six-dimensional $\mathcal N=(1,0)$ supergravity strings have codimension four. Their charges form a unimodular lattice $\Lambda$ of signature $(1,T)$, where $T$ counts tensor multiplets. The tensor scalars give a unit timelike vector $J$ in $\Lambda\otimes\R$. The tension of a BPS string of effective charge $Q$ is proportional to $J\cdot Q$. With tensor potential $\mathcal B$, the Green--Schwarz coupling contains a term proportional to $(a\cdot\mathcal B)\,\mathrm{tr}R^2$, where $a\in\Lambda$. Gravitational anomaly cancellation gives \cite{bg,kvx}
 \begin{equation}\label{anomaly}
  a\cdot a=9-T .
 \end{equation}
-A duality identifies two descriptions of the same theory. It preserves the pairing on $\Lambda$ and the coupling $a\cdot B\,\mathrm{tr}R^2$ for every value of $B$. As the pairing is nondegenerate, it fixes $a$. It cannot act as $-1$ on $a$ because the sign of $a\cdot J$ is fixed. The invariance of $a\cdot J$ under the full duality group is used in the same way in \cite[\S3.2]{kvx}, where $b_0=-a$ in some conventions. We write $\Gamma$ for the image of the duality group in $O(\Lambda)$.
+
+We consider internal dualities acting by integral isometries on the tensors and preserving the full Green--Schwarz coupling, with the spacetime curvature term unchanged. Write $\Gamma\subset O(\Lambda)$ for their image on charges. For $g\in\Gamma$, comparison of the curvature coefficients gives
+\[
+ (g^{-1}a)\cdot\mathcal B=a\cdot g\mathcal B=a\cdot\mathcal B
+ \qquad\text{for every }\mathcal B.
+\]
+Nondegeneracy forces $ga=a$. Equation~\eqref{anomaly} alone gives no such invariance. For comparison, Kim, Vafa and Xu \cite[\S3.2]{kvx} use the invariance of $b'_0\cdot J$ in their reduced theory. Here the argument uses the coefficient in the original theory directly.
 
 \begin{theorem}\label{dich}
-Let $\Gamma\subset O(\Lambda)$ fix $a$.
+Let $\Lambda$ be an integral lattice of signature $(1,T)$, let $a\in\Lambda$ satisfy \eqref{anomaly}, and let $\Gamma\subset O(\Lambda)$ fix $a$.
 \begin{enumerate}
 \item[(a)] If $T\le8$, then $\Gamma$ is finite, and $\Lambda\otimes\C$ is semisimple.
 \item[(b)] If $T=9$ and $a\ne0$, then $\Gamma$ has an abelian unipotent subgroup of finite index and rank at most eight. The representation $\Lambda\otimes\C$ is semisimple if and only if $\Gamma$ is finite.
@@ -40,68 +46,102 @@ Let $\Gamma\subset O(\Lambda)$ fix $a$.
 \end{theorem}
 
 \begin{theorem}\label{main}
-Let $B$ be a general rational elliptic surface. F-theory on $B$ gives a six-dimensional theory with $T=9$ and $a=K_B\neq0$ for which the duality group acts on $\Lambda=H^2(B,\Z)$ through an infinite group. This representation is not semisimple, over $\C$ or over $\R$. The tensor moduli space, divided by the dualities that fix all hypermultiplet scalars, has finite volume.
+Let $B$ and $B'$ be general rational elliptic surfaces with section over $\PP^1$, with disjoint sets of singular values. Put $X=B\times_{\PP^1}B'$. On $\Lambda=H^2(B,\Z)$ every subgroup of $O(\Lambda)$ fixing $K_B$ and containing the section translations of $B$ fails to act semisimply over both $\R$ and $\C$. The quotient of the unit K\"ahler cone of $B$ by these translations has finite hyperbolic volume. The translations lift to automorphisms of $X$ acting trivially on $H^3(X,\Q)$.
 \end{theorem}
 
-So the proposal fails for objects of codimension four, and finite volume of the space on which these dualities act does not imply it. We make no claim about the volume of the hypermultiplet factor. No further dualities can repair this, since Theorem~\ref{dich} constrains the full group.
+\paragraph{Physical interpretation.}
+We use F-theory on $X\to B$ without flux. We assume that fibration-preserving isomorphisms identifying the backgrounds act as dualities, with the ordinary geometric pullback on the continuous fields and no additional shifts of axions. We take trivial discrete background data. Under these hypotheses and the coupling assumption above, Theorem~\ref{main} gives an example with $T=9$ and $a=K_B\ne0$ in which the full internal duality action on string charges violates the proposed semisimplicity. Proposition~\ref{trans} explains why the translations are available at fixed hypermultiplet values. The volume assertion concerns the geometric tensor branch at those values. It does not determine the volume growth of the full moduli space.
 
 \section{Proof of the dichotomy}
 
 \begin{proof}[Proof of Theorem~\ref{dich}]
 (a) By \eqref{anomaly} $a$ is timelike. Its orthogonal complement is negative definite and preserved by $\Gamma$. The group of isometries of $\Lambda$ that fix $a$ embeds in the isometry group of the definite lattice $a^\perp\cap\Lambda$, which is finite. Finite groups act semisimply by Maschke's theorem.
 
-(b) Now $a$ is null. The group $\Gamma$ preserves the filtration $\R a\subset a^\perp\subset\Lambda\otimes\R$. The quotient $a^\perp/\R a$ is negative definite of dimension eight and contains the lattice $(a^\perp\cap\Lambda)/(\R a\cap\Lambda)$, so $\Gamma$ acts on it through a finite group. Let $\Gamma_0$ be the kernel of this action, a normal subgroup of finite index. It acts trivially on $\R a$, on $a^\perp/\R a$, and by duality on $(\Lambda\otimes\R)/a^\perp$. So $\Gamma_0$ consists of unipotent elements. An isometry of this kind is an Eichler transvection
+(b) Now $f=-a$ is null. The negative definite quotient $f^\perp/\R f$ contains the rank-eight lattice $(f^\perp\cap\Lambda)/(\R f\cap\Lambda)$. Thus the kernel $\Gamma_0$ of the action on this quotient has finite index. Choose a real null vector $n$ with $f\cdot n=1$, and identify the quotient with $E_{\R}=\langle f,n\rangle^\perp$. For $g\in\Gamma_0$ the pairings of $gn$ with $f$ and itself give $gn=n+u-\tfrac12 u^2 f$ for some $u\in E_{\R}$. For $x\in E_{\R}$ the difference $gx-x$ lies in $\R f$, and $gx\cdot gn=0$ fixes its coefficient. Consequently $g$ is the Eichler transvection
 \begin{equation}\label{eichler}
- t_u(x)=x+(x\cdot f)\,u-(x\cdot u)\,f-\tfrac12(u\cdot u)(x\cdot f)\,f,\qquad f=-a,\quad u\in a^\perp/\R a,
+ t_u(x)=x+(x\cdot f)\,u-(x\cdot u)\,f-\tfrac12 u^2(x\cdot f)\,f .
 \end{equation}
-and $t_ut_{u'}=t_{u+u'}$. Thus $\Gamma_0$ is a discrete subgroup of $\R^8$.
+We have $t_ut_v=t_{u+v}$ and $(t_u-1)^3=0$. The parameter group is discrete in $\R^8$ since the $t_u$ are integral matrices and depend continuously and injectively on $u$. Hence $\Gamma_0$ is free abelian of rank at most eight.
 
-If $\Gamma$ is finite, the action is semisimple. Suppose that $\Gamma$ is infinite and $\Lambda\otimes\C$ is semisimple. By Clifford's theorem its restriction to the normal subgroup $\Gamma_0$ is semisimple. A unipotent group acts trivially on each irreducible representation, by Kolchin's theorem, so $\Gamma_0$ acts trivially. Then $\Gamma$ is finite, a contradiction.
+If $\Gamma$ is infinite, choose $t_u\in\Gamma_0$ with $u\ne0$. An invariant complement $U$ to the line spanned by $f$ would give an invariant line $U^\perp$. Unipotence forces $t_u$ to fix that line pointwise. Yet every $t_u$-fixed vector $x$ satisfies $x\cdot f=0$, by projecting \eqref{eichler} to $E_{\R}$ or its complexification. Thus $U^\perp\subset f^\perp$ and $f\in U$, a contradiction. This works over either field, extending the pairing bilinearly. Conversely a finite image gives semisimplicity.
 \end{proof}
 
 \section{The rational elliptic surface}
 
-Let $B$ be the blowup of $\PP^2$ at the nine base points of a general pencil of cubics. Then $\Lambda=H^2(B,\Z)$ has basis $\ell,e_1,\dots,e_9$ with form $\mathrm{diag}(1,-1^9)$, and
+Let $B$ be the blowup of $\PP^2$ at the nine base points of a general pencil of cubics. Then $\Lambda=H^2(B,\Z)$ has basis $\ell,e_1,\dots,e_9$ with form $\mathrm{diag}(1,-1,\ldots,-1)$, and
 \[
  f=-K_B=3\ell-\sum e_i,\qquad f\cdot f=0,
 \]
-is the class of the fibre of $\pi\colon B\to\PP^1$. For general $B$ all fibres are irreducible and the group of sections is the lattice $E_8$. The sections are exactly the smooth rational curves with self-intersection $-1$.
+is the class of the fibre of $\pi\colon B\to\PP^1$. All singular fibres are irreducible nodal cubics. Fix the zero section $O=e_9$. The plane spanned by $O,f$ is unimodular. Its integral orthogonal complement $E$ is negative definite, with basis
+\[
+ \alpha_0=\ell-e_1-e_2-e_3,\qquad
+ \alpha_i=e_i-e_{i+1}\quad (1\le i\le7).
+\]
+Indeed the negative Gram matrix is the $E_8$ Cartan matrix of determinant one. Thus $E=E_8(-1)$, and $f^\perp\cap\Lambda=\Z f\oplus E$.
+
+\paragraph{Sections.}
+Every section has square $-1$ by adjunction. Conversely, let $e\in\Lambda$ satisfy $e^2=-1$ and $e\cdot f=1$. On this rational surface we identify $\Lambda$ with the Picard group. Riemann--Roch gives $\chi(\OO(e))=1$, while $(K_B-e)\cdot f=-1$ and nefness of $f$ exclude sections of $\OO(K_B-e)$. By Serre duality $e$ is effective. Its horizontal part has degree one over the base and is a section. Irreducibility of the fibres makes the vertical part numerically $mf$ with $m\ge0$. The square $-1+2m$ forces $m=0$. Each such class has a unique section, since distinct curves have nonnegative intersection.
 
 \paragraph{The theory.} The Weierstrass coefficients are sections of $-4K_B$ and $-6K_B$. Since $-K_B=\pi^*\OO(1)$, they are pulled back from polynomials of degree four and six on $\PP^1$. They define a second rational elliptic surface $B'$, and the total space is Schoen's Calabi--Yau threefold $X=B\times_{\PP^1}B'$ \cite{schoen}. For general choices $X$ is smooth with $h^{1,1}=h^{2,1}=19$. The six-dimensional theory has $T=9$, no non-abelian gauge group, $V=8$ abelian vector multiplets from the sections of $B'$, and $H=h^{2,1}+1=20$ neutral hypermultiplets \cite{mpt}. This satisfies $H-V=12=273-29T$.
 
 \begin{proposition}\label{trans}
-For every section $P$ of $\pi$, fibrewise translation by $P$ is an automorphism $\tau_P$ of $B$ that fixes the Weierstrass coefficients. It gives a duality of the theory that fixes all hypermultiplet scalars and acts on $\Lambda$ by a transvection \eqref{eichler}. These dualities form a group isomorphic to $E_8\cong\Z^8$.
+For each section $P$ of $\pi$, fibrewise translation $\tau_P$ is an automorphism of $B$ fixing the Weierstrass coefficients. The resulting actions on $\Lambda$ are exactly the transvections $t_u$ for $u\in E$. Their lifts to $X$ preserve the chosen complex structure and act trivially on third rational cohomology. Under the geometric assumptions above they give duality loops at fixed continuous neutral hypermultiplet scalars.
 \end{proposition}
 \begin{proof}
-Translation preserves each fibre and the holomorphic one-form along it. So it acts trivially on $\PP^1$ and on the sections of $-nK_B$, which are pulled back from $\PP^1$. Hence $\tau_P$ lifts to an automorphism of $X$ over $\PP^1$ that acts as the identity on the factor $B'$.
+Translation on the generic elliptic curve extends by uniqueness of the relatively minimal regular model over the base, with inverse translation by $-P$. It preserves the invariant differential on the smooth fibres and acts trivially on the base. It therefore fixes the sections of $-mK_B$ pulled back from $\PP^1$, in particular both Weierstrass coefficients. The lift is $\widetilde\tau_P=\tau_P\times\mathrm{id}_{B'}$.
 
-The remaining scalars are the periods of the three-form potential, which take values in the torus $H^3(X,\R)/H^3(X,\Z)$, and the universal ones. We show that $\tau_P$ acts trivially on $H^3(X,\Q)$. Let $p:X\to\PP^1$ be the projection. Translation acts trivially on the cohomology of every fibre of $B\to\PP^1$. This is clear for smooth fibres. On a nodal fibre the group of smooth points is connected, so the translation is isotopic to the identity. Hence $\tau_P$ acts trivially on the sheaves $R^jp_*\Q$, and by the Leray spectral sequence it acts on $H^3(X,\Q)$ by a unipotent map. As $H^1(X)=0$, all of $H^3$ is primitive. An automorphism preserves the cup product and the Hodge decomposition, hence the positive definite Hodge metric on $H^3(X,\R)$ that they define. A unipotent map that preserves a positive definite form is the identity. The volume of $B$ and the axion from the four-form on $B$ are preserved because $\tau_P$ has degree one.
+\emph{String charges.} Restriction to the generic fibre $B_\eta$ identifies $(f^\perp\cap\Lambda)/\Z f$ with $\operatorname{Pic}^0(B_\eta)(\C(\PP^1))$. Indeed a rational point gives the difference of its section and $O$, and a class restricting to zero is represented by a vertical divisor after subtracting a principal divisor. All such vertical classes are multiples of $f$. Translation acts trivially on degree-zero classes. The calculation in Theorem~\ref{dich}, with $n=O+f/2$, now gives $\tau_{P*}=t_u$ for some $u\in E$, the $E$-component of $P-O$. Conversely, for any $u\in E$ the class
+\[
+ e(u)=O+u-\tfrac12 u^2 f
+\]
+is integral because $E$ is even. Its square is $-1$ and $e(u)\cdot f=1$, so it is a section. Translation by it sends $O$ to $e(u)$ and realizes $t_u$. These translations therefore form a copy of the additive lattice $E_8$. For a root $r\in E$ with $r^2=-2$, write $s_r(x)=x+(x\cdot r)r$. The signed reflection formula follows by multiplication,
+\[
+ s_{f-r}s_r(x)=x-(x\cdot f)r+(x\cdot f+x\cdot r)f=t_{-r}(x).
+\]
+The individual root reflections need not be physical dualities.
 
-The compactification with K\"ahler class $J$ on $B$ is therefore identical to the one with class $\tau_{P*}J$. The K\"ahler cone is convex, so a path from $J$ to $\tau_{P*}J$ inside it, at fixed complex structure, is a closed loop in the moduli space with monodromy $\tau_{P*}$ on string charges. The class $f$ is fixed. As all fibres are irreducible, $f^\perp/\Z f$ is the group of degree-zero divisor classes on the generic fibre. A translation acts trivially on it, so $\tau_{P*}$ is a transvection. It is nontrivial for $P\ne0$ since it moves the zero section. The map $P\mapsto\tau_{P*}$ is a homomorphism from the Mordell--Weil group $E_8$.
+\emph{Three-form periods.} Consider $p\colon X\to\PP^1$. On each fibre of $p$ the lift acts by translation on the first factor and trivially on the second. On a smooth first factor the translation is isotopic to the identity by connectedness of the elliptic curve, whether the second factor is smooth or nodal. On an irreducible nodal fibre of $B$ the smooth group $\C^\times$ is path connected and acts on the entire cubic, fixing the node. Thus the same isotopy argument applies there. Proper base change gives the identity on each stalk of $R^q p_*\Q$, hence on the sheaf. The action on the Leray spectral sequence is the identity from $E_2$ onward. It therefore induces the identity on each graded piece of the finite Leray filtration of $H^3(X,\Q)$, so the action on that space is unipotent.
+
+Since $H^1(X,\Q)=0$, Poincar\'e duality gives $H^5(X,\Q)=0$. All of $H^3$ is therefore primitive for any K\"ahler class. The Hodge--Riemann relations give a positive definite Hermitian form on $H^3(X,\C)$ from the middle cup product and the Hodge decomposition alone. A holomorphic automorphism preserves both, even if it moves the K\"ahler class. A unitary unipotent operator is the identity. In particular the lift acts trivially on the continuous period torus $H^3(X,\R)/\operatorname{im} H^3(X,\Z)$.
+
+\emph{Neutral fields and the loop.} In the flux-free geometric description \cite[Eq.~(4.6) and \S5.1]{bg}, the $2h^{2,1}=38$ real complex-structure coordinates are held at the chosen complex structure, and the $b_3=40$ continuous three-form periods in the M-theory description are fixed by the preceding argument. The two remaining real scalars are the base volume and the axion from the four-form integrated over $B$. The former is preserved by the intersection form and the latter by degree one. This accounts for all $80$ real scalars at this background. We use only the specified geometric action on these fields.
+
+For a unit K\"ahler class $J$, join $J$ to $\tau_{P*}J$ by the straight segment in the K\"ahler cone, normalizing each point to square one. This keeps the base volume fixed. The endpoint identification gives a loop in the quotient with charge transformation $t_u$ or its inverse according to orientation.
 \end{proof}
 
-The failure of semisimplicity can be seen directly. The line $\C f$ is invariant. An invariant complement would be a hyperplane $v^\perp$ with $v$ an eigenvector of all $t_u$, hence fixed by them. By \eqref{eichler} the common fixed vectors of the $t_u$ are the multiples of $f$. But $f\in f^\perp$ because $f\cdot f=0$. So there is no complement.
+For this example the common fixed space of the translations is exactly the line spanned by $f$. Indeed, \eqref{eichler} first forces $x\cdot f=0$ and then $x\cdot u=0$ for every $u\in E$. Thus no larger group preserving this line can have an invariant complement to it.
 
 \begin{proposition}\label{vol}
 Let $\mathcal K\subset\mathbb H^9$ be the set of $J$ in the K\"ahler cone of $B$ with $J\cdot J=1$. The quotient of $\mathcal K$ by the translations of Proposition~\ref{trans} has finite volume.
 \end{proposition}
 \begin{proof}
-The tensor moduli space metric is the hyperbolic one on $SO(1,9)/SO(9)$. Put $\alpha_0=\ell-e_1-e_2-e_3$ and $\alpha_i=e_i-e_{i+1}$ for $1\le i\le8$. These are simple roots of the affine Weyl group $W(E_9)$ and $f=\sum m_i\alpha_i$ with positive integers $m_i$. Let
+Use the hyperbolic metric of the tensor scalars on the future unit hyperboloid. Add $\alpha_8=e_8-e_9$ to the roots above and put
 \[
- D=\{J\in\mathbb H^9:\ J\cdot\alpha_i\ge0\ (0\le i\le8),\ J\cdot e_9\ge0\}.
+ D=\{J\in\mathbb H^9\mid J\cdot\alpha_i\ge0\ (0\le i\le8),\quad J\cdot O\ge0\}.
 \]
-Every $J$ in the K\"ahler cone has $J\cdot f>0$, so it is moved by some $w\in W(E_9)$ into the chamber where all $J\cdot\alpha_i\ge0$. The group $W(E_9)$ fixes $K_B$ and permutes the classes $e$ with $e^2=-1$, $e\cdot K_B=-1$. For general $B$ these are exactly the classes of sections. Indeed Riemann--Roch gives $\chi(\OO(e))=1$, and $(K_B-e)\cdot f=-1$ excludes sections of $K_B-e$, so $e$ is effective. As fibres are irreducible, $e$ is a section plus $nf$, and $e^2=-1$ gives $n=0$. So $J\cdot e>0$ for all of them is a condition invariant under $W(E_9)$. Therefore $\mathcal K\subset\bigcup_wwD$. The translations have index $\lvert W(E_8)\rvert$ in $W(E_9)=E_8\rtimes W(E_8)$, so the quotient of $\mathcal K$ is covered by $\lvert W(E_8)\rvert$ copies of $D$.
+We give the covering argument explicitly. Write $J=sn+bf+z$ with $n=O+f/2$, $s=J\cdot f>0$, $z\in E\otimes\R$. Use the Euclidean product $(u,v)=-u\cdot v$ on $E$ and set $y=-z/s$. By \eqref{eichler} a translation sends $y$ to $y-u$. Choose a translate of minimum Euclidean norm. Then act by the finite Weyl group $W(E_8)$ in $E$, fixing $O$ and $f$, to arrange $(y,\alpha_i)\ge0$ for $0\le i\le7$. The norm is still minimal modulo $E$.
 
-The ten linear forms defining $D$ are independent, so $D$ is a simplex. The vertex where all forms but one vanish, scaled so that the remaining form equals $1$, has norm $1,0,2,6,5,4,3,2,1,0$ as the remaining form runs through $\alpha_0,\dots,\alpha_8,e_9$. All vertices lie in the closed future cone. A hyperbolic simplex whose vertices are interior or ideal points has finite volume. In fact $D$ is Vinberg's fundamental simplex for the full reflection group of $\Lambda$ \cite{vin}.
+Now $\theta=f-\alpha_8$ belongs to $E$ and $(\theta,\theta)=2$. Comparison with $y-\theta$ yields $(y,\theta)\le1$. Thus for the transformed class $J'$ we have
+\[
+ J'\cdot\alpha_i=s(y,\alpha_i)\ge0\quad(0\le i\le7),\qquad
+ J'\cdot\alpha_8=s(1-(y,\theta))\ge0 .
+\]
+Also $J'\cdot O>0$, since the translation preserves the K\"ahler cone and the finite Weyl group fixes $O$. Therefore every translation orbit in $\mathcal K$ meets $\bigcup_{w\in W(E_8)}wD$. The finite Weyl group serves only to construct this cover. It need not act by physical dualities.
+
+The ten wall normals are independent since $\alpha_0,\ldots,\alpha_7$ span $E$, $f=\alpha_8+\theta$ and $O\cdot f=1$. In the dual basis, with the surviving wall pairing normalized to one, solving the ten linear systems in order $\alpha_0,\ldots,\alpha_8,O$ gives squared norms
+\[
+ 1,\ 0,\ 2,\ 6,\ 5,\ 4,\ 3,\ 2,\ 1,\ 0 .
+\]
+All ten vectors have positive $\ell$-coefficient. Hence $D$ is a hyperbolic simplex with eight interior and two ideal vertices, of finite volume. For example, placing an ideal vertex at infinity in upper half-space, the incident faces bound a Euclidean simplex on each sufficiently high horosphere and the tail integral is a constant times $\int_A^\infty h^{-9}\,dh$. Intersecting the finitely many copies of $D$ with $\mathcal K$ and projecting to the translation quotient proves the volume bound.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{main}]
-By Proposition~\ref{trans} the group $\Gamma$ is infinite. It fixes $a=K_B\neq0$ and $T=9$, so Theorem~\ref{dich}(b) applies. The argument over $\R$ is the same. Finite volume is Proposition~\ref{vol}.
+Proposition~\ref{trans} gives the action on $H^3$ and an infinite translation subgroup of the charge image. As $K_B^2=0$ and $K_B\ne0$, Theorem~\ref{dich}(b) excludes semisimplicity for any such group fixing $K_B$. Proposition~\ref{vol} gives finite volume.
 \end{proof}
 
 \section{Why finite volume does not help}
 
-The simplex $D$ has two ideal vertices, $f$ and $\ell-e_1$. They are the two kinds of infinite distance limit.
+The simplex $D$ has two ideal vertices, $f$ and $\ell-e_1$. The corresponding null charges illustrate two types of infinite-distance limit.
 \begin{center}
 \begin{tabular}{lcl}\toprule
 null charge & $-K_B\cdot Q$ & string that becomes light \cite{kvx}\\\midrule
@@ -109,32 +149,33 @@ $f=3\ell-\sum e_i$ & $0$ & critical type II string\\
 $\ell-e_1$ & $2$ & critical heterotic string\\\bottomrule
 \end{tabular}
 \end{center}
-All dualities fix the first. In the direction of the second, what closes off the moduli space is not a duality but the walls $J\cdot e=0$, at finite distance, where an E-string becomes tensionless. The reflection in $e_9$ generates, together with $W(E_9)$, a lattice in $O(1,9)$ that acts irreducibly. It is not a duality, since it does not fix $K_B$. The moduli space ends at its mirror.
+Every duality under consideration fixes $f$. A section wall $J\cdot e=0$ can be reached at finite distance, where an E-string becomes tensionless. For example, pull back an ample class after contracting $e$, then normalize it. Its square is positive, and it lies on that wall in the closure of the unit K\"ahler cone. The reflection in $e$ sends $f$ to $f+2e$, so it cannot belong to the duality group fixing $f$.
 
-This is what separates the example from the one that motivates the proposal. The group generated by $\tau\mapsto\tau+1$ on the upper half-plane is also unipotent, and is excluded in \cite{dhrtvx} because its quotient has infinite volume near $\operatorname{Im}\tau=0$. A boundary at finite distance can remove such a region without enlarging the duality group. An argument from compactifiability to semisimplicity must therefore assume that the moduli space has no such boundary. For complex structure moduli this is supplied by quasi-projectivity and Hodge theory.
+The translations alone on the entire hyperboloid would have infinite covolume, just as the quotient of the upper half-plane by $\tau\mapsto\tau+1$ has infinite volume near $\operatorname{Im}\tau=0$ in \cite{dhrtvx}. In horospherical coordinates the fundamental region for the translations on $\mathbb H^9$ has a bounded Euclidean base of positive volume and height integral $\int_0^\infty h^{-9}\,dh$. The section walls cut down the allowed region. Thus finite volume of the tensor quotient can coexist with failure of semisimplicity. This example alone does not decide the implication from compactifiability of the \emph{full} moduli space.
 
-The physical statement paired with semisimplicity in \cite[\S2.4]{dhrtvx} fails as well. The orbit of the charge $e_9$ of an E-string spans $\Lambda\otimes\R$, which contains $f$, but the orbit of $f$ is $\{f\}$. Nor do traces see the duality: each $t_u$ has the trace of the identity.
+The orbit asymmetry discussed in \cite[\S2.4]{dhrtvx} is visible directly. For every $u\in E$, the orbit of $O$ contains $e(u)$ and $e(-u)$. Their difference is $2u$ and their sum minus $2O$ is $-u^2f$. Hence the orbit spans $\Lambda\otimes\R$, whereas $f$ is fixed. Each transvection has trace ten.
 
 \begin{remark}
-(i) If $T=9$ and $a=0$, as for F-theory on an Enriques surface, there is no invariant vector to obstruct semisimplicity. The automorphism group of a general Enriques surface has finite index in the isometry group of the lattice $U\oplus E_8(-1)$ \cite{bp}, and it acts irreducibly.
+(i) If $T=9$ and $a=0$, as for F-theory on an Enriques surface, this obstruction is absent. The automorphism group of a general Enriques surface has finite index in the isometry group of the lattice $U\oplus E_8(-1)$ \cite{bp}, and it acts irreducibly.
 (ii) For $T\ge10$ the vector $a$ is spacelike and splits off, and the argument gives no conclusion.
-(iii) After compactification on a torus the vector multiplet charges of the resulting four-dimensional theory carry a polarized variation of Hodge structure, and the monodromy representation is semisimple. The obstruction concerns the six-dimensional duality group.
+(iii) Deligne's semisimplicity theorem for polarized variations over smooth quasi-projective bases concerns a different representation. The six-dimensional tensor argument leaves those cases unchanged.
 \end{remark}
 
-\paragraph{Checks.} The program \texttt{verify\_g05.py} confirms in exact arithmetic the affine $E_8$ relations, that the eight generating transvections are commuting isometries with $(t-1)^3=0\ne(t-1)^2$ and trace ten, that their common fixed space is spanned by $f$, and the vertices of $D$.
+\paragraph{Checks.} The program \texttt{verify\_g05.py} checks the affine $E_8$ relations, the signed identity $s_{f-r}s_r=t_{-r}$ for the eight simple roots of $E$, and the vertices of $D$ in exact arithmetic. It verifies that the generating transvections are commuting isometries with $(t-1)^3=0\ne(t-1)^2$ and trace ten, and that their common fixed space is spanned by $f$.
 
 \paragraph{Prior work.} The infinite automorphism group and the K\"ahler cone of Schoen's threefolds are treated in \cite{gm}. The physics of the tensor moduli space, its walls and its null charges is taken from \cite{kvx}, and infinitely many E-string generators at $T=9$ are noted in \cite{hkx}. A targeted search on 27 December 2026 found no earlier statement that semisimplicity fails. It was not exhaustive.
 
-\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. An independent AI review (\href{https://github.com/long-mathematics/swampland-conjectures/issues/34}{issue \#34}) pointed out that Proposition~\ref{trans} needs the action on the three-form periods. That argument and the one identifying the section classes are included here. No part of the proof has been checked by a human.
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the original argument and program, wrote the first draft and searched the literature. ChatGPT (OpenAI) independently reviewed the draft in \href{https://github.com/long-mathematics/swampland-conjectures/issues/34#issuecomment-8123925699}{issue~34}, identifying the missing argument for the three-form periods in Proposition~\ref{trans}. Claude and ChatGPT prepared parallel revisions. This version combines Claude's \href{https://github.com/long-mathematics/swampland-conjectures/pull/42}{revision} on the coupling, periods and section classes with ChatGPT's expanded proofs, checks and physical qualifications. No independent human verification is claimed.
 
 \begin{thebibliography}{99}\small
+\bibitem{bg} F. Bonetti and T. W. Grimm, \emph{Six-dimensional $(1,0)$ effective action of F-theory via M-theory on Calabi--Yau threefolds}, J. High Energy Phys. \textbf{05} (2012), 019, \ax{1112.1082}.
 \bibitem{bp} W. Barth and C. Peters, \emph{Automorphisms of Enriques surfaces}, Invent. Math. \textbf{73} (1983), 383--411. \DOI{10.1007/BF01388435}.
+\bibitem{del} P. Deligne, \emph{Th\'eorie de Hodge II}, Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{40} (1971), 5--57. \DOI{10.1007/BF02684692}.
 \bibitem{dhrtvx} M. Delgado, D. van de Heisteeg, S. Raman, E. Torres, C. Vafa and K. Xu, \emph{Finiteness and the emergence of dualities}, SciPost Phys. \textbf{19} (2025), 047, \ax{2412.03640v3}.
 \bibitem{gm} A. Grassi and D. R. Morrison, \emph{Automorphisms and the K\"ahler cone of certain Calabi--Yau manifolds}, Duke Math. J. \textbf{71} (1993), 831--838, \ax{alg-geom/9212004}.
 \bibitem{hkx} Y. Hamada, H.-C. Kim and K. Xu, \emph{Reconstructing BPS string charge cone in 6d $\mathcal N=(1,0)$ supergravity}, preprint (2026), \ax{2610.10711v2}.
 \bibitem{kvx} H.-C. Kim, C. Vafa and K. Xu, \emph{Finite landscape of 6d $\mathcal N=(1,0)$ supergravity}, SciPost Phys. \textbf{20} (2026), 016, \ax{2411.19155v3}.
 \bibitem{mpt} D. R. Morrison, D. S. Park and W. Taylor, \emph{Non-Higgsable abelian gauge symmetry and F-theory on fiber products of rational elliptic surfaces}, Adv. Theor. Math. Phys. \textbf{22} (2018), 177--245, \ax{1610.06929}.
 \bibitem{schoen} C. Schoen, \emph{On fiber products of rational elliptic surfaces with section}, Math. Z. \textbf{197} (1988), 177--199. \DOI{10.1007/BF01215188}.
-\bibitem{vin} \`E. B. Vinberg, \emph{On groups of unit elements of certain quadratic forms}, Math. USSR Sb. \textbf{16} (1972), 17--35.
 \end{thebibliography}
 \end{document}
