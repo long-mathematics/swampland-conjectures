@@ -4,6 +4,8 @@
 
 **Result.** The proposed strong-coupling Higgs branch passes the principal-pole boundary test that fails on the weak tensor branch. In the model there is a real, translation-invariant Nahm vacuum preserving $SU(9)$. The transverse spectrum has precisely two fundamentals and one antisymmetric hypermultiplet. Both signs of the required order-three winding have finite boundary sigma-model energy. A filling preserving the local $SU(9)$ has to reach a **singular** Higgs-branch stratum. This last qualification matters for the existence of a physical endpoint.
 
+**Follow-up.** The [nonlinear slab calculation](W17-CORE.md) now includes an interior Dirac source and the wall current. The [charged filling](W17-CHARGED-CORE.md) avoids the singular target if local SU(9) is allowed to break in the core. The [tensor probe](W17-TENSOR-PROBE.md) tests the separate three-primary source. The assumption that this reduced model describes the compact wall remains open.
+
 ## 1. Which completion is being tested?
 
 The six occupied sites of the Reece–Rudelius (RR) Wilson generator have local algebra $\mathfrak{su}(9)$ at wall one and $\mathfrak e_8$ at wall two. See the [lattice and endpoint calculation](W17-DEFECT.md) for the choice of columns, signs and global-form test. Work separately at one site. Make the following physical assumptions.
@@ -94,17 +96,17 @@ In these conventions $p_1(N)=-2C$, $p_2(N)=C^2$, $I_4=(p-2C)/4$ and $J_4=(3-1/3)
 
 - At $Q=4/3$ use $\langle w,w\rangle=8$. Nonzero positive-root values $1,2,3$ have multiplicities $56,28,8$, so $\langle w,\rho\rangle=68$. The result agrees identically with the tensor-branch calculation above using $L=\mathbf9+\mathbf3_{\rm plane}$ and zero external nine-block field, **before** locking R to the pole. In particular the terms containing $h$ are $3h^2/16-3hp/16-3hr^2/2$.
 - At $Q=-4/3$ use zero gauge number, trivial holonomy and $w=0$. This evaluates the **polynomial continuation** to $N_3=-3$. We do not posit a negative-rank SCFT or assume a proof of the inflow formula for a singular pole. The result is
-$
+$$
  I_0=5A_8+\frac3{16}h^2-\frac3{16}hp+\frac52hr^2+
                   \frac9{16}pr^2+\frac78r^4.
-$
+$$
 
 At the pole $h=8r^2$. Thus
 
-$
+$$
  I_0\big|_{\rm pole}=5A_8-\frac{45}{48}pr^2+\frac{789}{24}r^4
                    =K\big((\chi_4+\chi_6)/2\big). \tag{2}
-$
+$$
 
 This is independently the character of the **framed pole interval**. Its complex data are the group and the two-dimensional principal slice. For each principal spin $j=1,2$ in the adjoint the group tangent has shifted grades $-2j,-2j+2,\ldots,2j$, and the lowest-weight slice entry has grade $2+2j$. Subtracting one for the fermion gives the character of dimension $2j+2$. Even the purely gravitational dimension five distinguishes this choice among bare poles: the $[2,1]$ and $[1,1,1]$ intervals have quaternionic dimensions six and eight, from half the sum of eight and their centralizer dimensions. Extra sectors could change this comparison.
 
