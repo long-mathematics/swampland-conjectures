@@ -7,4 +7,5 @@
 3. twelve points near psi*: period point in D, projected point not in D; on the first sheet both are in D
    exact example with F^3 = (1,1,1,0): in D, projection not in D
 4. |phi| = 0.6 on tangent vectors, |i_phi alpha|/|alpha| = 1.0392 on (3,0)-forms
+5. quintic: a0 = 0 at psi = (0.3647464041146211 - 0.08713650615253933j)  winding number 1.0
 all checks passed
