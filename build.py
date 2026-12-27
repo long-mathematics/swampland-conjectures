@@ -75,7 +75,7 @@ register=[' · '.join(f'[{a}](#area-{k.lower()})' for a,k in zip(sections,counts
     '', 'The three scores in each row give **importance / research fit / approachability**, each out of 10. A 10 for importance means a breakthrough. Approachability rates a first check. Click a title for its source, or see the [full catalog](CATALOG.md) for all references.']
 primary={
     'S01':'1810.05338v2', 'S04':'1810.05338v2', 'W06':'2201.08380v2',
-    'F01':'2112.06995v3', 'F10':'2010.09769v2', 'F12':'2108.08309v1', 'F15':'2009.12650v2',
+    'F01':'2112.06995v3', 'F10':'2010.09769v2', 'F12':'2108.08309v1', 'F13':'2108.08309v1', 'F15':'2009.12650v2',
     'G05':'2412.03640v3', 'G09':'2405.11611v3', 'G10':'2405.11611v3', 'G18':'2210.10057v2', 'A01':'1906.05225v2', 'C03':'1810.05506v2',
 }
 for area,k in zip(sections,counts):
@@ -104,6 +104,8 @@ for area,k in zip(sections,counts):
             desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) · [Six terms and minimum charge](research/referee-f06.md)'
         if ident=='F07':
             desc+=' [Non-isolation theorem](papers/fermat-curve.pdf)'
+        if ident=='F13':
+            desc+=' [Proof](papers/curve-towers.pdf) · [Audit and checks](research/f13/README.md)'
         if ident=='F12':
             desc+=' [Proof](papers/black-hole-cone.pdf) · [Audit and checks](research/f12/README.md)'
         if ident=='G05':

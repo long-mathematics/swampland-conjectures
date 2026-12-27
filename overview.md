@@ -121,7 +121,15 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 
 [Alim, Heidenreich and Rudelius](https://arxiv.org/abs/2108.08309v1) argued that the charges of BPS black holes in M-theory on a Calabi–Yau threefold fill the dual of the effective divisor cone. [Gendler et al.](https://arxiv.org/abs/2212.10573v2) noted that a mathematical proof would be interesting. The geometric core is a theorem of [Lehmann and Xiao](https://arxiv.org/abs/1607.05337) on movable curve classes. The note gives a short proof for threefolds and shows that $D\mapsto D^2$ is a $C^1$ diffeomorphism between the interiors of the extended Kähler cone and the dual cone.
 
-From every vacuum, a charge has a static spherical BPS flow that stays inside the moduli space and ends on a horizon of positive area if and only if it lies in the interior of the dual cone. The flow crosses finitely many flops and never meets a wall where a divisor shrinks. At walls with $SU(2)$ enhancement, Weyl reflections can give further black-hole charges outside the cone. The existence of BPS particles for these charges (F13 and F14) remains open. External review is pending.
+From every vacuum, a charge has a static spherical BPS flow that stays inside the moduli space and ends on a horizon of positive area if and only if it lies in the interior of the dual cone. The flow crosses finitely many flops and never meets a wall where a divisor shrinks. At walls with $SU(2)$ enhancement, Weyl reflections can give further black-hole charges outside the cone. External review is pending.
+
+### Holomorphic curves in black-hole charge directions
+
+**F13 · Proved here (draft). F14 · Partial.** [PDF](papers/curve-towers.pdf) · [TeX](papers/curve-towers.tex) · [Audit](research/f13/README.md) · [Exact checks](research/f13/verify_f13.py) · [Catalog entries F13](#f13) and [F14](#f14)
+
+[Alim, Heidenreich and Rudelius](https://arxiv.org/abs/2108.08309v1) conjecture that each integral class $q$ in the dual of the effective cone has a multiple that contains a holomorphic curve, and that one multiple works for all $q$. The note proves the first statement for every $q$ in the interior, which by F12 are the charges of regular BPS black holes. All multiples of some $Nq$ are classes of smooth connected curves. They are intersections of two divisors whose rational classes $A$ and $B$ solve $A\cdot B=q$.
+
+One multiple works for all charges in any closed cone inside the interior, and in the whole dual cone if the threefold is a Mori dream space. The general case near the boundary is open. The results concern curves. They do not show that a Gopakumar–Vafa invariant is nonzero or that a quantum BPS state exists. The proof relies on the F12 draft. External review is pending.
 
 ### Duality actions on charge lattices
 

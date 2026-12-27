@@ -121,7 +121,15 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 
 [Alim, Heidenreich and Rudelius](https://arxiv.org/abs/2108.08309v1) argued that the charges of BPS black holes in M-theory on a Calabi–Yau threefold fill the dual of the effective divisor cone. [Gendler et al.](https://arxiv.org/abs/2212.10573v2) noted that a mathematical proof would be interesting. The geometric core is a theorem of [Lehmann and Xiao](https://arxiv.org/abs/1607.05337) on movable curve classes. The note gives a short proof for threefolds and shows that $D\mapsto D^2$ is a $C^1$ diffeomorphism between the interiors of the extended Kähler cone and the dual cone.
 
-From every vacuum, a charge has a static spherical BPS flow that stays inside the moduli space and ends on a horizon of positive area if and only if it lies in the interior of the dual cone. The flow crosses finitely many flops and never meets a wall where a divisor shrinks. At walls with $SU(2)$ enhancement, Weyl reflections can give further black-hole charges outside the cone. The existence of BPS particles for these charges (F13 and F14) remains open. External review is pending.
+From every vacuum, a charge has a static spherical BPS flow that stays inside the moduli space and ends on a horizon of positive area if and only if it lies in the interior of the dual cone. The flow crosses finitely many flops and never meets a wall where a divisor shrinks. At walls with $SU(2)$ enhancement, Weyl reflections can give further black-hole charges outside the cone. External review is pending.
+
+### Holomorphic curves in black-hole charge directions
+
+**F13 · Proved here (draft). F14 · Partial.** [PDF](papers/curve-towers.pdf) · [TeX](papers/curve-towers.tex) · [Audit](research/f13/README.md) · [Exact checks](research/f13/verify_f13.py) · [Catalog entries F13](#f13) and [F14](#f14)
+
+[Alim, Heidenreich and Rudelius](https://arxiv.org/abs/2108.08309v1) conjecture that each integral class $q$ in the dual of the effective cone has a multiple that contains a holomorphic curve, and that one multiple works for all $q$. The note proves the first statement for every $q$ in the interior, which by F12 are the charges of regular BPS black holes. All multiples of some $Nq$ are classes of smooth connected curves. They are intersections of two divisors whose rational classes $A$ and $B$ solve $A\cdot B=q$.
+
+One multiple works for all charges in any closed cone inside the interior, and in the whole dual cone if the threefold is a Mori dream space. The general case near the boundary is open. The results concern curves. They do not show that a Gopakumar–Vafa invariant is nonzero or that a quantum BPS state exists. The proof relies on the F12 draft. External review is pending.
 
 ### Duality actions on charge lattices
 
@@ -347,12 +355,12 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 69 |
+| Unsolved | 67 |
 | Debated | 37 |
-| Partial | 36 |
+| Partial | 37 |
 | Disproved | 6 |
 | Disproved here (draft) | 7 |
-| Proved here (draft) | 1 |
+| Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -513,8 +521,8 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="f10"></a>F10 | [Finiteness of Calabi–Yau threefold types](https://arxiv.org/abs/2010.09769v2) | **Partial** | 10/9/4 | Are there only finitely many deformation types of smooth projective Calabi–Yau threefolds in the chosen strict class? *Boundedness up to codimension one is known in elliptic settings with section and bounded index.* |
 | <a name="f11"></a>F11 | [Morrison–Kawamata cone conjecture](https://arxiv.org/abs/2212.10573v2) | **Unsolved** | 9/10/6 | Does the appropriate automorphism or birational group admit a rational polyhedral fundamental domain on the effective nef or movable cone? |
 | <a name="f12"></a>F12 | [BPS black-hole cone](https://arxiv.org/abs/2108.08309v1) | **Proved here (draft)** | 9/10/6 | In 5D M-theory on a Calabi–Yau threefold, do BPS black-hole directions fill the dual of the effective divisor cone? Yes, in its interior. From every vacuum a charge has a static spherical BPS flow that stays in the moduli space and ends on a regular horizon exactly when it lies in the interior of the dual cone. The geometric core is a theorem of Lehmann and Xiao. Weyl reflections at SU(2) walls can add further charges. [Proof](papers/black-hole-cone.pdf) · [Audit and checks](research/f12/README.md) |
-| <a name="f13"></a>F13 | [Holomorphic curve towers](https://arxiv.org/abs/2212.10573v2) | **Unsolved** | 9/10/7 | Along each eligible rational BPS ray, are there single-particle curve states at infinitely many multiples? |
-| <a name="f14"></a>F14 | [Finite-index curve support](https://arxiv.org/abs/2108.08309v1) | **Unsolved** | 9/10/6 | Can one choose one finite index working across all eligible directions for the BPS particle condition? |
+| <a name="f13"></a>F13 | [Holomorphic curve towers](https://arxiv.org/abs/2108.08309v1) | **Proved here (draft)** | 9/10/7 | Does each rational ray of BPS black-hole charges contain holomorphic curves in infinitely many multiples? Yes. For every integral charge q in the interior of the dual of the effective cone, all multiples of some Nq are classes of smooth connected curves. This is the curve form of the tower conjecture of Alim, Heidenreich and Rudelius for charges of regular black holes. Quantum BPS states and nonzero indices are not established, and boundary charges stay open unless the threefold is a Mori dream space. [Proof](papers/curve-towers.pdf) · [Audit and checks](research/f13/README.md) |
+| <a name="f14"></a>F14 | [Finite-index curve support](https://arxiv.org/abs/2108.08309v1) | **Partial** | 9/10/6 | Can one choose one finite index k such that kq contains a holomorphic curve for every charge q in the dual of the effective cone? *Proved here for Mori dream spaces, and for all Calabi–Yau threefolds on closed cones inside the interior, with connected curves (draft). The general case near the boundary is open. Nonzero BPS indices are not established. [Proof](papers/curve-towers.pdf)* |
 | <a name="f15"></a>F15 | [Moore attractor arithmeticity](https://arxiv.org/abs/2009.12650v2) | **Partial** | 9/10/5 | Which Calabi–Yau attractors admit a number-field model? Shimura cases and conditional higher-dimensional counterexamples constrain a blanket claim. *Some Shimura cases give CM points. The cited negative result assumes Zilber–Pink.* |
 | <a name="f16"></a>F16 | [Special coordinates at attractors](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Unsolved** | 9/10/6 | When do normalized period coordinates at an attractor have algebraic values? |
 | <a name="f17"></a>F17 | [Rank-two attractor counting and finiteness](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Partial** | 9/10/6 | When are rank-two points finite outside special subfamilies without fixing the charge discriminant? Our draft counts them: O(X^ε) points of discriminant at most X at level three outside special subvarieties, in particular on every one-parameter family with full symplectic monodromy. *Our draft proves the subpolynomial count unconditionally. The symmetric cube over Y(3) shows the level hypothesis is needed. Finiteness remains conditional.* [Counting theorem](papers/rank-two-attractors.pdf) |
