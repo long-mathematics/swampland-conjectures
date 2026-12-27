@@ -14,6 +14,8 @@ There is a **single smooth equivariant $E_8$ gauge field** on the Reece–Rudeli
 
 This gives an exit from the concentrated gauge configuration. Whether a physical fivebrane can enter that path, what energy it pays at the transition, and whether some other trapped state exists remain separate questions. In particular, a decreasing path is neither a Yang–Mills flow nor a classification of stationary points.
 
+**Follow-up.** The [gravitating path](W17-CONVERSION.md) incorporates interval modes, wall stress and the scalar of the ten-dimensional reduction. It uses a finite external box and, for the outgoing branch, the gauge sources after complete transfer. The coupled proof does not include the six prescribed interior defects of §4. See [the audit](W17-CONVERSION-AUDIT.md).
+
 ## 1. Geometry and charge
 
 Use the flat product wall $\mathbb R^{3,1}\times\mathbb C_z\times Y$ with $Y=(B\times B_2)/G$, $B=\mathbb C/\mathbb Z[\omega]$, $\omega=e^{2\pi i/3}$, and $G=\mathbb Z/3$ acting with weights $(1,-1)$. Measure normal lengths in units of the first torus side. Suppress the longitudinal volume and, in the Yang–Mills calculation, divide by

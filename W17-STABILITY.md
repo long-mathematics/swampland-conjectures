@@ -61,6 +61,8 @@ This tests the lowest compact configurations reached from these starts. It does 
 
 ## 4. No trap at string size on the instanton branch
 
+> **Scope correction, 26 December.** The four-dimensional isotropic harmonic cancellation below applies to a massless exchange kernel at first order. [Keeping the interval modes](W17-CONVERSION.md) gives a quadratic size term for two opposite columns at one wall. Even the [zero-mode product energy](W17-COMPENSATOR.md) has a higher-order logarithmic effect. Neither calculation determines the microscopic force at string size. The [core moment criterion](W17-CORE-MOMENTS.md) shows why a fixed-plane contribution can matter.
+
 Classical field theory fails when the instanton size $s$ reaches $\sqrt{\alpha'}$. One can still control the size dependence when the two branes are far apart, $d\gg\sqrt{\alpha'}$, which holds at large radius.
 
 **Proposition 3 (leading order in $1/d$).** Assume that each wrapped brane separately has an exact moduli space, and that distant branes interact through massless exchange. Then near zero size

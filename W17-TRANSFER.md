@@ -4,6 +4,8 @@
 
 **Result.** In a volume-plus-exchange model the leading barrier for the *loss of a wrapped sheet* is the rigid diagonal barrier, even allowing thin spikes, holes, reconnection, boundaries anywhere on wall one and boundaries along the fixed lines. The model puts no thickness bound on paths. Contact itself still has zero infimum barrier. The distinction matters since a point of contact can carry very little projected area.
 
+**Follow-up.** A [backreacted product family](W17-CONVERSION.md) recovers the leading rigid barrier and joins to an outgoing gauge trajectory through common limiting energies. The [flux variation](W17-FLUX-RELAXATION.md) lowers its incoming energy at fixed positions. A lower bound for all relaxed competitors and the cost of the singular transition still require separate inputs.
+
 ## Setting
 
 Normalize the internal lengths to fixed shape. Let $X=(T_1\times T_2)/G$ as in the area note, and take surfaces in $X\times[0,H]$. Write $Z=T_1/G$, $Q=T_2/G$, $Y=Z\times[0,H]$, and $B=\operatorname{area}Q$. Use the product quotient metric and let $\Omega$ be the oriented area form pulled back from $Q$ on its regular part. Let $p$ project to $Y$.

@@ -6,6 +6,8 @@
 
 Use $M=\mathbb R^2_z\times B$ and the field (1) of [the wall note](W17-WALL-SPREADING.md), including its units, $q=q_{\epsilon,\rho}$, $Y_\epsilon$ and $w_*(\rho)=\rho^4/(1+\rho^2)^3$. Let a dot denote $\partial_{\log\rho}$. This note considers the **change** in a real Bianchi equation after removing a fixed vacuum. Absorb the source normalization in a positive coefficient $\lambda$. Suppress gravity, dilaton variations, background cross terms, flux quantization and dynamical response of other sources. In particular this is a ten-dimensional three-form test, with no identification of its kernel with eleven-dimensional interval exchange.
 
+**Follow-up.** The [coupled constraint calculation](W17-BACKREACTION.md) includes gravitational and dilaton response. The [opposite-source test](W17-COMPENSATOR.md) gives a bounded product model at collision when the source tension is included, and a location-dependent force at finite interval depth. The [flux variation](W17-FLUX-RELAXATION.md) prevents interpreting the product energy as a minimum.
+
 ## 1. Eliminate the real three-form
 
 For $dH=q\,dV_M$ the least squared norm per spectator volume is
