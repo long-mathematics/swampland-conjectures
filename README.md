@@ -19,7 +19,8 @@ A research catalog of mathematical and physical conjectures about which low-ener
 | <a name="f17"></a> <a name="f18"></a> **F17/F18 — Rank-two attractors** | Counting and discriminant-descent results under explicit monodromy and Hodge hypotheses. [Counting preprint](https://hexagonmath.org/2612.04034) · [Revised PDF](papers/rank-two-attractors-v2.pdf) · [Revision record](research/hexagon-bibliographies.md) · [Descent preprint](https://hexagonmath.org/2612.04662v1) · [Scope](RESULTS.md#f17) |
 | <a name="f22"></a> **F22 — Hodge tadpole** | Mathematical results for generalized Hodge tadpole bounds; physical Calabi–Yau stabilization is a separate open problem. [Preprint](https://hexagonmath.org/2612.02826v1) · [Scope](RESULTS.md#f22) |
 | <a name="f21"></a> **F21 — Sharp flux complexity** | Polynomial-format bounds in restricted algebraic and modular cases. [Preprint](https://hexagonmath.org/2612.03174v1) · [Scope](RESULTS.md#f21) |
-| <a name="g10"></a> **G10 — Unique shortest paths** | **Counterexample to Raman–Vafa Conjecture 2 (draft).** Near the conifold point of the mirror quintic two marked points can be joined by two geodesics on one sheet, and a smooth geodesic can tie with the path through the conifold point. The asymptotic conjecture and contractibility are unaffected. [Proof](papers/conifold-geodesics.pdf) · [Audit](research/g10/README.md) · [Scope](RESULTS.md#g10) |
+| <a name="g09"></a> **G09 — Geodesics at infinite distance** | **Counterexamples to Raman–Vafa Conjecture 2′ (draft).** The G10 pair moves to infinite distance in the hypermultiplet factor of type IIB on the mirror quintic. A second family stays inside a two-parameter vector multiplet space, along a flop locus at large volume. [Proof](papers/infinite-distance-geodesics.pdf) · [Audit](research/g09/README.md) · [Scope](RESULTS.md#g09) |
+| <a name="g10"></a> **G10 — Unique shortest paths** | **Counterexample to Raman–Vafa Conjecture 2 (draft).** Near the conifold point of the mirror quintic two marked points can be joined by two geodesics on one sheet, and a smooth geodesic can tie with the path through the conifold point. Contractibility is unaffected. [Proof](papers/conifold-geodesics.pdf) · [Audit](research/g10/README.md) · [Scope](RESULTS.md#g10) |
 | <a name="g21"></a> **G21 — Graviphoton periods** | **Proposed counterexample to Cecotti–Vafa.** A simply connected rigid Calabi–Yau threefold with Hodge numbers $(30,0)$ has nonreal $j$ for every possible integral period lattice consistent with the two computed cycles. [G21 III](papers/graviphoton-kummer.pdf) · [Hexagon 2612.08270](https://hexagonmath.org/2612.08270) (submitted) · [Audit and receipt](research/g21-iii-audit.md) · [Verifier](research/g21-iii/). Earlier results include [reality for abelian quotients](https://hexagonmath.org/2612.08092) ([revised PDF](papers/graviphoton-quotients-v2.pdf) · [revision record](research/hexagon-bibliographies.md)), [eight values and a Saito–Yui counterexample](https://hexagonmath.org/2612.08246v1) and [further positive cases](research/g21-extension.md). |
 | <a name="f07"></a> **F07 — Higher-order stabilization** | A smooth Hodge curve through the rank-415 Fermat sextic witness rules out isolation at charge 435/4 for that flux. [Hexagon 2612.08093](https://hexagonmath.org/2612.08093) (submitted) · [Proof](papers/fermat-curve.pdf) · [Audit](research/referee-f07.md) |
 | <a name="f06"></a> **F06 — Sparse flux** | Sharp ratio 17/5 through six terms, 19/6 on exactly six, and minimum positive charge nine at the specified Fermat point. [Calculation](research/six-terms.md) · [Extended audit](research/referee-f06.md) |
@@ -31,11 +32,11 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 72 |
+| Unsolved | 71 |
 | Debated | 37 |
 | Partial | 36 |
 | Disproved | 6 |
-| Disproved here (draft) | 5 |
+| Disproved here (draft) | 6 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -43,6 +44,7 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 
 ## Reproducibility and scope
 
+- Run `python3 research/g09/curve_counts.py` and `python3 research/g09/two_moduli.py` (about ten minutes) for the [G09 checks](research/g09/).
 - Run `python3 research/g10/verify_g10.py` for the [G10 mirror quintic checks](research/g10/).
 - Run `python3 research/g21-iii/verify_g21.py` to reproduce the [G21 III period certificate](research/g21-iii/).
 - Run `python3 build.py` to validate the catalog and regenerate the reading copies.
