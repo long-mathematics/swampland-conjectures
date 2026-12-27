@@ -1,0 +1,132 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Slope of the species scale}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\PP}{\mathbb P}
+\newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
+\DeclareMathOperator{\intr}{int}
+\title{\color{blueink}\bfseries The slope of the species scale in six and five dimensions}
+\author{Christopher D. Long}
+\date{27 December 2026}
+\hypersetup{pdftitle={The slope of the species scale in six and five dimensions},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Van de Heisteeg, Vafa, Wiesner and Wu proposed that the species scale satisfies $\abs{\nabla\Lambda}^2/\Lambda^2\le1/(d-2)$ at every point of moduli space, where $\Lambda$ is read off from protected higher-curvature terms. We compute the left side exactly in six-dimensional supergravity with $T$ tensor multiplets. It is $\frac14\bigl(1-(9-T)/(a\cdot j)^2\bigr)$, where $a$ is the gravitational anomaly vector. So the bound holds for $T\le9$ and fails at every point of the tensor moduli space for $T\ge10$. For the heterotic string on K3 with 24 five-branes the slope squared takes values up to $\frac{25}4$ instead of $\frac14$. In five dimensions the slope is unbounded near walls where a del Pezzo surface of degree different from six shrinks to a point. This happens in the example used to support the bound. The five-dimensional effect comes with light states and can be sensitive to the definition of $\Lambda$. The six-dimensional violation is present everywhere in the moduli space.
+\end{abstract}
+
+\section{Results}
+
+The species scale $\Lambda$ is the scale at which higher-curvature corrections to Einstein gravity become important. Reference \cite{hvw} argued that in Planck units $\abs{\nabla\Lambda}^2/\Lambda^2\le c$ at all points of moduli space, with a constant $c$ of order one. The sharper proposal of \cite{hvww} is that
+\begin{equation}\label{bound}
+ \frac{\abs{\nabla\Lambda}^2}{\Lambda^2}\le\frac1{d-2}
+\end{equation}
+at every point of the moduli space of a consistent theory of gravity. For theories with eight supercharges, \cite{hvww} takes $\Lambda$ from the protected coefficient of $\mathrm{tr}\,R^2$. In six and five dimensions this gives, up to constant factors,
+\begin{equation}\label{def}
+ \Lambda_{(6)}=(-a\cdot j)^{-1/2},\qquad \Lambda_{(5)}=(c_2\cdot t)^{-1/2}.
+\end{equation}
+In six dimensions $j$ is the vector of tensor multiplet scalars. It satisfies $j\cdot j=1$ for the form of signature $(1,T)$ on the string charge lattice. The vector $a$ is fixed by the gravitational anomaly, and
+\begin{equation}\label{anom}
+ a\cdot a=9-T .
+\end{equation}
+In F-theory on a base $B$ we have $a=K_B$ and $j$ is the K\"ahler class of $B$ \cite{kmt}. In five dimensions $t$ is the K\"ahler class of a Calabi--Yau threefold with $t^3$ fixed.
+
+\begin{theorem}\label{six}
+At every point of the tensor moduli space of a six-dimensional supergravity theory with eight supercharges, $T\ge1$ tensor multiplets and $-a\cdot j>0$,
+\[
+ \frac{\abs{\nabla\Lambda_{(6)}}^2}{\Lambda_{(6)}^2}=\frac14\left(1-\frac{9-T}{(a\cdot j)^2}\right).
+\]
+In particular \eqref{bound} is strict at every point if $T\le8$, is an equality at every point if $T=9$, and is violated at every point if $T\ge10$.
+\end{theorem}
+
+Theories with $T\ge10$ are common. The $E_8\times E_8$ heterotic string on K3 with $k\le24$ five-branes has $T=1+k$ \cite{sw,mv}, and F-theory gives values up to $T=193$ \cite{am,mt}. In \cite{hvww} the bound was checked for $T\le8$, on del Pezzo and Hirzebruch bases, and $T=9$ was discussed separately because of its type II string limit. In an emergent heterotic string limit $-a\cdot j\to\infty$, and the slope tends to $\frac12$ from below for $T\le8$ and from above for $T\ge10$.
+
+\begin{proposition}\label{e8}
+For the $E_8\times E_8$ heterotic string on K3 with $24$ five-branes in the interval, $T=25$, the supremum of $\abs{\nabla\Lambda}^2/\Lambda^2$ over the tensor moduli space is $\frac{25}4$. It is approached when both $E_8$ gauge couplings diverge. At the point with all five-branes in the middle of the interval where the two $(-12)$-curves of the F-theory base have the same area as its ruling fibre, the value is $\frac94$.
+\end{proposition}
+
+So the slope exceeds the proposed maximum by factors up to five. The second point is not close to a wall in any special way, since all generators of the Mori cone have comparable area.
+
+\begin{theorem}\label{five}
+Let a wall of the K\"ahler cone of a Calabi--Yau threefold be given by a class $D$ with $D^3>0$ and $c_2\cdot D>0$ that contracts a smooth del Pezzo surface $E$ of degree $k$ to a point. For $t=D-\varepsilon E$ with $\varepsilon\to0^+$,
+\[
+ \frac{\abs{\nabla\Lambda_{(5)}}^2}{\Lambda_{(5)}^2}\ \ge\ \frac{(12-2k)^2\,D^3}{12\,k\,(c_2\cdot D)^2}\,\frac1\varepsilon\,\bigl(1+O(\varepsilon)\bigr).
+\]
+So it is unbounded if $k\ne6$.
+\end{theorem}
+
+The example $X_{(2,86)}$ of \cite[\S5.2.2]{hvww} has such a wall at the end of its second phase, with $E\cong\PP^2$. There $c_2\cdot E=-6$ and the slope squared is asymptotic to $1/(432\,\varepsilon)$. It exceeds $\frac13$ for $\varepsilon<0.00694$. The slope was plotted in \cite{hvww} only in the first phase, where the bound holds.
+
+\section{Proofs}
+
+\begin{proof}[Proof of Theorem~\ref{six}]
+The metric on the hyperboloid $j\cdot j=1$ is $\abs v^2=-v\cdot v$ for $v\cdot j=0$, in the normalization in which an emergent string limit has $\Lambda\sim e^{-\Delta/2}$, where $\Delta$ is the distance \cite{hvww}. The gradient of the function $\log(-a\cdot j)$ is dual to the projection $a_\perp=a-(a\cdot j)j$ of $a$ to the tangent space, divided by $a\cdot j$. Its squared length is
+\[
+ \frac{-a_\perp\cdot a_\perp}{(a\cdot j)^2}=\frac{(a\cdot j)^2-a\cdot a}{(a\cdot j)^2}.
+\]
+By \eqref{def} the slope squared of $\Lambda$ is one quarter of this. Now use \eqref{anom}.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{e8}]
+The base $B$ is the Hirzebruch surface $\mathbb F_{12}$ blown up at $24$ general points of a section $H$ with $H^2=12$. Let $F$ be the fibre and $E_i$ the exceptional curves. Put $J=hH+bF-\sum x_iE_i$. Then
+\[
+ J^2=12h^2+2hb-\sum x_i^2,\quad J\cdot F=h,\quad J\cdot E_i=x_i .
+\]
+The two $(-12)$-curves are $S_0=H-12F$ and $S_1=H-\sum E_i$, with areas $b$ and $s=12h+b-\sum x_i$. The Mori cone is generated by $S_0$, $S_1$, $E_i$ and $F-E_i$. Indeed, let an irreducible curve $C$ be different from these. Then $C\cdot S_0$, $C\cdot S_1$, $C\cdot E_i$ and $C\cdot(F-E_i)$ are nonnegative, so $C$ is in the cone that is dual to the cone of these generators. That cone is contained in the cone of the generators, because every $J$ in it satisfies
+\[
+ J\equiv hS_0+(12h+b)F-\sum x_iE_i,\qquad (12h+b)F-\sum x_iE_i=sF+\sum x_i(F-E_i).
+\]
+So the moduli space is given by $b,s>0$ and $0<x_i<h$, with $J^2=1$. Since $-K=S_0+S_1+2F$, we have $P:=-K\cdot J=b+s+2h$. By the Cauchy--Schwarz inequality $\sum x_i^2\ge(12h+b-s)^2/24$, and hence
+\[
+ 1=J^2\le6h^2+h(b+s)-\tfrac1{24}(b-s)^2\le4h^2+hP\le\tfrac32P^2 .
+\]
+The last step uses $h<P/2$. So $P^2>\frac23$, and values close to $\frac23$ occur for $x_i=\frac h2$ and $b=s\to0$. Theorem~\ref{six} gives the supremum $\frac14(1+16\cdot\frac32)=\frac{25}4$. The areas of $S_0$ and $S_1$ are proportional to the inverse squared couplings of the two $E_8$ groups. For $x_i=\frac h2$ and $b=s=h$ we get $8h^2=1$ and $P^2=16h^2=2$, so the value is $\frac14(1+8)=\frac94$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{five}]
+For $t^2v=0$ the metric is $\abs v^2=-3\,t\cdot v^2/t^3$ \cite{hvww,tower}. The class $D$ is trivial on $E$, so $D\cdot E=0$ in $H^4$. Also $E^3=k$. By adjunction the normal bundle of $E$ is $K_E$, and
+\[
+ c_2(X)\cdot E=c_2(E)-K_E^2=(12-k)-k=12-2k .
+\]
+We have $t^3=D^3-\varepsilon^3k$, $t^2E=\varepsilon^2k$ and $t\cdot E^2=-\varepsilon k$. The tangent vector $v=E-(t^2E/t^3)\,t$ satisfies
+\[
+ \abs v^2=\frac{3\varepsilon k}{D^3}\,\bigl(1+O(\varepsilon)\bigr),\qquad c_2\cdot v=12-2k+O(\varepsilon^2).
+\]
+The slope squared is at least $\frac14(c_2\cdot v)^2/\bigl((c_2\cdot t)^2\abs v^2\bigr)$, and $c_2\cdot t\to c_2\cdot D$.
+\end{proof}
+
+For $X_{(2,86)}$ in the notation of \cite{hvww} the second phase has $t^3=5X^3+12X^2Y-16Y^3$ and $c_2\cdot t=50X+56Y$. The wall is $D=(4,-1)$, and $E=(1,-1)$ satisfies $D\cdot E=0$ and $E^3=9$. Since $D^3=c_2\cdot D=144$, we obtain $1/(432\,\varepsilon)$. Here $h^{1,1}=2$, so the inequality of Theorem~\ref{five} is an equality to leading order.
+
+\section{What the results mean}
+
+\paragraph{Six dimensions.} The coefficient $-a\cdot j$ is fixed by anomaly cancellation and supersymmetry. It has mass dimension two, so loops of massless fields do not give it a logarithmic dependence on the moduli. In four dimensions, \cite{hvww} removes violations of \eqref{bound} by subtracting such logarithms, or the contribution of light states near a conifold. Neither step applies here, because the violation occurs at every point, including points far from all walls and asymptotic regions. The proposal \eqref{bound} and the identification \eqref{def} are therefore incompatible for $T\ge10$.
+
+\paragraph{Possible ways out.} One can keep \eqref{bound} by changing \eqref{def}. If $\Lambda^{-2}=-a\cdot j+\beta$ with a constant $\beta\ge0$, the bound becomes $\beta\ge\sqrt{(a\cdot j)^2+T-9}+a\cdot j$. For Proposition~\ref{e8} this requires $\beta\ge(5-1)\sqrt{2/3}\approx3.27$, which is four times the minimum of $-a\cdot j$. We know of no supersymmetric term that gives such a constant. As \cite{hvww} notes, protected terms give only an upper bound for the true species scale, so the result does not exclude \eqref{bound} for a different definition. In the asymptotic regime the leading rate $\frac12$ is not affected.
+
+\paragraph{Five dimensions.} At the wall in Theorem~\ref{five} there is a superconformal theory, and M2-branes and M5-branes on $E$ and its curves become light. This is similar to the conifold in four dimensions, where a divergence was found and discussed in \cite{hvw,hvww}. A definition of $\Lambda$ that removes the light sector could remove the divergence, so Theorem~\ref{five} alone does not refute the weaker claim that the slope is bounded by some constant. We do not decide that claim. For any single family in Proposition~\ref{e8} the slope is bounded.
+
+\paragraph{Prior work.} The wave equation satisfied by $-a\cdot j$, with eigenvalue $T$, is derived in \cite{aci}. The slope for general $T$ and its sign change at $T=9$ do not appear in \cite{hvw,hvww,aci}. A targeted search on 27 December 2026 (alphaXiv, OpenAlex and the web) found no earlier statement of the violation. It was not exhaustive.
+
+\paragraph{Checks.} The program \texttt{verify\_e04.py} checks Theorem~\ref{six} at random rational points for ten values of $T$ by an independent projection, the comparison with the Hirzebruch case of \cite{hvww}, the inequalities of Proposition~\ref{e8} at random points, and the five-dimensional example, in exact arithmetic.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+
+\begin{thebibliography}{99}\small
+\bibitem{aci} C. Aoufia, A. Castellano and L. E. Ib\'a\~nez, \emph{Laplacians in various dimensions and the swampland}, JHEP \textbf{02} (2026), 203, \ax{2506.03253v2}.
+\bibitem{am} P. S. Aspinwall and D. R. Morrison, \emph{Point-like instantons on K3 orbifolds}, Nucl. Phys. B \textbf{503} (1997), 533--564, \ax{hep-th/9705104}.
+\bibitem{hvw} D. van de Heisteeg, C. Vafa and M. Wiesner, \emph{Bounds on species scale and the distance conjecture}, Fortsch. Phys. \textbf{71} (2023), 2300143, \ax{2303.13580v1}.
+\bibitem{hvww} D. van de Heisteeg, C. Vafa, M. Wiesner and D. H. Wu, \emph{Species scale in diverse dimensions}, JHEP \textbf{05} (2024), 112, \ax{2310.07213v2}.
+\bibitem{kmt} V. Kumar, D. R. Morrison and W. Taylor, \emph{Global aspects of the space of 6D $\mathcal N=1$ supergravities}, JHEP \textbf{11} (2010), 118, \ax{1008.1062}.
+\bibitem{tower} C. D. Long, \emph{The tower scalar weak gravity conjecture in M-theory on Calabi--Yau threefolds}, draft (2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/tower-scalar.pdf}{repository copy}.
+\bibitem{mt} D. R. Morrison and W. Taylor, \emph{Toric bases for 6D F-theory models}, Fortsch. Phys. \textbf{60} (2012), 1187--1216, \ax{1204.0283}.
+\bibitem{mv} D. R. Morrison and C. Vafa, \emph{Compactifications of F-theory on Calabi--Yau threefolds (II)}, Nucl. Phys. B \textbf{476} (1996), 437--469, \ax{hep-th/9603161}.
+\bibitem{sw} N. Seiberg and E. Witten, \emph{Comments on string dynamics in six dimensions}, Nucl. Phys. B \textbf{471} (1996), 121--134, \ax{hep-th/9603003}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,4 @@
+6D slope formula; below, equal to, above 1/4 for T < 9, T = 9, T > 9
+T = 25: slope^2 between 1/4 and 25/4; 9/4 at the symmetric point; bound for d = 6 is 1/4
+5D X(2,86): slope^2 ~ 1/(432 epsilon) at the P^2 wall; equals 1/3 at epsilon = [0.00694143]
+all checks passed

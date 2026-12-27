@@ -147,6 +147,14 @@ Hypermultiplet directions and quantum BPS indices are not covered. The statement
 
 If geodesics are reflected at finite-distance boundaries, no failure is shown for the full moduli space. For the first examples that question is equivalent to the one for the hypermultiplet space. External review is pending in [issue #47](https://github.com/long-mathematics/swampland-conjectures/issues/47).
 
+### Slope of the species scale
+
+**E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
+
+[Van de Heisteeg, Vafa, Wiesner and Wu](https://arxiv.org/abs/2310.07213v2) propose $|\nabla\Lambda|^2/\Lambda^2\le1/(d-2)$ at every point of moduli space, with $\Lambda$ read off from protected higher-curvature terms. In six dimensions with $T$ tensor multiplets the left side equals $\frac14\bigl(1-(9-T)/(a\cdot j)^2\bigr)$, because the anomaly vector satisfies $a\cdot a=9-T$. So the bound holds for $T\le9$ and fails at every point for $T\ge10$. For the heterotic string on K3 with 24 five-branes the supremum is $\frac{25}4$. In five dimensions the slope diverges where a del Pezzo surface of degree different from six shrinks to a point, which happens in the example of the source.
+
+The earlier and weaker claim, with an unspecified constant, is not decided. The five-dimensional divergence comes with light states and can depend on the definition of $\Lambda$. The asymptotic rate is not affected. External review is pending in [issue #49](https://github.com/long-mathematics/swampland-conjectures/issues/49).
+
 ### Domain walls and scale separation
 
 **A03 · Disproved here (draft).** [PDF](papers/domain-wall-symmetry.pdf) · [TeX](papers/domain-wall-symmetry.tex) · [Audit](research/a03/README.md) · [Checks](research/a03/verify_a03.py) · [Catalog entry A03](#a03)
