@@ -2,6 +2,8 @@
 
 26 December 2026 · [Conversion](W17-CONVERSION.md) · [Constraint ansatz](W17-BACKREACTION.md) · [Audit](W17-CONVERSION-AUDIT.md)
 
+**Follow-up.** The [bulk minimization](W17-MINIMUM.md) gives an exact global certificate at weak coupling, a recovery construction and the point-limit curvature obstruction. The [localized response](W17-PLANE-ENERGY.md) studies the additional plane fields.
+
 ## Why test the magnetic field separately?
 
 The explicit product initial data solve the gravitational and magnetic constraints. This does not imply that the Brown–York energy is minimized at fixed charges. There is a strict test within the same two-derivative model. The product pair can lower its energy with both sources held fixed, even in the limit of small separated source radii.

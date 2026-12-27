@@ -2,6 +2,8 @@
 
 26 December 2026 · [Constraint derivation](W17-BACKREACTION.md) · [Compensators](W17-COMPENSATOR.md) · [Audit and literature](W17-CONVERSION-AUDIT.md) · [Checks](check_w17_conversion.py)
 
+**Follow-up.** The [incoming minimum](W17-MINIMUM.md) separates the smooth and concentrating limits. The [seven-plane calculation](W17-PLANE-ENERGY.md) gives the first split-field correction, and the [unaveraged response](W17-LOCAL-RESPONSE.md) identifies a short-distance term that survives isolated-source subtraction. The formulas below remain trial-family results.
+
 ## What changes on including gravity?
 
 For the Reece–Rudelius (RR) Wilson columns, a pair of opposite unit point sources has a continuous energy match to the shrinking instanton–anti-instanton pair in an explicit family of time-symmetric, gravitating initial data. At a wall, broadening the two cores together **lowers** this energy to second order in their size. The coefficient is strictly nonzero at every finite interval length. The same coefficient measures the cost of pulling the two point sources off that wall. Keeping only the ten-dimensional massless fields loses this quadratic term.
