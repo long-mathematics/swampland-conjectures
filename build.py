@@ -76,7 +76,7 @@ register=[' · '.join(f'[{a}](#area-{k.lower()})' for a,k in zip(sections,counts
 primary={
     'S01':'1810.05338v2', 'S04':'1810.05338v2', 'W06':'2201.08380v2',
     'F01':'2112.06995v3', 'F10':'2010.09769v2', 'F15':'2009.12650v2',
-    'G09':'2405.11611v3', 'G10':'2405.11611v3', 'G18':'2210.10057v2', 'A01':'1906.05225v2', 'C03':'1810.05506v2',
+    'G05':'2412.03640v3', 'G09':'2405.11611v3', 'G10':'2405.11611v3', 'G18':'2210.10057v2', 'A01':'1906.05225v2', 'C03':'1810.05506v2',
 }
 for area,k in zip(sections,counts):
     register.extend(['',f'<a name="area-{k.lower()}"></a>', '',f'### {area}', '',
@@ -104,6 +104,8 @@ for area,k in zip(sections,counts):
             desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) · [Six terms and minimum charge](research/referee-f06.md)'
         if ident=='F07':
             desc+=' [Non-isolation theorem](papers/fermat-curve.pdf)'
+        if ident=='G05':
+            desc+=' [Proof](papers/semisimple-duality.pdf) · [Audit and checks](research/g05/README.md)'
         if ident=='G09':
             desc+=' [Proof](papers/infinite-distance-geodesics.pdf) · [Audit and checks](research/g09/README.md)'
         if ident=='G10':
