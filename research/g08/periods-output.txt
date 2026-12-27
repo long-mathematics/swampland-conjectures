@@ -1,0 +1,10 @@
+1. |[T_0, T_j] - 1| for psi_j = exp(2 pi i j/6): j=1: 2.95e+3, j=2: 5.2e+3, j=3: 1.2e-28, j=4: 5.2e+3, j=5: 2.51e+3
+   invariant hermitian form, diagonal 1.0, -0.150108, 0.00397424, -0.000149142  signature (2,2)
+2. a0 = 0 at psi = (0.2167130373791784 - 0.0007335749695303004j)  |a0|/|Omega| = 2.16e-36
+   same zero by continuing the equation along the whole path, relative size 1.26e-31
+   <Omega, Omega> > 0 and unchanged by the continuation
+   winding number of a0 on |psi - psi*| = 0.02: 1.0
+3. twelve points near psi*: period point in D, projected point not in D; on the first sheet both are in D
+   exact example with F^3 = (1,1,1,0): in D, projection not in D
+4. |phi| = 0.6 on tangent vectors, |i_phi alpha|/|alpha| = 1.0392 on (3,0)-forms
+all checks passed
