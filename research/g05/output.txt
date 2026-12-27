@@ -1,0 +1,8 @@
+affine E8 marks [3, 2, 4, 6, 5, 4, 3, 2, 1] sum m_i alpha_i = f
+roots orthogonal to f and the zero section: E8, determinant 1
+eight commuting isometries fixing f, unipotent of index 3, trace 10, sending sections to sections
+common fixed space = span(f); f.f = 0, so f lies in every invariant hyperplane: no invariant complement
+vertices of the simplex: norms ['1', '0', '2', '6', '5', '4', '3', '2', '1', '0']  ideal vertices: 2
+angles with the wall J.O=0: [(8, 1)]
+H-V = 12 = 273-29T at T=9; a.a = 9-T = 0
+orbit of the E-string charge spans the lattice over Q; orbit of f is {f}

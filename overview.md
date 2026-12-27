@@ -115,6 +115,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 15. [Long-lived confined monopoles](papers/w17-torsion-fivebranes.pdf) · [TeX](papers/w17-torsion-fivebranes.tex) · [Audit](W17-TORSION-AUDIT.md) · [Checks](check_w17_torsion.py) · [Independent audit](audit_w17_torsion.py) · [Lattice code](w17_twisted_tube.c) · [Output](w17-twisted-tube-output.txt)
 16. [Torsion flux in M-theory](papers/w17-torsion-flux.pdf) and the test of the fivebrane step · [TeX](papers/w17-torsion-flux.tex) · [Audit](W17-DUAL-AUDIT.md) · [Exact checks](check_w17_dual.py) · [Numerical test](audit_w17_dual.py) · [Output](w17-e8-vacua-output.txt)
 
+### Duality actions on charge lattices
+
+**G05 · Disproved here (draft).** [PDF](papers/semisimple-duality.pdf) · [TeX](papers/semisimple-duality.tex) · [Audit](research/g05/README.md) · [Exact checks](research/g05/verify_g05.py) · [Catalog entry G05](#g05)
+
+[Delgado et al.](https://arxiv.org/abs/2412.03640v3) propose that charge lattices are semisimple under the duality group and that this follows from finite moduli volume. In six dimensions with eight supercharges and $T$ tensor multiplets, every duality fixes the gravitational anomaly vector $a$, and $a\cdot a=9-T$. For $T\le8$ the group acting on string charges is finite. For $T=9$ and $a\ne0$ the vector is null, and the action is semisimple only if it is finite. F-theory on a general rational elliptic surface has an infinite group, which contains the $E_8$ lattice of Mordell–Weil translations acting unipotently. The tensor moduli space has finite volume because it ends on finite-distance walls with tensionless E-strings.
+
+The statement for vector multiplets of Calabi–Yau threefold compactifications to four dimensions holds by Deligne's theorem and is not affected. External review is pending.
+
 ### Geodesics on marked moduli spaces
 
 **G10 · Disproved here (draft).** [PDF](papers/conifold-geodesics.pdf) · [TeX](papers/conifold-geodesics.tex) · [Audit](research/g10/README.md) · [Checks](research/g10/verify_g10.py) · [Catalog entry G10](#g10)

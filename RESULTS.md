@@ -115,6 +115,14 @@ At a [wrapped endpoint](W17-CAPPED-EXIT.md), the first gauge period on each smal
 15. [Long-lived confined monopoles](papers/w17-torsion-fivebranes.pdf) · [TeX](papers/w17-torsion-fivebranes.tex) · [Audit](W17-TORSION-AUDIT.md) · [Checks](check_w17_torsion.py) · [Independent audit](audit_w17_torsion.py) · [Lattice code](w17_twisted_tube.c) · [Output](w17-twisted-tube-output.txt)
 16. [Torsion flux in M-theory](papers/w17-torsion-flux.pdf) and the test of the fivebrane step · [TeX](papers/w17-torsion-flux.tex) · [Audit](W17-DUAL-AUDIT.md) · [Exact checks](check_w17_dual.py) · [Numerical test](audit_w17_dual.py) · [Output](w17-e8-vacua-output.txt)
 
+### Duality actions on charge lattices
+
+**G05 · Disproved here (draft).** [PDF](papers/semisimple-duality.pdf) · [TeX](papers/semisimple-duality.tex) · [Audit](research/g05/README.md) · [Exact checks](research/g05/verify_g05.py) · [Catalog entry G05](#g05)
+
+[Delgado et al.](https://arxiv.org/abs/2412.03640v3) propose that charge lattices are semisimple under the duality group and that this follows from finite moduli volume. In six dimensions with eight supercharges and $T$ tensor multiplets, every duality fixes the gravitational anomaly vector $a$, and $a\cdot a=9-T$. For $T\le8$ the group acting on string charges is finite. For $T=9$ and $a\ne0$ the vector is null, and the action is semisimple only if it is finite. F-theory on a general rational elliptic surface has an infinite group, which contains the $E_8$ lattice of Mordell–Weil translations acting unipotently. The tensor moduli space has finite volume because it ends on finite-distance walls with tensionless E-strings.
+
+The statement for vector multiplets of Calabi–Yau threefold compactifications to four dimensions holds by Deligne's theorem and is not affected. External review is pending.
+
 ### Geodesics on marked moduli spaces
 
 **G10 · Disproved here (draft).** [PDF](papers/conifold-geodesics.pdf) · [TeX](papers/conifold-geodesics.tex) · [Audit](research/g10/README.md) · [Checks](research/g10/verify_g10.py) · [Catalog entry G10](#g10)
@@ -331,11 +339,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 71 |
+| Unsolved | 70 |
 | Debated | 37 |
 | Partial | 36 |
 | Disproved | 6 |
-| Disproved here (draft) | 6 |
+| Disproved here (draft) | 7 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
 | Contradicted in preprint | 1 |
@@ -411,7 +419,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="g02"></a>G02 | [Infinite diameter (OV 1)](https://arxiv.org/abs/1802.08264v2) | **Unsolved** | 9/9/6 | A positive-dimensional moduli space in the original setting has points arbitrarily far from any base point. |
 | <a name="g03"></a>G03 | [Finite moduli volume](https://arxiv.org/abs/2412.03640v3) | **Partial** | 9/9/6 | The physical scalar space at finite Planck scale should have finite volume, with regulator qualifications in the original proposal. *Finite volume holds in arithmetic locally symmetric examples.* |
 | <a name="g04"></a>G04 | [Compactifiability](https://arxiv.org/abs/2508.18401v1) | **Unsolved** | 9/9/6 | Metric ball volumes should grow no faster than Euclidean volume in the stated dimension, allowing the proposed subpower slack. |
-| <a name="g05"></a>G05 | [Semisimple duality action](https://arxiv.org/abs/2412.03640v3) | **Unsolved** | 8/10/7 | The full duality representation on the charge space should split into irreducibles under the finiteness conditions. |
+| <a name="g05"></a>G05 | [Semisimple duality action](https://arxiv.org/abs/2412.03640v3) | **Disproved here (draft)** | 8/10/7 | Delgado et al. propose that charge lattices are semisimple representations of the duality group. In six-dimensional supergravity with eight supercharges every duality fixes the anomaly vector a, with a·a = 9 − T. For nine tensor multiplets and nonzero a the action on string charges is semisimple only if it is finite. F-theory on a general rational elliptic surface has an infinite unipotent group of dualities, with finite tensor moduli volume. [Proof](papers/semisimple-duality.pdf) · [Audit and checks](research/g05/README.md) |
 | <a name="g06"></a>G06 | [Asymptotic negative curvature (OV 3)](https://arxiv.org/abs/2405.11611v3) | **Disproved** | 8/9/7 | The physical scalar curvature was expected to be negative near infinity in dimension above one. Calabi–Yau examples have positive divergence. |
 | <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/2405.11611v3) | **Debated** | 7/8/6 | A nontrivial loop class should not attain a positive minimum length in the intended physical space. |
 | <a name="g08"></a>G08 | [Contractible marked moduli](https://arxiv.org/abs/2405.11611v3) | **Partial** | 9/9/5 | Marking all observables should give a contractible parameter space. *The cited cases include marked torus moduli.* |
