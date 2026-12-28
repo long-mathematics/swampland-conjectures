@@ -128,6 +128,7 @@
 - [2411.19155v3](https://arxiv.org/abs/2411.19155v3) · Finite Landscape of 6d N=(1,0) Supergravity
 - [2412.03640v3](https://arxiv.org/abs/2412.03640v3) · Finiteness and the Emergence of Dualities
 - [2502.14951v1](https://arxiv.org/abs/2502.14951v1) · Confined monopoles and failure of the Lattice Weak Gravity Conjecture
+- [2502.19468v2](https://arxiv.org/abs/2502.19468v2) · String islands, discrete theta angles and the 6D N = (1,1) string landscape
 - [2503.05862v2](https://arxiv.org/abs/2503.05862v2) · Formulating the Weak Gravity Conjecture in AdS Space
 - [2505.03868v1](https://arxiv.org/abs/2505.03868v1) · The Computational Complexity of the Weak Gravity Conjecture
 - [2507.06295v1](https://arxiv.org/abs/2507.06295v1) · Explicit Bounds on the Spectrum of 6d N=(1,0) Supergravity

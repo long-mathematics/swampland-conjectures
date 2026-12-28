@@ -1,0 +1,17 @@
+"""Run the W17 finite and symbolic checks from any working directory."""
+from pathlib import Path
+import os
+import subprocess
+import sys
+
+root = Path(__file__).resolve().parent
+scripts = ("checks/spectrum.py", "checks/link.py", "checks/symmetry.py",
+           "checks/geometry.py", "check_type_k.py")
+if __name__ == "__main__":
+    env = os.environ.copy()
+    env.pop("PYTHONOPTIMIZE", None)
+    for script in scripts:
+        print("Running", script, flush=True)
+        subprocess.run([sys.executable, "-B", str(root / script)], cwd=root,
+                       check=True, env=env)
+    print("Passed", len(scripts), "W17 checks.")
