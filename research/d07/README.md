@@ -1,6 +1,8 @@
 # D07 · Tower alignment
 
-**Revised draft · 28 December 2026** · [PDF](../../papers/tower-alignment.pdf) · [TeX](../../papers/tower-alignment.tex) · [Review request #61](https://github.com/long-mathematics/swampland-conjectures/issues/61) · [Initial version](https://github.com/long-mathematics/swampland-conjectures/tree/b6279d1e68dc07d61100b46d6f687b93f9524e96/research/d07)
+**Failure and Recovery of Tower Alignment in Maximal Supergravity**
+
+28 December 2026 · [Source ZIP](../../papers/tower-alignment-source.zip) · [Reference inventory](references.tsv) · [PDF](../../papers/tower-alignment.pdf) · [TeX](../../papers/tower-alignment.tex) · [Review request #61](https://github.com/long-mathematics/swampland-conjectures/issues/61) · [Initial version](https://github.com/long-mathematics/swampland-conjectures/tree/b6279d1e68dc07d61100b46d6f687b93f9524e96/research/d07)
 
 **Review disposition — pass within the stated hypotheses.** Theorem 3 proves the corrected single-ray conjecture in maximal supergravity for $4\le d\le 9$. It requires no assumption on a neutral gap. The strongest two-ray version fails even with a minimizing first ray. Separately, the original single-ray assertion under the divergence definition has counterexamples under the stated spectrum hypotheses.
 

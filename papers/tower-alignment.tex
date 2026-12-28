@@ -14,14 +14,15 @@
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
 \newcommand{\hyp}[1]{\textup{(\textsf{#1})}}
 \newcommand{\SL}{\mathrm{SL}}
-\title{\color{blueink}\bfseries Tower alignment on winding and\\ distance-minimizing geodesics}
+\title{\color{blueink}\bfseries Failure and Recovery of Tower Alignment\\ in Maximal Supergravity}
 \author{Christopher D. Long}
-\date{28 December 2026 \quad$\cdot$\quad Revised draft}
-\hypersetup{pdftitle={Tower alignment on winding and distance-minimizing geodesics},pdfauthor={Christopher D. Long}}
+\date{28 December 2026}
+\hypersetup{pdftitle={Failure and Recovery of Tower Alignment in Maximal Supergravity},pdfauthor={Christopher D. Long}}
 \begin{document}\maketitle\thispagestyle{fancy}
 \begin{abstract}
-A geodesic can escape to infinity in a duality quotient while winding costs it a fixed fraction of its length. In nine-dimensional maximal supergravity we classify the rays admitting a fixed aligned BPS tower. At every starting point the failure fraction is exactly $7\sqrt2/16$. The two-ray strong conjecture fails for geometric reasons alone. In dimensions four through eight, we construct divergent geodesics along which even the lightest tower scale cannot decay exponentially in arclength, assuming only a positive gap on compact sets. The construction uses alternating cusp excursions in two modular surfaces. We also give examples with prescribed linear escape under explicit asymptotic spectral assumptions. For eventually minimizing rays in each dimension from four through nine, the parabolic decay formula of Baines et al.\ gives a fixed half-BPS tower with constant rate on the whole ray.
+Etheredge's Tower Alignment Conjecture asks for a fixed tower of particles whose mass decays at logarithmic rate at least $1/\sqrt{d-2}$ along each geodesic escaping to infinite distance. We distinguish escape from eventual distance minimization. In nine-dimensional maximal supergravity, the exact fraction of directions at each point with no aligned BPS tower is $7\sqrt{2}/16$. The strong two-ray conjecture fails for geometric reasons alone. In dimensions four through eight, assuming a positive lower bound for tower scales on each compact set, we construct divergent geodesics on which no tower has any positive eventual exponential decay rate in arclength. The construction alternates cusp excursions in two modular surfaces. We also give periodic winding examples with prescribed linear escape, stating the extra spectral input needed for neutral towers. For eventually minimizing rays in dimensions four through nine, we apply the parabolic decay formula of Baines et al. to exhibit a fixed half-BPS tower with constant rate at least $1/\sqrt{d-2}$ along the entire ray.
 \end{abstract}
+{\small\noindent\textit{2020 Mathematics Subject Classification.} Primary 83E50. Secondary 53C22, 37D40.\par}
 
 \section{What alignment measures}
 Let $\gamma$ be a unit-speed geodesic in a moduli space $\M$ with dualities divided out. We use the orbifold convention, projecting a geodesic from the symmetric space. Set
@@ -29,7 +30,7 @@ Let $\gamma$ be a unit-speed geodesic in a moduli space $\M$ with dualities divi
  D(s)=d_{\M}(\gamma(0),\gamma(s)),\qquad
  a_d=(d-2)^{-1/2},\qquad \ap=-\frac{d}{ds}\log m(\gamma(s)).
 \]
-In the published version of Etheredge \cite[Definition 3]{eth}, a ray goes to infinite distance precisely when $D(s)\to\infty$. Call such a ray \emph{divergent}. An \emph{eventually minimizing} ray realizes the distance between any two points on some tail. Then $D(s)=s+O(1)$. The converse implication from divergence to eventual minimization fails.
+In the published version of Etheredge \cite[Definition 3]{eth}, a ray goes to infinite distance precisely when $D(s)\to\infty$. Call such a ray \emph{divergent}. An \emph{eventually minimizing} ray realizes the distance between any two points on some tail. Then $D(s)=s+O(1)$. A divergent ray can wind indefinitely and fail to minimize on any tail.
 
 The Tower Alignment Conjecture \cite[(4.2)]{eth} asks for one tower with $\ap\ge a_d$ along the whole divergent ray. The weak version \cite[(4.1)]{eth} asks for one on a tail. We transport the tower on a fixed lift. Relabeling charges by duality in different charts preserves the tower, whereas minimizing over charges afresh can change it. Use masses in Planck units, with a fixed normalization per tower, for example the mass of its first massive level. An estimate for the mass of a fixed level transfers to a tower scale comparable to that mass up to constant factors. For a positive scale with locally absolutely continuous logarithm, even an almost-everywhere bound $\ap\ge a>0$ on a tail implies
 \begin{equation}\label{integrate}
@@ -153,7 +154,7 @@ For $g(s)=g e^{sX}$ with $X\in\mathfrak p$, the squared norm is $\sum_\lambda e^
 \end{proof}
 
 \paragraph{The chamber calculation.}
-Use ordered logarithmic radius velocities $v_1\le\cdots\le v_n$ with $v_1+v_2+v_3\ge0$, and $S=\sum v_i$. By \cite[(4.58)--(4.63)]{bcfgw},
+Use ordered logarithmic radius velocities $v_1\le\cdots\le v_n$ with $v_1+v_2+v_3\ge0$, and $S=\sum v_i$. Using the metric and chamber of \cite[(4.58)--(4.63)]{bcfgw} and the KK masses, we obtain
 \[
  |v|^2=\sum v_i^2+S^2/(d-2),\qquad
  \Lambda(v)=v_n+S/(d-2).
@@ -170,7 +171,7 @@ Here superscripts count repetitions. Substitution gives $\Lambda(v)^2/|v|^2$, re
  \frac{9}{n(d-2)},\quad\frac1{d-2},\quad
  \frac1{d-2}+\frac1{n-1},\quad\frac1{d-2}+\frac1{n-j}.
 \]
-The second ray is weak string coupling at fixed string-frame radii. Indeed shrinking the M-theory circle as $e^{-2t}$ gives string length proportional to $e^t$ in eleven-dimensional units, the growth of the other radii. Call its unit vector $H_{\rm str}$. The string scale thus runs at $a_d$.
+The second ray is weak string coupling at fixed string-frame radii. Indeed shrinking the M-theory circle as $e^{-2t}$ gives string length proportional to $e^t$ in eleven-dimensional units, the growth of the other radii. Call its unit vector $H_{\rm str}$. The string scale therefore has logarithmic decay rate $a_d$ in unit arclength.
 \begin{table}[ht]\centering\small\renewcommand{\arraystretch}{1.2}
 \begin{tabular}{cll}\toprule
 $d$&$V$&$\Lambda(H_i)^2$ for the fundamental directions $H_i$\\\midrule
@@ -291,12 +292,12 @@ Move the initial lift by less than one, keeping its visual endpoint and unit spe
 \end{proof}
 
 \section{Scope and prior work}
-The winding obstruction concerns arclength along divergent rays as defined in \cite{eth}. The geometric two-ray obstruction specifically uses vanishing separation. Neither implies a failure of the sharpened distance bound formulated using shortest distance. For the eventually minimizing class, dense directions \cite{bcfgw} and Theorem~\ref{edm} still imply the closed convex hull bound for tower scalar charges. Indeed the corresponding half-BPS gradients have bounded norm by the weight bound on a unit Cartan direction, so the support function extends the lower bound from dense directions by continuity. In dimension nine the same bound follows directly from \eqref{mass}.
+The winding obstruction concerns arclength along divergent rays as defined in \cite{eth}. The geometric two-ray obstruction uses vanishing separation in Definition~4 of \cite{eth}. Neither implies a failure of the sharpened distance bound formulated using shortest distance. For the eventually minimizing class, dense directions \cite{bcfgw} and Theorem~\ref{edm} still imply the closed convex hull bound for tower scalar charges. Indeed the corresponding half-BPS gradients have bounded norm by the weight bound on a unit Cartan direction, so the support function extends the lower bound from dense directions by continuity. In dimension nine the same bound follows directly from \eqref{mass}.
 
 The geometry of minimizing rays is due to Ji and MacPherson \cite{jm} and earlier work cited there. Baines et al.\ already transport the fastest dressed charges to general representatives of a rational boundary class \cite[(5.11)--(5.12)]{bcfgw} and analyze the rate polytopes \cite{bcfgw2}. We use these facts to formulate the corrected single-ray statement with an integral half-BPS tower. Cheung's product criterion \cite{cheung} supplies the divergence mechanism in Theorem~\ref{slow}. Our application chooses the gaps from compact spectral bounds and checks escape in the full duality quotient. The other main conclusions are the nine-dimensional angular classification, the prescribed-speed winding examples and the geometric failure of the strong formulation.
 
 \paragraph{Reproducibility and provenance.}
-The accompanying \texttt{research/d07/} directory gives the checks and a review of the hypotheses. Claude (Anthropic) produced the initial draft and program. OpenAI Codex audited and revised the argument, added the two-ray and compact-gap results, and extended the checks. The audit was AI-based. No independent human verification is claimed.
+The \href{https://github.com/long-mathematics/swampland-conjectures/tree/eef26526195668aa461ef543ee82d396b123d9e5/research/d07}{verification programs and audit} record the computational checks and the scope of the hypotheses. Claude (Anthropic) produced the initial draft and program. OpenAI Codex audited and revised the argument, added the two-ray and compact-gap results, and extended the checks. The text is primarily AI-generated. No part of the proof has been checked and understood by a human.
 
 \begin{thebibliography}{99}\small
 \bibitem{an} J. An, L. Guan, A. Marnat and R. Shi, \emph{Divergent trajectories on products of homogeneous spaces}, Adv. Math. \textbf{390} (2021), 107910, \doi{10.1016/j.aim.2021.107910}, \ax{2005.12034}.
@@ -304,7 +305,7 @@ The accompanying \texttt{research/d07/} directory gives the checks and a review 
 \bibitem{bcfgw2} S. Baines, V. Collazuol, B. Fraiman, M. Gra\~na and D. Waldram, \emph{EFTs with symmetric moduli spaces: the landscape and the swampland}, preprint (2026), \ax{2605.26212v1}.
 \bibitem{cheung} Y. Cheung, \emph{Hausdorff dimension of the set of points on divergent trajectories of a homogeneous flow on a product space}, Ergodic Theory Dynam. Systems \textbf{27} (2007), 65--85, \doi{10.1017/S0143385706000678}, \ax{math/0608002}.
 \bibitem{eth} M. Etheredge, \emph{Dense geodesics, tower alignment, and the sharpened distance conjecture}, JHEP \textbf{01} (2024), 122, \doi{10.1007/JHEP01(2024)122}, \ax{2308.01331}.
-\bibitem{fm} S. Ferrara and J. Maldacena, \emph{Branes, central charges and U-duality invariant BPS conditions}, Classical Quantum Gravity \textbf{15} (1998), 749--758, \doi{10.1088/0264-9381/15/4/004}, \ax{hep-th/9706097}.
+\bibitem{fm} S. Ferrara and J. Maldacena, \emph{Branes, central charges and U-duality invariant BPS conditions}, Class. Quantum Grav. \textbf{15} (1998), 749--758, \doi{10.1088/0264-9381/15/4/004}, \ax{hep-th/9706097}.
 \bibitem{font} A. Font, B. Fraiman, M. Gra\~na, C. A. N\'u\~nez and H. Parra De Freitas, \emph{Exploring the landscape of heterotic strings on $T^d$}, JHEP \textbf{10} (2020), 194, \doi{10.1007/JHEP10(2020)194}, \ax{2007.10358}.
 \bibitem{jm} L. Ji and R. MacPherson, \emph{Geometry of compactifications of locally symmetric spaces}, Ann. Inst. Fourier \textbf{52} (2002), 457--559, \doi{10.5802/aif.1893}.
 \end{thebibliography}
