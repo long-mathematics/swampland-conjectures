@@ -26,6 +26,7 @@ This follows from the unique fixed line on five-torsion and rational irreducibil
 | [Left Ramond parity](parity.md) | A perturbative selection rule prevents recombination of an isolated cluster. The RR sign changes the discrete theta background. | A symmetry of the same vacuum and control of the continuum |
 | [Shortest fractional charge](electric.md) | Free fundamental strings miss $Q$. A vanishing reduced spin character can conceal 256 polarizations. | A bound on the unsigned spectrum at fixed coupling |
 | [Fifth-turn cones](cones.md) | Four free spectra without tachyons give phases detecting every site outside $5\Gamma$. Their accelerating exteriors have the desired angle and flux. In the equivariant charge model a flat RR cap is impossible. | Dynamics of the required nonzero rational RR class and existence of the defects |
+| [Localized fields](localized.md) and [finite anomaly](lens.md) | Two enumerations give 16 Weyl fermions and four photons on each of 120 cones. A mixed quantum symmetry phase survives a combined normal and gauge flux. | Allowed background bundles, RR dynamics and possible inflow |
 | [RR charge on a linking sphere](rr-link.md) | One unfluxed D6 orbit cancels the obstruction at the proposed magnetic clutch in the stated equivariant charge theory. | Coherent transfer in the asymmetric orbifold, a physical source and control of decay |
 | [Right rotation and ordered readings](symmetry.md) | Two specified readings would suffice. An explicit translation can cancel a single ordered product. | Exact action on physical defects and a junction law selecting the admissible readings |
 | [Gravitational data](handle.md) and [smooth cores](regularization.md) | The classical constraints admit a one-ended handle with fixed flux. Smoothing the metric and stress has a bounded energy cost at fixed throat scale. | Microscopic realization of the relative flux sector, admissible topology and lifetime |
@@ -49,7 +50,7 @@ From the repository root, with Python 3.10 or later and SymPy installed, run
 python3 research/w17/verify.py
 ```
 
-The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [cones](checks/cones.py), [acceleration](checks/acceleration.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
+The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [cones](checks/cones.py), [acceleration](checks/acceleration.py), [localized fields](checks/localized.py), [lens spaces](checks/lens.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
 
 [Project home](../../README.md#w17) · [Earlier W17 results](../../RESULTS.md)
 
