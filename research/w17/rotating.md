@@ -108,4 +108,4 @@ $$
 $$
 The proper scalar gradient energy is $\tfrac14\int r e^{-U}|\nabla\phi|^2\,dr\,dz$. Both converge, including at the rods. At large radius the latter has integrand of order $r^{-1-\kappa}$. Lapse weighting would change this scalar tail to logarithmic divergence. Neither local energy fixes the tension of a quantum defect.
 
-The [symbolic test](checks/rotating.py) additionally verifies the lattice, the affine constant, the reversal and the fixed phase. The argument uses the integral periods of ordinary magnetic branes. Translation covariance guarantees rigidity **within** this symmetry class. A localized end necessarily interrupts that translation. Its charge may still change when the constituents move or the symmetry is broken.
+The [symbolic test](checks/rotating.py) additionally verifies the lattice, the affine constant, the reversal and the fixed phase. The argument uses the integral periods of ordinary magnetic branes. Translation covariance guarantees rigidity **within** this symmetry class. A localized end necessarily interrupts that translation. A [deformation calculation](balance.md) tests the phase when the symmetry is broken.
