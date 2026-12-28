@@ -17,6 +17,7 @@
 \author{Christopher D. Long}
 \date{27 December 2026}
 \hypersetup{pdftitle={Geodesics are not unique at infinite distance in moduli space},pdfauthor={Christopher D. Long}}
+\raggedbottom
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -28,7 +29,7 @@ We construct pairs of points escaping every bounded ball of the marked Weil--Pet
 The marked moduli space $\M$ parametrizes a theory with a basis of its observables. Raman and Vafa \cite{rv} ask in Conjecture~2 for at most one geodesic and exactly one shortest path between two marked points. Their Conjecture~$2'$ retains geodesic uniqueness for points asymptotically at infinite distance from the interior. We use geodesic in the Riemannian sense, without requiring global minimization. We study the interpretation in which both endpoints escape every bounded ball about a fixed interior point. Their mutual distance need not diverge.
 
 \begin{globaltheorem}
-On the marked complex-structure moduli space of smooth polarized quintic threefolds, with its intrinsic Weil--Petersson distance, there exist pairs $p_j\ne q_j$ joined by two geodesics with different initial directions, homotopic relative to their endpoints. The lengths of both arcs tend to zero, while the distance of every point on either arc from a fixed interior point tends to infinity. The distance conclusion remains valid in the metric completion.
+On the marked complex-structure moduli space of smooth polarized quintic threefolds, with its intrinsic Weil--Petersson distance, there exist pairs $p_j\ne q_j$ joined by two geodesics with different initial directions, homotopic relative to their endpoints. For every sequence $R_j\to\infty$ and positive $\epsilon_j\to0$ the pairs can be chosen with both lengths below $\epsilon_j$ and both arcs outside the ball of radius $R_j$ about a fixed interior point. In particular the lengths tend to zero, while the distance of every point on either arc from a fixed interior point tends to infinity. The distance conclusion remains valid in the metric completion.
 \end{globaltheorem}
 
 The proof in Section~\ref{global} uses the ordinary quintic and its full deformation space of dimension $101$. For type IIB the complex-structure metric is the vector-multiplet metric. A product argument, useful also for the mirror quintic, has a different global hypothesis.
@@ -58,7 +59,7 @@ Every neighborhood of a conifold point $c$ contains points $p,q\notin C$ joined,
 Let $X$ be a smooth complete intersection of bidegrees $(1,1)$ and $(1,4)$ in $\PP^1\times\PP^4$, with complexified K\"ahler moduli $(t_1,t_2)$. In the vector multiplet moduli space of type IIA string theory on $X$ there are points $p_j,q_j$, each pair joined by two different geodesics in $\M$, that converge to a boundary point $p_\infty$ which every path of finite length fails to reach. More precisely, $p_\infty$ has a neighborhood $W$ such that for each compact $K\subset W$ in the moduli space, the length of a path in $W$ from $K$ to $p_j$ or $q_j$ tends to infinity.
 \end{theorem}
 
-The limit is $\im t_2\to\infty$ with $t_1\to0$. Theorem~\ref{iia} controls paths near this crossing. The main theorem uses a different threefold family and controls every competing path on the polarized moduli space.
+The limit is $\im t_2\to\infty$ with $t_1\to0$. Theorem~\ref{iia} controls paths near this crossing. The main theorem uses a different threefold family and controls every competing path on the polarized moduli space. Its prescribed radii and lengths follow by taking a subsequence of the escaping pairs constructed below.
 
 \paragraph{Relation to the earlier evidence.} The asymptotic examples in \cite[\S5, App.~C]{rv} use a cubic prepotential. They study nearby geodesics along paths that run into a locus of divergent curvature. At a flop wall the instanton term $\Li_3(e^{2\pi it_1})$ is of order one however large $\im t_2$ is. It produces the logarithm that bends geodesics. In five dimensions these instantons are absent, and we make no claim there. For infinite distance in the hypermultiplet direction the authors use the overall volume themselves \cite[footnote~11]{rv}.
 
@@ -372,18 +373,20 @@ The distinction between the three conclusions matters. Our polarized quintic pai
 
 \paragraph{Provenance.} Claude (Anthropic) developed the first draft, local construction and numerical programs and contributed corrections after \href{https://github.com/long-mathematics/swampland-conjectures/issues/32}{review \#32}. ChatGPT (OpenAI) independently reviewed the draft, revised the arguments and supplied the global polarized-quintic proof. We use the companion draft \cite{long} for Corollary~\ref{iib} and the planar calculation \eqref{model}. Neither paper has independent human verification.
 
-\begin{thebibliography}{99}\small
+ChatGPT (OpenAI) checked the references and revised the estimates for this version.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
 \bibitem{cc} J. Cheeger and T. H. Colding, \emph{Lower bounds on Ricci curvature and the almost rigidity of warped products}, Ann. of Math. \textbf{144} (1996), 189--237, \DOI{10.2307/2118589}.
 \bibitem{dgms} P. Deligne, P. Griffiths, J. Morgan and D. Sullivan, \emph{Real homotopy theory of K\"ahler manifolds}, Invent. Math. \textbf{29} (1975), 245--274, \DOI{10.1007/BF01389853}.
-\bibitem{giv} A. Givental, \emph{A mirror theorem for toric complete intersections}, in \emph{Topological Field Theory, Primitive Forms and Related Topics}, Progr. Math. \textbf{160} (1998), 141--175, \ax{alg-geom/9701016}.
-\bibitem{lit} Y. Li and V. Tosatti, \emph{Diameter bounds for degenerating Calabi--Yau metrics}, \ax{2006.13068}.
-\bibitem{schmid} W. Schmid, \emph{Variation of Hodge structure: the singularities of the period mapping}, Invent. Math. \textbf{22} (1973), 211--319.
-\bibitem{yau} S.-T. Yau, \emph{On the Ricci curvature of a compact K\"ahler manifold and the complex Monge--Amp\`ere equation, I}, Comm. Pure Appl. Math. \textbf{31} (1978), 339--411.
-\bibitem{gms} B. R. Greene, D. R. Morrison and A. Strominger, \emph{Black hole condensation and the unification of string vacua}, Nucl. Phys. B \textbf{451} (1995), 109--120, \ax{hep-th/9504145}.
-\bibitem{hkty} S. Hosono, A. Klemm, S. Theisen and S.-T. Yau, \emph{Mirror symmetry, mirror map and applications to complete intersection Calabi--Yau spaces}, Nucl. Phys. B \textbf{433} (1995), 501--552, \ax{hep-th/9406055}.
-\bibitem{lr} A.-M. Li and Y. Ruan, \emph{Symplectic surgery and Gromov--Witten invariants of Calabi--Yau 3-folds}, Invent. Math. \textbf{145} (2001), 151--218, \ax{math/9803036}.
-\bibitem{long} C. D. Long, \emph{Geodesics and shortest paths are not unique near a conifold point}, draft (27 December 2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/conifold-geodesics.pdf}{long-mathematics/swampland-conjectures}.
-\bibitem{mmw} F. Marchesano, L. Melotti and M. Wiesner, \emph{Asymptotic curvature divergences and non-gravitational theories}, J. High Energy Phys. \textbf{02} (2025), 151, \ax{2409.02991}.
+\bibitem{giv} A. Givental, \emph{A mirror theorem for toric complete intersections}, in \emph{Topological Field Theory, Primitive Forms and Related Topics}, Progr. Math. \textbf{160} (1998), 141--175, \href{https://doi.org/10.1007/978-1-4612-0705-4_5}{doi:10.1007/978-1-4612-0705-4\_5}, \ax{alg-geom/9701016}.
+\bibitem{lit} Y. Li and V. Tosatti, \emph{Diameter bounds for degenerating Calabi--Yau metrics}, J. Differential Geom. \textbf{127} (2024), 603--614, \DOI{10.4310/jdg/1717772422}, \ax{2006.13068}.
+\bibitem{schmid} W. Schmid, \emph{Variation of Hodge structure: the singularities of the period mapping}, Invent. Math. \textbf{22} (1973), 211--319, \DOI{10.1007/BF01389674}.
+\bibitem{yau} S.-T. Yau, \emph{On the Ricci curvature of a compact K\"ahler manifold and the complex Monge--Amp\`ere equation, I}, Comm. Pure Appl. Math. \textbf{31} (1978), 339--411, \DOI{10.1002/cpa.3160310304}.
+\bibitem{gms} B. R. Greene, D. R. Morrison and A. Strominger, \emph{Black hole condensation and the unification of string vacua}, Nucl. Phys. B \textbf{451} (1995), 109--120, \DOI{10.1016/0550-3213(95)00371-X}, \ax{hep-th/9504145}.
+\bibitem{hkty} S. Hosono, A. Klemm, S. Theisen and S.-T. Yau, \emph{Mirror symmetry, mirror map and applications to complete intersection Calabi--Yau spaces}, Nucl. Phys. B \textbf{433} (1995), 501--552, \DOI{10.1016/0550-3213(94)00440-P}, \ax{hep-th/9406055}.
+\bibitem{lr} A.-M. Li and Y. Ruan, \emph{Symplectic surgery and Gromov--Witten invariants of Calabi--Yau 3-folds}, Invent. Math. \textbf{145} (2001), 151--218, \DOI{10.1007/s002220100146}, \ax{math/9803036}.
+\bibitem{long} C. D. Long, \emph{Geodesics and shortest paths are not unique near a conifold point}, draft (27 December 2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/bdfcefd3a8e102002643bdeac0c46542b9e9d1a9/papers/conifold-geodesics.pdf}{long-mathematics/swampland-conjectures}.
+\bibitem{mmw} F. Marchesano, L. Melotti and M. Wiesner, \emph{Asymptotic curvature divergences and non-gravitational theories}, JHEP \textbf{02} (2025), 151, \DOI{10.1007/JHEP02(2025)151}, \ax{2409.02991}.
 \bibitem{mon} J. Monnee, \emph{No shortcuts to infinity: Weil--Petersson distance in Calabi--Yau complex structure moduli space}, preprint (2026), \ax{2610.00470v1}.
 \bibitem{rv} S. Raman and C. Vafa, \emph{Swampland and the geometry of marked moduli spaces}, preprint (2024), \ax{2405.11611v3}.
 \end{thebibliography}

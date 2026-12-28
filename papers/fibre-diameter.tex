@@ -19,7 +19,9 @@
 \title{\color{ink}\bfseries Fibre diameter and global Weil--Petersson distance\\ in degenerations of Calabi--Yau manifolds}
 \author{Christopher D. Long}
 \date{27 December 2026}
-\hypersetup{pdftitle={Fibre diameter and global Weil--Petersson distance in degenerations of Calabi--Yau manifolds},pdfauthor={Christopher D. Long}}
+\hypersetup{pdftitle={Fibre diameter and global Weil-Petersson distance in degenerations of Calabi-Yau manifolds},pdfauthor={Christopher D. Long}}
+\raggedbottom
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -66,7 +68,7 @@ In particular arbitrarily fast approach to an inactive divisor cannot enlarge th
 For example, if only $t_2$ is active, the path $y_1=\exp(y_2^2)$ still gives $D\asymp\sqrt{y_2}$. The estimates concern distance between endpoints. The length of an oscillatory path can be much greater. The lower bound survives passage to marked covers and metric completion. The upper bound concerns the algebraic base and the unmarked polarized space. An unrestricted marking can introduce additional escape. On the upper half-plane of marked elliptic curves the points $i+k$ have constant fibre geometry and diverge in the hyperbolic metric. Adding other physical branches with new paths is a different change to the problem.
 
 \paragraph{Relation to previous results.}
-Wang \cite{wang} gives the one-parameter Hodge criterion. Tosatti and Zhang \cite{tos,zhang} relate finite distance, canonical models and metric limits. Li and Tosatti \cite[Theorem 1.1]{lt} prove the sharp square-root logarithm diameter law for a one-parameter degeneration with positive-dimensional essential skeleton. Our geometric estimates adapt their rectangle and trace arguments. Monnee \cite[Theorems 1.1 and 3.1]{mon} proves the arbitrary-codimension infinite-length criterion for effective polarized variations with a one-dimensional top line. His auxiliary charge estimate is closely related to Lemma~\ref{dual} below. We use the Hodge theory of \cite{sch,cks,bkt}. Our comparison is uniform over all relative rates, connects the actual diameter and global endpoint distance, and applies across the entire algebraic family. The log-distance estimate strengthens the mean-distance argument for quintics in \cite{g09}.
+Wang \cite{wang} gives the one-parameter Hodge criterion. Tosatti and Zhang \cite{tos,zhang,zhang2} relate finite distance, canonical models and metric limits. Li and Tosatti \cite[Theorem 1.1]{lt} prove the sharp square-root logarithm diameter law for a one-parameter degeneration with positive-dimensional essential skeleton. Our geometric estimates adapt their rectangle and trace arguments. Monnee \cite[Theorems 1.1 and 3.1]{mon} proves the arbitrary-codimension infinite-length criterion for effective polarized variations with a one-dimensional top line. His auxiliary charge estimate is closely related to Lemma~\ref{dual} below. We use the Hodge theory of \cite{sch,cks,bkt}. The correction \cite{err} concerns functoriality on arithmetic quotients. We use only the sector estimate in \cite{bkt}. Our comparison is uniform over all relative rates, connects the diameter and global endpoint distance, and applies across the entire algebraic family. The log-distance estimate strengthens the mean-distance argument for quintics in \cite{g09}.
 
 \section{A global estimate from pairs of points}
 
@@ -89,7 +91,7 @@ Consequently $H$ is $C_n$-Lipschitz for $d_{\rm pol}$, extends to the metric com
 First take any compact Ricci-nonnegative Riemannian manifold of real dimension $m$. For the almost everywhere unique constant-speed minimizing segment $\gamma_{xy}:[0,1]\to M$ and $f\ge0$,
 \begin{equation}\label{segment}
  \int_{M^2}\int_0^1 f(\gamma_{xy}(s))\,ds\,d\mu^2
- \le 2^m\int_M f\,d\mu.
+ \le B_m\int_M f\,d\mu,\qquad B_m=2\int_{1/2}^1 s^{-m}\,ds=\frac{2^m-2}{m-1}\quad(m\ge2).
 \end{equation}
 Indeed, for $s\ge1/2$ fix $x$ and use polar coordinates to the cut time. The density ratio under $r\mapsto sr$, including the radial Jacobian, is bounded by $s^{-m}$ by Ricci comparison. Reverse the endpoints for $s\le1/2$. This is the fractional-time form of the segment argument of Cheeger and Colding \cite{cc}.
 
@@ -138,7 +140,7 @@ This is the dual weight estimate underlying \cite[Lemma 3.2]{mon}. Here is a pro
 
 The flat norm growth theorem \cite[Theorem 5.21]{cks}, in the sector form of \cite[Theorem 4.8]{bkt}, gives
 $\|\ell\|^2\le C\prod_k(y_k/y_{k+1})^{-d_k}$.
-Indeed one splits the prefix filtrations simultaneously and sums the bounds for the finitely many allowed weights. Real parts are bounded on a choice of branches, and spectators range in a smaller polydisc. Now $\ell(\Omega)=\ell(a(t,w))$ stays bounded away from zero. Duality and $\|\Omega\|^2=E$ give \eqref{lower}. There are finitely many orders.
+Indeed one splits the prefix filtrations simultaneously and sums the bounds for the finitely many allowed weights. Real parts are bounded on a choice of branches, and spectators range in a smaller polydisc. For uniformity regard each spectator as a punctured variable centred at a nearby point outside this smaller disc, with trivial monodromy. Keep distances to these centres in compact annuli inside the coordinate domain and order the bounded heights last, shrinking the boundary radii first. The extra prefix filtrations repeat the final one and their bounded height factors affect only the constants. Now $\ell(\Omega)=\ell(a(t,w))$ stays bounded away from zero. Duality and $\|\Omega\|^2=E$ give \eqref{lower}. There are finitely many orders.
 \end{proof}
 
 \begin{lemma}[Restriction to a face]\label{face}
@@ -268,7 +270,7 @@ Suppose there is an active coordinate, and take the first one in the order. For 
 This is a Dirichlet bound on the original fibre off the exceptional image. For clarity, the bounded function for each fixed $b$ extends there as a Sobolev function. The birational map is an isomorphism off a proper analytic subset. Such a subset has zero $W^{1,2}$ capacity in a smooth compact manifold: on relatively compact smooth strata use a cutoff linear in log normal radius between $\epsilon^2$ and $\epsilon$, of energy $O(1/|\log\epsilon|)$ or smaller. Exhaust each stratum by countably many compact pieces and use countable subadditivity. Boundedness and finite energy give the extension by these cutoffs. Thus the Poincar\'e estimate obtained from Cauchy--Schwarz and \eqref{segment} applies by smooth approximation:
 \[
  2\operatorname{Var}_{\mu_b} l_A
- \le 2^{2n}D^2\int |\nabla l_A|^2 d\mu_b .
+ \le B_{2n}D^2\int |\nabla l_A|^2 d\mu_b .
 \]
 This proves $D^2\ge cY$. For bounded $Y$ the fixed positive volume and Ricci comparison give a uniform positive lower bound.
 
@@ -338,7 +340,7 @@ For completeness the elementary versions of the classical Ricci comparison bound
 Here is an independent way to get the lower distance bound after the infinitesimal metric comparison of Section~2. It avoids first variation of pair distances and gives individual Lipschitz functions, including at spectral crossings.
 
 \begin{proposition}\label{eigen}
-For each $k\ge1$ there is $C(n,k)$ such that
+For each $k\ge1$ there is $C(n,k)\le C_n k^{n+1/2}$ such that
 \[
  |\log\lambda_k(X)-\log\lambda_k(X')|
    \le C(n,k)\,d_{\rm pol}(X,X')
@@ -369,22 +371,24 @@ In particular $\log\lambda_1=-2\log D+O_n(1)$ by the elementary comparisons in C
 The frequencies in \eqref{spectrum} belong to the classical scalar Laplacian in a fixed polarization. They describe an unwarped scalar Kaluza--Klein spectrum in fixed units. For a numerical study on the quintic see \cite{ar}. Cao \cite{cao} studies small eigenvalues for induced background metrics on one-parameter degenerations. Here the metric solves the Ricci-flat equation on each smooth fibre. These estimates alone imply neither stability of quantum states nor an identification of the physical distance after varying other fields. They control ordered eigenvalues and make no assertion about the continuation of a labelled eigenfunction through crossings. Rescaling the Weil--Petersson line element by a constant rescales the displayed rates inversely.
 
 \paragraph{Provenance.}
-This draft extends the global estimate in the revised G09 manuscript \cite{g09}. ChatGPT (OpenAI) developed the extension, wrote the text, checked the literature and carried out an adversarial proof review and finite checks. The review is an AI self-audit. Independent human verification remains outstanding.
+This paper extends the global estimate in the revised G09 manuscript \cite{g09}. ChatGPT (OpenAI) developed the extension, wrote the text, checked the literature and carried out an adversarial proof review and finite checks. The review is an AI self-audit. Independent human verification remains outstanding.
 
 \begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
-\bibitem{ak} D. Abramovich and K. Karu, \emph{Weak semistable reduction in characteristic 0}, \ax{alg-geom/9707012}.
-\bibitem{ar} A. Ashmore and F. Ruehle, \emph{Moduli-dependent KK towers and the swampland distance conjecture on the quintic Calabi--Yau manifold}, \ax{2103.07472}.
-\bibitem{bkt} B. Bakker, B. Klingler and J. Tsimerman, \emph{Tame topology of arithmetic quotients and algebraicity of Hodge loci}, \ax{1810.04801}.
-\bibitem{cao} J. Cao, \emph{Asymptotics of small eigenvalues on degenerations of K\"ahler manifolds}, \ax{2605.08023}.
-\bibitem{cks} E. Cattani, A. Kaplan and W. Schmid, \emph{Degeneration of Hodge structures}, Ann. of Math. \textbf{123} (1986), 457--535.
-\bibitem{cc} J. Cheeger and T. H. Colding, \emph{Lower bounds on Ricci curvature and the almost rigidity of warped products}, Ann. of Math. \textbf{144} (1996), 189--237.
-\bibitem{lt} Y. Li and V. Tosatti, \emph{Diameter bounds for degenerating Calabi--Yau metrics}, \ax{2006.13068}.
+\bibitem{ak} D. Abramovich and K. Karu, \emph{Weak semistable reduction in characteristic 0}, Invent. Math. \textbf{139} (2000), 241--273, \DOI{10.1007/s002229900024}, \ax{alg-geom/9707012}.
+\bibitem{ar} A. Ashmore and F. Ruehle, \emph{Moduli-dependent KK towers and the swampland distance conjecture on the quintic Calabi--Yau manifold}, Phys. Rev. D \textbf{103} (2021), 106028, \DOI{10.1103/PhysRevD.103.106028}, \ax{2103.07472}.
+\bibitem{bkt} B. Bakker, B. Klingler and J. Tsimerman, \emph{Tame topology of arithmetic quotients and algebraicity of Hodge loci}, J. Amer. Math. Soc. \textbf{33} (2020), 917--939, \DOI{10.1090/jams/952}, \ax{1810.04801}.
+\bibitem{err} B. Bakker, B. Klingler and J. Tsimerman, \emph{Erratum to Tame topology of arithmetic quotients and algebraicity of Hodge loci}, J. Amer. Math. Soc. (2023), \DOI{10.1090/jams/1025}.
+\bibitem{cao} J. Cao, \emph{Asymptotics of small eigenvalues on degenerations of K\"ahler manifolds}, preprint (2026), \ax{2605.08023}.
+\bibitem{cks} E. Cattani, A. Kaplan and W. Schmid, \emph{Degeneration of Hodge structures}, Ann. of Math. \textbf{123} (1986), 457--535, \DOI{10.2307/1971333}.
+\bibitem{cc} J. Cheeger and T. H. Colding, \emph{Lower bounds on Ricci curvature and the almost rigidity of warped products}, Ann. of Math. \textbf{144} (1996), 189--237, \DOI{10.2307/2118589}.
+\bibitem{lt} Y. Li and V. Tosatti, \emph{Diameter bounds for degenerating Calabi--Yau metrics}, J. Differential Geom. \textbf{127} (2024), 603--614, \DOI{10.4310/jdg/1717772422}, \ax{2006.13068}.
 \bibitem{g09} C. D. Long, \emph{Geodesics are not unique at infinite distance in moduli space}, \href{https://github.com/long-mathematics/swampland-conjectures/blob/6816439e76d714efe99ece694a264ca9bd5267cc/papers/infinite-distance-geodesics.pdf}{G09 draft}, 27 December 2026.
-\bibitem{mon} J. Monnee, \emph{No Shortcuts to Infinity: Weil--Petersson Distance in Calabi--Yau Complex Structure Moduli Space}, \ax{2610.00470v1}.
-\bibitem{sch} W. Schmid, \emph{Variation of Hodge structure: the singularities of the period mapping}, Invent. Math. \textbf{22} (1973), 211--319.
-\bibitem{tos} V. Tosatti, \emph{Families of Calabi--Yau manifolds and canonical singularities}, \ax{1311.4845}.
-\bibitem{wang} C.-L. Wang, \emph{On the incompleteness of the Weil--Petersson metric along degenerations of Calabi--Yau manifolds}, Math. Res. Lett. \textbf{4} (1997), 157--171.
-\bibitem{yau} S.-T. Yau, \emph{On the Ricci curvature of a compact K\"ahler manifold and the complex Monge--Ampère equation, I}, Comm. Pure Appl. Math. \textbf{31} (1978), 339--411.
-\bibitem{zhang} Y. Zhang, \emph{Completion of the moduli space for polarized Calabi--Yau manifolds}, \ax{1410.2979}, and \emph{Note on equivalences for degenerations of Calabi--Yau manifolds}, \ax{1711.00503}.
+\bibitem{mon} J. Monnee, \emph{No Shortcuts to Infinity: Weil--Petersson Distance in Calabi--Yau Complex Structure Moduli Space}, preprint (2026), \ax{2610.00470v1}.
+\bibitem{sch} W. Schmid, \emph{Variation of Hodge structure: the singularities of the period mapping}, Invent. Math. \textbf{22} (1973), 211--319, \DOI{10.1007/BF01389674}.
+\bibitem{tos} V. Tosatti, \emph{Families of Calabi--Yau manifolds and canonical singularities}, Int. Math. Res. Not. IMRN (2015), 10586--10594, \DOI{10.1093/imrn/rnv001}, \ax{1311.4845}.
+\bibitem{wang} C.-L. Wang, \emph{On the incompleteness of the Weil--Petersson metric along degenerations of Calabi--Yau manifolds}, Math. Res. Lett. \textbf{4} (1997), 157--171, \DOI{10.4310/MRL.1997.v4.n1.a14}.
+\bibitem{yau} S.-T. Yau, \emph{On the Ricci curvature of a compact K\"ahler manifold and the complex Monge--Ampère equation, I}, Comm. Pure Appl. Math. \textbf{31} (1978), 339--411, \DOI{10.1002/cpa.3160310304}.
+\bibitem{zhang} Y. Zhang, \emph{Completion of the moduli space for polarized Calabi--Yau manifolds}, J. Differential Geom. \textbf{103} (2016), 521--544, \DOI{10.4310/jdg/1468517503}, \ax{1410.2979}.
+\bibitem{zhang2} Y. Zhang, \emph{Note on equivalences for degenerations of Calabi--Yau manifolds}, preprint (2017), \ax{1711.00503}.
 \end{thebibliography}
 \end{document}

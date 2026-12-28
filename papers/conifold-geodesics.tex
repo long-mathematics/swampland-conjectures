@@ -16,10 +16,11 @@
 \author{Christopher D. Long}
 \date{27 December 2026}
 \hypersetup{pdftitle={Geodesics and shortest paths are not unique near a conifold point},pdfauthor={Christopher D. Long}}
+\raggedbottom
 \begin{document}
 \maketitle
 \begin{abstract}
-Raman and Vafa conjecture that two points of a marked moduli space are joined by at most one geodesic and by exactly one shortest path, where paths may pass through singular points at finite distance. Both statements fail for the marked vector multiplet space of type IIB string theory on the mirror quintic with the conifold point included. We prove a local theorem for logarithmic metrics that also applies to the Weil--Petersson metric of one-parameter conifold degenerations under explicit period hypotheses. For two points at coordinate radius $\rho$, two smooth geodesics have the same lifted endpoints throughout an angular interval just above $\pi$ of width asymptotic to $\pi/(2\log(1/\rho))$. At a transition angle above $\pi$ a smooth geodesic and a path through the conifold point are both shortest. The same argument gives unstable Weil--Petersson geodesics, contrary to a sub-conjecture of Cecotti. The contractibility conjecture is unaffected.
+Raman and Vafa conjecture that two points of a marked moduli space are joined by at most one geodesic and by exactly one shortest path, where paths may pass through singular points at finite distance. Both statements fail for the marked vector multiplet space of type IIB string theory on the mirror quintic with the conifold point included. We prove a local theorem for logarithmic metrics that also applies to the Weil--Petersson metric of one-parameter conifold degenerations under explicit period hypotheses. For two points at coordinate radius $\rho$, two smooth geodesics have the same lifted endpoints throughout an angular interval just above $\pi$ of width asymptotic to $\pi/(2\log(1/\rho))$. At a transition angle $\pi+\pi/(2L)+O((\log L)/L^2)$, where $L=\log(1/\rho)+b(0)$ and $b$ is the bounded metric remainder, a smooth geodesic and a path through the conifold point are both shortest. The same argument gives unstable Weil--Petersson geodesics, contrary to a sub-conjecture of Cecotti. The contractibility conjecture is unaffected.
 \end{abstract}
 
 \section{Statement}
@@ -41,7 +42,7 @@ The gradient bound shows that $b$ extends continuously to $0$. Let $\U$ be the u
 Let $X$ be a length space containing $\U$ as an open neighborhood of the tip with the above intrinsic lengths of curves. There are $C$ and $\rho_0>0$ such that the following holds for $0<\rho<\rho_0$. Put $L=\log(1/\rho)+b(0)$, $p=(\rho,0)$ and $q_\theta=(\rho,\theta)$ in $\U$.
 \begin{enumerate}
 \item[(a)] For every $\theta$ with $\pi+C\rho<\theta<\pi+\dfrac{\pi}{2L}-C\dfrac{\log L}{L^2}$ there are at least two geodesics from $p$ to $q_\theta$ in $\U\setminus\{0\}$, with different initial directions. Both stay in $\abs z\le\rho$.
-\item[(b)] There is a $\theta_1$ with $\pi<\theta_1\le\pi+\dfrac{\pi}{2L}+\dfrac{C}{L^2}$ such that $p$ and $q_{\theta_1}$ are joined by two shortest paths in $X$, one a geodesic avoiding the tip and the other passing through it.
+\item[(b)] There is a $\theta_1$ with $\pi+\dfrac{\pi}{2L}-C\dfrac{\log L}{L^2}<\theta_1\le\pi+\dfrac{\pi}{2L}+\dfrac{C}{L^2}$ such that $p$ and $q_{\theta_1}$ are joined by two shortest paths in $X$, one a geodesic avoiding the tip and the other passing through it.
 \end{enumerate}
 \end{theorem}
 
@@ -175,38 +176,36 @@ Thus a minimizing sequence stays uniformly away from the tip. The compact rectan
 \end{proof}
 
 \begin{lemma}\label{bypass}
-For any fixed $A>0$ and $0\le\theta\le\pi+A\rho$, we have
-\[
- d(p,q_\theta)\le D(\theta)-\frac{\pi^2}{16}\eta^2+O_A\bigl(\eta^3\log\tfrac1\eta+\rho\bigr)<D(\theta)
-\]
-for all sufficiently small $\rho$.
+For some constant $K$, if $0\le\theta\le\pi+\pi\eta/2-K\eta^2\log(1/\eta)$ then $d(p,q_\theta)<D(\theta)$.
 \end{lemma}
 \begin{proof}
-For $x\ge0$ we have $1+\frac x2-\frac{x^2}8\le\sqrt{1+x}\le1+\frac x2-\frac{x^2}8+\frac{x^3}{16}$. Each minimizing arc from $\abs w=1$ to the tip crosses every radius in $(0,1)$, and $\abs{dw}\ge\abs{dr}$. By \eqref{errors} and $\int_0^1\log^k(1/r)\,dr=k!$ for integers $k\ge0$,
+Set $s=\eta^2$, $\delta=(\theta-\pi)_+$ and $F(u)=\sqrt{1+\eta u}$. Each path from the unit circle to the tip crosses every intermediate radius. Thus with $\lambda(x)=\log(1/x)$ and $I=\int_0^1 F(\lambda(x))\,dx=1+O(\eta)$ we have $D(\theta)\ge 2I-O(\rho)$ by \eqref{errors}.
+
+Join $1$ to $se^{i\theta/2}$ and then to $e^{i\theta}$ by straight segments. Each sweeps less than $\pi$, so the lift has the required endpoint. Each Euclidean length is at most $1+(s^2+s\delta)/2$. Parametrize the first by $w=x+(1-x)se^{i\theta/2}$, $0\le x\le1$. For $A=x^2+(1-x)^2s^2$ and $m=-\tfrac12\log A$,
 \[
- D(\theta)\ge2\int_0^1\sqrt{1+\eta\log(1/r)}\,dr-C\rho\ \ge\ 2+\eta-\frac{\eta^2}2-C\rho .
+ |w|^2\ge A-\delta sx(1-x),\qquad
+ \log(1/|w|)\le m+C\delta sx(1-x)/A .
 \]
-Let $s=\pi\eta/4$ and go from $1$ straight to $se^{i\theta/2}$ and then straight to $e^{i\theta}$. First let $\theta\le\pi$. The two segments lie in the successive sectors of angle $\theta/2$, so their lift ends at $q_\theta$. Parametrize the first segment as $w=x+(1-x)se^{i\theta/2}$ with $0\le x\le1$. Since $\cos(\theta/2)\ge0$, its Euclidean length is at most $\sqrt{1+s^2}$, and $\abs w^2\ge x^2+(1-x)^2s^2$. So $\log(1/\abs w)\le m(x):=-\frac12\log(x^2+(1-x)^2s^2)$. With $t=(1-x)/x$, integration by parts and partial fractions give
+The second inequality follows since $sx(1-x)/A\le1/2$. The integral of this ratio is $O(s\log(1/s))$ by splitting at $x=s$. As $F'\le\eta/2$ on the nonnegative axis, the extra integrated cost is $O(\eta\delta s\log(1/s))$.
+
+For the saving, $0\le m\le\lambda$, and integration by parts after $t=(1-x)/x$ gives
 \[
- 1-\int_0^1m\,dx
- =\frac12\int_0^\infty\frac{\log(1+s^2t^2)}{(1+t)^2}\,dt
+ \int_0^1(\lambda-m)\,dx
  =\int_0^\infty\frac{s^2t}{(1+t)(1+s^2t^2)}\,dt
  =\frac{\pi s/2+s^2\log s}{1+s^2}.
 \]
-Writing $\lambda=\log(1/x)$, we have $0\le m\le\lambda$ and
+Moreover $2(\lambda-m)\le\log(1+s^2/x^2)$, so
+$\int_0^1\lambda(\lambda-m)\,dx=O(s\log(1/s))$ by $x=su$, since $(1+|\log u|)\log(1+u^{-2})$ is integrable. Using $F'(u)\ge\eta/2-\eta^2 u/4$ yields
 \[
- 0\le\lambda^2-m^2\le\lambda\log(1+s^2/x^2).
+ \int_0^1(F(\lambda)-F(m))\,dx
+ \ge \pi\eta s/4-O(\eta s^2\log(1/s)+\eta^2s\log(1/s)).
 \]
-After $x=su$ the last bound integrates to $O(s\log(1/s))$ because $(1+\abs{\log u})\log(1+u^{-2})$ is integrable on $(0,\infty)$. Hence $\int_0^1m^2\,dx=2+O(s\log(1/s))$ and $\int_0^1m^3\,dx\le6$. By \eqref{errors} the metric length of the first segment is bounded by $(1+C\rho)\sqrt{1+s^2}\int_0^1\sqrt{1+\eta m}\,dx$, which is at most
+The reflected segment has the same radial estimates. Subtract the radial lower bound before estimating the error. Since $\delta=O(\eta)$, \eqref{errors} gives
 \[
- \Bigl(1+\frac{s^2}2\Bigr)\Bigl(1+\frac\eta2-\frac{\pi\eta s}4-\frac{\eta^2}4\Bigr)+O\bigl(\eta^3\log\tfrac1\eta\bigr).
+ d(p,q_\theta)-D(\theta)
+ \le s\bigl(\delta-\pi\eta/2+O(\eta^2\log(1/\eta))\bigr)+O(\rho).
 \]
-The reflected segment has the same radial bound, even though $b$ need not be symmetric. Subtracting the lower bound on $D(\theta)$ cancels $2+\eta-\eta^2/2$ and leaves
-\[
- d(p,q_\theta)-D(\theta)\le s^2-\frac{\pi\eta s}2+O\bigl(\eta^3\log\tfrac1\eta+\rho\bigr)
- =-\frac{\pi^2\eta^2}{16}+O\bigl(\eta^3\log\tfrac1\eta+\rho\bigr).
-\]
-For $\pi\le\theta\le\pi+A\rho$ the arc from $q_\pi$ to $q_\theta$ costs $O_A(\rho)$, which bounds the change in each of $d(p,q_\theta)$ and $D(\theta)$. The saving remains strict because $\rho=o(\eta^2)$.
+Taking $K$ sufficiently large proves the strict inequality.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{main}\textup{(b)}]
@@ -216,9 +215,9 @@ Let $S$ be the set of $\theta\in[1,2\pi]$ for which some shortest path from $p$ 
 \[
  0\le D(\theta_j)-d(p,q_{\theta_j})\le2R(r_j)\longrightarrow0 .
 \]
-Continuity implies $d(p,q_\theta)=D(\theta)$, contradicting Lemma~\ref{bypass} with $A$ chosen at least as large as the constant in Lemma~\ref{limit}.
+Continuity implies $d(p,q_\theta)=D(\theta)$, contradicting Lemma~\ref{bypass} since $C\rho=o(\eta)$.
 
-Lemma~\ref{bypass} gives $1\notin V$, so $1\in S$. By Lemma~\ref{sweep} no geodesic that avoids the tip and stays in the unit disc has sweep $2\pi$, so $2\pi\notin S$ and $2\pi\in V$. As $[1,2\pi]$ is connected, there is a $\theta_1\in S\cap V$. Then $\theta_1>\pi$ by Lemma~\ref{bypass}, and the upper bound is Lemma~\ref{sweep}.
+Lemma~\ref{bypass} gives $1\notin V$, so $1\in S$. By Lemma~\ref{sweep} no geodesic that avoids the tip and stays in the unit disc has sweep $2\pi$, so $2\pi\notin S$ and $2\pi\in V$. As $[1,2\pi]$ is connected, there is a $\theta_1\in S\cap V$. Then the lower bound follows from Lemma~\ref{bypass}, and the upper bound is Lemma~\ref{sweep}.
 \end{proof}
 
 \section{The Weil--Petersson metric}
@@ -255,11 +254,13 @@ Theorem~\ref{main} concerns points at finite distance in the interior and has no
 
 \paragraph{Provenance.} Claude (Anthropic) selected the problem, developed the original argument, program and draft, and searched the literature. ChatGPT (OpenAI) independently reviewed Lemmas~\ref{sweep}, \ref{limit} and~\ref{bypass} in \href{https://github.com/long-mathematics/swampland-conjectures/issues/30}{issue~\#30} and reran the numerical checks. This version combines Claude's \href{https://github.com/long-mathematics/swampland-conjectures/pull/42}{parallel revision} of the product and Jacobi arguments with ChatGPT's expanded proofs and qualifications on the metric completion. No independent human verification is claimed.
 
-\begin{thebibliography}{9}\small
-\bibitem{bkhw} R. Blumenhagen, D. Kl\"awer, L. Schlechter and F. Wolf, \emph{The refined swampland distance conjecture in Calabi--Yau moduli spaces}, J. High Energy Phys. \textbf{06} (2018), 052, \ax{1803.04989}.
-\bibitem{cdgp} P. Candelas, X. C. de la Ossa, P. S. Green and L. Parkes, \emph{A pair of Calabi--Yau manifolds as an exactly soluble superconformal theory}, Nucl. Phys. B \textbf{359} (1991), 21--74. \DOI{10.1016/0550-3213(91)90292-6}.
+ChatGPT (OpenAI) checked the references and revised the estimates for this version.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
+\bibitem{bkhw} R. Blumenhagen, D. Kl\"awer, L. Schlechter and F. Wolf, \emph{The refined swampland distance conjecture in Calabi--Yau moduli spaces}, JHEP \textbf{06} (2018), 052, \DOI{10.1007/JHEP06(2018)052}, \ax{1803.04989}.
+\bibitem{cdgp} P. Candelas, X. C. de la Ossa, P. S. Green and L. Parkes, \emph{A pair of Calabi--Yau manifolds as an exactly soluble superconformal theory}, Nucl. Phys. B \textbf{359} (1991), 21--74, \DOI{10.1016/0550-3213(91)90292-6}.
 \bibitem{cec} S. Cecotti, \emph{A property of geodesics in special K\"ahler geometry}, preprint (2024), \ax{2407.09866v1}.
-\bibitem{inf} C. D. Long, \emph{Geodesics are not unique at infinite distance in moduli space}, draft (27 December 2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/infinite-distance-geodesics.pdf}{long-mathematics/swampland-conjectures}.
+\bibitem{inf} C. D. Long, \emph{Geodesics are not unique at infinite distance in moduli space}, draft (27 December 2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/bdfcefd3a8e102002643bdeac0c46542b9e9d1a9/papers/infinite-distance-geodesics.pdf}{long-mathematics/swampland-conjectures}.
 \bibitem{rv} S. Raman and C. Vafa, \emph{Swampland and the geometry of marked moduli spaces}, preprint (2024), \ax{2405.11611v3}.
 \bibitem{rs} F. Ruehle and B. Sung, \emph{Attractors, geodesics, and the geometry of moduli spaces}, preprint (2024), \ax{2408.00830v1}.
 \end{thebibliography}

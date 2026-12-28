@@ -13,14 +13,15 @@
 \newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
 \newcommand{\U}{\mathcal U}\newcommand{\cC}{\mathcal C}\newcommand{\dra}{\dashrightarrow}
 \DeclareMathOperator{\intr}{int}
-\title{\color{blueink}\bfseries Holomorphic curves in every black-hole\\ charge direction of a Calabi--Yau threefold}
+\title{\color{blueink}\bfseries Holomorphic curves in interior black-hole\\ charge directions of a Calabi--Yau threefold}
 \author{Christopher D. Long}
 \date{27 December 2026}
-\hypersetup{pdftitle={Holomorphic curves in every black-hole charge direction of a Calabi-Yau threefold},pdfauthor={Christopher D. Long}}
+\hypersetup{pdftitle={Holomorphic curves in interior black-hole charge directions of a Calabi-Yau threefold},pdfauthor={Christopher D. Long}}
+\raggedbottom
 \begin{document}
 \maketitle
 \begin{abstract}
-Alim, Heidenreich and Rudelius asked whether every integral charge $q$ in the dual of the effective divisor cone of a Calabi--Yau threefold $X$ has a positive multiple represented by a holomorphic curve. We prove that for every interior charge there is an integer $N\ge1$ such that every positive multiple of $Nq$ is represented by a smooth connected curve on $X$. The curves are complete intersections on a model obtained by flops and move in families whose images contain a dense open subset of $X$. One $N$ works on any closed cone whose nonzero classes are interior. If $X$ is a Mori dream space, one index works on the entire dual cone, including its boundary, for effective one-cycles with connected support. In a toric hypersurface example we construct such cycles with index one. These results do not establish nonvanishing of a BPS index.
+Alim, Heidenreich and Rudelius asked whether every integral charge $q$ in the dual of the effective divisor cone of a Calabi--Yau threefold $X$ has a positive multiple represented by a holomorphic curve. We prove that for every interior charge there is an integer $N\ge1$ such that every positive multiple of $Nq$ is represented by a smooth connected curve on $X$. The curves are complete intersections on a model obtained by flops and move in families whose images contain a dense open subset of $X$. One $N$ works on any closed cone whose nonzero classes are interior. On such a cone the genera can be bounded quadratically in ample degree. If $X$ is a Mori dream space, one index works on the entire dual cone, including its boundary, for effective one-cycles with connected support. In a toric hypersurface example we construct such cycles with index one. These results do not establish nonvanishing of a BPS index.
 \end{abstract}
 
 \section{Statements}
@@ -71,7 +72,7 @@ On any one of these models multiplication by $A$ tends to multiplication by $L$.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{tower}]
-Take $A,B=B(q)$ and $X_k$ from Lemma~\ref{factor}. Both classes are nef and big on the smooth model $X_k$, and $K_{X_k}=0$. By the base-point-free theorem there is an $n\ge1$ such that $nA$ and $nB$ are classes of globally generated line bundles. Fix these bundles. Since $(nA)^3>0$, the image of the system $|nA|$ has dimension three. A general member $S$ is a smooth irreducible surface by Bertini's theorem.
+Take $A,B=B(q)$ and $X_k$ from Lemma~\ref{factor}. Both classes are nef and big on the smooth model $X_k$, and $K_{X_k}=0$. By the base-point-free theorem \cite[Theorem 3.3]{km} there is an $n\ge1$ such that $nA$ and $nB$ are classes of globally generated line bundles. Fix these bundles. Since $(nA)^3>0$, the image of the system $|nA|$ has dimension three. A general member $S$ is a smooth irreducible surface by Bertini's theorem.
 
 Identify the common open set $V$ of $X_k$ and $X$ on which the flop sequence is an isomorphism. Both complements have dimension at most one. The general $S$ contains no curve component of $X_k\setminus V$, so $S\setminus V$ is finite. For any $j\ge1$ take a general $T_j\in|jnB|$. It misses this finite set. The restricted system on $S$ is base-point-free and has self-intersection
 \[
@@ -104,6 +105,18 @@ For each chosen $P$ and each chamber meeting its $W$, form the cone
 when the intersection is nonempty. This cone is rational polyhedral since $B$ is rational linear and the chamber has finitely many rational defining inequalities on $W$. These finitely many cones cover $K$. On each cone we have one fixed model $X_k$ and one rational $A$. For every nonzero $q$ in it, $A$ and $B(q)$ are big and nef on that model and $A\cdot B(q)=q$, by homogeneity.
 
 By Gordan's lemma the monoid $\sigma\cap\Lambda$ has finitely many nonzero generators $u_1,\ldots,u_s$. By the base-point-free theorem, a common multiple $n$ makes $nA$ and every $nB(u_i)$ classes of globally generated line bundles on the chosen model. Take a common multiple over all the cones. If $q=\sum_i a_i u_i$ in $\Lambda$ with $a_i\in\Z_{\ge0}$, tensoring the corresponding bundles to powers $a_i$ gives a globally generated bundle of class $nB(q)$. The construction in Theorem~\ref{tower} now works with this same $n$ for every nonzero integral charge in $K$. Its torsion calculation applies to every lift of $q$, so $N=\tau n^2$ suffices.
+\end{proof}
+
+\begin{corollary}[Genus bound]
+For the fixed $H,K,N$ above one may require
+$g(C_m)-1\le C_{K,H} (mN H\cdot q)^2$ for all the curves of Theorem~\ref{sub}(a).
+\end{corollary}
+\begin{proof}
+On the chosen model adjunction gives
+\[
+ 2g(C_m)-2=n^3 j\bigl(A\cdot q+j B(q)\cdot q\bigr),\qquad j=m\tau .
+\]
+The linear and quadratic forms on the right are bounded on the respective compact unit slices. There are only finitely many choices of model and factors, and $H\cdot q$ is a positive integer. Homogeneity proves the bound.
 \end{proof}
 
 \begin{lemma}\label{mds}
@@ -167,15 +180,18 @@ gives a nonnegative integral combination on the whole dual cone of that example.
 
 \paragraph{Provenance.} Claude (Anthropic) selected the problem, developed the original argument and program, wrote the first draft and searched the literature. ChatGPT (OpenAI) suggested the integral homology argument and the strengthening of Theorem~\ref{sub}(a) to smooth connected curves in an \href{https://github.com/long-mathematics/swampland-conjectures/issues/38\#issuecomment-8124072334}{independent AI review}. This version combines Claude's \href{https://github.com/long-mathematics/swampland-conjectures/pull/42}{parallel revision} with ChatGPT's expanded proofs and index-one example. The geometric inputs from \cite{f12} are Theorem~1 and Proposition~2, unaffected by the correction to its Theorem~3(b). No independent human verification is claimed.
 
-\begin{thebibliography}{99}\small
-\bibitem{ahr} M. Alim, B. Heidenreich and T. Rudelius, \emph{The weak gravity conjecture and BPS particles}, Fortschr. Phys. \textbf{69} (2021), 2100125, \ax{2108.08309v1}.
-\bibitem{cmww} C. Fierro Cota, A. Mininno, T. Weigand and M. Wiesner, \emph{The asymptotic weak gravity conjecture in M-theory}, JHEP \textbf{08} (2023), 057, \ax{2212.09758v3}.
-\bibitem{ghmmr} N. Gendler, B. Heidenreich, L. McAllister, J. Moritz and T. Rudelius, \emph{Moduli space reconstruction and weak gravity}, JHEP \textbf{12} (2023), 134, \ax{2212.10573v2}.
+ChatGPT (OpenAI) checked the references and revised the estimates for this version.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
+\bibitem{ahr} M. Alim, B. Heidenreich and T. Rudelius, \emph{The weak gravity conjecture and BPS particles}, Fortschr. Phys. \textbf{69} (2021), 2100125, \DOI{10.1002/prop.202100125}, \ax{2108.08309v1}.
+\bibitem{cmww} C. Fierro Cota, A. Mininno, T. Weigand and M. Wiesner, \emph{The asymptotic weak gravity conjecture in M-theory}, JHEP \textbf{08} (2023), 057, \DOI{10.1007/JHEP08(2023)057}, \ax{2212.09758v3}.
+\bibitem{ghmmr} N. Gendler, B. Heidenreich, L. McAllister, J. Moritz and T. Rudelius, \emph{Moduli space reconstruction and weak gravity}, JHEP \textbf{12} (2023), 134, \DOI{10.1007/JHEP12(2023)134}, \ax{2212.10573v2}.
 \bibitem{hk} Y. Hu and S. Keel, \emph{Mori dream spaces and GIT}, Michigan Math. J. \textbf{48} (2000), 331--348, \DOI{10.1307/mmj/1030132722}.
-\bibitem{kaw} Y. Kawamata, \emph{On the cone of divisors of Calabi--Yau fiber spaces}, Internat. J. Math. \textbf{8} (1997), 665--687, \ax{alg-geom/9701006}.
-\bibitem{lx} B. Lehmann and J. Xiao, \emph{Positivity functions for curves on algebraic varieties}, Algebra Number Theory \textbf{13} (2019), 1243--1279, \ax{1607.05337}.
-\bibitem{f12} C. D. Long, \emph{BPS black holes and movable curves on Calabi--Yau threefolds}, draft (2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/black-hole-cone.pdf}{long-mathematics/swampland-conjectures}.
-\bibitem{os} K. Oguiso and J. Sakurai, \emph{Calabi--Yau threefolds of quotient type}, Asian J. Math. \textbf{5} (2001), 43--77, \ax{math/9909175}.
+\bibitem{kaw} Y. Kawamata, \emph{On the cone of divisors of Calabi--Yau fiber spaces}, Internat. J. Math. \textbf{8} (1997), 665--687, \DOI{10.1142/S0129167X97000354}, \ax{alg-geom/9701006}.
+\bibitem{km} J. Koll\'ar and S. Mori, \emph{Birational Geometry of Algebraic Varieties}, Cambridge Tracts in Mathematics \textbf{134}, Cambridge University Press, 1998, \DOI{10.1017/CBO9780511662560}.
+\bibitem{lx} B. Lehmann and J. Xiao, \emph{Positivity functions for curves on algebraic varieties}, Algebra Number Theory \textbf{13} (2019), 1243--1279, \DOI{10.2140/ant.2019.13.1243}, \ax{1607.05337}.
+\bibitem{f12} C. D. Long, \emph{BPS black holes and movable curves on Calabi--Yau threefolds}, draft (2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/bdfcefd3a8e102002643bdeac0c46542b9e9d1a9/papers/black-hole-cone.pdf}{long-mathematics/swampland-conjectures}.
+\bibitem{os} K. Oguiso and J. Sakurai, \emph{Calabi--Yau threefolds of quotient type}, Asian J. Math. \textbf{5} (2001), 43--77, \DOI{10.4310/ajm.2001.v5.n1.a5}, \ax{math/9909175}.
 \bibitem{vwx} C. Vafa, D. H. Wu and K. Xu, \emph{On BPS branes}, preprint (2026), \ax{2606.09996v1}.
 \bibitem{wu} J. Wu, \emph{Movable curves and ample normal bundles}, preprint (2026), \ax{2610.33724v2}.
 \end{thebibliography}

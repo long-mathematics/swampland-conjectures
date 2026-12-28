@@ -16,10 +16,11 @@
 \author{Christopher D. Long}
 \date{27 December 2026}
 \hypersetup{pdftitle={The slope of the species scale in six and five dimensions},pdfauthor={Christopher D. Long}}
+\raggedbottom
 \begin{document}
 \maketitle
 \begin{abstract}
-Van de Heisteeg, Vafa, Wiesner and Wu proposed that the species scale satisfies $\abs{\nabla\Lambda}^2/\Lambda^2\le1/(d-2)$ at every point of moduli space, where $\Lambda$ is read off from protected higher-curvature terms. We compute the left side exactly in six-dimensional supergravity with $T$ tensor multiplets. It is $\frac14\bigl(1-(9-T)/(a\cdot j)^2\bigr)$, where $a$ is the gravitational anomaly vector. So the bound holds for $T\le9$ and fails at every point of the tensor moduli space for $T\ge10$. For the heterotic string on K3 with 24 five-branes the slope squared takes values up to $\frac{25}4$ instead of $\frac14$. In five dimensions the slope is unbounded near walls where a del Pezzo surface of degree different from six shrinks to a point. This happens in the example used to support the bound. The five-dimensional effect comes with light states and can be sensitive to the definition of $\Lambda$. The six-dimensional violation is present everywhere in the moduli space.
+We test the bound of van de Heisteeg, Vafa, Wiesner and Wu, $|\nabla\Lambda|^2/\Lambda^2\le1/(d-2)$ at every point of moduli space, where $\Lambda$ is read off from protected higher-curvature terms. We compute the left side exactly in six-dimensional supergravity with $T$ tensor multiplets. It is $\frac14\bigl(1-(9-T)/(a\cdot j)^2\bigr)$, where $a$ is the gravitational anomaly vector. So the bound holds for $T\le9$ and fails at every point of the tensor moduli space for $T\ge10$. In a K3 model with 24 five-branes the squared slope has supremum $\frac{25}4$ instead of $\frac14$. In five dimensions the slope is unbounded near walls where a del Pezzo surface of degree different from six shrinks to a point. This happens in the example used to support the bound. The five-dimensional effect comes with light states and can be sensitive to the definition of $\Lambda$. The six-dimensional violation holds throughout the positive domain for the specified protected coefficient.
 \end{abstract}
 
 \section{Results}
@@ -28,7 +29,7 @@ The species scale $\Lambda$ is the scale at which higher-curvature corrections t
 \begin{equation}\label{bound}
  \frac{\abs{\nabla\Lambda}^2}{\Lambda^2}\le\frac1{d-2}
 \end{equation}
-at every point of the moduli space of a consistent theory of gravity. For theories with eight supercharges, \cite{hvww} takes $\Lambda$ from the protected coefficient of $\mathrm{tr}\,R^2$. In six and five dimensions this gives, up to constant factors,
+at every point of the moduli space of a consistent theory of gravity. For theories with eight supercharges, \cite{hvww} takes $\Lambda$ from the protected coefficient of $\mathrm{tr}\,R^2$. In six and five dimensions this gives, up to constant factors \cite[eqs.~(1.3), (5.12) and (5.48)]{hvww},
 \begin{equation}\label{def}
  \Lambda_{(6)}=(-a\cdot j)^{-1/2},\qquad \Lambda_{(5)}=(c_2\cdot t)^{-1/2}.
 \end{equation}
@@ -55,14 +56,14 @@ For the $E_8\times E_8$ heterotic string on K3 with $24$ five-branes in the inte
 So the slope exceeds the proposed maximum by factors up to five. The second point is not close to a wall in any special way, since all generators of the Mori cone have comparable area.
 
 \begin{theorem}\label{five}
-Let a wall of the K\"ahler cone of a Calabi--Yau threefold be given by a class $D$ with $D^3>0$ and $c_2\cdot D>0$ that contracts a smooth del Pezzo surface $E$ of degree $k$ to a point. For $t=D-\varepsilon E$ with $\varepsilon\to0^+$,
+Let a wall of the K\"ahler cone of a Calabi--Yau threefold be given by a class $D$ with $D^3>0$ and $c_2\cdot D>0$ that contracts a smooth del Pezzo surface $E$ of degree $k$ to a point. Assume $t=D-\varepsilon E$ is ample for all sufficiently small positive $\varepsilon$. Then with $\varepsilon\to0^+$,
 \[
  \frac{\abs{\nabla\Lambda_{(5)}}^2}{\Lambda_{(5)}^2}\ \ge\ \frac{(12-2k)^2\,D^3}{12\,k\,(c_2\cdot D)^2}\,\frac1\varepsilon\,\bigl(1+O(\varepsilon)\bigr).
 \]
 So it is unbounded if $k\ne6$.
 \end{theorem}
 
-The example $X_{(2,86)}$ of \cite[\S5.2.2]{hvww} has such a wall at the end of its second phase, with $E\cong\PP^2$. There $c_2\cdot E=-6$ and the slope squared is asymptotic to $1/(432\,\varepsilon)$. It exceeds $\frac13$ for $\varepsilon<0.00694$. The slope was plotted in \cite{hvww} only in the first phase, where the bound holds.
+For the numerical example $X_{(2,86)}$ of \cite[\S5.2.2]{hvww} one can compute directly at the end of the second phase. There $c_2\cdot E=-6$ and the slope squared is asymptotic to $1/(432\,\varepsilon)$. It exceeds $\frac13$ for $\varepsilon<0.00694$. The slope was plotted in \cite{hvww} only in the first phase, where the bound holds.
 
 \section{Proofs}
 
@@ -91,7 +92,7 @@ The last step uses $h<P/2$. So $P^2>\frac23$, and values close to $\frac23$ occu
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{five}]
-For $t^2v=0$ the metric is $\abs v^2=-3\,t\cdot v^2/t^3$ \cite{hvww,tower}. The class $D$ is trivial on $E$, so $D\cdot E=0$ in $H^4$. Also $E^3=k$. By adjunction the normal bundle of $E$ is $K_E$, and
+For $t^2v=0$ the metric is $\abs v^2=-3\,t\cdot v^2/t^3$ \cite{hvww}. The class $D$ is trivial on $E$, so $D\cdot E=0$ in $H^4$. Also $E^3=k$. By adjunction the normal bundle of $E$ is $K_E$, and
 \[
  c_2(X)\cdot E=c_2(E)-K_E^2=(12-k)-k=12-2k .
 \]
@@ -102,7 +103,13 @@ We have $t^3=D^3-\varepsilon^3k$, $t^2E=\varepsilon^2k$ and $t\cdot E^2=-\vareps
 The slope squared is at least $\frac14(c_2\cdot v)^2/\bigl((c_2\cdot t)^2\abs v^2\bigr)$, and $c_2\cdot t\to c_2\cdot D$.
 \end{proof}
 
-For $X_{(2,86)}$ in the notation of \cite{hvww} the second phase has $t^3=5X^3+12X^2Y-16Y^3$ and $c_2\cdot t=50X+56Y$. The wall is $D=(4,-1)$, and $E=(1,-1)$ satisfies $D\cdot E=0$ and $E^3=9$. Since $D^3=c_2\cdot D=144$, we obtain $1/(432\,\varepsilon)$. Here $h^{1,1}=2$, so the inequality of Theorem~\ref{five} is an equality to leading order.
+For $X_{(2,86)}$ in the notation of \cite[eqs.~(5.58) and (5.61)]{hvww} the second phase has $t^3=5X^3+12X^2Y-16Y^3$ and $c_2\cdot t=50X+56Y$. The wall is $D=(4,-1)$, and $E=(1,-1)$ satisfies $D\cdot E=0$ and $E^3=9$. Since $D^3=c_2\cdot D=144$, we obtain $1/(432\,\varepsilon)$. Here $h^{1,1}=2$, so $v$ spans the tangent line. Rescaling to unit volume does not affect the logarithmic slope on the fixed-volume slice. In fact the exact expressions are
+\[
+ |v|^2=\frac{3\varepsilon kD^3}{(t^3)^2},\qquad
+ c_2\cdot v=\frac{(c_2\cdot E)D^3-\varepsilon^2 k(c_2\cdot D)}{t^3},\qquad
+ |\nabla\log\Lambda_{(5)}|^2=\frac{(2+3\varepsilon^2)^2}{3\varepsilon(24+\varepsilon)^2}.
+\]
+In particular $\varepsilon(24+\varepsilon)^2<4$ for $0<\varepsilon\le 0.00694$. This proves the stated violation directly from the two chamber polynomials.
 
 \section{What the results mean}
 
@@ -116,17 +123,16 @@ For $X_{(2,86)}$ in the notation of \cite{hvww} the second phase has $t^3=5X^3+1
 
 \paragraph{Checks.} The program \texttt{verify\_e04.py} checks Theorem~\ref{six} at random rational points for ten values of $T$ by an independent projection, the comparison with the Hirzebruch case of \cite{hvww}, the inequalities of Proposition~\ref{e8} at random points, and the five-dimensional example, in exact arithmetic.
 
-\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. ChatGPT (OpenAI) reviewed the proofs, revised the bounds and checked references. No human verification is claimed.
 
-\begin{thebibliography}{99}\small
-\bibitem{aci} C. Aoufia, A. Castellano and L. E. Ib\'a\~nez, \emph{Laplacians in various dimensions and the swampland}, JHEP \textbf{02} (2026), 203, \ax{2506.03253v2}.
-\bibitem{am} P. S. Aspinwall and D. R. Morrison, \emph{Point-like instantons on K3 orbifolds}, Nucl. Phys. B \textbf{503} (1997), 533--564, \ax{hep-th/9705104}.
-\bibitem{hvw} D. van de Heisteeg, C. Vafa and M. Wiesner, \emph{Bounds on species scale and the distance conjecture}, Fortsch. Phys. \textbf{71} (2023), 2300143, \ax{2303.13580v1}.
-\bibitem{hvww} D. van de Heisteeg, C. Vafa, M. Wiesner and D. H. Wu, \emph{Species scale in diverse dimensions}, JHEP \textbf{05} (2024), 112, \ax{2310.07213v2}.
-\bibitem{kmt} V. Kumar, D. R. Morrison and W. Taylor, \emph{Global aspects of the space of 6D $\mathcal N=1$ supergravities}, JHEP \textbf{11} (2010), 118, \ax{1008.1062}.
-\bibitem{tower} C. D. Long, \emph{The tower scalar weak gravity conjecture in M-theory on Calabi--Yau threefolds}, draft (2026), \href{https://github.com/long-mathematics/swampland-conjectures/blob/main/papers/tower-scalar.pdf}{repository copy}.
-\bibitem{mt} D. R. Morrison and W. Taylor, \emph{Toric bases for 6D F-theory models}, Fortsch. Phys. \textbf{60} (2012), 1187--1216, \ax{1204.0283}.
-\bibitem{mv} D. R. Morrison and C. Vafa, \emph{Compactifications of F-theory on Calabi--Yau threefolds (II)}, Nucl. Phys. B \textbf{476} (1996), 437--469, \ax{hep-th/9603161}.
-\bibitem{sw} N. Seiberg and E. Witten, \emph{Comments on string dynamics in six dimensions}, Nucl. Phys. B \textbf{471} (1996), 121--134, \ax{hep-th/9603003}.
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
+\bibitem{aci} C. Aoufia, A. Castellano and L. E. Ib\'a\~nez, \emph{Laplacians in various dimensions and the swampland}, JHEP \textbf{02} (2026), 203, \DOI{10.1007/JHEP02(2026)203}, \ax{2506.03253v2}.
+\bibitem{am} P. S. Aspinwall and D. R. Morrison, \emph{Point-like instantons on K3 orbifolds}, Nucl. Phys. B \textbf{503} (1997), 533--564, \DOI{10.1016/S0550-3213(97)00516-6}, \ax{hep-th/9705104}.
+\bibitem{hvw} D. van de Heisteeg, C. Vafa and M. Wiesner, \emph{Bounds on species scale and the distance conjecture}, Fortschr. Phys. \textbf{71} (2023), 2300143, \DOI{10.1002/prop.202300143}, \ax{2303.13580v1}.
+\bibitem{hvww} D. van de Heisteeg, C. Vafa, M. Wiesner and D. H. Wu, \emph{Species scale in diverse dimensions}, JHEP \textbf{05} (2024), 112, \DOI{10.1007/JHEP05(2024)112}, \ax{2310.07213v2}.
+\bibitem{kmt} V. Kumar, D. R. Morrison and W. Taylor, \emph{Global aspects of the space of 6D $\mathcal N=1$ supergravities}, JHEP \textbf{11} (2010), 118, \DOI{10.1007/JHEP11(2010)118}, \ax{1008.1062}.
+\bibitem{mt} D. R. Morrison and W. Taylor, \emph{Toric bases for 6D F-theory models}, Fortschr. Phys. \textbf{60} (2012), 1187--1216, \DOI{10.1002/prop.201200086}, \ax{1204.0283}.
+\bibitem{mv} D. R. Morrison and C. Vafa, \emph{Compactifications of F-theory on Calabi--Yau threefolds (II)}, Nucl. Phys. B \textbf{476} (1996), 437--469, \DOI{10.1016/0550-3213(96)00369-0}, \ax{hep-th/9603161}.
+\bibitem{sw} N. Seiberg and E. Witten, \emph{Comments on string dynamics in six dimensions}, Nucl. Phys. B \textbf{471} (1996), 121--134, \DOI{10.1016/0550-3213(96)00189-7}, \ax{hep-th/9603003}.
 \end{thebibliography}
 \end{document}

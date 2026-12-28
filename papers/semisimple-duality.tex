@@ -15,10 +15,11 @@
 \author{Christopher D. Long}
 \date{27 December 2026}
 \hypersetup{pdftitle={A duality action that is not semisimple in six-dimensional supergravity},pdfauthor={Christopher D. Long}}
+\raggedbottom
 \begin{document}
 \maketitle
 \begin{abstract}
-Delgado, van de Heisteeg, Raman, Torres, Vafa and Xu propose that duality groups act semisimply on charge lattices in quantum gravity. For string charges in six-dimensional $\mathcal N=(1,0)$ supergravity we find an obstruction. Internal dualities preserving the Green--Schwarz coupling fix the gravitational anomaly vector $a$, with $a^2=9-T$ for $T$ tensor multiplets. Their image is finite for $T\le8$. For $T=9$ and $a\ne0$ the action is semisimple exactly when the image is finite. On a general rational elliptic surface the Mordell--Weil translations act by a lattice of transvections of rank eight. Their lifts to the Schoen threefold act trivially on its third rational cohomology. With the usual flux-free geometric identifications in F-theory these give a counterexample at fixed neutral hypermultiplet scalars. The tensor quotient has finite hyperbolic volume. We leave compactifiability of the full moduli space open.
+Delgado, van de Heisteeg, Raman, Torres, Vafa and Xu propose that duality groups act semisimply on charge lattices in quantum gravity. For string charges in six-dimensional $\mathcal N=(1,0)$ supergravity we find an obstruction. Internal dualities preserving the Green--Schwarz coupling fix the gravitational anomaly vector $a$, with $a^2=9-T$ for $T$ tensor multiplets. Their image is finite for $T\le8$. For $T=9$ and $a\ne0$ the action is semisimple exactly when the image is finite. On a general rational elliptic surface the Mordell--Weil translations act by a lattice of transvections of rank eight. Their lifts to the Schoen threefold act trivially on its third rational cohomology. With the usual flux-free geometric identifications in F-theory these give a counterexample at fixed neutral hypermultiplet scalars. The tensor quotient has finite hyperbolic volume, with cusp tails in the simplex cover bounded by a constant times the inverse eighth power of horospherical height. We leave compactifiability of the full moduli space open.
 \end{abstract}
 
 \section{The proposal and the result}
@@ -132,7 +133,7 @@ The ten wall normals are independent since $\alpha_0,\ldots,\alpha_7$ span $E$, 
 \[
  1,\ 0,\ 2,\ 6,\ 5,\ 4,\ 3,\ 2,\ 1,\ 0 .
 \]
-All ten vectors have positive $\ell$-coefficient. Hence $D$ is a hyperbolic simplex with eight interior and two ideal vertices, of finite volume. For example, placing an ideal vertex at infinity in upper half-space, the incident faces bound a Euclidean simplex on each sufficiently high horosphere and the tail integral is a constant times $\int_A^\infty h^{-9}\,dh$. Intersecting the finitely many copies of $D$ with $\mathcal K$ and projecting to the translation quotient proves the volume bound.
+All ten vectors have positive $\ell$-coefficient. Hence $D$ is a hyperbolic simplex with eight interior and two ideal vertices, of finite volume. For example, placing an ideal vertex at infinity in upper half-space, the incident faces bound a Euclidean simplex on each sufficiently high horosphere and the tail integral is a constant times $\int_A^\infty h^{-9}\,dh=A^{-8}/8$. Intersecting the finitely many copies of $D$ with $\mathcal K$ and projecting to the translation quotient proves the volume bound.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{main}]
@@ -167,15 +168,17 @@ The orbit asymmetry discussed in \cite[\S2.4]{dhrtvx} is visible directly. For e
 
 \paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the original argument and program, wrote the first draft and searched the literature. ChatGPT (OpenAI) independently reviewed the draft in \href{https://github.com/long-mathematics/swampland-conjectures/issues/34#issuecomment-8123925699}{issue~34}, identifying the missing argument for the three-form periods in Proposition~\ref{trans}. Claude and ChatGPT prepared parallel revisions. This version combines Claude's \href{https://github.com/long-mathematics/swampland-conjectures/pull/42}{revision} on the coupling, periods and section classes with ChatGPT's expanded proofs, checks and physical qualifications. No independent human verification is claimed.
 
-\begin{thebibliography}{99}\small
-\bibitem{bg} F. Bonetti and T. W. Grimm, \emph{Six-dimensional $(1,0)$ effective action of F-theory via M-theory on Calabi--Yau threefolds}, J. High Energy Phys. \textbf{05} (2012), 019, \ax{1112.1082}.
-\bibitem{bp} W. Barth and C. Peters, \emph{Automorphisms of Enriques surfaces}, Invent. Math. \textbf{73} (1983), 383--411. \DOI{10.1007/BF01388435}.
-\bibitem{del} P. Deligne, \emph{Th\'eorie de Hodge II}, Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{40} (1971), 5--57. \DOI{10.1007/BF02684692}.
-\bibitem{dhrtvx} M. Delgado, D. van de Heisteeg, S. Raman, E. Torres, C. Vafa and K. Xu, \emph{Finiteness and the emergence of dualities}, SciPost Phys. \textbf{19} (2025), 047, \ax{2412.03640v3}.
-\bibitem{gm} A. Grassi and D. R. Morrison, \emph{Automorphisms and the K\"ahler cone of certain Calabi--Yau manifolds}, Duke Math. J. \textbf{71} (1993), 831--838, \ax{alg-geom/9212004}.
+ChatGPT (OpenAI) checked the references and revised the estimates for this version.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
+\bibitem{bg} F. Bonetti and T. W. Grimm, \emph{Six-dimensional $(1,0)$ effective action of F-theory via M-theory on Calabi--Yau threefolds}, JHEP \textbf{05} (2012), 019, \DOI{10.1007/JHEP05(2012)019}, \ax{1112.1082}.
+\bibitem{bp} W. Barth and C. Peters, \emph{Automorphisms of Enriques surfaces}, Invent. Math. \textbf{73} (1983), 383--411, \DOI{10.1007/BF01388435}.
+\bibitem{del} P. Deligne, \emph{Th\'eorie de Hodge II}, Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{40} (1971), 5--57, \DOI{10.1007/BF02684692}.
+\bibitem{dhrtvx} M. Delgado, D. van de Heisteeg, S. Raman, E. Torres, C. Vafa and K. Xu, \emph{Finiteness and the emergence of dualities}, SciPost Phys. \textbf{19} (2025), 047, \DOI{10.21468/SciPostPhys.19.2.047}, \ax{2412.03640v3}.
+\bibitem{gm} A. Grassi and D. R. Morrison, \emph{Automorphisms and the K\"ahler cone of certain Calabi--Yau manifolds}, Duke Math. J. \textbf{71} (1993), 831--838, \DOI{10.1215/S0012-7094-93-07130-X}, \ax{alg-geom/9212004}.
 \bibitem{hkx} Y. Hamada, H.-C. Kim and K. Xu, \emph{Reconstructing BPS string charge cone in 6d $\mathcal N=(1,0)$ supergravity}, preprint (2026), \ax{2610.10711v2}.
-\bibitem{kvx} H.-C. Kim, C. Vafa and K. Xu, \emph{Finite landscape of 6d $\mathcal N=(1,0)$ supergravity}, SciPost Phys. \textbf{20} (2026), 016, \ax{2411.19155v3}.
-\bibitem{mpt} D. R. Morrison, D. S. Park and W. Taylor, \emph{Non-Higgsable abelian gauge symmetry and F-theory on fiber products of rational elliptic surfaces}, Adv. Theor. Math. Phys. \textbf{22} (2018), 177--245, \ax{1610.06929}.
-\bibitem{schoen} C. Schoen, \emph{On fiber products of rational elliptic surfaces with section}, Math. Z. \textbf{197} (1988), 177--199. \DOI{10.1007/BF01215188}.
+\bibitem{kvx} H.-C. Kim, C. Vafa and K. Xu, \emph{Finite landscape of 6d $\mathcal N=(1,0)$ supergravity}, SciPost Phys. \textbf{20} (2026), 016, \DOI{10.21468/SciPostPhys.20.1.016}, \ax{2411.19155v3}.
+\bibitem{mpt} D. R. Morrison, D. S. Park and W. Taylor, \emph{Non-Higgsable abelian gauge symmetry and F-theory on fiber products of rational elliptic surfaces}, Adv. Theor. Math. Phys. \textbf{22} (2018), 177--245, \DOI{10.4310/ATMP.2018.v22.n1.a5}, \ax{1610.06929}.
+\bibitem{schoen} C. Schoen, \emph{On fiber products of rational elliptic surfaces with section}, Math. Z. \textbf{197} (1988), 177--199, \DOI{10.1007/BF01215188}.
 \end{thebibliography}
 \end{document}
