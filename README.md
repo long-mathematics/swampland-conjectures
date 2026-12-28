@@ -31,6 +31,7 @@ A research catalog of mathematical and physical conjectures about which low-ener
 | <a name="d05"></a> **D05 — Tower scalar weak gravity** | **Proof for M-theory on Calabi–Yau threefolds, vector multiplet directions (submitted).** At every point the M2-branes on holomorphic curves generate the ball of radius 1/√3, and K3 or abelian fibrations attain it. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf) · [Audit](research/d05/README.md) · [Scope](RESULTS.md#d05) · [Hexagon 2612.09909v1](https://hexagonmath.org/2612.09909v1) |
 | <a name="d06"></a> **D06 — Dense infinite-distance directions** | **Counterexample with eight supercharges (draft).** For some Calabi–Yau threefolds the vector multiplet moduli space of M-theory has finite diameter, so no direction in it reaches infinite distance. In the full moduli space the conjecture fails if geodesics end where a P² shrinks. With reflecting boundaries the full question stays open. [Derivation](papers/dense-directions.pdf) · [Audit](research/d06/README.md) · [Scope](RESULTS.md#d06) |
 | <a name="d07"></a> **D07 — Tower alignment** | **Failure and Recovery of Tower Alignment in Maximal Supergravity** · Submitted to [Hexagon 2612.10240](https://hexagonmath.org/2612.10240). In maximal supergravity (4 ≤ d ≤ 9) every eventually minimizing ray admits a fixed half-BPS tower at constant rate at least 1/√(d−2). Divergence alone allows winding. In d = 9 the BPS failure fraction is exactly 7√2/16 and the strong two-ray statement fails geometrically. For d = 4–8 a positive tower gap on compact sets suffices for a divergent ray defeating every positive rate. Prescribed-speed all-tower examples use additional spectral input. [Proof](papers/tower-alignment.pdf) · [Audit and priority](research/d07/README.md) · [Scope](RESULTS.md#d07) |
+| <a name="d08"></a> **D08 — Distances and branes** | **Proof in the Kähler directions of M-theory on Calabi–Yau threefolds (draft).** Between any two Kähler classes at distance Δ some M2-brane particle or M5-brane string becomes lighter by a factor of at least exp(√(2/3)·Δ), and the constant is optimal. At infinite distance in a rational polyhedral cone the rate is 1, the value required for p = 3. Hypermultiplet directions and other compactifications remain open. [Proof](papers/brane-distance.pdf) · [Audit](research/d08/README.md) · [Scope](RESULTS.md#d08) |
 | <a name="d15"></a> **D15 — Stable monodromy towers** | **Counterexamples for BPS states, and a proof for the distinguished orbit (draft).** On every Calabi–Yau threefold with h¹¹ ≥ 2 some infinite orbits of light D2–D0 charges carry no BPS state at large volume. The orbit of the seed used in the distance conjecture is populated by stable sheaves at every step. Stable non-BPS states are not excluded. [Proof](papers/orbit-population.pdf) · [Audit](research/d15/README.md) · [Scope](RESULTS.md#d15) |
 | <a name="d16"></a> **D16 — Multi-parameter distance limits** | **Proof at the level of charges (submitted).** In the complex structure moduli space of Calabi–Yau varieties finitely many integral charges cover all paths and boundary strata. For threefolds their central charge is at most C·exp(−Δ/√2) at every point, and the rate is optimal for the Hodge norm. Stable particles with these charges are a separate question. [Proof](papers/finite-towers.pdf) · [Audit](research/d16/README.md) · [Scope](RESULTS.md#d16) · [Hexagon 2612.09911v1](https://hexagonmath.org/2612.09911v1) |
 | <a name="e04"></a> **E04 — Slope of the species scale** | **Counterexample to the sharp bound of van de Heisteeg et al. (submitted).** In six dimensions the squared slope is ¼(1 − (9−T)/(a·j)²), so the proposed maximum 1/(d−2) = ¼ is exceeded at every point when there are T ≥ 10 tensor multiplets. The bound with an unspecified constant remains open. [Derivation](papers/species-slope.pdf) · [Audit](research/e04/README.md) · [Scope](RESULTS.md#e04) · [Hexagon 2612.09915v1](https://hexagonmath.org/2612.09915v1) |
@@ -52,9 +53,9 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 59 |
+| Unsolved | 57 |
 | Debated | 36 |
-| Partial | 40 |
+| Partial | 42 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -70,6 +71,7 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 - Run `python3 research/f13/verify_f13.py` for the exact [F13 checks](research/f13/).
 - Run `python3 research/s12/verify_s12.py` for the exact [S12 checks](research/s12/).
 - Run `python3 research/d05/verify_d05.py` for the exact [D05 checks](research/d05/).
+- Run `python3 research/d08/verify_d08.py` for the [D08 checks](research/d08/).
 - Run `python3 research/d06/verify_d06.py` for the [D06 checks](research/d06/).
 - Run `python3 research/d07/verify_d07.py` for the [D07 checks](research/d07/).
 - Run `python3 research/d15/verify_d15.py` for the exact [D15 checks](research/d15/).

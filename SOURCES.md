@@ -31,6 +31,7 @@
 - [1905.13213v1](https://arxiv.org/abs/1905.13213v1) · Swampland Bounds on the Abelian Gauge Sector
 - [1906.02206v2](https://arxiv.org/abs/1906.02206v2) · Repulsive Forces and the Weak Gravity Conjecture
 - [1906.05225v2](https://arxiv.org/abs/1906.05225v2) · AdS and the Swampland
+- [1906.08262v1](https://arxiv.org/abs/1906.08262v1) · Minimal Surfaces and Weak Gravity
 - [1909.10355v2](https://arxiv.org/abs/1909.10355v2) · Cobordism Classes and the Swampland
 - [1909.11063v5](https://arxiv.org/abs/1909.11063v5) · Trans-Planckian Censorship and the Swampland
 - [1910.00453v3](https://arxiv.org/abs/1910.00453v3) · Swampland, Gradient Flow and Infinite Distance
@@ -131,6 +132,7 @@
 - [2502.19468v2](https://arxiv.org/abs/2502.19468v2) · String islands, discrete theta angles and the 6D N = (1,1) string landscape
 - [2503.05862v2](https://arxiv.org/abs/2503.05862v2) · Formulating the Weak Gravity Conjecture in AdS Space
 - [2505.03868v1](https://arxiv.org/abs/2505.03868v1) · The Computational Complexity of the Weak Gravity Conjecture
+- [2505.10615v2](https://arxiv.org/abs/2505.10615v2) · Taxonomy of branes in infinite distance limits
 - [2507.06295v1](https://arxiv.org/abs/2507.06295v1) · Explicit Bounds on the Spectrum of 6d N=(1,0) Supergravity
 - [2507.20949v1](https://arxiv.org/abs/2507.20949v1) · A finite 6d supergravity landscape from anomalies
 - [2508.18401v1](https://arxiv.org/abs/2508.18401v1) · The Boundary of Symmetric Moduli Spaces and the Swampland Distance Conjecture
@@ -140,6 +142,7 @@
 - [2603.17713v2](https://arxiv.org/abs/2603.17713v2) · Rational points in the 6d supergravity landscape and simple current extensions
 - [2605.03525v1](https://arxiv.org/abs/2605.03525v1) · The weak gravity conjecture in perturbative strings
 - [2605.05305v1](https://arxiv.org/abs/2605.05305v1) · Positivity of the gravitational path integral implies the axionic weak gravity conjecture
+- [2605.22912v1](https://arxiv.org/abs/2605.22912v1) · Sharpening the Supersymmetric Axion Weak Gravity Conjecture
 - [2607.04602v2](https://arxiv.org/abs/2607.04602v2) · Kaluza-Klein tower thresholds and scheme dependence of the species scale
 - [2607.20603v1](https://arxiv.org/abs/2607.20603v1) · Moduli-Space Laplacians, Asymptotic Geometry, and the Emergent String Conjecture
 - [2607.20777v1](https://arxiv.org/abs/2607.20777v1) · Flux Vacua Near the Boundary of Large Complex Structure
@@ -149,6 +152,7 @@
 - [2610.31749v1](https://arxiv.org/abs/2610.31749v1) · Gauge It or Break It: Lectures on Global Symmetries and the Cobordism Conjecture
 - [2611.02559v1](https://arxiv.org/abs/2611.02559v1) · Thermal Festina Lente
 - [2611.10116v1](https://arxiv.org/abs/2611.10116v1) · Scale-separated quasi-dS and the Swampland
+- [2611.25026v1](https://arxiv.org/abs/2611.25026v1) · Actionless Branes on Axion Wormholes
 - [2612.02568v1](https://arxiv.org/abs/2612.02568v1) · The Magnetic Weak Gravity Conjecture from the Gravitational Path Integral
 - [2612.19035v1](https://arxiv.org/abs/2612.19035v1) · Isolated $\mathcal{N}=1$, $D=4$ Minkowski Vacua
 - [2612.22035v1](https://arxiv.org/abs/2612.22035v1) · On the branes behind scale-separated AdS$_{3}$ flux vacua in massless IIA and their M-theory uplift

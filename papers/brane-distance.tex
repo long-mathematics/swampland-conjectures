@@ -1,0 +1,269 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,booktabs}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\definecolor{blueink}{HTML}{154C61}
+\usepackage[colorlinks=true,allcolors=blueink]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{blueink}Brane distance conjecture}\rhead{\small Christopher D. Long}\cfoot{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\PP}{\mathbb P}
+\newcommand{\Mov}{\overline{\mathrm{Mov}}}\newcommand{\Eff}{\overline{\mathrm{Eff}}}\newcommand{\Nef}{\mathrm{Nef}}
+\newcommand{\Kb}{\overline K}\newcommand{\sh}{\sharp}
+\title{\color{blueink}\bfseries The brane distance conjecture\\ for M-theory on Calabi--Yau threefolds}
+\author{Christopher D. Long}
+\date{28 December 2026}
+\hypersetup{pdftitle={The brane distance conjecture for M-theory on Calabi-Yau threefolds},pdfauthor={Christopher D. Long}}
+\raggedbottom
+\begin{document}
+\maketitle
+\begin{abstract}
+The brane distance conjecture of Etheredge, Heidenreich and Rudelius bounds the rate at which particle towers and branes of spacetime dimension at most $p_{\max}$ become light at infinite distance. Its published tests concern theories with at least sixteen supercharges and two examples with one modulus and eight supercharges. We prove it in the K\"ahler directions of M-theory on Calabi--Yau threefolds, where $d=5$. For $p_{\max}\le2$ the result holds between any two K\"ahler classes at distance $\Delta$, and not only asymptotically. M2-branes on curves and M5-branes on divisors become lighter by factors whose logarithms have suprema $A$ and $B$ with $A\ge\Delta/\sqrt3$ and $AB\ge\frac23\Delta^2$. So $\max(A,B)\ge\sqrt{2/3}\,\Delta$, and this constant is optimal. For $p_{\max}=3$ the required rate $1$ holds at infinite distance in every rational polyhedral cone of K\"ahler classes. There it is enough to use finitely many curve classes and strings from divisor classes $L$ with $L^2=0$, such as K3 and abelian fibres. An example based on Enriques surfaces shows that supersymmetric particles and strings do not give a better rate in general. Tensor branches in six dimensions are treated in the same way. Hypermultiplet directions are not covered.
+\end{abstract}
+
+\section{Results}
+
+\noindent\textbf{Brane distance conjecture \cite{ehr}.} \emph{In every infinite-distance limit of the moduli space of a $d$-dimensional theory of quantum gravity, and for each $1\le p_{\max}\le d-2$, some particle tower or fundamental brane of spacetime dimension at most $p_{\max}$ has mass or tension $T\sim e^{-\alpha\Delta}$ with $\alpha\ge1/\sqrt{d-p_{\max}-1}$.}
+\medskip
+
+Here $\Delta$ is the geodesic distance in Planck units. The case $p_{\max}=1$ is the sharpened distance conjecture \cite{ehkqr}. The authors of \cite{ehr} derive the cases $p_{\max}\le d-3$ from that conjecture after a further reduction on a torus. They test all cases for maximal and half-maximal supersymmetry, and propose theories with less supersymmetry as a next step. Two examples in five dimensions with eight supercharges and one modulus are compared with a classification of branes in \cite{eth}.
+
+Let $X$ be a smooth projective threefold with $K_X=0$ and $h^{1,0}=h^{2,0}=0$. M-theory on $X$ gives $d=5$, where the three bounds are $1/\sqrt3$, $1/\sqrt2$ and $1$. The vector multiplet scalars are the K\"ahler classes $t$ of fixed volume. In Planck units an M2-brane on a curve of class $q$ gives a particle of mass proportional to $q\cdot t$, and an M5-brane on a divisor $D$ gives a string of tension proportional to $t^2D$. For two classes $t_0,t_1$ of the same volume put
+\[
+ A_q=\log\frac{q\cdot t_0}{q\cdot t_1},\qquad B_D=\log\frac{t_0^2D}{t_1^2D}.
+\]
+So $A_q$ and $B_D$ measure how much lighter the particle and the string are at $t_1$. Our first theorem uses only the structure of supergravity. Let $F(t)=t^3$ be a real cubic form on $\R^{n+1}$ with polarization $(x,y,z)\mapsto xyz$. Let $K$ be an open convex cone whose closure $\Kb$ contains no line, such that $t^3>0$ and $v\mapsto tv^2$ has signature $(1,n)$ for all $t\in K$. Then $\{t\in K:t^3=1\}$ is a vector multiplet moduli space with metric
+\begin{equation}\label{metric}
+ \abs v^2=-3\,\frac{tv^2}{t^3}\qquad(t^2v=0).
+\end{equation}
+BPS particles have charges in the dual cone $K^\vee$. Strings with charge in $\Kb$ are the supergravity strings of \cite{kktv}.
+
+\begin{theorem}\label{sugra}
+Let $t_0\ne t_1$ in $K$ have the same volume and distance $\Delta$. There are a particle charge $q\in K^\vee$ and a string charge $P\in\Kb$, both nonzero, with $A_q,B_P>0$ and
+\[
+ A_q\,B_P\ \ge\ \tfrac23\,\Delta^2 .
+\]
+If $tP^2\ge0$ for all $t\in K$ and $P\in\Kb$, then also $A_q\ge\Delta/\sqrt3$.
+\end{theorem}
+
+In particular $\max(A_q,B_P)\ge\sqrt{2/3}\,\Delta$. So the case $p_{\max}=2$ holds in the vector multiplet directions of every such supergravity theory in which towers of particles and fundamental strings occur for these charges.
+
+As in \cite{d05}, a \emph{tower class} is a class $q\in H_2(X,\Z)$ such that every multiple $mq$, $m\ge1$, contains an irreducible holomorphic curve.
+
+\begin{theorem}\label{cy}
+Let $t_0,t_1$ be K\"ahler classes on $X$ of the same volume at distance $\Delta$. Then
+\begin{equation}\label{two}
+ \sup_q A_q\ \ge\ \frac{\Delta}{\sqrt3},\qquad
+ \sup_qA_q\cdot\sup_E B_E\ \ge\ \frac23\Delta^2,\qquad
+ \max\Bigl(\sup_q A_q,\ \sup_E B_E\Bigr)\ \ge\ \sqrt{\tfrac23}\,\Delta ,
+\end{equation}
+where $q$ runs over the tower classes and $E$ over the prime divisors. The constant $\sqrt{2/3}$ is optimal, even if $q$ runs over all holomorphic curves. The bicubic threefold in $\PP^2\times\PP^2$ shows this.
+\end{theorem}
+
+Since $\sqrt{2/3}>1/\sqrt2$, this gives more than the conjecture asks for $p_{\max}=2$, for any two points and with no assumption on the K\"ahler cone. The bound for $p_{\max}=3$ is larger than $\sqrt{2/3}$, and here the limit of infinite distance is needed.
+
+\begin{theorem}\label{asym}
+Let $\Sigma\subset\Nef(X)$ be generated by finitely many rational classes and let $t_0$ be a K\"ahler class. There are a constant $\kappa$, finitely many curve classes $q_j=L_jM_j$ with $L_j,M_j$ nef, and finitely many nef classes $L_k\neq0$ with $L_k^2=0$, such that for every K\"ahler class $t\in\Sigma$ of the same volume as $t_0$, at distance $\Delta$ from it,
+\[
+ \max_jA_{q_j}\ \ge\ \frac{\Delta}{\sqrt3}-\kappa,\qquad
+ \max\Bigl(\max_jA_{q_j},\ \max_kB_{L_k}\Bigr)\ \ge\ \Delta-\kappa .
+\]
+If $\Sigma$ contains no nonzero $L$ with $L^2=0$, then $\max_jA_{q_j}\ge\frac2{\sqrt3}\Delta-\kappa$.
+\end{theorem}
+
+So if $t$ goes to infinite distance in $\Sigma$, the lightest of finitely many particles becomes light at least as fast as $e^{-\Delta/\sqrt3}$, and the lightest of finitely many particles and strings at least as fast as $e^{-\Delta}$, up to constant factors. The strings needed here come from classes with $L^2=0$. If $L$ is semiample, these are M5-branes on K3 or abelian fibres, which are the emergent critical strings of \cite{llw}.
+
+The rate $1$ cannot be improved. Let $S\to Y$ be the K3 cover of an Enriques surface $Y$ without smooth rational curves, with covering involution $\theta$, and let $C$ be an elliptic curve. Put $X=(S\times C)/(\theta,-1)$. Let $\varphi$ be the class of the fibres of $X\to C/\pm1$, and let $f_1,f_2$ be the pullbacks of nef isotropic classes on $Y$ with $f_1f_2=1$ there.
+
+\begin{theorem}\label{sharp}
+The classes $t(s)=e^s\varphi+f_1+e^{-s}f_2$, $s\ge0$, form a unit-speed minimizing geodesic to infinite distance in the K\"ahler moduli space of $X$. Between $t(0)$ and $t(s)$ every holomorphic curve has $A_q\le s$, and every effective divisor has $B_D\le s$. Equality holds for the curve class $f_1\varphi$ and for the divisor $\varphi$.
+\end{theorem}
+
+The classes $f_1,f_2$ lie on the boundary of the cone. The class $t(s)$ is K\"ahler, as shown in Section~\ref{proofs}. So for BPS particles and strings the bound for $p_{\max}=3=d-2$ is saturated. This agrees with \cite{ehr}, where $p_{\max}=d-2$ can be saturated. For $p_{\max}=2=d-3$ a saturated bound would require a light membrane \cite{ehr}. By Theorem~\ref{asym} it is never saturated in these directions.
+
+The case $d=6$ is simpler. F-theory on an elliptic threefold over a surface $B$ has tensor multiplet scalars $J$ in the ample cone of $B$ with $J^2=1$. D3-branes on curves give strings with tension proportional to $J\cdot C$.
+
+\begin{proposition}\label{six}
+Let $B$ be a smooth projective rational surface with $h^{1,1}(B)\ge2$.
+\begin{enumerate}
+\item[(a)] If $J_0$ and $J_1$ have distance $\Delta$, then $\sup_C\log\dfrac{C\cdot J_0}{C\cdot J_1}\ge\Delta$ over the irreducible curves $C$.
+\item[(b)] For $J$ in a cone generated by finitely many rational nef classes, and $J_0$ fixed, there are a constant $\kappa$ and finitely many nef classes $L\ne0$ with $L^2=0$ such that $\max_L\log\frac{L\cdot J_0}{L\cdot J}\ge\Delta-\kappa$.
+\end{enumerate}
+The constant $1$ is optimal in both statements, for example on $\PP^1\times\PP^1$.
+\end{proposition}
+
+Table~\ref{tab} compares these rates with the conjecture. In six dimensions the entry for $p_{\max}=1$ is the rate of the excitations $m\sim\sqrt T$ of the critical string from $L$ in (b).
+
+\begin{table}[ht]\centering
+\begin{tabular}{@{}llccccc@{}}\toprule
+ & $p_{\max}$ & 1 & 2 & 3 & 4\\ \midrule
+$d=5$, vector multiplets & required & $1/\sqrt3$ & $1/\sqrt2$ & $1$ & \\
+ & at infinite distance & $1/\sqrt3$ & $1$ & $1$ & \\
+ & between any two points & $1/\sqrt3$ & $\sqrt{2/3}$ & $\sqrt{2/3}$ & \\ \midrule
+$d=6$, tensor multiplets & required & $1/2$ & $1/\sqrt3$ & $1/\sqrt2$ & $1$\\
+ & at infinite distance & $1/2$ & $1$ & $1$ & $1$\\
+ & between any two points & -- & $1$ & $1$ & $1$\\ \bottomrule
+\end{tabular}
+\caption{Rates required by the conjecture and rates established here. For $d=5$ the rates $1$ at infinite distance are those in rational polyhedral cones.}\label{tab}
+\end{table}
+
+\section{Proofs}\label{proofs}
+
+\paragraph{Normalization.} At fixed volume the action is $\frac12\int\sqrt{-g}\,(R-G(\partial t,\partial t))$ with $G=-\frac12\partial^2\log t^3$ \cite{ehkqr,cklw}, which gives \eqref{metric}. For $F=xyz$ the gradient of $\log x$ has length $2/\sqrt3$. This is the value $\sqrt{(d-1)/(d-2)}$ of a Kaluza--Klein tower.
+
+\begin{proof}[Proof of Theorem~\ref{sugra}]
+Let $t_0^3=t_1^3=1$ and let $\varepsilon$ be the largest number with $P:=t_1-\varepsilon t_0\in\Kb$. It is finite since $-t_0\notin\Kb$, and positive since $K$ is open. The class $P$ lies on the boundary of $\Kb$. It is not zero, because $t_0\ne t_1$ have the same volume. So there is $q\in K^\vee\setminus0$ with $q\cdot P=0$. Since $t_0$ is an interior point, $q\cdot t_0>0$ and $A_q=\log(1/\varepsilon)$.
+
+Consider the ray $\gamma(s)=t_0+sP$, $s\ge0$. It lies in $K$, and $\gamma(1/\varepsilon)=t_1/\varepsilon$. Put
+\[
+ f=\gamma^3,\qquad g=f^{1/3},\qquad c=\frac{\gamma^2P}{\gamma^3}=\frac{g'}{g},\qquad b=2\Bigl(c-\frac{\gamma P^2}{\gamma^2P}\Bigr).
+\]
+The normalized path $\gamma/g$ has velocity $(P-c\gamma)/g$. By \eqref{metric} its speed $\sigma$ is given by
+\begin{equation}\label{speed}
+ \sigma^2=-3\,\frac{\gamma(P-c\gamma)^2}{\gamma^3}=3\Bigl(c^2-\frac{\gamma P^2}{\gamma^3}\Bigr).
+\end{equation}
+It is positive, since $P$ and $\gamma$ are not proportional. A direct computation gives $g''=-\frac23\sigma^2g$. So $g$ is positive and strictly concave on $[0,\infty)$, hence strictly increasing, and $c>0$. Now $\gamma^2P=c\,\gamma^3$ and \eqref{speed} give
+\begin{equation}\label{key}
+ c\,b=2c^2-2\,\frac{\gamma P^2}{\gamma^3}=\tfrac23\sigma^2 .
+\end{equation}
+In particular $b>0$. Integrate over $0\le s\le1/\varepsilon$. We have $\int c\,ds=\log g(1/\varepsilon)=\log(1/\varepsilon)=A_q$. Since $b=-\frac{d}{ds}\log(\gamma^2P/g^2)$, we also have $\int b\,ds=B_P$. The Cauchy--Schwarz inequality gives
+\[
+ \Delta\le\int\sigma\,ds=\sqrt{\tfrac32}\int\sqrt{c\,b}\,ds\le\sqrt{\tfrac32A_qB_P}.
+\]
+If $\gamma P^2\ge0$, then $\sigma\le\sqrt3\,c$ by \eqref{speed}, and $\Delta\le\sqrt3A_q$.
+\end{proof}
+
+The point of the proof is that one curve and one divisor work along the whole straight path from $t_0$ to $t_1$. By \eqref{key} the slow rate of one is compensated by the other.
+
+\begin{proof}[Proof of Theorem~\ref{cy}]
+Let $\mathcal D$ be the set of $D\in H^2(X,\R)$ with $q\cdot D\ge0$ for all tower classes $q$. It is a closed convex cone containing $\Nef(X)$. By \cite[Lemma~6]{d05} it is contained in $\Eff(X)$, which contains no line, and
+\begin{equation}\label{pos}
+ t\,D^2\ge0\qquad\text{for }t\in\Nef(X),\ D\in\mathcal D .
+\end{equation}
+Repeat the previous proof with $\Kb$ replaced by $\mathcal D$. The number $\varepsilon$ is then the infimum of $(q\cdot t_1)/(q\cdot t_0)$ over the tower classes, so $\sup_qA_q=\log(1/\varepsilon)$. For $0\le s\le1/\varepsilon$ the class $\gamma(s)=(1-\varepsilon s)t_0+st_1$ is K\"ahler. It is not proportional to $P$, since $t_0$ and $t_1$ are not proportional. So $\sigma^2>0$ by the Hodge index theorem. We have $\gamma^2P\ge0$ since $P\in\Eff(X)$. If $\gamma^2P=0$, then $\gamma P^2<0$ by the Hodge index theorem, against \eqref{pos}. So $c>0$, and \eqref{key} gives $b>0$. The integrals are the same as before. This proves the first two inequalities in \eqref{two} with $B_P$ in place of $\sup_EB_E$. Finally $P$ is a limit of nonnegative combinations of prime divisors $E_i$. Since $t_1^2P>0$, the quotient $t_0^2P/t_1^2P$ is a limit of weighted means of the quotients $t_0^2E_i/t_1^2E_i$, so $B_P\le\sup_EB_E$. The third inequality in \eqref{two} follows from the second.
+
+For optimality let $X$ be the bicubic, with hyperplane classes $H_1,H_2$ and $H_1^2H_2=H_1H_2^2=3$, $H_i^3=0$. Here $\Nef(X)$ is generated by $H_1,H_2$. It equals $\Eff(X)$, since the curves $H_1^2$ and $H_2^2$ are movable. Let $t=H_1+(1+\sqrt3)H_2$ and let $v$ be the unit tangent vector in the direction of $H_1$. The rates $-\partial_v\log(q\cdot t)$ and $-\partial_v\log(t^2D)$, at fixed volume, are quotients of linear functions of $q$ and $D$. So they are largest on extremal rays. With $\gamma=t$ and $P=H_1$ they are $c/\sigma$ and $b/\sigma$. We have
+\[
+ c=\frac{t^2H_1}{t^3}=\frac{3+\sqrt3}{3(2+\sqrt3)},\qquad \frac{tH_1^2}{t^3}=\frac1{3(2+\sqrt3)},\qquad \sigma^2=\frac1{2+\sqrt3},\qquad\frac{c^2}{\sigma^2}=\frac23 .
+\]
+By \eqref{key} also $b^2/\sigma^2=\frac23$. If $t_1$ approaches $t_0=t$ along $v$, the quotients $\sup_qA_q/\Delta$ and $\sup_EB_E/\Delta$ tend to $\sqrt{2/3}$.
+\end{proof}
+
+\begin{lemma}\label{prod}
+Let $L,M$ be nonzero nef classes on $X$ and let $N$ be nef and big. If $LMN=0$, then $LM=0$, and $L,M$ are proportional with $L^2=0$.
+\end{lemma}
+\begin{proof}
+Write $N=A+E$ with $A$ ample and $E$ effective, as real classes. Then $0=LMN\ge LMA\ge0$. The function $LM\cdot A'$ is nonnegative for all ample $A'$ and vanishes at the interior point $A$, so it vanishes identically and $LM=0$. The form $xyA$ has signature $(1,n)$. Since $L^2A,M^2A\ge0$ and $LMA=0$, the classes are proportional and $L^2A=0$. This holds for every ample $A$, so $L^2=0$.
+\end{proof}
+
+\begin{lemma}\label{seg}
+Let $t$ be nef and big and $P$ nef. The path $t+sP$, $0\le s\le1$, normalized to fixed volume, has length at most $\frac1{\sqrt3}\log\frac{(t+P)^3}{t^3}$.
+\end{lemma}
+\begin{proof}
+By \eqref{speed} and $\gamma P^2\ge0$ the speed is at most $\sqrt3\,c=\frac1{\sqrt3}\frac{d}{ds}\log\gamma^3$.
+\end{proof}
+
+Paths through nef and big classes may be used to bound distances between K\"ahler classes. If $\gamma$ is such a path and $H$ is ample, then $\gamma+\delta H$ is a path of K\"ahler classes. Its length and its end points converge for $\delta\to0$, since $\gamma^3$ stays bounded away from zero.
+
+\begin{proof}[Proof of Theorem~\ref{asym}]
+Let $t_0^3=1$. We write $\kappa$ for constants depending on $X,\Sigma,t_0$, and $u\asymp w$ if $u/w$ is bounded above and below by such constants. Let $D_1,\dots,D_r$ be nef generators of $\Sigma$, no two of them proportional, and $t=\sum x_iD_i$ with $x_i\ge0$ and $t^3=1$. There are finitely many orders, so we may assume $x_1\ge x_2\ge\dots\ge x_r$. Put $N_j=D_1+\dots+D_j$ and let $k$ be the least index with $N_k^3>0$. All intersection numbers of nef classes are nonnegative, so $D_aD_bD_c=0$ for $a,b,c<k$.
+
+If $k=1$, then $1=t^3\asymp x_1^3$. By Lemma~\ref{seg} the distance from $D_1$, normalized, to $t=x_1D_1+\sum_{i>1}x_iD_i$ is bounded. So $\Delta\le\kappa$ and there is nothing to prove. Let $k\ge2$. We distinguish three cases.
+\begin{center}
+\begin{tabular}{@{}lllll@{}}\toprule
+case & condition & $(y_1,y_2,y_3)$ & $t^\sh$ & $q$\\ \midrule
+I & $D_1^2\ne0$ & $(x_1,x_1,x_k)$ & $x_1D_1+x_kD_k$ & $N_{k-1}^2$\\
+II & $D_1^2=0$, $k>2$ & $(x_1,x_2,x_k)$ & $x_1D_1+x_2D_2+x_kD_k$ & $N_{k-1}^2$\\
+III & $D_1^2=0$, $k=2$ & $(x_1,x_2,x_2)$ & $x_1D_1+x_2D_2$ & $D_1D_2$\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Volumes.} We claim $t^3\asymp(t^\sh)^3\asymp y_1y_2y_3$. By Lemma~\ref{prod} with $N=N_k$, and because $D_1D_2\ne0$, the number $D_1^2N_k$ is positive in case I, and $D_1D_2N_k$ is positive in cases II and III. Products of three classes with indices below $k$ vanish, and $D_1^2=0$ in case III. So $D_1^2D_k$, $D_1D_2D_k$ and $D_1D_2^2$ are positive in cases I, II and III. This gives the lower bound for $(t^\sh)^3\le t^3$. For the upper bound consider a term $x_ax_bx_cD_aD_bD_c\ne0$ of $t^3$. One index is at least $k$, and its factor is at most $x_k=y_3$. The product of the other two factors is at most $x_1^2$, and at most $x_1x_2$ if $D_1^2=0$. This proves the claim. With $X\ge Y\ge Z$ the logarithms of $y_1,y_2,y_3$ we get $\abs{X+Y+Z}\le\kappa$.
+
+\emph{Distance.} We claim
+\begin{equation}\label{upper}
+ \Delta\le\sqrt{\tfrac12(X^2+Y^2+Z^2)}+\kappa .
+\end{equation}
+Let $t^\sh_s$, $0\le s\le1$, be the class obtained from $t^\sh$ by replacing its coefficients $e^{\xi_i}$ by $e^{s\xi_i}$. By Lemma~\ref{seg} the distance from $t^\sh=t^\sh_1$ to $t$ is bounded. The same holds for the distance from $t_0$ to $t^\sh_0$, since both have bounded distance from $t_0+t^\sh_0$. So we have to bound the length of the path $t^\sh_s$. Its cube is a sum of terms $w_m=C_me^{s\,m\cdot\xi}$ with $C_m>0$ and exponent vectors $m$. Let $m_0$ be the vector with $m_0\cdot\xi=X+Y+Z$. Let $\langle\cdot\rangle$ be the mean with weights $w_m$. Differentiation gives, for the squared speed $\sigma^2$ of the normalized path,
+\[
+ \sigma^2\ \le\ \tfrac12G',\qquad G'=\Bigl\langle\sum_i m_i\xi_i^2\Bigr\rangle-\mathrm{Var}(m\cdot\xi)\ \le\ \Bigl\langle\sum_im_i\xi_i^2\Bigr\rangle .
+\]
+Here $G'=-\partial^2\log F$ on the velocity, and passing to fixed volume removes a nonnegative term. By the vanishing found above, the vectors $m\ne m_0$ that occur are among
+\[
+ \text{I: }(1,2),(0,3);\qquad \text{II: }(1,0,2),(0,2,1),(0,1,2),(0,0,3);\qquad\text{III: }(0,3).
+\]
+Each of them arises from $m_0$ by moving units of exponent from some index $i$ to some $j>i$. Such a move adds $\xi_i-\xi_j\ge0$ to $\delta_m:=(m_0-m)\cdot\xi$ and adds $\xi_j^2-\xi_i^2\le2\abs\xi_\infty(\xi_i-\xi_j)$ to $\sum_im_i\xi_i^2$. So $\delta_m\ge0$ and $\sum_i(m_i-m_{0,i})\xi_i^2\le2\abs\xi_\infty\,\delta_m$. With $S=X^2+Y^2+Z^2=\sum_i m_{0,i}\xi_i^2\ge\abs\xi_\infty^2$ we obtain
+\[
+ \sigma\le\sqrt{\tfrac S2}\Bigl(1+\frac{2\abs\xi_\infty}{S}\sum_m\kappa\,\delta_me^{-s\delta_m}\Bigr)^{1/2}\le\sqrt{\tfrac S2}+\kappa\sum_m\delta_me^{-s\delta_m}.
+\]
+Integration over $s$ adds at most a constant for each $m$, and \eqref{upper} follows.
+
+\emph{Particles.} The class $q$ is nonzero, so $q\cdot t_0>0$. In cases I and II we have $q\cdot D_a=0$ for $a<k$, and in case III $q\cdot D_1=0$. Hence $q\cdot t\le\kappa y_3$ and $A_q\ge-Z-\kappa$.
+
+\emph{Strings.} In cases II and III let $L=D_1$, so $L^2=0$. In a nonzero term $x_ax_bD_1D_aD_b$ of $t^2L$ both indices are at least $2$ and one is at least $k$. So $t^2L\le\kappa y_2y_3\le\kappa/y_1$ and $B_L\ge X-\kappa$.
+
+\emph{Conclusion.} Put $z=-Z$. Up to constants $Y=z-X$ and \eqref{upper} becomes
+\[
+ \Delta\le\sqrt{X^2-Xz+z^2}+\kappa,\qquad \tfrac12z\le X\le2z ,
+\]
+where the last inequalities, again up to constants, express $X\ge Y\ge Z$. Then $X^2-Xz+z^2\le\max(X,z)^2$, which gives the second bound of the theorem. Also $X^2-Xz+z^2=3z^2+(X-2z)(X+z)\le3z^2$, which gives the first. In case I we have $z=2X$ up to constants, hence $\Delta\le\frac{\sqrt3}2z+\kappa$. This is the only case with $k\geq2$ if $\Sigma$ contains no $L\ne0$ with $L^2=0$. There are finitely many orders and hence finitely many classes $q$ and $L$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{sharp}]
+The group acts freely, $K_X=0$, and $h^{1,0}=h^{2,0}=0$. Such surfaces $Y$ exist, since the general Enriques surface contains no smooth rational curve \cite{bp}. Then every irreducible curve on $Y$ has nonnegative square, so nef and effective classes both lie in the closed positive cone. Primitive isotropic classes $f_1,f_2$ with $f_1f_2=1$ exist in the lattice $U\oplus E_8(-1)$, and are nef after a common change of sign. We have $H^2(X,\R)=\R\varphi\oplus H^2(Y,\R)$. For $y,y'\in H^2(Y,\R)$ the products are $\varphi^2=0$, $\varphi yy'=2\,(y\cdot y')_Y$ and $yy'y''=0$. So for $t=x\varphi+y$ we have $t^3=6x\,y^2$. A class $t$ with $x>0$ and $y$ ample on $Y$ is ample on $X$, because $t$ is then the class of a product polarization on the cover $S\times C$. Moreover $f_1+e^{-s}f_2$ has positive square and is positive on all curves of $Y$, so it is ample.
+
+Write $y=e^\rho\hat y$ with $\hat y^2=1$. At fixed volume $\log x+2\rho$ is constant, and \eqref{metric} becomes $3\,d\rho^2+h$, where $h=-d\hat y^2$ is the hyperbolic metric. So the moduli space is part of the product of a line and a hyperbolic space. Along $t(s)$ we have $\rho=\frac12\log2-\frac s2$, and $\hat y$ moves on a hyperbolic geodesic with speed $\frac12$. The total speed is $\sqrt{\frac34+\frac14}=1$, and the path is a minimizing geodesic.
+
+Let $C'$ be an irreducible curve on $X$ with image class $c$ in $Y$, and $a_0=\varphi\cdot C'\ge0$. Then $c$ is zero or a nonzero class in the closed positive cone, so $a_i=f_i\cdot c\ge0$. We get
+\[
+ C'\cdot t(s)=e^sa_0+a_1+e^{-s}a_2\ \ge\ e^{-s}\,C'\cdot t(0),
+\]
+with equality if $a_0=a_1=0$, as for $f_1\varphi$. An effective divisor has the class $D=a\varphi+\delta$, where $a\ge0$ because the elliptic fibres of $X\to Y$ cover $X$, and $\delta$ is in the closed positive cone because $D$ restricts to an effective divisor on a general K3 fibre. Then
+\[
+ \tfrac14\,t(s)^2D=a\,e^{-s}+e^s(f_1\cdot\delta)_Y+(f_2\cdot\delta)_Y\ \ge\ e^{-s}\,\tfrac14\,t(0)^2D,
+\]
+with equality for $D=\varphi$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{six}]
+The kinetic term is $\frac12(R-\abs{\partial J}^2)$ with $\abs v^2=-v^2$ for $v\cdot J=0$. So $\cosh\Delta=J_0\cdot J_1$. Let $\varepsilon$ be the infimum of $(C\cdot J_1)/(C\cdot J_0)$ over irreducible curves. Then $P=J_1-\varepsilon J_0$ is nef, and $P^2\ge0$ gives $1-2\varepsilon\cosh\Delta+\varepsilon^2\ge0$. So $\varepsilon\le e^{-\Delta}$ or $\varepsilon\ge e^\Delta$. Since $P\cdot J_1\ge0$, we have $\varepsilon\cosh\Delta\le1$, which excludes the second case unless $\Delta=0$. This is (a).
+
+For (b) write $J=\sum x_iD_i$ with $x_1\ge x_2\ge\cdots$, as before. If $D_1^2>0$, then $x_1$ and $\Delta$ are bounded. If $D_1^2=0$, then $D_1D_2>0$ by the Hodge index theorem, so $1=J^2\asymp x_1x_2$. Hence $D_1\cdot J\le\kappa x_2\le\kappa/x_1$. On the other hand $e^\Delta\le2\cosh\Delta=2J_0\cdot J\le\kappa x_1$. So $L=D_1$ has the required property. On $\PP^1\times\PP^1$ with rulings $f,g$ let $J_s=(e^sf+e^{-s}g)/\sqrt2$, at distance $s$ from $J_0$. All curves have class $af+bg$ with $a,b\ge0$, so $C\cdot J_s\ge e^{-s}C\cdot J_0$, with equality for $C=f$.
+\end{proof}
+
+\section{Remarks}
+
+\paragraph{Every point.} The infinitesimal form of Theorem~\ref{cy} says that at every K\"ahler class the closed convex hull of the vectors $-\nabla\log T$ of these particles and strings contains the ball of radius $\sqrt{2/3}$. This is the analogue for $p_{\max}=2$ of the tower scalar weak gravity conjecture \cite{eth0}, which concerns $p_{\max}=1$ and radius $1/\sqrt3$ \cite{d05}. The analogue for $p_{\max}=3$, with radius $1$, fails for BPS particles and strings at $t=H_1+(1+\sqrt3)H_2$ on the bicubic. Membranes do not change this if their tensions depend only on the hypermultiplets, as for M2-branes and for M5-branes on special Lagrangian cycles. So for $p_{\max}=d-2$ the conjecture has to be read as a statement about infinite distance, as in \cite{ehr}. We do not exclude lighter non-BPS strings.
+
+\paragraph{Which object is light.} In the proof of Theorem~\ref{asym} the ratios $X:Y:Z$ describe a sector of angle $60^\circ$. One edge, $X=2z$, is an emergent string limit. The string has rate $2/\sqrt3$ there, and the particles have rate $1/\sqrt3$. The other edge, $z=2X$, is a decompactification to six dimensions where the particles have rate $2/\sqrt3$. In between, the larger of the two rates is at least $1$, with equality only on the bisector $X=z$, where both rates are $1$. This case requires a nef class $L$ with $L^2=0$ and a nef class $N$ with $N^3=0\ne N^2$ in the same sector. If $N$ is semiample, then $N^2$ is a multiple of the fibre of a genus-one fibration, and M2-branes on it give the Kaluza--Klein tower of F-theory \cite{llw}. The inner product of the two gradients for $q\cdot L=0$ is $\frac23$ at every point, by an identity of Rudelius \cite{rud}.
+
+\paragraph{Dualities.} All distances are measured in the K\"ahler cone. Automorphisms of $X$ identify points and can only shorten distances, so the lower bounds remain valid on the quotient. In Theorem~\ref{sharp} the distance from $t(0)$ to $t(s)$ on the quotient is still at least $s-\kappa$, so the rate $1$ stays optimal. Indeed an automorphism preserves the factors $x$ and $y^2$ of $t^3=6x\,y^2$. So it preserves $\varphi$ and acts on the hyperbolic space by isometries of a lattice. The number $f_1\cdot\hat y$ is $e^{-s/2}/\sqrt2$ at $t(s)$. At the images of $t(0)$ it is $w\cdot(f_1+f_2)/\sqrt2$ for nonzero isotropic lattice vectors $w$ in the closed positive cone, which is bounded below. Since $\log(f_1\cdot\hat y)$ is $1$-Lipschitz, the hyperbolic distance from $t(s)$ to every image is at least $s/2-\kappa$.
+
+\paragraph{Flops.} Theorem~\ref{cy} extends to the full vector multiplet moduli space, the interior of $\Mov(X)$, with particle charges in the dual cone of $\Mov(X)$. The cubic form changes across a flop wall by a multiple of $(C\cdot t)^3$, so $c$, $b$ and $\sigma$ are continuous along the straight path. In each chamber \eqref{key} holds, and $\gamma P^2\ge0$ for movable $P$. We do not show that there are BPS particles for all these charges.
+
+\paragraph{What is not proved.} The full moduli space also contains hypermultiplets. The masses and tensions used here do not depend on them, and other towers and membranes are needed in those directions. The strings in Theorem~\ref{cy} come from arbitrary prime divisors. At finite distance we do not decide which of them are fundamental in the sense of \cite{ehr}. In Theorem~\ref{asym} only classes with $L^2=0$ are used. That theorem requires a rational polyhedral cone. The best object in it may change along a path. Since the list is finite, one object has the stated rate along a sequence going to infinity. We do not show that the quantum BPS indices of the particles are nonzero. The brane distance conjecture for other compactifications remains open.
+
+\paragraph{Prior work.} Reference \cite{klw} classifies infinite-distance limits of five-dimensional supergravity and finds the rates on the two edges described above. The monomial estimates in a sector are similar to those used in \cite{gvw} for volumes of balls. Positivity of string tensions in general supergravity is proved in \cite{cklw}, and a positivity lemma for infinite distance on threefolds is in \cite{hr}. For flat slices with at most two moduli, \cite{eth} derives the possible branes from the emergent string conjecture and further assumptions. We found no discussion of the brane distance conjecture in \cite{cklw,gvw,hr,klw}. A search on 28 December 2026, including the titles of the 17 and 19 works that OpenAlex lists as citing \cite{ehr} and \cite{eth}, found no earlier proof. It was not exhaustive.
+
+\paragraph{Checks.} The program \texttt{verify\_d08.py} checks \eqref{key} symbolically and the inequalities of Theorem~\ref{sugra} for 1500 random pairs of points on each of seven geometries. It checks the bicubic exactly, compares both bounds of Theorem~\ref{asym} with the length of the explicit path at four scales in all orders, and checks Theorem~\ref{sharp} and Proposition~\ref{six}(a) for thirteen surfaces. It takes the cones of the examples as input.
+
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, found the argument, wrote the program and the text, and searched the literature. No human has checked the proofs.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
+\bibitem{bp} W. Barth and C. Peters, \emph{Automorphisms of Enriques surfaces}, Invent. Math. \textbf{73} (1983), 383--411, \DOI{10.1007/BF01388435}.
+\bibitem{cklw} V. Cort\'es, L. Kaufmann, D. Lindemann and T. Weigand, \emph{Positivity theorems for 5d supergravities and their role in quantum gravity}, preprint (2026), \ax{2612.27370v1}.
+\bibitem{eth0} M. Etheredge, \emph{Dense geodesics, tower alignment, and the sharpened distance conjecture}, JHEP \textbf{01} (2024), 122, \DOI{10.1007/JHEP01(2024)122}, \ax{2308.01331v1}.
+\bibitem{eth} M. Etheredge, \emph{Taxonomy of branes in infinite distance limits}, JHEP \textbf{10} (2025), 200, \DOI{10.1007/JHEP10(2025)200}, \ax{2505.10615v2}.
+\bibitem{ehkqr} M. Etheredge, B. Heidenreich, S. Kaya, Y. Qiu and T. Rudelius, \emph{Sharpening the distance conjecture in diverse dimensions}, JHEP \textbf{12} (2022), 114, \DOI{10.1007/JHEP12(2022)114}, \ax{2206.04063v1}.
+\bibitem{ehr} M. Etheredge, B. Heidenreich and T. Rudelius, \emph{A distance conjecture for branes}, JHEP \textbf{09} (2025), 155, \DOI{10.1007/JHEP09(2025)155}, \ax{2407.20316v1}.
+\bibitem{gvw} N. Gendler, D. van de Heisteeg and D. H. Wu, \emph{Bounds on the asymptotic growth of field spaces}, preprint (2026), \ax{2612.13855v1}.
+\bibitem{hr} B. Heidenreich and T. Rudelius, \emph{Infinite distance and zero gauge coupling in 5D supergravity}, Phys. Rev. D \textbf{104} (2021), 106016, \DOI{10.1103/PhysRevD.104.106016}, \ax{2007.07892}.
+\bibitem{kktv} S. Katz, H.-C. Kim, H.-C. Tarazi and C. Vafa, \emph{Swampland constraints on 5d $\mathcal N=1$ supergravity}, JHEP \textbf{07} (2020), 080, \DOI{10.1007/JHEP07(2020)080}, \ax{2004.14401}.
+\bibitem{klw} L. Kaufmann, S. Lanza and T. Weigand, \emph{Asymptotics of 5d supergravity theories and the emergent string conjecture}, JHEP \textbf{06} (2025), 230, \DOI{10.1007/JHEP06(2025)230}, \ax{2412.12251}.
+\bibitem{llw} S.-J. Lee, W. Lerche and T. Weigand, \emph{Emergent strings from infinite distance limits}, JHEP \textbf{02} (2022), 190, \DOI{10.1007/JHEP02(2022)190}, \ax{1910.01135}.
+\bibitem{d05} C. D. Long, \emph{A sharp convex hull bound for curve towers on Calabi--Yau threefolds}, Hexagon preprint (2026), \href{https://hexagonmath.org/2612.09909v1}{2612.09909v1}.
+\bibitem{rud} T. Rudelius, \emph{Persistence of the pattern in the interior of 5d moduli spaces}, Phys. Lett. B \textbf{853} (2024), 138640, \DOI{10.1016/j.physletb.2024.138640}, \ax{2312.00120}.
+\end{thebibliography}
+\end{document}

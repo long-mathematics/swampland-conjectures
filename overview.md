@@ -152,6 +152,16 @@ The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a b
 
 Hypermultiplet directions and quantum BPS indices are not covered. The statement is pointwise and does not follow one tower along a geodesic. Other compactifications remain open. External review is pending in [issue #45](https://github.com/long-mathematics/swampland-conjectures/issues/45).
 
+### Particles, strings and distance
+
+**D08 · Partial (draft).** [PDF](papers/brane-distance.pdf) · [TeX](papers/brane-distance.tex) · [Audit](research/d08/README.md) · [Checks](research/d08/verify_d08.py) · [Catalog entry D08](#d08)
+
+[Etheredge, Heidenreich and Rudelius](https://arxiv.org/abs/2407.20316v1) conjecture that at infinite distance some particle tower or brane of spacetime dimension at most $p$ becomes light at rate at least $1/\sqrt{d-p-1}$. For M-theory on a Calabi–Yau threefold, let $A$ and $B$ be the suprema of the logarithms by which M2-branes on curves and M5-branes on divisors become lighter between two Kähler classes at distance $\Delta$. Then $A\ge\Delta/\sqrt3$ and $AB\ge\frac23\Delta^2$. So $\max(A,B)\ge\sqrt{2/3}\,\Delta$, which exceeds the bound $1/\sqrt2$ for $p=2$, and the constant is optimal. For the proof, follow the straight path from $t_0$ to $t_1$ in the Kähler cone and let $P$ be its limiting direction on the boundary of the cone. The rates $c$ of a curve with $q\cdot P=0$ and $b$ of the string from $P$ satisfy $cb=\frac23\sigma^2$ at every point, where $\sigma$ is the speed.
+
+In a rational polyhedral cone of Kähler classes the rate at infinite distance is at least $1$, as required for $p=3$. The strings needed there come from classes with $L^2=0$, such as K3 fibres. An example from Enriques surfaces shows that BPS particles and strings do no better. In six dimensions strings on tensor branches have rate at least $1$ between any two points.
+
+Hypermultiplet directions, quantum BPS indices and other compactifications remain open. External review is pending in [issue #63](https://github.com/long-mathematics/swampland-conjectures/issues/63).
+
 ### Directions of infinite distance
 
 **D06 · Disproved here (draft).** [PDF](papers/dense-directions.pdf) · [TeX](papers/dense-directions.tex) · [Audit](research/d06/README.md) · [Checks](research/d06/verify_d06.py) · [Catalog entry D06](#d06)

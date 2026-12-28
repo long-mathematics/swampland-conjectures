@@ -116,6 +116,8 @@ for area,k in zip(sections,counts):
             desc+=' [Proof](papers/tower-alignment.pdf) · [Hexagon 2612.10240](https://hexagonmath.org/2612.10240) · [Audit and checks](research/d07/README.md)'
         if ident=='D05':
             desc+=' [Proof](papers/tower-scalar.pdf) · [Audit and checks](research/d05/README.md)'
+        if ident=='D08':
+            desc+=' [Proof](papers/brane-distance.pdf) · [Audit and checks](research/d08/README.md)'
         if ident=='A03':
             desc+=' [Derivation](papers/domain-wall-symmetry.pdf) · [Audit and checks](research/a03/README.md)'
         if ident=='S12':

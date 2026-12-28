@@ -152,6 +152,16 @@ The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a b
 
 Hypermultiplet directions and quantum BPS indices are not covered. The statement is pointwise and does not follow one tower along a geodesic. Other compactifications remain open. External review is pending in [issue #45](https://github.com/long-mathematics/swampland-conjectures/issues/45).
 
+### Particles, strings and distance
+
+**D08 · Partial (draft).** [PDF](papers/brane-distance.pdf) · [TeX](papers/brane-distance.tex) · [Audit](research/d08/README.md) · [Checks](research/d08/verify_d08.py) · [Catalog entry D08](#d08)
+
+[Etheredge, Heidenreich and Rudelius](https://arxiv.org/abs/2407.20316v1) conjecture that at infinite distance some particle tower or brane of spacetime dimension at most $p$ becomes light at rate at least $1/\sqrt{d-p-1}$. For M-theory on a Calabi–Yau threefold, let $A$ and $B$ be the suprema of the logarithms by which M2-branes on curves and M5-branes on divisors become lighter between two Kähler classes at distance $\Delta$. Then $A\ge\Delta/\sqrt3$ and $AB\ge\frac23\Delta^2$. So $\max(A,B)\ge\sqrt{2/3}\,\Delta$, which exceeds the bound $1/\sqrt2$ for $p=2$, and the constant is optimal. For the proof, follow the straight path from $t_0$ to $t_1$ in the Kähler cone and let $P$ be its limiting direction on the boundary of the cone. The rates $c$ of a curve with $q\cdot P=0$ and $b$ of the string from $P$ satisfy $cb=\frac23\sigma^2$ at every point, where $\sigma$ is the speed.
+
+In a rational polyhedral cone of Kähler classes the rate at infinite distance is at least $1$, as required for $p=3$. The strings needed there come from classes with $L^2=0$, such as K3 fibres. An example from Enriques surfaces shows that BPS particles and strings do no better. In six dimensions strings on tensor branches have rate at least $1$ between any two points.
+
+Hypermultiplet directions, quantum BPS indices and other compactifications remain open. External review is pending in [issue #63](https://github.com/long-mathematics/swampland-conjectures/issues/63).
+
 ### Directions of infinite distance
 
 **D06 · Disproved here (draft).** [PDF](papers/dense-directions.pdf) · [TeX](papers/dense-directions.tex) · [Audit](research/d06/README.md) · [Checks](research/d06/verify_d06.py) · [Catalog entry D06](#d06)
@@ -479,9 +489,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 59 |
+| Unsolved | 57 |
 | Debated | 36 |
-| Partial | 40 |
+| Partial | 42 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -534,7 +544,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="w10"></a>W10 | [Higher-form WGC](https://arxiv.org/abs/2006.15154v2) | **Unsolved** | 8/8/5 | A charged extended object meets the appropriate charge-to-tension bound for a form gauge field. |
 | <a name="w11"></a>W11 | [Membrane WGC](https://arxiv.org/abs/1610.01533v3) | **Unsolved** | 8/7/5 | Flux-changing membranes meet the domain-wall version of the extremality bound under the specified potential and boundary conditions. |
 | <a name="w12"></a>W12 | [Axionic WGC](https://arxiv.org/abs/2605.05305v1) | **Unsolved** | 9/8/5 | Some instanton has action times decay constant at most order its charge in Planck units. |
-| <a name="w13"></a>W13 | [Multi-axion WGC and alignment](https://arxiv.org/abs/1402.2287v2) | **Unsolved** | 8/9/7 | Normalized instanton charge vectors cover every direction with the prescribed convex hull bound. |
+| <a name="w13"></a>W13 | [Multi-axion WGC and alignment](https://arxiv.org/abs/1402.2287v2) | **Partial** | 8/9/7 | Normalized instanton charge vectors cover every direction with the prescribed convex hull bound. For worldsheet instantons and the Kähler axions of any Calabi–Yau threefold at large volume a preprint proves this from the cubic volume form. *The proof covers Kähler axions at large volume and leading order. Other axions, and whether the instantons contribute to the potential, remain open.* |
 | <a name="w14"></a>W14 | [Scalar WGC](https://arxiv.org/abs/1906.02206v2) | **Debated** | 8/7/5 | For a light scalar, some particle has sufficiently strong scalar coupling relative to gravity. |
 | <a name="w15"></a>W15 | [Strong scalar WGC](https://arxiv.org/abs/1903.08878v2) | **Debated** | 7/6/6 | A pointwise inequality relates the second through fourth derivatives of a single canonical scalar potential. |
 | <a name="w16"></a>W16 | [Non-Abelian WGC](https://arxiv.org/abs/2603.04494v1) | **Unsolved** | 8/8/5 | Superextremal representations populate the appropriate weight lattice or a finite-index subset. |
@@ -593,7 +603,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d05"></a>D05 | [Tower scalar WGC](https://arxiv.org/abs/2308.01331v1) | **Partial** | 9/9/7 | At each point the closed convex hull of negative log-mass gradients of towers contains the ball of radius 1/√(d−2). This holds in the vector multiplet directions for M-theory on every Calabi–Yau threefold, with M2-branes on holomorphic curves, and the radius is attained for K3 and abelian fibrations. *Proved in the vector multiplet directions of M-theory on Calabi–Yau threefolds. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf)* [Proof](papers/tower-scalar.pdf) · [Audit and checks](research/d05/README.md) |
 | <a name="d06"></a>D06 | [Dense infinite-distance directions](https://arxiv.org/abs/2308.01331v1) | **Disproved here (draft)** | 8/9/6 | At each point the directions of geodesics reaching infinite distance are proposed to be dense. This is true for locally symmetric moduli spaces. It fails with eight supercharges: for some Calabi–Yau threefolds the vector multiplet space of M-theory has finite diameter. In the full moduli space it fails if geodesics end where a P² shrinks at finite distance. [Derivation](papers/dense-directions.pdf) · [Audit and checks](research/d06/README.md) |
 | <a name="d07"></a>D07 | [Tower alignment](https://arxiv.org/abs/2308.01331v1) | **Disproved here (submitted)** | 8/9/6 | In maximal supergravity (4 ≤ d ≤ 9) every eventually minimizing ray admits a fixed half-BPS tower at constant rate at least 1/√(d−2). Divergence alone allows winding. In d = 9 the BPS failure fraction is exactly 7√2/16 and the strong two-ray statement fails geometrically. For d = 4–8 a positive tower gap on compact sets suffices for a divergent ray defeating every positive rate. Prescribed-speed all-tower examples use additional spectral input. [Proof](papers/tower-alignment.pdf) · [Hexagon 2612.10240](https://hexagonmath.org/2612.10240) · [Audit and checks](research/d07/README.md) |
-| <a name="d08"></a>D08 | [Brane distance conjecture](https://arxiv.org/abs/2407.20316v1) | **Unsolved** | 8/8/5 | For each allowed worldvolume cutoff p, some tower or fundamental brane of dimension at most p lightens with rate at least 1/√(d−p−1). |
+| <a name="d08"></a>D08 | [Brane distance conjecture](https://arxiv.org/abs/2407.20316v1) | **Partial** | 8/8/5 | For each allowed worldvolume cutoff p, some tower or fundamental brane of dimension at most p lightens with rate at least 1/√(d−p−1). For M-theory on Calabi–Yau threefolds this holds in the Kähler directions, for p ≤ 2 between any two points and for p = 3 at infinite distance in rational polyhedral cones. It also holds on tensor branches in six dimensions. *Proved in the Kähler directions of M-theory on Calabi–Yau threefolds, with the restriction to rational polyhedral cones for p = 3, and for tensor branches in six dimensions. Hypermultiplet directions, quantum BPS indices and other compactifications remain open.* [Proof](papers/brane-distance.pdf) · [Audit and checks](research/d08/README.md) |
 | <a name="d09"></a>D09 | [Distance beyond moduli](https://arxiv.org/abs/2012.00034v1) | **Debated** | 8/8/4 | Which paths lifted by a potential admit a physical distance and an exponentially light tower? |
 | <a name="d10"></a>D10 | [Generalized distance in configuration space](https://arxiv.org/abs/2212.06169v2) | **Debated** | 8/7/4 | Metric and flux deformations may support a distance principle beyond ordinary scalar moduli. |
 | <a name="d11"></a>D11 | [Emergent string conjecture](https://arxiv.org/abs/2309.10024v2) | **Partial** | 10/9/5 | An infinite-distance limit is decompactification or a limit with a weakly coupled asymptotically tensionless critical string in a suitable dual frame. *The Kähler limits studied include M-theory and type IIA on Calabi–Yau threefolds.* |
