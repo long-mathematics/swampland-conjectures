@@ -12,7 +12,7 @@ G17 → G16	Apply the common complexity bound to a single theory above the fixed
 G17 → G15	The theory-space part of the sharp complexity proposal gives ordinary definability on that same cutoff domain.	2601.18863v3
 D03 → D01	The sharpened rate has a positive lower bound in fixed dimension greater than two.	2206.04063v1
 D07 → D03	Integrate the projected logarithmic slope along a unit-speed escaping geodesic for the same tower, using the decay-bound formulation of D03.	2308.01331v1
-D06 + D07 → D05	Density gives the lower support bound by continuity on directions for bounded tower gradients. This yields containment in the closed convex hull.	2308.01331v1
+D06 + D07 → D05	Density gives the lower support bound by continuity on directions for bounded tower gradients. This yields containment in the closed convex hull. In maximal supergravity D06 and D07 hold for eventually shortest geodesics, which is enough for this step.	2308.01331v1
 D08 → D03	Take the maximum worldvolume dimension to be one, in the particle-tower case.	2407.20316v1
 E01 → E02	If the full kinetic term comes from the same tower loops in the same prescription, their sum gives the leading scaling.	2212.03908v2
 F14 → F13	Uniform finite-index support gives infinitely many multiples on every eligible rational ray. The particle interpretation must be the same.	2108.08309v1
