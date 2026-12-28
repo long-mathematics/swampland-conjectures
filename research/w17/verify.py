@@ -7,7 +7,7 @@ import sys
 root = Path(__file__).resolve().parent
 scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py",
            "checks/cones.py", "checks/acceleration.py",
-           "checks/localized.py", "checks/lens.py",
+           "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/link.py", "checks/symmetry.py",
            "checks/geometry.py", "checks/parity.py", "checks/instability.py",
            "check_type_k.py")

@@ -6,7 +6,7 @@
 * All mixed moments vanish modulo five for independent normal spin and ordinary gauge fluxes in $5E=\Gamma^*$. Enlarging the gauge flux lattice to $E^*$ leaves a rank-one mixed term.
 * A simultaneous fractional gauge and normal rotation gives a different mixed term. With one unit of this combined flux the relative phase on $L^3(5)\times S^2$ is $\exp(2\pi i\,2\chi/5)$ with the indicated orientations. This test uses only the Weyl charges if the photon theory is independent of that flux.
 
-These are statements about a **standalone** spectrum coupled to specified backgrounds. The actual cone may have constraints tying together these backgrounds, inflow, extra modes or broken quantum symmetry. In particular a nonzero RR cap class in [the extension theorem](cones.md#3-the-rr-test-at-the-cap) cannot be fixed by the quantum character even rationally. A nonzero relative test therefore gives a consistency condition for completing the cone. It does not exclude the cone from the vacuum.
+The [worldsheet level calculation](factor.md) explains how this nonzero phase disappears when the NS field trivializes the indicated class. These are statements about a **standalone** spectrum coupled to specified backgrounds. The actual cone may have constraints tying together these backgrounds, inflow, extra modes or broken quantum symmetry. In particular a nonzero RR cap class in [the extension theorem](cones.md#3-the-rr-test-at-the-cap) cannot be fixed by the quantum character even rationally. A nonzero relative test therefore gives a consistency condition for completing the cone. It does not exclude the cone from the vacuum.
 
 ## 1. Why the photons matter
 
