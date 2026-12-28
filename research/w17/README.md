@@ -32,7 +32,7 @@ This follows from the unique fixed line on five-torsion and rational irreducibil
 | [RR charge on a linking sphere](rr-link.md) | One unfluxed D6 orbit cancels the obstruction at the proposed magnetic clutch in the stated equivariant charge theory. | Coherent transfer in the asymmetric orbifold, a physical source and control of decay |
 | [Right rotation and ordered readings](symmetry.md) | Two specified readings would suffice. An explicit translation can cancel a single ordered product. | Exact action on physical defects and a junction law selecting the admissible readings |
 | [Gravitational data](handle.md) and [smooth cores](regularization.md) | The classical constraints admit a one-ended handle with fixed flux. Smoothing the metric and stress has a bounded energy cost at fixed throat scale. | Microscopic realization of the relative flux sector, admissible topology and lifetime |
-| [Brane instability](instability.md) | In the quadratic model the interval of small tachyon amplitude grows logarithmically with inverse coupling. Two free chords avoiding the core take longer. | Actual lifetime and charge transport after condensation |
+| [Brane instability](instability.md) | In the quadratic model the interval of small tachyon amplitude grows logarithmically with inverse coupling. Two chords between common endpoints take longer. A [two-source experiment](pulse.md) fits the interval. | Actual lifetime and charge transport after condensation |
 
 ## Five dimensions · a smooth type K example
 
@@ -43,6 +43,8 @@ This follows from the unique fixed line on five-torsion and rational irreducibil
 The [exterior current calculation](current.md) considers the order-seven CHL model on a spectator torus. For odd cyclic covers with regular fields, a flat one-loop exterior with zero current requires root phases of orders 1, 3 or 5 in the gauge systems considered. An even-order control and alternate matter boundary conditions exhibit cancellations. A separate [smooth core test](transverse.md) gives compactly supported negative Yang–Mills variations even at the threshold flux, with a sharp limitation from an added mass in the core. A running exterior and physical endability remain open.
 
 ## Adversarial checks
+
+A [freely dispersing Maxwell pulse](pulse.md) reproduces an apparent fractional end charge, linear initial energy with finite excess and a loop signal for timelike probes on a trivial bundle. It spreads even though the outer signal is still measurable. Those tests alone cannot identify a physical confined magnetic sector.
 
 Three proposed shortcuts fail. In the electric calculation an explicit orbit has zero reduced character and a nonempty spectrum. In the magnetic calculation moving two branch cuts by a braid can preserve the product exactly, so it supplies no independent ordering. In the gravitational calculation even a strictly stable reflection sphere is nonseparating. Its stability does not prove that a black hole or a long-lived endpoint exists.
 
@@ -56,7 +58,7 @@ From the repository root, with Python 3.10 or later and SymPy installed, run
 python3 research/w17/verify.py
 ```
 
-The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [triangles](checks/triangles.py), [spin gluing](checks/spin_glue.py), [cones](checks/cones.py), [acceleration](checks/acceleration.py), [localized fields](checks/localized.py), [lens spaces](checks/lens.py), [factorization](checks/factor.py), [membranes](checks/walls.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py), [massless current](checks/current.py), [smooth flux](checks/transverse.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
+The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [triangles](checks/triangles.py), [spin gluing](checks/spin_glue.py), [cones](checks/cones.py), [acceleration](checks/acceleration.py), [localized fields](checks/localized.py), [lens spaces](checks/lens.py), [factorization](checks/factor.py), [membranes](checks/walls.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py), [massless current](checks/current.py), [smooth flux](checks/transverse.py), [pulse](checks/pulse.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
 
 [Project home](../../README.md#w17) · [Earlier W17 results](../../RESULTS.md)
 
