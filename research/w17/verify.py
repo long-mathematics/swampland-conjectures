@@ -5,7 +5,8 @@ import subprocess
 import sys
 
 root = Path(__file__).resolve().parent
-scripts = ("checks/spectrum.py", "checks/link.py", "checks/symmetry.py",
+scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py",
+           "checks/link.py", "checks/symmetry.py",
            "checks/geometry.py", "check_type_k.py")
 if __name__ == "__main__":
     env = os.environ.copy()
