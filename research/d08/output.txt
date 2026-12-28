@@ -1,0 +1,26 @@
+1. identity  a*b = (2/3)|v|^2 : exact
+2. two-point theorem, 1500 random pairs per geometry
+   bicubic P2xP2(3,3)          min A*B/L^2 = 0.666667  min A/L = 0.5803  min max(A,B)/L = 0.8167
+   P(1,1,1,6,9)[18]            min A*B/L^2 = 0.666667  min A/L = 0.5843  min max(A,B)/L = 0.8191
+   P1xP3(2,4)                  min A*B/L^2 = 0.666667  min A/L = 0.5774  min max(A,B)/L = 1.1547
+   P1xP1xP2(2,2,3)             min A*B/L^2 = 0.666667  min A/L = 0.5775  min max(A,B)/L = 0.8165
+   tetraquadric                min A*B/L^2 = 0.666667  min A/L = 0.5900  min max(A,B)/L = 0.8206
+   Enriques CY, 3-dim. slice   min A*B/L^2 = 0.666667  min A/L = 0.5775  min max(A,B)/L = 0.8166
+   elliptic over dP2           min A*B/L^2 = 0.666667  min A/L = 0.5909  min max(A,B)/L = 0.8198
+   bounds                      2/3 = 0.666667      1/sqrt3 = 0.5774         sqrt(2/3) = 0.8165
+3. bicubic at t = H1+(1+sqrt3)H2: squared rates towards H1, curves 2/3, divisors 2/3
+   towards H2: curves 1.2440, divisors 0.3573
+   minimum over the moduli space of the best rate: 0.816506
+4. sectors: max(A_q,B_L) - (length of explicit path) for scales 10, 20, 40, 80
+   bicubic P2xP2(3,3)            0.0239   0.0477   0.0944   0.1822   | A - L/sqrt3:   0.0542   0.1084   0.2163   0.4288
+   P(1,1,1,6,9)[18]              0.3806   0.6316   0.9060   1.2474   | A - L/sqrt3:   0.4701   0.8653   1.5245   2.7229
+   P1xP3(2,4)                    0.1965   0.3430   0.6072   1.1260   | A - L/sqrt3:   0.0386   0.0483   0.0512   0.0514
+   P1xP1xP2(2,2,3)              -0.9292  -0.9292  -0.9292  -0.9292   | A - L/sqrt3:  -0.5365  -0.5365  -0.5365  -0.5365
+   tetraquadric                 -0.5697  -0.5314  -0.4547  -0.3013   | A - L/sqrt3:  -0.1740  -0.1462  -0.0774   0.0606
+   Enriques CY, 3-dim. slice     0.0034   0.0068   0.0135   0.0271   | A - L/sqrt3:   0.1349   0.2698   0.5395   1.0791
+   elliptic over dP2            -0.5039  -0.5043  -0.5043  -0.5043   | A - L/sqrt3:  -0.2909  -0.2911  -0.2911  -0.2911
+5. Enriques Calabi-Yau: t(s) = e^s phi + f1 + e^-s f2 is a unit-speed geodesic
+   all sampled curves and divisors have log ratio <= s, attained by f1.phi and phi
+6. six dimensions: min over pairs of  sup_C log(C.J0/C.J1) - d
+   F0   -1.89e-12   F1   -1.03e-12   F2   -2.56e-11   F3   -8.76e-12   F4   -6.26e-12   F5   -9.34e-12   F6   -2.94e-12   F7   -8.36e-12   F8   -1.21e-11   dP2  6.51e-09   dP3  5.65e-04   dP4  1.48e-02   dP5  2.97e-02
+all checks passed
