@@ -18,7 +18,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "chec
            "checks/chl_filling.py", "checks/chl_periods.py", "checks/chl_handle.py",
            "checks/chl_end.py", "checks/chl_pair.py",
            "checks/chl_selection.py", "checks/chl_probe.py",
-           "checks/chl_slopes.py", "checks/chl_free.py",
+           "checks/chl_slopes.py", "checks/chl_free.py", "checks/chl_exterior.py",
            "checks/cones.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/walls.py",
