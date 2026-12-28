@@ -13,7 +13,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "chec
            "checks/link.py", "checks/symmetry.py",
            "checks/geometry.py", "checks/parity.py", "checks/instability.py",
            "checks/current.py", "checks/transverse.py", "checks/pulse.py",
-           "checks/weyl_chain.py", "check_type_k.py")
+           "checks/weyl_chain.py", "checks/finite_chain.py", "check_type_k.py")
 if __name__ == "__main__":
     env = os.environ.copy()
     env.pop("PYTHONOPTIMIZE", None)
