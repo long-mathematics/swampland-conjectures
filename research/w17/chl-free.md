@@ -6,7 +6,7 @@ $$
               (x,z_1,z_2)\mapsto(hx,\zeta z_1,\zeta^{-J}z_2),
                    \qquad \zeta=e^{2\pi i/p}.
 $$
-The central spacetime admits a smooth local covering description **including the axis** for times proportional to the segment scale. At each end one must still fill isolated singularities. The elementary spin flux shift can be satisfied by an additional localized flux. Its classical effect on the winding reading has order dividing eight.
+The central spacetime admits a smooth local covering description **including the axis** for times proportional to the segment scale. At each end one must still fill isolated singularities. For the specific recursive fillings, the [integral spin calculation](bolt-spin.md) allows zero added flux. The more general construction below satisfies the elementary spin shift with an additional localized flux. Its classical effect on the winding reading has order dividing eight.
 
 ## 1. A link without a singular core
 
