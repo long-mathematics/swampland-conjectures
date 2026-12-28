@@ -8,7 +8,7 @@ root = Path(__file__).resolve().parent
 scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "checks/triangles.py",
            "checks/spin_glue.py", "checks/selection.py", "checks/quadrupole.py",
            "checks/ward_vertex.py", "checks/lightfront.py", "checks/continuum.py", "checks/exchange.py",
-           "checks/aligned.py", "checks/contact.py",
+           "checks/aligned.py", "checks/contact.py", "checks/soft_cloud.py",
            "checks/cones.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/walls.py",
