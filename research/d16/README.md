@@ -2,14 +2,14 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/finite-towers.pdf) · [TeX](../../papers/finite-towers.tex) · [Program](verify_d16.py) · [Output](output.txt)
 
-**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the derivation. External review is pending in [issue #51](https://github.com/long-mathematics/swampland-conjectures/issues/51).
+**Status.** Submitted to Hexagon as 2612.09911v1. [Submission audit and revised bounds](../hexagon-dec27.md). ChatGPT (OpenAI) revised and checked the submission. The notes below describe the earlier draft. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the derivation. External review is pending in [issue #51](https://github.com/long-mathematics/swampland-conjectures/issues/51).
 
 ## What is settled
 
 The question is whether a finite list of towers covers all paths and faces with uniform asymptotic estimates. The answer is yes at the level of charges, for the complex structure moduli of every smooth projective polarized family of Calabi–Yau varieties.
 
 - **Theorem 1.** Finitely many local integral charges u suffice. Near each boundary point one of them satisfies |Z(u)| ≤ ‖u‖ ≤ C exp(−Δ/√2) at every point, for all orders of the limits and any winding of the axions. Here Δ is the distance from a fixed point in the physical metric (for threefolds) and C is uniform.
-- **Optimal rate.** 1/√2 = 1/√(d−2) cannot be improved. For the family (K3 × E)/Z₂ every nonzero charge satisfies the opposite bound.
+- **Optimal rate.** 1/√2 = 1/√(d−2) cannot be improved. For the family (K3 × E)/Z₂ the Hodge norm of every nonzero charge satisfies the opposite bound. This does not give a lower bound for every central charge.
 - **Theorem 2.** A second finite list contains, at every point, a charge of minimal Hodge norm up to a uniform factor.
 
 [Grimm, Li and Palti](https://arxiv.org/abs/1811.02571v3) treat paths in a single growth sector under conditions on the enhancement. [Grimm, Lanza and Li](https://arxiv.org/abs/2206.00697v1) obtain finiteness by assuming the distance conjecture and tameness.

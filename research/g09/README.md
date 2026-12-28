@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/infinite-distance-geodesics.pdf) · [TeX](../../papers/infinite-distance-geodesics.tex) · [Review #32](https://github.com/long-mathematics/swampland-conjectures/issues/32#issuecomment-8124107874) · [Revision audit](../review-2026-12-27.md)
 
-**Status.** Revised draft, unsubmitted. Claude (Anthropic) developed the first draft, local construction and numerical programs and contributed the [parallel revision](https://github.com/long-mathematics/swampland-conjectures/pull/42). ChatGPT (OpenAI) reviewed the draft, revised the proofs and supplied the global argument for polarized quintics. Separate AI reviewers checked the new argument. No independent human verification is claimed.
+**Status.** Submitted to Hexagon as 2612.09916v1 alongside 2612.09907v1. [Submission audit and revised bounds](../hexagon-dec27.md). ChatGPT (OpenAI) revised and checked the submission. The notes below describe the earlier draft. Claude (Anthropic) developed the first draft, local construction and numerical programs and contributed the [parallel revision](https://github.com/long-mathematics/swampland-conjectures/pull/42). ChatGPT (OpenAI) reviewed the draft, revised the proofs and supplied the global argument for polarized quintics. Separate AI reviewers checked the new argument. No independent human verification is claimed.
 
 ## Follow-up on global distance
 

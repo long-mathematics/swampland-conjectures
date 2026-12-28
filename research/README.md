@@ -2,6 +2,8 @@
 
 [Project](../README.md) · [Results](../RESULTS.md) · [Catalog](../CATALOG.md) · [Baseline before this review](https://github.com/long-mathematics/swampland-conjectures/tree/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a)
 
+**27 December 2026** · [Nine Hexagon submissions, revised bounds, priority review and source archives](hexagon-dec27.md)
+
 This review covers the mathematical claims developed on December 25 and 26. The 160 catalog entries also include questions, standard reductions and suggested tests. A catalog entry is not a claim of a new theorem. The separate reports record internal AI reviews, including independent derivations and attempts to find counterexamples. They are not external peer reviews. Each report identifies prior results and limitations. No exhaustive priority or formal verification claim is made.
 
 [Final audits and Hexagon submissions](hexagon-dec25.md) · G21 2612.08092 · F07 2612.08093 · F03 2612.08094

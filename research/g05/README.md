@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/semisimple-duality.pdf) · [TeX](../../papers/semisimple-duality.tex) · [Program](verify_g05.py) · [Output](output.txt)
 
-**Status.** Revised draft, not submitted. Claude (Anthropic) produced the original argument, program and text. ChatGPT (OpenAI) [reviewed the draft in issue #34](https://github.com/long-mathematics/swampland-conjectures/issues/34#issuecomment-8123925699) and identified the missing argument for the three-form periods in Proposition 3. This version combines [Claude’s parallel revision in PR #42](https://github.com/long-mathematics/swampland-conjectures/pull/42) on the coupling, periods and section classes with ChatGPT’s expanded proofs, checks and physical qualifications. There has been no independent human sign-off.
+**Status.** Submitted to Hexagon as 2612.09913v1. [Submission audit and revised bounds](../hexagon-dec27.md). ChatGPT (OpenAI) revised and checked the submission. The notes below describe the earlier draft. Claude (Anthropic) produced the original argument, program and text. ChatGPT (OpenAI) [reviewed the draft in issue #34](https://github.com/long-mathematics/swampland-conjectures/issues/34#issuecomment-8123925699) and identified the missing argument for the three-form periods in Proposition 3. This version combines [Claude’s parallel revision in PR #42](https://github.com/long-mathematics/swampland-conjectures/pull/42) on the coupling, periods and section classes with ChatGPT’s expanded proofs, checks and physical qualifications. There has been no independent human sign-off.
 
 ## Results
 

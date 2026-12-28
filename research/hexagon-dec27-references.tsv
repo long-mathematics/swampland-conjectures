@@ -1,0 +1,98 @@
+paper	key	DOI	arXiv	repository_pointer	primary_identifier
+fibre-diameter	ak	10.1007/s002229900024	alg-geom/9707012		DOI
+fibre-diameter	ar	10.1103/PhysRevD.103.106028	2103.07472		DOI
+fibre-diameter	bkt	10.1090/jams/952	1810.04801		DOI
+fibre-diameter	err	10.1090/jams/1025			DOI
+fibre-diameter	cao		2605.08023		arXiv
+fibre-diameter	cks	10.2307/1971333			DOI
+fibre-diameter	cc	10.2307/2118589			DOI
+fibre-diameter	lt	10.4310/jdg/1717772422	2006.13068		DOI
+fibre-diameter	g09			https://github.com/long-mathematics/swampland-conjectures/blob/6816439e76d714efe99ece694a264ca9bd5267cc/papers/infinite-distance-geodesics.pdf	repository
+fibre-diameter	mon		2610.00470v1		arXiv
+fibre-diameter	sch	10.1007/BF01389674			DOI
+fibre-diameter	tos	10.1093/imrn/rnv001	1311.4845		DOI
+fibre-diameter	wang	10.4310/MRL.1997.v4.n1.a14			DOI
+fibre-diameter	yau	10.1002/cpa.3160310304			DOI
+fibre-diameter	zhang	10.4310/jdg/1468517503	1410.2979		DOI
+fibre-diameter	zhang2		1711.00503		arXiv
+finite-towers	enr	10.1007/BF01388435			DOI
+finite-towers	bkt	10.1090/jams/952	1810.04801		DOI
+finite-towers	cks	10.2307/1971333			DOI
+finite-towers	gll	10.1007/JHEP09(2022)149	2206.00697v1		DOI
+finite-towers	glp	10.1007/JHEP03(2019)016	1811.02571v3		DOI
+finite-towers	kw		2609.38307v1		arXiv
+finite-towers	fib			https://github.com/long-mathematics/swampland-conjectures/blob/bdfcefd3a8e102002643bdeac0c46542b9e9d1a9/papers/fibre-diameter.pdf	repository
+finite-towers	mon		2610.00470v1		arXiv
+finite-towers	sch	10.1007/BF01389674			DOI
+black-hole-cone	ahr	10.1002/prop.202100125	2108.08309v1		DOI
+black-hole-cone	bouck	10.1016/j.ansens.2003.04.002			DOI
+black-hole-cone	bdpp	10.1090/S1056-3911-2012-00574-8	math/0405285		DOI
+black-hole-cone	bfj	10.1090/S1056-3911-08-00490-6	math/0608260		DOI
+black-hole-cone	sabra	10.1016/S0370-2693(98)00277-9	hep-th/9801161		DOI
+black-hole-cone	chou	10.1016/S0550-3213(97)80008-9			DOI
+black-hole-cone	cr	10.1088/0264-9381/24/23/022	0707.4420		DOI
+black-hole-cone	dcm	10.1016/S0012-9593(02)01108-4	math/0006187		DOI
+black-hole-cone	ghmmr	10.1007/JHEP12(2023)134	2212.10573v2		DOI
+black-hole-cone	kaw	10.1142/S0129167X97000354	alg-geom/9701006		DOI
+black-hole-cone	kollar	10.1017/S0027763000001240			DOI
+black-hole-cone	lx	10.2140/ant.2019.13.1243	1607.05337		DOI
+black-hole-cone	vwx		2606.09996v1		arXiv
+black-hole-cone	witten	10.1016/0550-3213(96)00212-X	hep-th/9603150		DOI
+curve-towers	ahr	10.1002/prop.202100125	2108.08309v1		DOI
+curve-towers	cmww	10.1007/JHEP08(2023)057	2212.09758v3		DOI
+curve-towers	ghmmr	10.1007/JHEP12(2023)134	2212.10573v2		DOI
+curve-towers	hk	10.1307/mmj/1030132722			DOI
+curve-towers	kaw	10.1142/S0129167X97000354	alg-geom/9701006		DOI
+curve-towers	km	10.1017/CBO9780511662560			DOI
+curve-towers	lx	10.2140/ant.2019.13.1243	1607.05337		DOI
+curve-towers	f12			https://github.com/long-mathematics/swampland-conjectures/blob/bdfcefd3a8e102002643bdeac0c46542b9e9d1a9/papers/black-hole-cone.pdf	repository
+curve-towers	os	10.4310/ajm.2001.v5.n1.a5	math/9909175		DOI
+curve-towers	vwx		2606.09996v1		arXiv
+curve-towers	wu		2610.33724v2		arXiv
+tower-scalar	ahr	10.1002/prop.202100125	2108.08309		DOI
+tower-scalar	bdpp	10.1090/S1056-3911-2012-00574-8	math/0405285		DOI
+tower-scalar	cklw		2612.27370v1		arXiv
+tower-scalar	dcm	10.1016/S0012-9593(02)01108-4	math/0006187		DOI
+tower-scalar	eth	10.1007/JHEP01(2024)122	2308.01331v1		DOI
+tower-scalar	ehkqr	10.1007/JHEP12(2022)114	2206.04063v1		DOI
+tower-scalar	ghmmr	10.1007/JHEP12(2023)134	2212.10573v2		DOI
+tower-scalar	klw	10.1007/JHEP06(2025)230	2412.12251		DOI
+tower-scalar	cone	10.1142/S0129167X97000354	alg-geom/9701006		DOI
+tower-scalar	bh			https://github.com/long-mathematics/swampland-conjectures/blob/bdfcefd3a8e102002643bdeac0c46542b9e9d1a9/papers/black-hole-cone.pdf	repository
+tower-scalar	llw	10.1007/JHEP02(2022)190	1910.01135		DOI
+species-slope	aci	10.1007/JHEP02(2026)203	2506.03253v2		DOI
+species-slope	am	10.1016/S0550-3213(97)00516-6	hep-th/9705104		DOI
+species-slope	hvw	10.1002/prop.202300143	2303.13580v1		DOI
+species-slope	hvww	10.1007/JHEP05(2024)112	2310.07213v2		DOI
+species-slope	kmt	10.1007/JHEP11(2010)118	1008.1062		DOI
+species-slope	mt	10.1002/prop.201200086	1204.0283		DOI
+species-slope	mv	10.1016/0550-3213(96)00369-0	hep-th/9603161		DOI
+species-slope	sw	10.1016/0550-3213(96)00189-7	hep-th/9603003		DOI
+conifold-geodesics	bkhw	10.1007/JHEP06(2018)052	1803.04989		DOI
+conifold-geodesics	cdgp	10.1016/0550-3213(91)90292-6			DOI
+conifold-geodesics	cec		2407.09866v1		arXiv
+conifold-geodesics	inf			https://github.com/long-mathematics/swampland-conjectures/blob/bdfcefd3a8e102002643bdeac0c46542b9e9d1a9/papers/infinite-distance-geodesics.pdf	repository
+conifold-geodesics	rv		2405.11611v3		arXiv
+conifold-geodesics	rs		2408.00830v1		arXiv
+infinite-distance-geodesics	cc	10.2307/2118589			DOI
+infinite-distance-geodesics	dgms	10.1007/BF01389853			DOI
+infinite-distance-geodesics	giv	10.1007/978-1-4612-0705-4_5	alg-geom/9701016		DOI
+infinite-distance-geodesics	lit	10.4310/jdg/1717772422	2006.13068		DOI
+infinite-distance-geodesics	schmid	10.1007/BF01389674			DOI
+infinite-distance-geodesics	yau	10.1002/cpa.3160310304			DOI
+infinite-distance-geodesics	gms	10.1016/0550-3213(95)00371-X	hep-th/9504145		DOI
+infinite-distance-geodesics	hkty	10.1016/0550-3213(94)00440-P	hep-th/9406055		DOI
+infinite-distance-geodesics	lr	10.1007/s002220100146	math/9803036		DOI
+infinite-distance-geodesics	long			https://github.com/long-mathematics/swampland-conjectures/blob/bdfcefd3a8e102002643bdeac0c46542b9e9d1a9/papers/conifold-geodesics.pdf	repository
+infinite-distance-geodesics	mmw	10.1007/JHEP02(2025)151	2409.02991		DOI
+infinite-distance-geodesics	mon		2610.00470v1		arXiv
+infinite-distance-geodesics	rv		2405.11611v3		arXiv
+semisimple-duality	bg	10.1007/JHEP05(2012)019	1112.1082		DOI
+semisimple-duality	bp	10.1007/BF01388435			DOI
+semisimple-duality	del	10.1007/BF02684692			DOI
+semisimple-duality	dhrtvx	10.21468/SciPostPhys.19.2.047	2412.03640v3		DOI
+semisimple-duality	gm	10.1215/S0012-7094-93-07130-X	alg-geom/9212004		DOI
+semisimple-duality	hkx		2610.10711v2		arXiv
+semisimple-duality	kvx	10.21468/SciPostPhys.20.1.016	2411.19155v3		DOI
+semisimple-duality	mpt	10.4310/ATMP.2018.v22.n1.a5	1610.06929		DOI
+semisimple-duality	schoen	10.1007/BF01215188			DOI

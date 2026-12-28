@@ -2,6 +2,8 @@
 
 [Project home](README.md) · [Full catalog](CATALOG.md)
 
+**27 December 2026** · [Nine Hexagon submissions, revised bounds, priority review and source archives](research/hexagon-dec27.md)
+
 Which low-energy theories can arise from quantum gravity? We track the proposed constraints and the mathematical questions they raise. **An early result is a counterexample to the isolated Hodge pair count in Grimm and Monnee’s Conjecture 1.** The distinction is between an isolated point of a moduli space and the many integral classes it can support. **A preprint counts rank-two attractors:** at most $O_\varepsilon(X^\varepsilon)$ of charge discriminant up to $X$ on every one-parameter Calabi–Yau family with full symplectic monodromy ([F17](#f17)). **Hexagon 2612.04662 shows that this discriminant survives Galois conjugation** whenever the charge plane is absolute Hodge ([F18](#f18)). **In heterotic orbifolds**, an explicit model disproves the massless-spectrum positive-cone conjecture ([W24](#w24)), and we test a fivebrane mechanism for confined monopoles ([W17](#w17)).
 
 **25 December 2026** · [Scored catalog](CATALOG.md) · [Research notes](NOTES.md) · [Sources](SOURCES.md) · [Scoring guide](GUIDE.md) · [CSV](catalog.csv) · [Offline browser](swampland.html)
@@ -133,7 +135,7 @@ The supergravity derivation holds for $k\ll(g_sN)^{1/3}$. Inside this window a b
 
 ### Towers and the scalar weak gravity conjecture
 
-**D05 · Partial (draft).** [PDF](papers/tower-scalar.pdf) · [TeX](papers/tower-scalar.tex) · [Audit](research/d05/README.md) · [Checks](research/d05/verify_d05.py) · [Catalog entry D05](#d05)
+**D05 · Partial (submitted).** [PDF](papers/tower-scalar.pdf) · [TeX](papers/tower-scalar.tex) · [Audit](research/d05/README.md) · [Checks](research/d05/verify_d05.py) · [Catalog entry D05](#d05)
 
 [Etheredge](https://arxiv.org/abs/2308.01331v1) proposes that at every point of moduli space the closed convex hull of the vectors $-\nabla\log m$ of all towers contains the ball of radius $1/\sqrt{d-2}$. For M-theory on any Calabi–Yau threefold this holds in the vector multiplet directions, with towers of M2-branes on holomorphic curves. If no tower has slope above $s$ in the direction $v$, then $D=v+st$ is pseudo-effective and $t\cdot D\cdot E\ge0$ for all effective $E$. Taking $E=D$ gives $s^2\ge|v|^2/3$. The radius $1/\sqrt3$ is attained at every point of the Kähler cone of a K3 or abelian fibration. The note also proves, within one Kähler cone, that two emergent string boundaries always bound a decompactification face, and it treats strings in six dimensions.
 
@@ -149,9 +151,9 @@ If geodesics are reflected at finite-distance boundaries, no failure is shown fo
 
 ### Finitely many charges for all limits
 
-**D16 · Proved here (draft).** [PDF](papers/finite-towers.pdf) · [TeX](papers/finite-towers.tex) · [Audit](research/d16/README.md) · [Checks](research/d16/verify_d16.py) · [Catalog entry D16](#d16)
+**D16 · Proved here (submitted).** [PDF](papers/finite-towers.pdf) · [TeX](papers/finite-towers.tex) · [Audit](research/d16/README.md) · [Checks](research/d16/verify_d16.py) · [Catalog entry D16](#d16)
 
-With several moduli the tower of the distance conjecture can depend on the path. [Grimm, Li and Palti](https://arxiv.org/abs/1811.02571v3) treat single growth sectors, and [Grimm, Lanza and Li](https://arxiv.org/abs/2206.00697v1) argue for finitely many towers assuming the distance conjecture and tameness. In the complex structure moduli space of any polarized family of Calabi–Yau varieties finitely many integral charges suffice without these assumptions. Near each boundary point one charge $u$, invariant under the unipotent monodromies, satisfies $|Z(u)|\le\|u\|\le Ce^{-\Delta/\sqrt2}$ at every point of a threefold family, for all orders of the limits. The rate is that of the sharpened distance conjecture and is optimal. A second finite list contains the charge of minimal Hodge norm up to a uniform factor.
+With several moduli the tower of the distance conjecture can depend on the path. [Grimm, Li and Palti](https://arxiv.org/abs/1811.02571v3) treat single growth sectors, and [Grimm, Lanza and Li](https://arxiv.org/abs/2206.00697v1) argue for finitely many towers assuming the distance conjecture and tameness. In the complex structure moduli space of any polarized family of Calabi–Yau varieties finitely many integral charges suffice without these assumptions. Near each boundary point one charge $u$, invariant under the unipotent monodromies, satisfies $|Z(u)|\le\|u\|\le Ce^{-\Delta/\sqrt2}$ at every point of a threefold family, for all orders of the limits. The exponent is optimal for Hodge norms. On bounded angular branches each ordered sector has a finite list containing every exact shortest lattice vector. A rational basis controls all successive minima within uniform factors.
 
 The theorem concerns charges and central charges. It does not construct stable particles, which is the question [D15](#d15). Hypermultiplets are not covered. External review is pending in [issue #51](https://github.com/long-mathematics/swampland-conjectures/issues/51).
 
@@ -181,7 +183,7 @@ The result depends on marking by charges. In the sextic example the loop acts no
 
 ### Slope of the species scale
 
-**E04 · Partial (draft).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
+**E04 · Partial (submitted).** [PDF](papers/species-slope.pdf) · [TeX](papers/species-slope.tex) · [Audit](research/e04/README.md) · [Checks](research/e04/verify_e04.py) · [Catalog entry E04](#e04)
 
 [Van de Heisteeg, Vafa, Wiesner and Wu](https://arxiv.org/abs/2310.07213v2) propose $|\nabla\Lambda|^2/\Lambda^2\le1/(d-2)$ at every point of moduli space, with $\Lambda$ read off from protected higher-curvature terms. In six dimensions with $T$ tensor multiplets the left side equals $\frac14\bigl(1-(9-T)/(a\cdot j)^2\bigr)$, because the anomaly vector satisfies $a\cdot a=9-T$. So the bound holds for $T\le9$ and fails at every point for $T\ge10$. For the heterotic string on K3 with 24 five-branes the supremum is $\frac{25}4$. In five dimensions the slope diverges where a del Pezzo surface of degree different from six shrinks to a point, which happens in the example of the source.
 
@@ -197,7 +199,7 @@ Versions with further conditions on the walls are not excluded. The result does 
 
 ### BPS black holes and movable curves
 
-**F12 · Proved here (draft).** [PDF](papers/black-hole-cone.pdf) · [TeX](papers/black-hole-cone.tex) · [Audit](research/f12/README.md) · [Checks](research/f12/verify_f12.py) · [Catalog entry F12](#f12)
+**F12 · Proved here (submitted).** [PDF](papers/black-hole-cone.pdf) · [TeX](papers/black-hole-cone.tex) · [Audit](research/f12/README.md) · [Checks](research/f12/verify_f12.py) · [Catalog entry F12](#f12)
 
 [Alim, Heidenreich and Rudelius](https://arxiv.org/abs/2108.08309v1) argued that the charges of BPS black holes in M-theory on a Calabi–Yau threefold fill the dual of the effective divisor cone. [Gendler et al.](https://arxiv.org/abs/2212.10573v2) noted that a mathematical proof would be interesting. The geometric core is a theorem of [Lehmann and Xiao](https://arxiv.org/abs/1607.05337) on movable curve classes. The note gives a short proof for threefolds and shows that $D\mapsto D^2$ is a $C^1$ diffeomorphism between the interiors of the extended Kähler cone and the dual cone.
 
@@ -207,7 +209,7 @@ Fix the two-derivative, static, spherical single-centre branch $H=h+q/r^2$. From
 
 ### Holomorphic curves in black-hole charge directions
 
-**F13/F14 · Partial (draft).** [PDF](papers/curve-towers.pdf) · [TeX](papers/curve-towers.tex) · [Audit](research/f13/README.md) · [Exact checks](research/f13/verify_f13.py) · [Catalog entries F13](#f13) and [F14](#f14)
+**F13/F14 · Partial (submitted).** [PDF](papers/curve-towers.pdf) · [TeX](papers/curve-towers.tex) · [Audit](research/f13/README.md) · [Exact checks](research/f13/verify_f13.py) · [Catalog entries F13](#f13) and [F14](#f14)
 
 [Alim, Heidenreich and Rudelius](https://arxiv.org/abs/2108.08309v1) ask for curve representatives of multiples of all integral charges in the dual cone. For each interior charge $q$ all positive multiples of some $Nq$ have smooth connected representatives on the original threefold. One $N$ works simultaneously on any closed cone whose nonzero elements lie in the interior. The proof uses only the geometric results of F12. It factors each charge on a suitable nef model, transfers the curves and keeps track of integral torsion.
 
@@ -215,7 +217,7 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 ### Duality actions on charge lattices
 
-**G05 · Disproved here (draft).** [PDF](papers/semisimple-duality.pdf) · [TeX](papers/semisimple-duality.tex) · [Audit](research/g05/README.md) · [Exact checks](research/g05/verify_g05.py) · [Catalog entry G05](#g05)
+**G05 · Disproved here (submitted).** [PDF](papers/semisimple-duality.pdf) · [TeX](papers/semisimple-duality.tex) · [Audit](research/g05/README.md) · [Exact checks](research/g05/verify_g05.py) · [Catalog entry G05](#g05)
 
 [Delgado et al.](https://arxiv.org/abs/2412.03640v3) propose that duality actions on charge lattices are semisimple. In six dimensions an internal duality preserving the tensor pairing and the Green–Schwarz coupling fixes the anomaly vector $a$ with $a^2=9-T$. For $T=9$ and nonzero $a$, semisimplicity on string charges is equivalent to finite image. Mordell–Weil translations on a general rational elliptic surface give a rank-eight lattice of transvections. The fixed null line has no invariant complement even for the full group preserving this coupling.
 
@@ -223,13 +225,13 @@ The flux-free Schoen example assumes geometric pullback on the continuous fields
 
 ### Geodesics on marked moduli spaces
 
-**G10 · Disproved here (draft).** [PDF](papers/conifold-geodesics.pdf) · [TeX](papers/conifold-geodesics.tex) · [Audit](research/g10/README.md) · [Checks](research/g10/verify_g10.py) · [Catalog entry G10](#g10)
+**G10 · Disproved here (submitted).** [PDF](papers/conifold-geodesics.pdf) · [TeX](papers/conifold-geodesics.tex) · [Audit](research/g10/README.md) · [Checks](research/g10/verify_g10.py) · [Catalog entry G10](#g10)
 
 [Raman and Vafa, Conjecture 2](https://arxiv.org/abs/2405.11611v3) asks for at most one geodesic and exactly one shortest path. Near the mirror-quintic conifold, two smooth geodesics have the same lifted angular change. At a transition angle above $\pi$ a smooth geodesic and a path through the tip are both shortest in the completed marked vector factor. For the tie to persist in a larger space it suffices to have a product neighborhood through the tip with positive exit cost.
 
 The associated conjugate points also bear on [Cecotti’s stability conjecture](https://arxiv.org/abs/2407.09866v1). Contractibility (G08) is unaffected. [Review #30](https://github.com/long-mathematics/swampland-conjectures/issues/30).
 
-**G09 · Partial (draft).** [PDF](papers/infinite-distance-geodesics.pdf) · [TeX](papers/infinite-distance-geodesics.tex) · [Audit](research/g09/README.md) · [Estimates](research/g09/check_estimates.py) · [Crossing metric](research/g09/crossing_metric.py) · [Curve counts](research/g09/curve_counts.py) · [Two-modulus geodesics](research/g09/two_moduli.py) · [Catalog entry G09](#g09)
+**G09 · Partial (submitted).** [PDF](papers/infinite-distance-geodesics.pdf) · [TeX](papers/infinite-distance-geodesics.tex) · [Audit](research/g09/README.md) · [Estimates](research/g09/check_estimates.py) · [Crossing metric](research/g09/crossing_metric.py) · [Curve counts](research/g09/curve_counts.py) · [Two-modulus geodesics](research/g09/two_moduli.py) · [Catalog entry G09](#g09)
 
 Conjecture 2′ asks for uniqueness when both endpoints escape every bounded ball about an interior point. The revised draft disproves this in the intrinsic Weil–Petersson space of marked smooth polarized quintics, in the full 101-dimensional deformation space. Both geodesics escape, even though their lengths tend to zero. A global Lipschitz bound for the logarithm of the mean Ricci-flat fibre distance rules out shortcuts through other charts. A uniform diameter estimate near a family of nodes makes this height diverge.
 
@@ -237,7 +239,7 @@ Conjecture 2′ asks for uniqueness when both endpoints escape every bounded bal
 
 ### Fibre diameter, infinite distance and the scalar spectrum
 
-**G09 / D01 · Geometric result (draft).** [PDF](papers/fibre-diameter.pdf) · [TeX](papers/fibre-diameter.tex) · [Adversarial audit and priority](research/g09/fibre-diameter-audit.md) · [Exact checks](research/g09/check_fibre_diameter.py)
+**G09 / D01 · Geometric result (submitted).** [PDF](papers/fibre-diameter.pdf) · [TeX](papers/fibre-diameter.tex) · [Adversarial audit and priority](research/g09/fibre-diameter-audit.md) · [Exact checks](research/g09/check_fibre_diameter.py)
 
 Fix a smooth projective polarized family with connected fibres of complex dimension $n$ and trivial canonical bundle over a smooth complex quasi-projective base. Let $D$ denote the Ricci-flat fibre diameter in the polarization class. The follow-up gives
 

@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/black-hole-cone.pdf) · [TeX](../../papers/black-hole-cone.tex) · [Program](verify_f12.py) · [Output](output.txt)
 
-**Status.** Revised draft, not submitted. Claude (Anthropic) developed the original argument, program and text. ChatGPT (OpenAI) performed an [independent AI review](https://github.com/long-mathematics/swampland-conjectures/issues/36), found a counterexample to the original Theorem 3(b) and supplied the horizon coordinates. This version combines [Claude’s corrections and numerical checks in PR #42](https://github.com/long-mathematics/swampland-conjectures/pull/42) with parallel proof revisions and exact regression tests by ChatGPT. No independent human verification is claimed.
+**Status.** Submitted to Hexagon as 2612.09914v1. [Submission audit and revised bounds](../hexagon-dec27.md). ChatGPT (OpenAI) revised and checked the submission. The notes below describe the earlier draft. Claude (Anthropic) developed the original argument, program and text. ChatGPT (OpenAI) performed an [independent AI review](https://github.com/long-mathematics/swampland-conjectures/issues/36), found a counterexample to the original Theorem 3(b) and supplied the horizon coordinates. This version combines [Claude’s corrections and numerical checks in PR #42](https://github.com/long-mathematics/swampland-conjectures/pull/42) with parallel proof revisions and exact regression tests by ChatGPT. No independent human verification is claimed.
 
 ## Results
 

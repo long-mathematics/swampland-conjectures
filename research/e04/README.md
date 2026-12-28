@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/species-slope.pdf) · [TeX](../../papers/species-slope.tex) · [Program](verify_e04.py) · [Output](output.txt)
 
-**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the derivation. External review is pending in [issue #49](https://github.com/long-mathematics/swampland-conjectures/issues/49).
+**Status.** Submitted to Hexagon as 2612.09915v1. [Submission audit and revised bounds](../hexagon-dec27.md). ChatGPT (OpenAI) revised and checked the submission. The notes below describe the earlier draft. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the derivation. External review is pending in [issue #49](https://github.com/long-mathematics/swampland-conjectures/issues/49).
 
 ## What is settled
 

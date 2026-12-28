@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/tower-scalar.pdf) · [TeX](../../papers/tower-scalar.tex) · [Program](verify_d05.py) · [Output](output.txt)
 
-**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the derivation. The general conjecture remains open. External review is pending in [issue #45](https://github.com/long-mathematics/swampland-conjectures/issues/45).
+**Status.** Submitted to Hexagon as 2612.09909v1. [Submission audit and revised bounds](../hexagon-dec27.md). ChatGPT (OpenAI) revised and checked the submission. The notes below describe the earlier draft. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the derivation. The general conjecture remains open. External review is pending in [issue #45](https://github.com/long-mathematics/swampland-conjectures/issues/45).
 
 ## What is settled
 

@@ -2,7 +2,7 @@
 
 27 December 2026 · Christopher D. Long · [PDF](../../papers/conifold-geodesics.pdf) · [TeX](../../papers/conifold-geodesics.tex) · [Program](verify_g10.py) · [Output](output.txt) · [Figure](figure.py)
 
-**Status.** Unsubmitted draft. Claude (Anthropic) developed the original argument, program and text. ChatGPT (OpenAI) completed an [independent AI review of Lemmas 6, 7 and 9](https://github.com/long-mathematics/swampland-conjectures/issues/30#issuecomment-8123993132) and reran the numerical checks. The manuscript combines Claude's [parallel revision](https://github.com/long-mathematics/swampland-conjectures/pull/42) of the product and Jacobi arguments with ChatGPT's expanded proofs. No independent human verification is claimed.
+**Status.** Submitted to Hexagon as 2612.09912v1. [Submission audit and revised bounds](../hexagon-dec27.md). ChatGPT (OpenAI) revised and checked the submission. The notes below describe the earlier draft. Claude (Anthropic) developed the original argument, program and text. ChatGPT (OpenAI) completed an [independent AI review of Lemmas 6, 7 and 9](https://github.com/long-mathematics/swampland-conjectures/issues/30#issuecomment-8123993132) and reran the numerical checks. The manuscript combines Claude's [parallel revision](https://github.com/long-mathematics/swampland-conjectures/pull/42) of the product and Jacobi arguments with ChatGPT's expanded proofs. No independent human verification is claimed.
 
 ## What is settled
 
