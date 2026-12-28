@@ -100,7 +100,7 @@ The integral identity follows by the radial flux of $r\nabla V$. One has $s>0$, 
 $$
  U=\kappa\log r,\quad \phi=-s\log r,\quad k=D\log r+k_\infty,\quad a=\epsilon m.
 $$
-The condition $0<s\ll\kappa\ll1$ can be imposed in this order by choosing the neutral size first and the magnetic parameter second. The transverse proper distance in both metrics is infinite. The far scalar runs logarithmically. This infinite array by itself is not an isolated excitation in a fixed asymptotically flat vacuum.
+The condition $0<s\ll\kappa\ll1$ can be imposed in this order by choosing the neutral size first and the magnetic parameter second. The transverse proper distance in both metrics is infinite. The far scalar runs logarithmically. The [finite construction](dilaton-cap.md) returns the dilaton to its vacuum value at one asymptotically flat transverse end.
 
 For example the four-dimensional proper Maxwell energy per period is
 $$
