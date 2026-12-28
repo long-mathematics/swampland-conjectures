@@ -122,6 +122,8 @@ The spin trace in (4) can also be taken at nonzero complex momentum if the verte
 
 With two distinct selected charges one gets $4\delta$ in (3) and a soft vector $w=Q_a(n)Q_b(n) f$. It has $w^9=w^0$ by the negative $\Sigma_9$ eigenvalue, and $f\cdot w=0$ since $C(f)\bar C(n) C(f)=0$. The scalar term therefore vanishes from $f\otimes w$. The spin-averaged monopole is $(M-Z)w^0$, which cancels the single small factor exactly. This is consistent with a finite gravitational dipole even if the quadrupole is large. Using a universal spin coupling at first order would miss the condition at second order.
 
+The [full linear Ward system](ward-vertex.md) admits the independent scalar source and reproduces the projected coefficient by constructing the vertex explicitly.
+
 ## Status for W17
 
 The [exact matrix calculation](checks/quadrupole.py) verifies the massless algebra, rank-one action, boosts, ordinary-trace pullback and scalar signs. To apply (6) one needs control of the actual pole and moment. A disappearing pole, a branch point, mixing with a continuum, an extra massless sector or failure of a soft assumption would require separate treatment. No estimate for an interacting gravitational form factor follows just from the free polarization count. Even a proof of persistence on $E$ would need a physical confined charge detecting the other cosets.

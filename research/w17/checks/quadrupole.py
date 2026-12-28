@@ -21,7 +21,7 @@ def matrices():
     return c
 
 
-def soft(c):
+def soft(c, *, return_generators=False):
     # Momentum k=(0,1,i,0,...). Work in k-perp modulo k.
     K=c[1]+s.I*c[2]
     assert K*K==s.zeros(16) and K.rank()==8
@@ -48,7 +48,7 @@ def soft(c):
         w=Q[i]*Q[j]*f
         assert w[7]==w[0]==w[1]
     print("All massless anticommutators and the rank-one four-charge product verified.")
-    return K
+    return (K,Q) if return_generators else K
 
 
 def boosts(c,K):
