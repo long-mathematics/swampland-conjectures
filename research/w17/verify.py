@@ -10,6 +10,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "chec
            "checks/ward_vertex.py", "checks/lightfront.py", "checks/continuum.py", "checks/exchange.py",
            "checks/aligned.py", "checks/contact.py", "checks/soft_cloud.py",
            "checks/oscillators.py", "checks/instantons.py",
+           "checks/electric_flux.py", "checks/paired_handle.py",
            "checks/cones.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/walls.py",
