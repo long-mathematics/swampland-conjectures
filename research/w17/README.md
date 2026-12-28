@@ -44,7 +44,7 @@ The [exterior current calculation](current.md) considers the order-seven CHL mod
 
 ## Four dimensions · a static periodic array
 
-A [magnetic array in Einstein–Maxwell theory](periodic.md) has three nondegenerate horizons of magnetic numbers $+1,-1,0$ per period. The axis is smooth, and the far phase can be prescribed. The [finite construction](segment.md) retains arbitrarily many periods in smooth initial data with one asymptotically flat end. The proper Maxwell energy is linear in cell count up to a bounded excess, while the ADM mass per cell tends to zero. The geometry has no established quantum realization or confining force law.
+A [magnetic array in Einstein–Maxwell theory](periodic.md) has three nondegenerate horizons of magnetic numbers $+1,-1,0$ per period. The axis is smooth, and the far phase can be prescribed. The [finite construction](segment.md) retains arbitrarily many periods in smooth initial data with one asymptotically flat end. The proper Maxwell energy is linear in cell count up to a bounded excess, while the ADM mass per cell tends to zero. The [separating plane](traction.md) transmits a positive Maxwell tension. The geometry has no established quantum realization or force law for separating fixed end species.
 
 ## Adversarial checks
 
@@ -62,7 +62,7 @@ From the repository root, with Python 3.10 or later and SymPy installed, run
 python3 research/w17/verify.py
 ```
 
-The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [triangles](checks/triangles.py), [spin gluing](checks/spin_glue.py), [cones](checks/cones.py), [acceleration](checks/acceleration.py), [localized fields](checks/localized.py), [lens spaces](checks/lens.py), [factorization](checks/factor.py), [membranes](checks/walls.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py), [massless current](checks/current.py), [smooth flux](checks/transverse.py), [pulse](checks/pulse.py), [periodic array](checks/weyl_chain.py), [finite array](checks/finite_chain.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
+The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [triangles](checks/triangles.py), [spin gluing](checks/spin_glue.py), [cones](checks/cones.py), [acceleration](checks/acceleration.py), [localized fields](checks/localized.py), [lens spaces](checks/lens.py), [factorization](checks/factor.py), [membranes](checks/walls.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py), [massless current](checks/current.py), [smooth flux](checks/transverse.py), [pulse](checks/pulse.py), [periodic array](checks/weyl_chain.py), [finite array](checks/finite_chain.py), [stress](checks/traction.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
 
 [Project home](../../README.md#w17) · [Earlier W17 results](../../RESULTS.md)
 
