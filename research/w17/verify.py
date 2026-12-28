@@ -12,7 +12,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "chec
            "checks/walls.py",
            "checks/link.py", "checks/symmetry.py",
            "checks/geometry.py", "checks/parity.py", "checks/instability.py",
-           "check_type_k.py")
+           "checks/current.py", "check_type_k.py")
 if __name__ == "__main__":
     env = os.environ.copy()
     env.pop("PYTHONOPTIMIZE", None)
