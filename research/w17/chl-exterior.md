@@ -2,7 +2,7 @@
 
 **Classical result.** Fix the Ricci-flat mapping torus $B_y$ of [the CHL construction](chl-filling.md), including its metric, spin lift and vanishing three-form vacuum value modulo integral shifts. For each odd $J\ge3$ coprime to $p$, and for each of the finite test shifts of [the slope argument](chl-slopes.md), there are smooth constraint data with that **same** asymptotic vacuum. The interior sizes may depend on $J$. Outside a compact region for each experiment the metric has a spherical four-dimensional description. The restoration of the internal size can have arbitrarily small mass divided by radius on every sphere of this exterior. Each outgoing radial null ray from its initial slice escapes to arbitrarily large radius with infinite affine length. The time-reversed statement holds there as well.
 
-The theorem does not connect the central experiment to this exterior by a causal curve. It does remove two restrictions on this route, namely varying the vacuum between different denominators and a possible obstruction from the restoration shell alone. For related questions about large moduli excursions see [Sen](https://arxiv.org/pdf/2506.13876v2) and [Draper and Farkas](https://arxiv.org/pdf/1901.00515v1).
+**Visibility warning.** For sufficiently large slopes the [inner barrier](chl-barrier.md) has strictly negative outer expansion. The theorem does not connect the central experiment to this exterior by a causal curve. It controls the asymptotic vacuum and the restoration shell alone. For related questions about large moduli excursions see [Sen](https://arxiv.org/pdf/2506.13876v2) and [Draper and Farkas](https://arxiv.org/pdf/1901.00515v1).
 
 ## 1. Expose a round vacuum exterior
 
