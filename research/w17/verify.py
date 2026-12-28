@@ -20,6 +20,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "chec
            "checks/chl_selection.py", "checks/chl_probe.py",
            "checks/chl_slopes.py", "checks/chl_free.py", "checks/chl_exterior.py",
            "checks/chl_barrier.py", "checks/bolt.py", "checks/bolt_flux.py", "checks/bolt_lattice.py",
+           "checks/bolt_data.py", "checks/bolt_shell.py",
            "checks/cones.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/walls.py",
