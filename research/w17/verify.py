@@ -11,6 +11,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "chec
            "checks/aligned.py", "checks/contact.py", "checks/soft_cloud.py",
            "checks/oscillators.py", "checks/instantons.py",
            "checks/electric_flux.py", "checks/paired_handle.py",
+           "checks/fixed_current.py", "checks/screening.py",
            "checks/cones.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/walls.py",
