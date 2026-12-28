@@ -16,7 +16,7 @@ assert all(u=='https://arxiv.org/abs/'+k and re.fullmatch(r'(?:hep-th/\d{7}|\d{4
            or (k=='Moore' and u.startswith('https://github.com/long-mathematics/')) for u,k in labels.items())
 assert len(set(r[0] for r in rows))==len(set(r[4] for r in rows))==len(rows)
 assert set(labels)=={url for r in rows for url in r[-1].split()}
-states=['Open','Debated','Partial','Disproved','Disproved here (draft)','Proved here (draft)','Challenged',
+states=['Open','Debated','Partial','Disproved','Disproved here (draft)','Disproved here (submitted)','Proved here (draft)','Challenged',
         'Counterexamples reported','Contradicted in preprint']
 counts=Counter()
 md=['# Swampland research catalog','', '[Project home](README.md) · [Guide and ratings](GUIDE.md) · [Detailed results](RESULTS.md) · [First investigations](NOTES.md) · [Source titles](SOURCES.md)','',
@@ -113,7 +113,7 @@ for area,k in zip(sections,counts):
         if ident=='D06':
             desc+=' [Derivation](papers/dense-directions.pdf) · [Audit and checks](research/d06/README.md)'
         if ident=='D07':
-            desc+=' [Proof](papers/tower-alignment.pdf) · [Audit and checks](research/d07/README.md)'
+            desc+=' [Proof](papers/tower-alignment.pdf) · [Hexagon 2612.10240](https://hexagonmath.org/2612.10240) · [Audit and checks](research/d07/README.md)'
         if ident=='D05':
             desc+=' [Proof](papers/tower-scalar.pdf) · [Audit and checks](research/d05/README.md)'
         if ident=='A03':

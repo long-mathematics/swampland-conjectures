@@ -162,7 +162,7 @@ If geodesics are reflected at finite-distance boundaries, no failure is shown fo
 
 ### Towers along geodesics
 
-**D07 · Revised draft, independently audited by AI.** [PDF](papers/tower-alignment.pdf) · [TeX](papers/tower-alignment.tex) · [Audit and priority](research/d07/README.md) · [Original checks](research/d07/verify_d07.py) · [Revision checks](research/d07/check_revision.py) · [Issue 61](https://github.com/long-mathematics/swampland-conjectures/issues/61)
+**D07 · Failure and Recovery of Tower Alignment in Maximal Supergravity** · Submitted to [Hexagon 2612.10240](https://hexagonmath.org/2612.10240) · [Source ZIP](papers/tower-alignment-source.zip) · [PDF](papers/tower-alignment.pdf) · [TeX](papers/tower-alignment.tex) · [Audit and priority](research/d07/README.md) · [Original checks](research/d07/verify_d07.py) · [Revision checks](research/d07/check_revision.py) · [Issue 61](https://github.com/long-mathematics/swampland-conjectures/issues/61)
 
 [Etheredge's published Definition 3](https://doi.org/10.1007/JHEP01%282024%29122) allows a geodesic whose shortest distance back to its starting point tends to infinity even when winding consumes part of its length. In maximal supergravity the following distinctions matter.
 
@@ -483,7 +483,8 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 | Debated | 36 |
 | Partial | 40 |
 | Disproved | 7 |
-| Disproved here (draft) | 12 |
+| Disproved here (draft) | 11 |
+| Disproved here (submitted) | 1 |
 | Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -591,7 +592,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d04"></a>D04 | [Convex hull distance conjecture](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 9/9/7 | Projected tower gradients must cover the required set of asymptotic directions, constraining curved scalar trajectories. |
 | <a name="d05"></a>D05 | [Tower scalar WGC](https://arxiv.org/abs/2308.01331v1) | **Partial** | 9/9/7 | At each point the closed convex hull of negative log-mass gradients of towers contains the ball of radius 1/√(d−2). This holds in the vector multiplet directions for M-theory on every Calabi–Yau threefold, with M2-branes on holomorphic curves, and the radius is attained for K3 and abelian fibrations. *Proved in the vector multiplet directions of M-theory on Calabi–Yau threefolds. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf)* [Proof](papers/tower-scalar.pdf) · [Audit and checks](research/d05/README.md) |
 | <a name="d06"></a>D06 | [Dense infinite-distance directions](https://arxiv.org/abs/2308.01331v1) | **Disproved here (draft)** | 8/9/6 | At each point the directions of geodesics reaching infinite distance are proposed to be dense. This is true for locally symmetric moduli spaces. It fails with eight supercharges: for some Calabi–Yau threefolds the vector multiplet space of M-theory has finite diameter. In the full moduli space it fails if geodesics end where a P² shrinks at finite distance. [Derivation](papers/dense-directions.pdf) · [Audit and checks](research/d06/README.md) |
-| <a name="d07"></a>D07 | [Tower alignment](https://arxiv.org/abs/2308.01331v1) | **Disproved here (draft)** | 8/9/6 | In maximal supergravity (4 ≤ d ≤ 9) every eventually minimizing ray admits a fixed half-BPS tower at constant rate at least 1/√(d−2). Divergence alone allows winding. In d = 9 the BPS failure fraction is exactly 7√2/16 and the strong two-ray statement fails geometrically. For d = 4–8 a positive tower gap on compact sets suffices for a divergent ray defeating every positive rate. Prescribed-speed all-tower examples use additional spectral input. [Proof](papers/tower-alignment.pdf) · [Audit and checks](research/d07/README.md) |
+| <a name="d07"></a>D07 | [Tower alignment](https://arxiv.org/abs/2308.01331v1) | **Disproved here (submitted)** | 8/9/6 | In maximal supergravity (4 ≤ d ≤ 9) every eventually minimizing ray admits a fixed half-BPS tower at constant rate at least 1/√(d−2). Divergence alone allows winding. In d = 9 the BPS failure fraction is exactly 7√2/16 and the strong two-ray statement fails geometrically. For d = 4–8 a positive tower gap on compact sets suffices for a divergent ray defeating every positive rate. Prescribed-speed all-tower examples use additional spectral input. [Proof](papers/tower-alignment.pdf) · [Hexagon 2612.10240](https://hexagonmath.org/2612.10240) · [Audit and checks](research/d07/README.md) |
 | <a name="d08"></a>D08 | [Brane distance conjecture](https://arxiv.org/abs/2407.20316v1) | **Unsolved** | 8/8/5 | For each allowed worldvolume cutoff p, some tower or fundamental brane of dimension at most p lightens with rate at least 1/√(d−p−1). |
 | <a name="d09"></a>D09 | [Distance beyond moduli](https://arxiv.org/abs/2012.00034v1) | **Debated** | 8/8/4 | Which paths lifted by a potential admit a physical distance and an exponentially light tower? |
 | <a name="d10"></a>D10 | [Generalized distance in configuration space](https://arxiv.org/abs/2212.06169v2) | **Debated** | 8/7/4 | Metric and flux deformations may support a distance principle beyond ordinary scalar moduli. |

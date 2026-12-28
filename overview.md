@@ -162,7 +162,7 @@ If geodesics are reflected at finite-distance boundaries, no failure is shown fo
 
 ### Towers along geodesics
 
-**D07 · Revised draft, independently audited by AI.** [PDF](papers/tower-alignment.pdf) · [TeX](papers/tower-alignment.tex) · [Audit and priority](research/d07/README.md) · [Original checks](research/d07/verify_d07.py) · [Revision checks](research/d07/check_revision.py) · [Issue 61](https://github.com/long-mathematics/swampland-conjectures/issues/61)
+**D07 · Failure and Recovery of Tower Alignment in Maximal Supergravity** · Submitted to [Hexagon 2612.10240](https://hexagonmath.org/2612.10240) · [Source ZIP](papers/tower-alignment-source.zip) · [PDF](papers/tower-alignment.pdf) · [TeX](papers/tower-alignment.tex) · [Audit and priority](research/d07/README.md) · [Original checks](research/d07/verify_d07.py) · [Revision checks](research/d07/check_revision.py) · [Issue 61](https://github.com/long-mathematics/swampland-conjectures/issues/61)
 
 [Etheredge's published Definition 3](https://doi.org/10.1007/JHEP01%282024%29122) allows a geodesic whose shortest distance back to its starting point tends to infinity even when winding consumes part of its length. In maximal supergravity the following distinctions matter.
 

@@ -8,6 +8,22 @@
 
 This is an independent AI review of the original Claude draft by OpenAI Codex, followed by a recheck of the revisions and new arguments by Codex. No human verification, separate referee for the additions, or journal submission is claimed.
 
+## Hexagon submission
+
+Hexagon received [2612.10240](https://hexagonmath.org/2612.10240) on 28 December 2026 at 11:23 UTC. Automated screening finished and PDF compilation succeeded. The receipt showed **ready for moderator review**. The link may remain inactive until publication. The receipt establishes submission only.
+
+- Christopher D. Long · CC BY 4.0 · primarily AI-generated · human understanding declared as no parts.
+- Primary subject math.MP, cross-listed in math.DS and math.DG. MSC 2020 codes 83E50, 53C22 and 37D40.
+- [Deposited source at the manuscript commit](https://github.com/long-mathematics/swampland-conjectures/blob/c098165790474649da17dec64051862e3fb51e9d/papers/tower-alignment-source.zip). The archive downloaded from the receipt was byte-for-byte identical. Extract the two files together and run pdfLaTeX on the main file until the references stabilize. The local build produced ten pages with one figure and eight references.
+- The Hexagon source-package digest identifies the package as recorded by the service. The separate ZIP digest is for the original uploaded bytes.
+
+| Item | SHA-256 |
+| --- | --- |
+| Hexagon source package | `6fa5d34121489eff05d4851d5f56f7341e05c4a8d479b6d251054b3ae43375a1` |
+| Uploaded ZIP | `4a5c0a82ec7ca0d417c527880218f5e7590308cc9b7f4dabf07945ad609ec4c1` |
+| TeX | `e5b0117b22ffdfa14477aba412d8235dd3d577ecea85c22b6db368d4a1a23f60` |
+| Figure | `60dc0b24276641065934a38441a1d13e292ff3fd66f1e8c4598035be973d0b72` |
+
 ## Audit of the revised statements
 
 | Result | Disposition | Key dependency |
