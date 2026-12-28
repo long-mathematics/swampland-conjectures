@@ -1,0 +1,11 @@
+Angular sign branches, vertical rates, figure slope and regular axis passed
+d = 8   weights = 6   chamber rays = 3
+d = 7   weights = 10   chamber rays = 4
+d = 6   weights = 16   chamber rays = 5
+d = 5   weights = 27   chamber rays = 6
+d = 4   weights = 56   chamber rays = 7
+Integral adjoint map, equivariance and norm identity passed
+Schedule exponent 2   96 gaps, last stage 48
+Schedule exponent 3   96 gaps, last stage 8
+Schedule exponent 5   96 gaps, last stage 5
+All independent revision checks passed

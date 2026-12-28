@@ -10,163 +10,302 @@
 \newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
 \newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\Q}{\mathbb Q}\newcommand{\HH}{\mathbb H}
 \newcommand{\norm}[1]{\lVert #1\rVert}\newcommand{\ap}{\alpha_\parallel}\newcommand{\M}{\mathcal M}
-\title{\color{blueink}\bfseries Tower alignment fails for winding geodesics\\ and holds for shortest ones}
+\newcommand{\KK}{\mathrm{KK}}\newcommand{\ad}{\operatorname{Ad}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\newcommand{\hyp}[1]{\textup{(\textsf{#1})}}
+\newcommand{\SL}{\mathrm{SL}}
+\title{\color{blueink}\bfseries Tower alignment on winding and\\ distance-minimizing geodesics}
 \author{Christopher D. Long}
-\date{28 December 2026}
-\hypersetup{pdftitle={Tower alignment fails for winding geodesics and holds for shortest ones},pdfauthor={Christopher D. Long}}
+\date{28 December 2026 \quad$\cdot$\quad Revised draft}
+\hypersetup{pdftitle={Tower alignment on winding and distance-minimizing geodesics},pdfauthor={Christopher D. Long}}
 \begin{document}\maketitle\thispagestyle{fancy}
-\begin{abstract}\noindent
-Etheredge conjectures that along every geodesic that goes to infinite distance in moduli space one fixed tower of particles becomes light with a rate of at least $1/\sqrt{d-2}$, at every point of the geodesic. The conjecture was proposed for maximal supergravity. We show that it is false in every maximal supergravity in dimensions $4\le d\le9$. A geodesic can drift to infinite distance while it winds around a closed geodesic of the duality quotient, and then no tower keeps up with its length. In nine dimensions we determine all geodesics with an aligned BPS tower. At every point there is none for a fraction $7\sqrt2/16\approx62\%$ of all directions, and for $7\sqrt2/24\approx41\%$ no tower of any kind is aligned. On the other hand, the conjecture is true in all these theories for geodesics that are eventually shortest paths. The rate is then constant along the whole geodesic. So the conjecture is correct if ``infinite distance'' is read as in the distance conjecture itself.
+\begin{abstract}
+A geodesic can escape to infinity in a duality quotient while winding costs it a fixed fraction of its length. In nine-dimensional maximal supergravity we classify the rays admitting a fixed aligned BPS tower. At every starting point the failure fraction is exactly $7\sqrt2/16$. The two-ray strong conjecture fails for geometric reasons alone. In dimensions four through eight, we construct divergent geodesics along which even the lightest tower scale cannot decay exponentially in arclength, assuming only a positive gap on compact sets. The construction uses alternating cusp excursions in two modular surfaces. We also give examples with prescribed linear escape under explicit asymptotic spectral assumptions. For eventually minimizing rays in each dimension from four through nine, the parabolic decay formula of Baines et al.\ gives a fixed half-BPS tower with constant rate on the whole ray.
 \end{abstract}
 
-\section{Results}
-Let $\M$ be the moduli space of a $d$-dimensional theory of gravity, with dualities divided out. In \cite{eth} a unit speed geodesic $\gamma$ is called an infinite distance geodesic if the length $D(s)$ of the shortest path from $\gamma(0)$ to $\gamma(s)$ tends to infinity. For a tower of particles with mass scale $m$ put
+\section{What alignment measures}
+Let $\gamma$ be a unit-speed geodesic in a moduli space $\M$ with dualities divided out. We use the orbifold convention, projecting a geodesic from the symmetric space. Set
 \[
- \ap(s)=-\frac{d}{ds}\log m(\gamma(s)).
+ D(s)=d_{\M}(\gamma(0),\gamma(s)),\qquad
+ a_d=(d-2)^{-1/2},\qquad \ap=-\frac{d}{ds}\log m(\gamma(s)).
 \]
-We call the tower \emph{aligned} with $\gamma$ if $\ap(s)\ge1/\sqrt{d-2}$ for all $s\ge0$, and \emph{eventually aligned} if this holds for all $s\ge s_0$ with some $s_0$. The Tower Alignment Conjecture \cite{eth} says that every infinite distance geodesic has an aligned tower. Its weak form asks for an eventually aligned one.
+In the published version of Etheredge \cite[Definition 3]{eth}, a ray goes to infinite distance precisely when $D(s)\to\infty$. Call such a ray \emph{divergent}. An \emph{eventually minimizing} ray realizes the distance between any two points on some tail. Then $D(s)=s+O(1)$. The converse implication from divergence to eventual minimization fails.
 
-\paragraph{Nine dimensions.} For M-theory on $T^2$ the moduli space is $\R\times SL(2,\Z)\backslash\HH$ with the metric $dx^2+\frac12ds_{\HH}^2$, where $x$ grows with the area of the torus. The masses of the BPS particles are, up to constants $c_1,c_2>0$,
-\begin{equation}\label{mass}
- m_{p,q,w}=c_1\,e^{-3x/\sqrt{14}}\,\frac{\abs{p+q\tau}}{\sqrt{\tau_2}}+c_2\,\abs w\,e^{\sqrt{8/7}\,x},
+The Tower Alignment Conjecture \cite[(4.2)]{eth} asks for one tower with $\ap\ge a_d$ along the whole divergent ray. The weak version \cite[(4.1)]{eth} asks for one on a tail. We transport the tower on a fixed lift. Relabeling charges by duality in different charts preserves the tower, whereas minimizing over charges afresh can change it. Use masses in Planck units, with a fixed normalization per tower, for example the mass of its first massive level. An estimate for the mass of a fixed level transfers to a tower scale comparable to that mass up to constant factors. For a positive scale with locally absolutely continuous logarithm, even an almost-everywhere bound $\ap\ge a>0$ on a tail implies
+\begin{equation}\label{integrate}
+                m(\gamma(s))\le C e^{-as}.
 \end{equation}
-with Kaluza--Klein charges $p,q$ and the wrapping number $w$ of M2-branes. A geodesic with $\dot x=\cos\theta$ and $0<\theta<\pi$ moves in $\HH$ towards a point $\xi\in\R\cup\{\infty\}$ of the boundary. It is an infinite distance geodesic if $\cos\theta\neq0$, whatever $\xi$ is. If $\tau$ is constant, the Kaluza--Klein or the M2-brane towers are aligned.
+For positive alignment results the mass functions below are smooth on a lift.
+
+\paragraph{Inputs and scope.}
+We use the standard toroidal maximal theories, their integral duality groups, charge lattices, supersymmetry bound and half-BPS Kaluza--Klein (KK) towers \cite{fm,eth,bcfgw}. We state further assumptions on the spectrum separately. In each case the family of scales being tested is invariant under duality. The following two hypotheses concern distinct constructions.
+\begin{itemize}
+\item \hyp{A} At the return times $s_j$ specified in the theorem, every additional tower under consideration satisfies
+\[
+             \liminf_{j\to\infty}\frac{1}{s_j}
+             \log\frac{m(\gamma(s_j))}{M_{\rm ref}(s_j)}\ \ge\ 0 .
+\]
+Here $M_{\rm ref}$ is the KK scale of the decompactifying theory or the weak-coupling string scale as indicated. This allows subexponential corrections. It is only needed for sectors without an independent lower bound.
+\item \hyp{K} On each compact subset of $\M$ the infimum $\mu$ of the positive tower scales is bounded below by a positive constant, uniform over the family. No bound on its dependence on the compact set is prescribed.
+\end{itemize}
+We do not derive either assumption for the full neutral spectrum from supersymmetry. In particular, \hyp{K} is stronger than pointwise positivity. An arbitrary rescaling of each tower by a different small constant may destroy it. A compact gap for actual positive particle masses suffices when those masses define the scales.
+
+\paragraph{Nine dimensions.}
+For M-theory on $T^2$ take $\M=\R\times\SL(2,\Z)\backslash\HH$, with metric $dx^2+\tfrac12 ds_{\HH}^2$ and increasing $x$ for increasing area. Writing $x=3U/\sqrt{14}$ in \cite[(6.4),(6.6)]{eth}, the BPS mass for momentum $(p,q)$ and M2 wrapping $w$ is
+\begin{equation}\label{mass}
+ m_{p,q,w}=c_1 e^{-3x/\sqrt{14}}\frac{\abs{p+q\tau}}{\sqrt{\tau_2}}
+                  +c_2\abs{w}e^{\sqrt{8/7}\,x},\qquad c_1,c_2>0 .
+\end{equation}
+It is also the supersymmetry lower bound at those charges. Put $c=\dot x$ and $u=\sqrt{1-c^2}$. For $u>0$ let $\xi\in\R\cup\{\infty\}$ be the forward endpoint of the lifted shape. The list in \cite[\S6.1, (6.5)]{eth} omits irrational endpoints with $c\ne0$, although $D(s)\ge |c|s$.
 
 \begin{theorem}\label{nine}
-Let $d=9$, $0<\theta<\pi$ and $\cos\theta\ne0$.
+For $d=9$ the following classification holds.
 \begin{enumerate}
-\item If $\xi$ is rational or $\infty$, some tower of BPS particles is aligned.
-\item If $\xi$ is irrational, a tower of BPS particles is aligned if and only if $\cos\theta\ge\frac{5\sqrt2}8$ or $\cos\theta\le-\frac1{2\sqrt2}$. Otherwise no such tower is even eventually aligned.
-\item If $\xi$ is irrational and $-\frac1{2\sqrt2}<\cos\theta<\frac{\sqrt2}3$, no tower of any kind is eventually aligned.
+\item Constant shape or $\xi\in\Q\cup\{\infty\}$ gives an aligned half-BPS tower.
+\item For irrational $\xi$ the ray is divergent precisely when $c\ne0$. On these divergent rays a BPS tower is aligned if and only if
+\[
+       c\le -1/\sqrt8 \qquad\text{or}\qquad c\ge 5\sqrt2/8 .
+\]
+In the intervening open interval no tower with a fixed nonzero particle charge at a fixed level is even eventually aligned.
+\item For irrational $\xi$ and $-1/\sqrt8<c<\sqrt2/3$, $c\ne0$, assume \hyp{A} for neutral towers on compact shape returns with $M_{\rm ref}$ the KK scale of eleven-dimensional supergravity for $c>0$ or of type IIB for $c<0$. Then no tower is eventually aligned.
 \end{enumerate}
 \end{theorem}
 
-For fixed $\theta$ almost all directions at a given point lead to an irrational $\xi$. The cosine is uniformly distributed on the sphere of directions. So at every point of $\M$ the BPS towers fail to align for a fraction
-\[
- \tfrac12\Bigl(\tfrac{5\sqrt2}8+\tfrac1{2\sqrt2}\Bigr)=\tfrac{7\sqrt2}{16}\approx0.619
-\]
-of all directions, and all towers fail for a fraction $\frac{7\sqrt2}{24}\approx0.412$. The analysis in \cite[Section 6]{eth} found alignment in nine dimensions. Its list of infinite distance geodesics contains only those with rational $\xi$ and those with constant $\tau$.
-
-\paragraph{Lower dimensions.} Here even a small amount of winding is enough.
+Under normalized angular measure on the unit tangent sphere, $c$ is uniform on $[-1,1]$. Rational endpoints and $c=0$ have measure zero. Push the measure forward at orbifold points. Thus the BPS failure fraction is exactly $7\sqrt2/16\simeq61.87\%$. With \hyp{A} as in part (3) the all-tower failure fraction is \emph{at least} $7\sqrt2/24\simeq41.25\%$. The neutral question on $[\sqrt2/3,5\sqrt2/8)$ is left open by this comparison.
 
 \begin{theorem}\label{low}
-Let $4\le d\le8$ and $0<\theta<\frac\pi2$. The moduli space of maximal supergravity contains infinite distance geodesics with $D(s)=s\cos\theta+O(1)$ for which no tower is eventually aligned. The same is true for the heterotic string on $T^k$ with $1\le k\le5$.
+Let $4\le d\le8$ and $0<c<1$. In maximal supergravity there are divergent geodesics with $D(s)=cs+O(1)$ on which no charged tower is eventually aligned. Under \hyp{A} for neutral towers at full circuits with $M_{\rm ref}=M_s$, the string scale, no tower is eventually aligned. The same distance and all-tower conclusions hold for heterotic strings on $T^k$, $1\le k\le5$, $d=10-k$, under \hyp{A} for the spectrum beyond the perturbative comparison at the repeated phase.
 \end{theorem}
-
-For maximal supergravity the statements about all towers follow from the BPS bound if the states carry gauge charge. For neutral states, and for the heterotic string, we use the standard spectrum of weakly coupled strings and of eleven-dimensional supergravity, see Section~\ref{proofs}.
-
-\paragraph{The corrected statement.} A geodesic is \emph{eventually shortest} if there is an $s_0$ such that $\gamma$ is a shortest path between any two of its points with parameters $s_1,s_2\ge s_0$. This is the class of geodesics used in \cite{bcfgw,bcfgw2} to describe the boundary of $\M$.
 
 \begin{theorem}\label{edm}
-Let $4\le d\le9$. Along every eventually shortest geodesic in the moduli space of maximal supergravity there is a tower of $1/2$-BPS particles for which $\ap(s)$ is constant and $\ap\ge1/\sqrt{d-2}$. This holds on the whole geodesic, also for $s<s_0$.
+For $4\le d\le9$ in maximal supergravity, every eventually minimizing ray admits a fixed half-BPS tower with constant $\ap\ge a_d$ along the entire ray, including the initial segment.
 \end{theorem}
 
-The directions of these geodesics are dense at every point \cite{bcfgw}. So both conjectures of \cite{eth}, density and alignment, hold in maximal supergravity for eventually shortest geodesics, and together they still give the tower scalar weak gravity conjecture there. By Theorem~\ref{low} the condition cannot be weakened to $D(s)\ge cs-C$ with any constant $c<1$.
+This is a specialization of the parabolic decay argument of \cite[(5.11)--(5.12)]{bcfgw}. We give the integral choice of a KK tower and the sharp chamber calculation. Theorem~\ref{low} shows why a lower speed bound $D(s)\ge c s-O(1)$ with $c<1$ does not suffice even for charged alignment. The distance conjecture compares masses with $D(s)$, so a failure of alignment in $s$ need not contradict it.
 
-\paragraph{No conflict with the distance conjecture.} The distance conjecture compares masses with $D(s)$ and not with the length $s$. In the examples where the winding part is a closed geodesic, the lightest mass at each point still decreases with a rate of at least $1/\sqrt{d-2}$ in $D(s)$. But the charge of the lightest particle changes again and again (Figure~\ref{fig}).
+\begin{theorem}\label{slow}
+For $4\le d\le8$ in maximal supergravity, under \hyp{K} there is a divergent ray in the regular locus with $D(s)=o(s)$ and
+\[
+                \lim_{s\to\infty}\frac{\log^+(1/\mu(\gamma(s)))}{s}=0,
+                \qquad \log^+ y=\max(0,\log y).
+\]
+Consequently no tower in the family is eventually aligned at \emph{any} positive constant rate. The ray may depend on the family.
+\end{theorem}
 
+\begin{theorem}\label{strong}
+The Strong Tower Alignment Conjecture of \cite[\S4, pp.~14--15]{eth}, using its Definition 4, fails in nine dimensions even for a minimizing first ray, independently of the spectrum.
+\end{theorem}
+\begin{proof}
+Definition 4 requires the distance from each late point of either ray to the other ray to tend to zero. Take $\gamma_1(s)=(s,z_0)$ with $z_0$ a regular point of the modular surface. A ray with the same limit must have shape tending to $z_0$ by projection. Its shape is a constant-speed geodesic. If the speed is positive, its tail cannot stay in an embedded ball about $z_0$, since that tail lifts into a bounded hyperbolic ball. Its shape must therefore be constantly $z_0$. No such second ray passes through a point of different shape. This already violates the geometric requirement in the strong conjecture. Equivalence by bounded distance would identify parallel volume rays and would change this argument.
+\end{proof}
+
+\section{Fixed charges in nine dimensions}
+\begin{proof}[Proof of Theorem~\ref{nine}]
+Put $A=3/\sqrt{14}$, $B=1/\sqrt2$, $W=\sqrt{8/7}$. Constant shape gives rate $A$ for KK momentum if $c=1$ and $W$ for wrapping if $c=-1$. Otherwise the shape moves at hyperbolic speed $\sqrt2 u$. By an integral change of chart we may take both endpoints $\xi,\eta$ finite, with $\eta$ the backward one. For $\ell=\ell_0+\sqrt2 us$, the semicircle has
+\[
+  \tau_1=\frac{\xi e^\ell+\eta e^{-\ell}}{e^\ell+e^{-\ell}},\qquad
+  \tau_2=\frac{|\xi-\eta|}{e^\ell+e^{-\ell}}.
+\]
+For nonzero momentum put $P=(p+q\xi)^2$, $Q=(p+q\eta)^2$. Substitution and differentiation give
+\begin{equation}\label{rate}
+ \frac{|p+q\tau|^2}{\tau_2}=\frac{Pe^\ell+Qe^{-\ell}}{|\xi-\eta|},
+ \qquad \alpha_{\KK}=Ac-Bu\,\frac{Pe^\ell-Qe^{-\ell}}{Pe^\ell+Qe^{-\ell}} .
+\end{equation}
+For $P>0$ the rate is nonincreasing with limit $Ac-Bu$, since the derivative of the fraction in $\ell$ is $4PQ/(Pe^\ell+Qe^{-\ell})^2$. For $P=0$ it equals $Ac+Bu$ everywhere. At a rational forward endpoint one can arrange $P=0$. At infinity use $q=0$ in the vertical chart. The inequality $3c+\sqrt7 u\ge\sqrt2$ holds precisely for $c\ge-1/\sqrt8$. Wrapping has rate $-Wc$ and covers $c\le-1/\sqrt8$.
+
+For irrational $\xi$ all nonzero KK momenta have $P>0$. The inequality $3c-\sqrt7 u\ge\sqrt2$ requires $3c\ge\sqrt2$ and, after squaring, gives $c\ge5\sqrt2/8$. The endpoint is included by monotonicity. In the complementary open interval between the wrapping and KK thresholds, every nonzero term of \eqref{mass} divided by $e^{-a_9 s}$ tends to infinity. The same is true for their sum and any mass above it. This contradicts \eqref{integrate} for a fixed charged level.
+
+For irrational $\xi$ the shape returns to a compact core at unbounded times $s_j$. Otherwise its lift would eventually stay in one of the pairwise disjoint open horoballs covering a sufficiently high cusp neighborhood. The only ideal point of that horoball is rational. These returns exclude divergence for $c=0$, and $D(s)\ge |c|s$ deals with $c\ne0$. Rational cusps with $c=0$ diverge by the vertical description.
+
+At the returns the reduced shape stays bounded. For $c>0$ the large torus has KK scale $\asymp e^{-Ac s_j}$. For $c<0$ the large IIB circle has momentum scale $\asymp e^{-W|c|s_j}$ from M2 wrapping. The respective exponents are strictly below $a_9$ for $0<c<\sqrt2/3$ and $-1/\sqrt8<c<0$. Thus \hyp{A} contradicts \eqref{integrate} also for neutral towers. No choice of a uniform onset time across towers is needed.
+\end{proof}
+
+\paragraph{An explicit orbit.}
+The matrix $\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)$ has endpoints $\varphi=(1+\sqrt5)/2$ and $\varphi'=(1-\sqrt5)/2$ and translation length $4\log\varphi$ in $\HH$. By \eqref{rate},
+\begin{equation}\label{gold}
+ \frac{|p+q\tau|^2}{\tau_2}
+ \ge\frac{2|p^2+pq-q^2|}{\sqrt5}\ge\frac2{\sqrt5}
+ \qquad ((p,q)\ne(0,0)).
+\end{equation}
+The lightest KK mass is $e^{-Acs}$ times a bounded positive periodic factor. A vector with $|p^2+pq-q^2|\ge2$ cannot minimize, since the unit vectors in the quadratic order with $p+q\varphi=\varphi^{-k}$, $k\in\Z$, give a squared shape factor $(2/\sqrt5)\cosh(\ell-2k\log\varphi)$ with minimum over $k$ at most one. All units are $\pm\varphi^k$ (multiply into $[1,\varphi)$ and use the integral trace and norm). Since $\tanh(\log\varphi)=1/\sqrt5$, at $c=0.3$ the left derivative of the logarithmic envelope at a switch is $-0.9/\sqrt{14}+\sqrt{0.91/10}>0$.
 \begin{figure}[ht]\centering
-\includegraphics{tower-alignment-figure}
-\caption{M-theory on $T^2$ with $\cos\theta=0.3$, where the shape of the torus runs around a closed geodesic. The grey curves are Kaluza--Klein masses in Planck units, one for each charge $(p,q)$ with $p^2+pq-q^2=\pm1$. Each fixed charge becomes heavy in the end. The lightest mass decreases, but more slowly than the conjecture requires.}\label{fig}
+\includegraphics[width=.87\linewidth]{tower-alignment-figure}
+\caption{The golden orbit at $c=0.3$. Each fixed nonzero KK charge eventually becomes heavy. The minimum oscillates about a decreasing trend. It changes charge repeatedly and decays too slowly in arclength.}\label{fig}
 \end{figure}
 
-\section{Why winding is an obstruction}
-\begin{proposition}\label{crit}
-Suppose that every tower satisfies $\abs{\nabla\log m}\le L$, and that the infimum $\mu$ of the mass scales of all towers is positive at each point. If a geodesic has an eventually aligned tower, then $D(s)\ge s/(L\sqrt{d-2})-C$ for some constant $C$.
-\end{proposition}
-\begin{proof}
-The function $\log\mu$ is defined on $\M$ and has Lipschitz constant $L$. So $\mu(\gamma(s))\ge\mu(\gamma(0))e^{-LD(s)}$. An aligned tower has $\mu(\gamma(s))\le m(\gamma(s))\le C'e^{-s/\sqrt{d-2}}$.
-\end{proof}
+This particular axis meets the elliptic point $i$. For an example avoiding both elliptic orbits in the modular surface take $\left(\begin{smallmatrix}9&-1\\1&0\end{smallmatrix}\right)$. Its axis has integral form $X^2-9XY+Y^2$ of discriminant $77$. After modular substitution a form with coefficients $(a,b,c')$ passing through $i$ or $e^{2\pi i/3}$ would have $c'=-a$ or $c'=b/2-a$, respectively. Thus $77=b^2+4a^2$ or $77=(b-a)^2+3a^2$. Both are impossible since $-1,-3$ are nonsquares modulo $11$ and $11^2\nmid77$.
 
-For $1/2$-BPS particles in maximal supergravity $\abs{\nabla\log m}^2=\frac{d-1}{d-2}$. With this value of $L$ the condition is $D(s)\ge s/\sqrt{d-1}-C$. A geodesic that makes many turns per unit of $D$ violates it.
+\section{Particle charges and shortest rays}
+For $4\le d\le8$ use $n=11-d$ and $\M=\Gamma\backslash G/K$ for the split group $E_{n(n)}$ with the full integral Chevalley group in the charge convention of \cite[\S4.2.3]{bcfgw}. Use the simply connected algebraic form for the representations and ignore central kernels on the symmetric space. Roots have squared length two. The particle representation $V$ has highest weight $\Lambda$ and an invariant integral lattice $L$ under $\Gamma$. Use a Cartan-compatible Euclidean norm on $V$, so $K$ acts orthogonally and the noncompact part $\mathfrak p$ acts by self-adjoint operators.
 
-The simplest example is the closed geodesic of $\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)$ in $SL(2,\Z)\backslash\HH$. It joins $\varphi=\frac{1+\sqrt5}2$ and $\varphi'=\frac{1-\sqrt5}2$ and has length $4\log\varphi$. If $\ell$ is the hyperbolic arc length along it, then
-\begin{equation}\label{gold}
- \frac{\abs{p+q\tau}^2}{\tau_2}=\frac{(p+q\varphi)^2e^{\ell}+(p+q\varphi')^2e^{-\ell}}{\sqrt5}\ \ge\ \frac{2\,\abs{p^2+pq-q^2}}{\sqrt5}\ \ge\ \frac2{\sqrt5}
+\paragraph{Physical inputs.}
+In the maximal theories the dressed particle charges are the components of the supersymmetry central charge matrices \cite[\S2]{fm}. Positivity bounds the mass below by the largest central charge magnitude. This norm on the dressed charge space dominates a fixed multiple of our Euclidean norm by finite dimensionality. Thus for any charged particle
+\begin{equation}\label{bps}
+                     m(gK,q)\ge C\norm{g^{-1}q},\qquad 0\ne q\in L.
 \end{equation}
-for all $(p,q)\ne(0,0)$. So a torus whose shape follows this geodesic never has a short cycle, and each fixed cycle becomes long.
-
-\section{Proofs}\label{proofs}
-
-\paragraph{Set-up.} For $d\le8$ let $G=E_{n(n)}$ with $n=11-d$, let $K$ be its maximal compact subgroup and $\Gamma=E_n(\Z)$. The moduli space is $\Gamma\backslash G/K$, with the metric for which the roots have length $\sqrt2$. The particle charges form a lattice in a representation $V$ with highest weight $\Lambda$, and $\abs\Lambda^2=\frac{d-1}{d-2}$. For $q\in V$ and a point $gK$ we write $\norm q_{gK}=\norm{g^{-1}q}$ with a $K$-invariant norm. The $1/2$-BPS charges are the multiples of integral vectors in the $G$-orbit of the highest weight vector. Since $K$ acts transitively on the lines in this orbit, their mass is a constant times $\norm q$. All components of $q$ are central charges, and the largest central charge is a $K$-invariant norm on $V$. So the BPS bound gives $m\ge c\norm q$ with $c>0$ for every state of charge $q$.
+We use exact BPS saturation for the standard KK tower and its integral duals. Its highest-weight line has a single $K$-orbit in its projective $G$-orbit. Indeed the standard Borel fixes the line and $G=KB$ by Iwasawa decomposition. Therefore the ratio of the two norms is constant on that cone, and the mass there is proportional to $\norm{g^{-1}q}$. This uses neither a population assertion for arbitrary lattice points nor stability of general non-BPS states.
 
 \begin{lemma}\label{conv}
-Along a geodesic $\log\norm q$ is convex. So $\ap$ of a $1/2$-BPS tower does not increase with $s$, and the tower is aligned if and only if $\lim_{s\to\infty}\ap(s)\ge1/\sqrt{d-2}$.
+Along a geodesic, $\log\norm{g(s)^{-1}q}$ is convex for $q\ne0$. In particular for such half-BPS towers an eventual lower bound on $\ap$ holds along the whole ray.
 \end{lemma}
 \begin{proof}
-On $\gamma(s)=ge^{sX}K$ with $X\in\mathfrak p$ we have $\norm q^2=\sum_\mu e^{-2\mu s}\norm{(g^{-1}q)_\mu}^2$, where $\mu$ runs over the eigenvalues of $X$. The logarithm of a sum of exponentials is convex.
+For $g(s)=g e^{sX}$ with $X\in\mathfrak p$, the squared norm is $\sum_\lambda e^{-2s\lambda}\norm{(g^{-1}q)_\lambda}^2$ in orthogonal eigenspaces. The second derivative of its logarithm is four times the variance of $\lambda$ with the normalized summands as probabilities.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{nine}]
-The geodesic in $\HH$ has hyperbolic speed $\sqrt2\sin\theta$. Let $\eta$ be its other end. If $\xi,\eta$ are finite, then
+\paragraph{The chamber calculation.}
+Use ordered logarithmic radius velocities $v_1\le\cdots\le v_n$ with $v_1+v_2+v_3\ge0$, and $S=\sum v_i$. By \cite[(4.58)--(4.63)]{bcfgw},
 \[
- \frac{\abs{p+q\tau}^2}{\tau_2}=\frac{(p+q\xi)^2e^{\ell}+(p+q\eta)^2e^{-\ell}}{\abs{\xi-\eta}},\qquad \ell=\ell_0+\sqrt2\,s\sin\theta ,
+ |v|^2=\sum v_i^2+S^2/(d-2),\qquad
+ \Lambda(v)=v_n+S/(d-2).
 \]
-and the cases $\xi=\infty$ or $\eta=\infty$ are similar. By \eqref{mass}, for Kaluza--Klein charges $\ap$ decreases to $\frac3{\sqrt{14}}\cos\theta-\frac1{\sqrt2}\sin\theta$ if $p+q\xi\neq0$, and it is constant and equal to $\frac3{\sqrt{14}}\cos\theta+\frac1{\sqrt2}\sin\theta$ if $p+q\xi=0$. For wrapped M2-branes $\ap=-\sqrt{8/7}\cos\theta$. If $p,q,w$ are all present, $\ap$ is a weighted mean of the two values.
+Indeed the latter is the largest-radius KK rate in Planck units. To check dominance, the other KK entries use $v_i$ in place of $v_n$. M2 entries use $-v_i-v_j\le v_3$ for distinct indices. For a wrapped M5, the sum of any five entries is nonnegative since the smallest three sum to at least zero and $v_3\ge0$. For $n=7$ a KK monopole uses $-S-v_i$, which is at most $v_n$ since $S+v_1+v_n\ge0$ by $v_1\ge-2v_3$ and $S\ge4v_3$. Each entry includes the common shift $S/(d-2)$.
 
-(1) If $\xi$ is rational or $\infty$, there is a charge with $p+q\xi=0$. It is aligned if $3\cos\theta+\sqrt7\sin\theta\ge\sqrt2$, that is if $\cos\theta\ge-\frac1{2\sqrt2}$. In the other case the wrapped M2-branes are aligned.
-
-(2) If $\xi$ is irrational, $p+q\xi\ne0$ for all charges. The Kaluza--Klein towers are aligned if and only if $3\cos\theta-\sqrt7\sin\theta\ge\sqrt2$, that is if $\cos\theta\ge\frac{5\sqrt2}8$. The M2-branes are aligned if and only if $\cos\theta\le-\frac1{2\sqrt2}$. If neither holds, the limits of all rates are smaller than $1/\sqrt7$, also for the weighted means.
-
-(3) If $\xi$ is irrational, $\tau$ returns to a fixed compact subset of $SL(2,\Z)\backslash\HH$ at a sequence of parameters $s_j\to\infty$. If $\cos\theta>0$, the theory at $s_j$ is eleven-dimensional supergravity on a large torus of bounded shape. All massive states have at least the Kaluza--Klein scale, up to a constant, so $m\ge c\,e^{-3s_j\cos\theta/\sqrt{14}}$ for every tower. An eventually aligned tower has $m\le Ce^{-s_j/\sqrt7}$. This is impossible for $\cos\theta<\frac{\sqrt2}3$. If $\cos\theta<0$, the theory at $s_j$ is type IIB on a large circle with bounded coupling. The lowest scale is that of the wrapped M2-branes, $e^{-\sqrt{8/7}\,s_j\abs{\cos\theta}}$, and $\sqrt{8/7}\,\abs{\cos\theta}<1/\sqrt7$.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{low}]
-Consider type II strings on $T^k$, $k=10-d\ge2$, with vanishing $B$-field and Ramond--Ramond fields. Let the $d$-dimensional string coupling go to zero with speed $\cos\theta$, and let the metric of the torus in string units follow a closed geodesic $\beta$ with speed $\sin\theta$. For instance, take a rectangular torus $T^{k-2}$ times a $T^2$ of fixed area whose shape runs around the geodesic in \eqref{gold}. In $G/K$ this is $\gamma(s)=e^{sH\cos\theta}\beta(s\sin\theta)$, where $H$ is the unit vector of the string coupling and $\beta$ lies in the symmetric space of its centralizer $O(k,k)$. The two factors form a totally geodesic product, so $\gamma$ is a geodesic.
-
-In Planck units the string scale is proportional to $e^{-s\cos\theta/\sqrt{d-2}}$. The torus stays in a compact set modulo $O(k,k;\Z)$. So the massive perturbative states have at least the string scale, up to a constant, and D-branes and other nonperturbative states are heavier. For charged states this follows from the BPS bound: $H$ has the largest eigenvalue $1/\sqrt{d-2}$ on $V$ (Table~\ref{tab}), it commutes with $O(k,k)$, and $\beta(s\sin\theta)=\delta b$ with $\delta\in O(k,k;\Z)$ and $b$ in a compact set, hence
+The extreme rays, obtained by making all but one chamber inequality tight, are
 \[
- \norm q_{\gamma(s)}\ge c\,\norm{e^{-sH\cos\theta}\delta^{-1}q}\ge c\,e^{-s\cos\theta/\sqrt{d-2}}\norm{\delta^{-1}q}\ge c'e^{-s\cos\theta/\sqrt{d-2}}
+ (1,\ldots,1),\quad (-2,1,\ldots,1),\quad (-1,-1,2,\ldots,2),\quad
+ (0^j,1^{n-j})\quad(3\le j<n).
 \]
-for all integral $q\neq0$. An eventually aligned tower has $m\le Ce^{-s/\sqrt{d-2}}$. This is impossible, since $\cos\theta<1$.
-
-It remains to compute $D(s)$. At each full turn of $\beta$ the point $\gamma(s)$ is equivalent to $e^{sH\cos\theta}\beta(0)$, so $D(s)\le s\cos\theta+C$. For the lower bound let $\mu$ be the smallest norm of a nonzero vector in the lattice of string charges. The weights of this representation have length at most $2/\sqrt{d-2}$, so $\log\mu$ has this Lipschitz constant on $\M$. The fundamental string gives $\mu(\gamma(s))\le Ce^{-2s\cos\theta/\sqrt{d-2}}$. Hence $D(s)\ge s\cos\theta-C$.
-
-For the heterotic string on $T^k$ the moduli space is $\R\times O(k,k+16;\Z)\backslash O(k,k+16)/K$ for $d\ge5$. The second factor contains closed geodesics, also for $k=1$, because it has finite volume and is negatively curved in that case. The argument is the same, and $D(s)=s\cos\theta+O(1)$ holds because the metric is a product.
-\end{proof}
-
+Here superscripts count repetitions. Substitution gives $\Lambda(v)^2/|v|^2$, respectively,
+\[
+ \frac{9}{n(d-2)},\quad\frac1{d-2},\quad
+ \frac1{d-2}+\frac1{n-1},\quad\frac1{d-2}+\frac1{n-j}.
+\]
+The second ray is weak string coupling at fixed string-frame radii. Indeed shrinking the M-theory circle as $e^{-2t}$ gives string length proportional to $e^t$ in eleven-dimensional units, the growth of the other radii. Call its unit vector $H_{\rm str}$. The string scale thus runs at $a_d$.
 \begin{table}[ht]\centering\small\renewcommand{\arraystretch}{1.2}
 \begin{tabular}{cll}\toprule
 $d$&$V$&$\Lambda(H_i)^2$ for the fundamental directions $H_i$\\\midrule
 $8$&$(\mathbf3,\mathbf2)$ of $SL(3)\times SL(2)$&$\frac16,\ \frac12,\ \frac23$\\
 $7$&$\mathbf{10}$ of $SL(5)$&$\frac15,\ \frac9{20},\ \frac8{15},\ \frac65$\\
-$6$&$\mathbf{16}$ of $SO(5,5)$&$\frac14,\ \frac9{20},\ \frac12,\ \frac34,\ \frac54$\\
+$6$&$\mathbf{16}$ of $\mathrm{Spin}(5,5)$&$\frac14,\ \frac9{20},\ \frac12,\ \frac34,\ \frac54$\\
 $5$&$\mathbf{27}$ of $E_{6(6)}$&$\frac13,\ \frac12,\ \frac8{15},\ \frac23,\ \frac56,\ \frac43$\\
 $4$&$\mathbf{56}$ of $E_{7(7)}$&$\frac12,\ \frac9{14},\ \frac23,\ \frac34,\ \frac56,\ 1,\ \frac32$\\\bottomrule
 \end{tabular}
-\caption{Squared rates of the leading particle tower. The first entry is $\frac1{d-2}$ and belongs to the string direction $H$, whose centralizer contains $O(10-d,10-d)$. The others are $\frac1{d-2}+\frac1j$, the rates for the decompactification of $j$ dimensions.}\label{tab}
+\caption{Squared leading rates on the unit chamber rays, in increasing order. Compare the weight-polytope analysis in \cite{bcfgw2}.}\label{tab}
 \end{table}
 
 \begin{proof}[Proof of Theorem~\ref{edm}]
-Let first $d\le8$. By Ji and MacPherson \cite[Theorem 10.18]{jm}, see also \cite{bcfgw}, an eventually shortest geodesic in $\Gamma\backslash G/K$ lifts to a geodesic with a rational end point. Explicitly, there are a parabolic subgroup $P\subset G$ defined over $\Q$, an element $H$ of length one in its positive chamber $\mathfrak a_P^+$, a point $x_P$ and an element $b\in P$ with $\gamma(s)=be^{sH}x_P$ on the whole geodesic.
+First take $d\le8$. By Ji and MacPherson \cite[Theorem 10.18]{jm}, a lift of an eventually minimizing ray has endpoint associated to a rational parabolic $P$. The theorem includes arithmetic groups with torsion. For the product at $d=8$ apply it to each moving factor, since each projection must minimize on the tail. This also permits constant rescalings of the factor metrics.
 
-Let $V_\chi\subset V$ be the subspace on which $\mathfrak a_P$ acts by its highest weight $\chi$. The unipotent radical of $P$ acts trivially on it, and $P$ preserves it. It is defined over $\Q$. Since $G$ is split over $\Q$, $P$ contains a Borel subgroup over $\Q$, whose highest weight line lies in $V_\chi$. A primitive integral vector $q$ on this line is a $1/2$-BPS charge. Its multiples form a tower, dual to a Kaluza--Klein tower. Since $b^{-1}q\in V_\chi$,
+We can put $P$ in standard position by \emph{integral} duality, as in \cite[(3.22)]{bcfgw}. To see the integral step, refine $P$ to a rational Borel using splitness. Its rational flag extends over $\Z$ by properness of the split flag scheme (extend at every prime and glue by separatedness). The pullback of $G\to G/B$ is a torsor for the standard split Borel. Its torus quotient is trivial by $\operatorname{Pic}(\Z)=0$. After reduction to the unipotent radical, the filtration by root height has vector-group quotients, whose first cohomology vanishes on the affine base. Successive reductions give an integral section. This uses the full integral group and would require reconsideration for a smaller duality group.
+
+In the standard frame the lift is $b e^{sH}K$ for $b\in P$, $|H|=1$ in the closed chamber. In horospherical coordinates the constant Levi component commutes with $H$ and the fixed split component absorbs any time shift. The formula extends back from a tail by geodesic uniqueness upstairs. Choose the primitive KK charge $q_0$ of the largest radius in this frame. Its multiples give half-BPS particles. The Levi preserves the highest $H$-eigenspace and the unipotent radical fixes it, since its roots would raise the eigenvalue beyond the maximum. In particular, even at walls, the calculation of \cite[(5.11)--(5.12)]{bcfgw} gives
 \[
- \norm q_{\gamma(s)}=\norm{e^{-sH}b^{-1}q}=e^{-\chi(H)s}\norm{b^{-1}q}.
+ \norm{e^{-sH}b^{-1}q_0}=e^{-s\Lambda(H)}\norm{b^{-1}q_0}.
 \]
-So $\ap=\chi(H)$ is constant.
+Transport this tower back by the inverse integral duality. Write $H=\sum t_iH_i$ in unit extreme rays with $t_i\ge0$. Since $\sum t_i\ge |H|=1$, Table~\ref{tab} gives $\Lambda(H)\ge a_d$. Equality requires the string ray, since each other extreme rate is strictly larger.
 
-It remains to bound $\chi(H)=\Lambda(H)$ for $H$ in the closed positive chamber. Write $H=\sum c_iH_i$ with $c_i\ge0$ and the unit vectors $H_i$ along the fundamental coweights. Then $\Lambda(H)=\sum c_i\Lambda(H_i)\ge\min_i\Lambda(H_i)\sum c_i\ge\min_i\Lambda(H_i)$, because $1=\abs H\le\sum c_i$. The minimum is $1/\sqrt{d-2}$ by Table~\ref{tab}.
-
-For $d=9$ the moduli space is a product. The component of $\gamma$ in $SL(2,\Z)\backslash\HH$ is constant or eventually shortest, and in the second case $\xi$ is rational or $\infty$. The claim follows from the proof of Theorem~\ref{nine}(1), and for constant $\tau$ from the rates $\frac3{\sqrt{14}}$ and $\sqrt{8/7}$.
+For $d=9$ the shape must be constant or eventually minimizing. In the latter case it diverges in the modular surface and hence has rational forward endpoint, including infinity. The constant-rate choices in Theorem~\ref{nine}(1) apply also when $c=0$.
 \end{proof}
 
-\section{Remarks}
+\section{Winding at prescribed escape speed}
+\begin{proof}[Proof of Theorem~\ref{low}]
+Take type II theory on $T^k$, $k=10-d\ge2$. Keep the other radii fixed in string units and take zero $B$ and Ramond--Ramond fields. Let $\beta$ run at unit speed along the axis of a hyperbolic integral shape transformation of a two-torus of fixed string-frame area, with period $\ell_*$ downstairs. The embedded geometric $\SL(2)$ commutes with $H_{\rm str}$ and is stable under the Cartan involution. Its symmetric space and the orthogonal dilaton line form a totally geodesic product. Indeed their tangent spaces form a Lie triple system by commutation and Cartan stability. Thus
+\[
+ \gamma(s)=e^{csH_{\rm str}}\beta(us),\qquad u=\sqrt{1-c^2},
+\]
+is a projected unit-speed geodesic. Here $\beta$ denotes a lift when used upstairs. The integral geometric subgroup acts on the full charge lattice. In particular there is no need to lift every disconnected T-duality transformation to a spin representation.
 
-\paragraph{Ten dimensions.} Here the conjecture holds in the sense of \cite{eth}, where string tensions stand in for the masses of string oscillators. For type IIA the moduli space is a line. For type IIB an infinite distance geodesic always ends at a rational point, and a $(p,q)$-string is aligned. So $d=9$ is the first case with a counterexample.
+Let $r(t)=e^{tH_{\rm str}}\beta(0)$. Reducing the shape to one circuit by integral transformations commuting with $H_{\rm str}$ gives $d_{\M}(\gamma(s),r(cs))\le \ell_*$. The radial ray is in the standard rational string direction with constant Levi coordinate. By \cite[Proposition 10.5]{jm} it is eventually minimizing, again factorwise for $d=8$. Since $r(0)=\gamma(0)$ we obtain
+\[
+                         D(s)=cs+O(1).
+\]
+This argument treats both distance bounds in the full quotient, even if other dualities give additional shortcuts.
 
-\paragraph{Other forms of the conjecture.} The weak form fails by the same examples, and so does the strong form of \cite{eth}, which implies the original one. At each single point the tower scalar weak gravity conjecture still provides a tower with the required slope. The examples show that this tower must change along the way.
+Write $\beta(us)=\delta bK$ with $\delta$ an integral shape transformation and $b$ in a fixed compact set. Using \eqref{bps} and $\Lambda(H_{\rm str})=a_d$, we have
+\[
+ m_q(\gamma(s))\ge C_1\norm{b^{-1}e^{-csH_{\rm str}}\delta^{-1}q}
+ \ge C_2 e^{-a_d cs}\norm{\delta^{-1}q}
+ \ge C_3 e^{-a_d cs}\quad (0\ne q\in L),
+\]
+where $C_i>0$ are independent of $s,q$. At $s_j=j\ell_*/u$ we have $M_s\asymp e^{-a_d c s_j}$. Since $c<1$, the charged bound and \hyp{A} for the remaining towers each contradict \eqref{integrate} at rate $a_d$.
 
-\paragraph{Prior work.} Baines, Collazuol, Fraiman, Gra\~na and Waldram \cite{bcfgw} proved the distance conjecture for locally symmetric spaces under general assumptions, with constant rates along canonical geodesics, and proved the dense direction conjecture. They note that a general geodesic is ergodic and that eventually shortest geodesics are the right notion for the boundary \cite{bcfgw2}. We found no discussion of tower alignment in either paper beyond a citation. The rates in Table~\ref{tab} are known. New here appear to be the counterexamples, the classification in nine dimensions and the observation that the corrected conjecture holds on whole geodesics. A targeted search on 28 December 2026 (alphaXiv, OpenAlex, and the papers \cite{eth,bcfgw,bcfgw2,jm} in the relevant parts) found no earlier counterexample. We used version 1 of \cite{eth} on the arXiv and could not compare it with the journal version.
+\paragraph{Heterotic theory.}
+For $d=10-k\ge5$ take the dilaton line times the Narain quotient for $O(k,k+16)$ \cite{font,bcfgw}. Use the unit weak-coupling direction on the line. In the usual $d$-dimensional dilaton $\Phi$ the line element is $4\,d\Phi^2/(d-2)$ and $M_s\propto e^{2\Phi/(d-2)}$ in Planck units. Thus again $M_s\asymp e^{-a_dcs}$. For $k\ge2$ use the geometric shape axis as above. For $k=1$ the finite-volume real hyperbolic orbifold has a non-elementary lattice and hence a loxodromic element. Project its axis. Here the orbifold convention is important at reflection walls. With bounded Narain distance from the start, the product formula gives $D(s)^2=c^2s^2+O(1)$.
 
-\paragraph{Checks.} The program \texttt{verify\_d07.py} derives the thresholds, equation \eqref{gold} and Table~\ref{tab} in exact arithmetic. It checks the string charge weights used for $D(s)$. It tests Theorem~\ref{nine} on random geodesics, and the exact exponential in the proof of Theorem~\ref{edm} for random rational boundary points of $SL(5)$.
+Compactness alone need not give a uniform perturbative gap along a circuit. Massive states can approach zero at an enhancement locus. Instead sample exactly at $s_j=j\ell_*/u$. At this fixed Narain phase modulo duality, bounded tree-level mass in string units bounds both oscillator numbers and $p_L^2+p_R^2$ by \cite[(2.6)--(2.8)]{font}. The latter is a positive definite form on a fixed lattice. Only finitely many such levels and lattice points remain, giving a positive gap above zero. States exactly massless at infinitely many returns do not have a positive logarithmic scale throughout a tail. This proves the contradiction for the perturbative mass formula. For the exact spectrum we require \hyp{A} wherever this lower estimate has not been justified, including any unprotected corrections.
+\end{proof}
 
-\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+\paragraph{A general necessary condition.}
+Suppose positive tower branches are defined on the whole cover and permuted by duality, with $\log m$ uniformly $B$-Lipschitz, $B>0$, and $\mu>0$ pointwise. Their infimum in logarithms is finite, invariant and $B$-Lipschitz, hence descends with that bound. Along an eventually aligned ray
+\[
+  \mu(\gamma(0))e^{-BD(s)}\le\mu(\gamma(s))\le Ce^{-a_d s},
+  \qquad D(s)\ge a_d s/B-O(1).
+\]
+One cannot infer this Lipschitz property just from derivatives on branches that can disappear. The next proof needs no gradient bound.
+
+\section{Arbitrarily weak spectral control at infinity}
+\begin{proof}[Proof of Theorem~\ref{slow}]
+We use the continued-fraction description of divergent trajectories on a product of modular surfaces due to Cheung \cite[\S3]{cheung}. See also \cite{an} for products of homogeneous spaces. Two points require care in this application. Divergence must survive all ambient dualities, and the return schedule must accommodate the unknown gap on each compact set.
+
+\paragraph{Embedding and escape.}
+Choose two nonadjacent simple roots of $E_n$, one in each component for $E_3$. In a simply laced system their sum and difference are not roots. The two commuting root $\SL(2)$ groups have integral modular subgroups and are stable under the Cartan involution. The product upstairs is totally geodesic, with each factor metric a constant multiple of the hyperbolic one. We only need a continuous map
+\[
+ F:Y^2\longrightarrow\M,\qquad Y=\SL(2,\Z)\backslash\HH,
+\]
+induced by the two root maps. No injectivity or global distance preservation downstairs is assumed.
+
+Take $z_r(t)=x_r+i e^{-t}$, $r=1,2$, for irrational $x_r\in(0,1)$ to be chosen. The projected product trajectory has arclength $s=vt$ for a fixed $v>0$. The squared length of the column $w=(p,q)^{\mathsf T}$ dressed by the inverse upper triangular representative in the $r$th factor is
+\[
+                  L_{r,t}(p,q)^2=e^t(p-qx_r)^2+e^{-t}q^2 .
+\]
+If the smaller of the two shortest lengths goes to zero, the image leaves every compact subset of $\M$. Indeed, in either root algebra send $w$ to $ww^{\mathsf T}J$ with $J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$. This is a nonzero integral traceless matrix when $w\ne0$, and $h^{\mathsf T}Jh=J$ gives equivariance for conjugation. The differential of the root map takes this matrix into the integral Chevalley Lie lattice, which is preserved by $\ad(\Gamma)$. The other factor centralizes it. The dressed adjoint vector therefore has norm at most a fixed multiple of $L_{r,t}(p,q)^2$. The minimum nonzero adjoint lattice norm in a $K$-invariant metric is bounded below on compact sets, by local boundedness of the dressing map and its inverse. This proves the claim. The quotient metric is proper, so leaving every compact set implies $D(s)\to\infty$.
+
+\paragraph{Alternating returns.}
+After the initial convergents, interleave the successive convergents $p_j/q_j$ of the two continued fractions, with even and odd indices belonging to different factors. Require
+\[
+          T_j=2\log q_j,\qquad g_j=T_{j+1}-T_j>0,\qquad g_j\to\infty .
+\]
+The next denominator of the \emph{same} factor is $q_{j+2}$. Thus $|q_jx_r-p_j|<1/q_{j+2}$ gives
+\begin{equation}\label{cf}
+ L_{r,t}(p_j,q_j)^2\le e^{T_j-t}+e^{t-T_{j+2}} .
+\end{equation}
+For $T_j\le t\le T_{j+1}$ use index $j-1$ on the first half and $j$ on the second. The respective upper bounds are $e^{-g_{j-1}}+e^{-g_j/2}$ and $e^{-g_j/2}+e^{-g_{j+1}}$. Both tend uniformly to zero.
+
+At $t=T_j$ the factor indexed by $j$ is in one fixed compact core $K_0\subset Y$. Indeed $|q|\ge q_j$ gives $L_{r,t}\ge1$. For $0<|q|<q_j$ best approximation gives
+\[
+        |qx_r-p|\ge |q_{j-2}x_r-p_{j-2}|>1/(q_j+q_{j-2}),
+\]
+so $L_{r,t}>1/2$. The case $q=0$, $p\ne0$ is immediate. Apply the compactness criterion for unimodular lattices, or reduce to the modular fundamental domain, where the vector $(1,0)$ bounds the height by four.
+
+\paragraph{Choosing the gaps.}
+For $m\ge4$ let $K_m$ be the closed hyperbolic $(m+1)$-neighborhood of $K_0$ in $Y$. If $g_j\in[m,m+1]$, then \emph{throughout} $[T_j,T_{j+1}]$ both factors are in $K_m$, one by the left return and the other by the right return. Let $C_m$ be the closed unit neighborhood of $F(K_m^2)$ in $\M$. These compact sets are fixed before choosing any partial quotients. Put
+\[
+  b_m=\sup_{C_m}\log^+(1/\mu)<\infty,\qquad
+  R_m=\sup_{y\in C_m}d_{\M}(o,y)<\infty
+\]
+for a fixed point $o$. Choose increasing finite thresholds $U_m\to\infty$ with $vU_m\ge m(1+b_m+R_m)$. Once $T_j\ge U_4$, choose $m$ maximal with $U_m\le T_j$ and require $g_j\in[m,m+1]$.
+
+This prescription is recursive. At each step the target for $q_{j+1}$ is
+\[
+        [q_j e^{m/2},\ q_j e^{(m+1)/2}].
+\]
+Its length exceeds $q_{j-1}$. The possible denominators $a q_{j-1}+q_{j-3}$, with $a$ a positive integer, meet this interval. Initialize the two fractions with large strictly interleaved denominators by choosing their first partial quotients successively, reaching $U_4$ after a finite prefix. This defines both irrationals. Since the times grow by at least four, $m\to\infty$ and the divergence argument applies. On every such interval,
+\[
+       \frac{\log^+(1/\mu(\gamma(s)))+d_{\M}(o,\gamma(s))}{s}
+                  \le \frac{b_m+R_m}{vT_j}\le \frac1m .
+\]
+Changing the basepoint costs only a constant. Equation~\eqref{integrate} is impossible for any positive rate.
+
+\paragraph{Avoiding orbifold points.}
+Move the initial lift by less than one, keeping its visual endpoint and unit speed. The new lift stays within one, by convexity and boundedness of the distance between asymptotic rays in the symmetric space. It still diverges and obeys the same estimates by the unit neighborhoods in $C_m$. An effective nonidentity stabilizer in the connected group preserves orientation, so its fixed set has codimension at least two. For the fixed visual endpoint the geodesic vector field is smooth, being the negative gradient of a Busemann function. Flowing each such fixed set backwards for all nonnegative times gives a set of measure zero by the dimension bound and Sard's theorem. There are only countably many such fixed sets. Choose the new start outside it.
+\end{proof}
+
+\section{Scope and prior work}
+The winding obstruction concerns arclength along divergent rays as defined in \cite{eth}. The geometric two-ray obstruction specifically uses vanishing separation. Neither implies a failure of the sharpened distance bound formulated using shortest distance. For the eventually minimizing class, dense directions \cite{bcfgw} and Theorem~\ref{edm} still imply the closed convex hull bound for tower scalar charges. Indeed the corresponding half-BPS gradients have bounded norm by the weight bound on a unit Cartan direction, so the support function extends the lower bound from dense directions by continuity. In dimension nine the same bound follows directly from \eqref{mass}.
+
+The geometry of minimizing rays is due to Ji and MacPherson \cite{jm} and earlier work cited there. Baines et al.\ already transport the fastest dressed charges to general representatives of a rational boundary class \cite[(5.11)--(5.12)]{bcfgw} and analyze the rate polytopes \cite{bcfgw2}. We use these facts to formulate the corrected single-ray statement with an integral half-BPS tower. Cheung's product criterion \cite{cheung} supplies the divergence mechanism in Theorem~\ref{slow}. Our application chooses the gaps from compact spectral bounds and checks escape in the full duality quotient. The other main conclusions are the nine-dimensional angular classification, the prescribed-speed winding examples and the geometric failure of the strong formulation.
+
+\paragraph{Reproducibility and provenance.}
+The accompanying \texttt{research/d07/} directory gives the checks and a review of the hypotheses. Claude (Anthropic) produced the initial draft and program. OpenAI Codex audited and revised the argument, added the two-ray and compact-gap results, and extended the checks. The audit was AI-based. No independent human verification is claimed.
 
 \begin{thebibliography}{99}\small
+\bibitem{an} J. An, L. Guan, A. Marnat and R. Shi, \emph{Divergent trajectories on products of homogeneous spaces}, Adv. Math. \textbf{390} (2021), 107910, \doi{10.1016/j.aim.2021.107910}, \ax{2005.12034}.
 \bibitem{bcfgw} S. Baines, V. Collazuol, B. Fraiman, M. Gra\~na and D. Waldram, \emph{The boundary of symmetric moduli spaces and the swampland distance conjecture}, preprint (2025), \ax{2508.18401v1}.
 \bibitem{bcfgw2} S. Baines, V. Collazuol, B. Fraiman, M. Gra\~na and D. Waldram, \emph{EFTs with symmetric moduli spaces: the landscape and the swampland}, preprint (2026), \ax{2605.26212v1}.
-\bibitem{eth} M. Etheredge, \emph{Dense geodesics, tower alignment, and the sharpened distance conjecture}, JHEP \textbf{01} (2024), 122, \ax{2308.01331v1}.
-\bibitem{jm} L. Ji and R. MacPherson, \emph{Geometry of compactifications of locally symmetric spaces}, Ann. Inst. Fourier \textbf{52} (2002), 457--559, \href{https://doi.org/10.5802/aif.1893}{doi:10.5802/aif.1893}.
+\bibitem{cheung} Y. Cheung, \emph{Hausdorff dimension of the set of points on divergent trajectories of a homogeneous flow on a product space}, Ergodic Theory Dynam. Systems \textbf{27} (2007), 65--85, \doi{10.1017/S0143385706000678}, \ax{math/0608002}.
+\bibitem{eth} M. Etheredge, \emph{Dense geodesics, tower alignment, and the sharpened distance conjecture}, JHEP \textbf{01} (2024), 122, \doi{10.1007/JHEP01(2024)122}, \ax{2308.01331}.
+\bibitem{fm} S. Ferrara and J. Maldacena, \emph{Branes, central charges and U-duality invariant BPS conditions}, Classical Quantum Gravity \textbf{15} (1998), 749--758, \doi{10.1088/0264-9381/15/4/004}, \ax{hep-th/9706097}.
+\bibitem{font} A. Font, B. Fraiman, M. Gra\~na, C. A. N\'u\~nez and H. Parra De Freitas, \emph{Exploring the landscape of heterotic strings on $T^d$}, JHEP \textbf{10} (2020), 194, \doi{10.1007/JHEP10(2020)194}, \ax{2007.10358}.
+\bibitem{jm} L. Ji and R. MacPherson, \emph{Geometry of compactifications of locally symmetric spaces}, Ann. Inst. Fourier \textbf{52} (2002), 457--559, \doi{10.5802/aif.1893}.
 \end{thebibliography}
 \end{document}

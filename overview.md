@@ -162,11 +162,16 @@ If geodesics are reflected at finite-distance boundaries, no failure is shown fo
 
 ### Towers along geodesics
 
-**D07 · Disproved here (draft).** [PDF](papers/tower-alignment.pdf) · [TeX](papers/tower-alignment.tex) · [Audit](research/d07/README.md) · [Checks](research/d07/verify_d07.py) · [Catalog entry D07](#d07)
+**D07 · Revised draft, independently audited by AI.** [PDF](papers/tower-alignment.pdf) · [TeX](papers/tower-alignment.tex) · [Audit and priority](research/d07/README.md) · [Original checks](research/d07/verify_d07.py) · [Revision checks](research/d07/check_revision.py) · [Issue 61](https://github.com/long-mathematics/swampland-conjectures/issues/61)
 
-[Etheredge](https://arxiv.org/abs/2308.01331v1) conjectures, for maximal supergravity and possibly beyond, that along every geodesic going to infinite distance one fixed tower becomes light with a rate of at least $1/\sqrt{d-2}$ at every point. This is false in every maximal supergravity with $4\le d\le9$. The string coupling, or the volume of a torus, can go to infinity while the shape of the torus runs around a closed geodesic. The geodesic then escapes, but its length grows faster than the distance, and no fixed charge keeps the required rate. In nine dimensions the note determines all geodesics with an aligned BPS tower. At every point a fraction $7\sqrt2/16\approx62\%$ of all directions has none. For geodesics that are eventually shortest paths the conjecture is true in these theories, with a constant rate along the whole geodesic. The distance conjecture itself is not affected.
+[Etheredge's published Definition 3](https://doi.org/10.1007/JHEP01%282024%29122) allows a geodesic whose shortest distance back to its starting point tends to infinity even when winding consumes part of its length. In maximal supergravity the following distinctions matter.
 
-For neutral states the counterexamples use the standard spectrum at weak coupling and large volume. Theories with eight supercharges are not treated. External review is pending in [issue #61](https://github.com/long-mathematics/swampland-conjectures/issues/61).
+- **Corrected conjecture (Theorem 3).** For $4\le d\le9$, eventual minimization gives one half-BPS tower with a constant rate at least $1/\sqrt{d-2}$ on the entire ray. The argument applies [Baines et al., equations (5.11)–(5.12)](https://arxiv.org/abs/2508.18401v1) with an integral KK charge and the sharp chamber bound.
+- **Winding (Theorems 1–2).** In nine dimensions the exact BPS failure fraction is $7\sqrt2/16$. For all towers the lower bound $7\sqrt2/24$ assumes a neutral mass estimate at compact shape returns. At prescribed escape speeds in dimensions 4–8 the charged result uses the central charge bound. All-tower versions and the heterotic extension specify the additional spectral assumptions at repeated phases.
+- **Slow escape (Theorem 4).** In dimensions 4–8, if tower scales have a uniform positive lower bound on each compact set, interleaved modular excursions give a divergent regular ray with sublinear escape and no eventual positive exponential rate in arclength.
+- **Strong conjecture (Theorem 5).** A constant-shape volume ray in nine dimensions has no equivalent ray from a different shape under the vanishing-separation convention of Definition 4. This is independent of masses.
+
+The catalog verdict concerns tower alignment under the stated physical inputs. The paper leaves the unrestricted neutral spectrum and theories with eight supercharges open.
 
 ### Finitely many charges for all limits
 
