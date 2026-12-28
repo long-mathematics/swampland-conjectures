@@ -40,7 +40,7 @@ This follows from the unique fixed line on five-torsion and rational irreducibil
 
 ## Four dimensions · a massless charged current
 
-The [exterior current calculation](current.md) considers the order-seven CHL model on a spectator torus. For odd cyclic covers with regular fields, a flat one-loop exterior with zero current requires root phases of orders 1, 3 or 5 in the gauge systems considered. An even-order control and alternate matter boundary conditions exhibit cancellations. A running exterior and physical endability remain open.
+The [exterior current calculation](current.md) considers the order-seven CHL model on a spectator torus. For odd cyclic covers with regular fields, a flat one-loop exterior with zero current requires root phases of orders 1, 3 or 5 in the gauge systems considered. An even-order control and alternate matter boundary conditions exhibit cancellations. A separate [smooth core test](transverse.md) gives compactly supported negative Yang–Mills variations even at the threshold flux, with a sharp limitation from an added mass in the core. A running exterior and physical endability remain open.
 
 ## Adversarial checks
 
@@ -56,7 +56,7 @@ From the repository root, with Python 3.10 or later and SymPy installed, run
 python3 research/w17/verify.py
 ```
 
-The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [triangles](checks/triangles.py), [spin gluing](checks/spin_glue.py), [cones](checks/cones.py), [acceleration](checks/acceleration.py), [localized fields](checks/localized.py), [lens spaces](checks/lens.py), [factorization](checks/factor.py), [membranes](checks/walls.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py), [massless current](checks/current.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
+The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [triangles](checks/triangles.py), [spin gluing](checks/spin_glue.py), [cones](checks/cones.py), [acceleration](checks/acceleration.py), [localized fields](checks/localized.py), [lens spaces](checks/lens.py), [factorization](checks/factor.py), [membranes](checks/walls.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py), [massless current](checks/current.py), [smooth flux](checks/transverse.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
 
 [Project home](../../README.md#w17) · [Earlier W17 results](../../RESULTS.md)
 
