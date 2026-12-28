@@ -5,7 +5,8 @@ import subprocess
 import sys
 
 root = Path(__file__).resolve().parent
-scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py",
+scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "checks/triangles.py",
+           "checks/spin_glue.py",
            "checks/cones.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/link.py", "checks/symmetry.py",
