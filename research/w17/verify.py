@@ -14,7 +14,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/flag.py", "chec
            "checks/fixed_current.py", "checks/screening.py",
            "checks/circle_frame.py", "checks/circle_product.py",
            "checks/circle_open.py", "checks/circle_link.py",
-           "checks/circle_tensor.py", "checks/circle_geometry.py",
+           "checks/circle_tensor.py", "checks/circle_geometry.py", "checks/circle_fixed.py",
            "checks/cones.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/walls.py",
