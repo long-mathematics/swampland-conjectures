@@ -23,10 +23,12 @@ This follows from the unique fixed line on five-torsion and rational irreducibil
 | Calculation | What survives the checks | Missing physical input |
 |---|---|---|
 | [All free string levels](characters.md) | Every nonzero site of $E$ is populated. When $5q^2/2$ is 2 or 3 modulo five, the entire spin spectrum fits into long multiplets at threshold. The least index with nonzero reduced counts throughout is 125. | Protection of one-particle states and control of recombination |
+| [Left Ramond parity](parity.md) | A perturbative selection rule prevents recombination of an isolated cluster. The RR sign changes the discrete theta background. | A symmetry of the same vacuum and control of the continuum |
 | [Shortest fractional charge](electric.md) | Free fundamental strings miss $Q$. A vanishing reduced spin character can conceal 256 polarizations. | A bound on the unsigned spectrum at fixed coupling |
 | [RR charge on a linking sphere](rr-link.md) | One unfluxed D6 orbit cancels the obstruction at the proposed magnetic clutch in the stated equivariant charge theory. | Coherent transfer in the asymmetric orbifold, a physical source and control of decay |
 | [Right rotation and ordered readings](symmetry.md) | Two specified readings would suffice. An explicit translation can cancel a single ordered product. | Exact action on physical defects and a junction law selecting the admissible readings |
 | [Gravitational data](handle.md) and [smooth cores](regularization.md) | The classical constraints admit a one-ended handle with fixed flux. Smoothing the metric and stress has a bounded energy cost at fixed throat scale. | Microscopic realization of the relative flux sector, admissible topology and lifetime |
+| [Brane instability](instability.md) | In the quadratic model the interval of small tachyon amplitude grows logarithmically with inverse coupling. Two free chords avoiding the core take longer. | Actual lifetime and charge transport after condensation |
 
 ## Five dimensions · a smooth type K example
 
@@ -46,7 +48,7 @@ From the repository root, with Python 3.10 or later and SymPy installed, run
 python3 research/w17/verify.py
 ```
 
-The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite and symbolic checks. They do not certify the analytic existence arguments or the microscopic assumptions.
+The runner executes [spectrum](checks/spectrum.py), [characters](checks/characters.py), [lattice flag](checks/flag.py), [link](checks/link.py), [symmetry](checks/symmetry.py), [geometry](checks/geometry.py), [parity](checks/parity.py), [instability](checks/instability.py) and [type K](check_type_k.py) checks. The Clifford conventions are in [frame.py](checks/frame.py). These are finite, symbolic and numerical checks. They do not certify the analytic existence arguments or the microscopic assumptions.
 
 [Project home](../../README.md#w17) · [Earlier W17 results](../../RESULTS.md)
 
