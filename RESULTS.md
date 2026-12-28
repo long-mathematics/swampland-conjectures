@@ -160,6 +160,14 @@ Hypermultiplet directions and quantum BPS indices are not covered. The statement
 
 If geodesics are reflected at finite-distance boundaries, no failure is shown for the full moduli space. For the first examples that question is equivalent to the one for the hypermultiplet space. External review is pending in [issue #47](https://github.com/long-mathematics/swampland-conjectures/issues/47).
 
+### Towers along geodesics
+
+**D07 · Disproved here (draft).** [PDF](papers/tower-alignment.pdf) · [TeX](papers/tower-alignment.tex) · [Audit](research/d07/README.md) · [Checks](research/d07/verify_d07.py) · [Catalog entry D07](#d07)
+
+[Etheredge](https://arxiv.org/abs/2308.01331v1) conjectures, for maximal supergravity and possibly beyond, that along every geodesic going to infinite distance one fixed tower becomes light with a rate of at least $1/\sqrt{d-2}$ at every point. This is false in every maximal supergravity with $4\le d\le9$. The string coupling, or the volume of a torus, can go to infinity while the shape of the torus runs around a closed geodesic. The geodesic then escapes, but its length grows faster than the distance, and no fixed charge keeps the required rate. In nine dimensions the note determines all geodesics with an aligned BPS tower. At every point a fraction $7\sqrt2/16\approx62\%$ of all directions has none. For geodesics that are eventually shortest paths the conjecture is true in these theories, with a constant rate along the whole geodesic. The distance conjecture itself is not affected.
+
+For neutral states the counterexamples use the standard spectrum at weak coupling and large volume. Theories with eight supercharges are not treated. External review is pending in [issue #61](https://github.com/long-mathematics/swampland-conjectures/issues/61).
+
 ### Finitely many charges for all limits
 
 **D16 · Proved here (submitted).** [PDF](papers/finite-towers.pdf) · [TeX](papers/finite-towers.tex) · [Audit](research/d16/README.md) · [Checks](research/d16/verify_d16.py) · [Catalog entry D16](#d16)
@@ -448,7 +456,7 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 | [G17](#g17) → [G15](#g15) | The theory-space part of the sharp complexity proposal gives ordinary definability on that same cutoff domain. | [2601.18863v3](https://arxiv.org/abs/2601.18863v3) |
 | [D03](#d03) → [D01](#d01) | The sharpened rate has a positive lower bound in fixed dimension greater than two. | [2206.04063v1](https://arxiv.org/abs/2206.04063v1) |
 | [D07](#d07) → [D03](#d03) | Integrate the projected logarithmic slope along a unit-speed escaping geodesic for the same tower, using the decay-bound formulation of D03. | [2308.01331v1](https://arxiv.org/abs/2308.01331v1) |
-| [D06](#d06) + [D07](#d07) → [D05](#d05) | Density gives the lower support bound by continuity on directions for bounded tower gradients. This yields containment in the closed convex hull. | [2308.01331v1](https://arxiv.org/abs/2308.01331v1) |
+| [D06](#d06) + [D07](#d07) → [D05](#d05) | Density gives the lower support bound by continuity on directions for bounded tower gradients. This yields containment in the closed convex hull. In maximal supergravity D06 and D07 hold for eventually shortest geodesics, which is enough for this step. | [2308.01331v1](https://arxiv.org/abs/2308.01331v1) |
 | [D08](#d08) → [D03](#d03) | Take the maximum worldvolume dimension to be one, in the particle-tower case. | [2407.20316v1](https://arxiv.org/abs/2407.20316v1) |
 | [E01](#e01) → [E02](#e02) | If the full kinetic term comes from the same tower loops in the same prescription, their sum gives the leading scaling. | [2212.03908v2](https://arxiv.org/abs/2212.03908v2) |
 | [F14](#f14) → [F13](#f13) | Uniform finite-index support gives infinitely many multiples on every eligible rational ray. The particle interpretation must be the same. | [2108.08309v1](https://arxiv.org/abs/2108.08309v1) |
@@ -466,11 +474,11 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 60 |
+| Unsolved | 59 |
 | Debated | 36 |
 | Partial | 40 |
 | Disproved | 7 |
-| Disproved here (draft) | 11 |
+| Disproved here (draft) | 12 |
 | Proved here (draft) | 2 |
 | Challenged | 1 |
 | Counterexamples reported | 2 |
@@ -578,7 +586,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d04"></a>D04 | [Convex hull distance conjecture](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 9/9/7 | Projected tower gradients must cover the required set of asymptotic directions, constraining curved scalar trajectories. |
 | <a name="d05"></a>D05 | [Tower scalar WGC](https://arxiv.org/abs/2308.01331v1) | **Partial** | 9/9/7 | At each point the closed convex hull of negative log-mass gradients of towers contains the ball of radius 1/√(d−2). This holds in the vector multiplet directions for M-theory on every Calabi–Yau threefold, with M2-branes on holomorphic curves, and the radius is attained for K3 and abelian fibrations. *Proved in the vector multiplet directions of M-theory on Calabi–Yau threefolds. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf)* [Proof](papers/tower-scalar.pdf) · [Audit and checks](research/d05/README.md) |
 | <a name="d06"></a>D06 | [Dense infinite-distance directions](https://arxiv.org/abs/2308.01331v1) | **Disproved here (draft)** | 8/9/6 | At each point the directions of geodesics reaching infinite distance are proposed to be dense. This is true for locally symmetric moduli spaces. It fails with eight supercharges: for some Calabi–Yau threefolds the vector multiplet space of M-theory has finite diameter. In the full moduli space it fails if geodesics end where a P² shrinks at finite distance. [Derivation](papers/dense-directions.pdf) · [Audit and checks](research/d06/README.md) |
-| <a name="d07"></a>D07 | [Tower alignment](https://arxiv.org/abs/2308.01331v1) | **Unsolved** | 8/9/6 | One tower maintains the required projected slope everywhere along a given escaping geodesic. |
+| <a name="d07"></a>D07 | [Tower alignment](https://arxiv.org/abs/2308.01331v1) | **Disproved here (draft)** | 8/9/6 | One tower is proposed to keep a decay rate of at least 1/√(d−2) at every point of any geodesic that goes to infinite distance. This fails in maximal supergravity for all 4 ≤ d ≤ 9, because a geodesic can wind around a closed loop while it drifts to infinity. In nine dimensions it fails for BPS towers in about 62% of all directions. It is true in these theories for geodesics that are eventually shortest paths. [Proof](papers/tower-alignment.pdf) · [Audit and checks](research/d07/README.md) |
 | <a name="d08"></a>D08 | [Brane distance conjecture](https://arxiv.org/abs/2407.20316v1) | **Unsolved** | 8/8/5 | For each allowed worldvolume cutoff p, some tower or fundamental brane of dimension at most p lightens with rate at least 1/√(d−p−1). |
 | <a name="d09"></a>D09 | [Distance beyond moduli](https://arxiv.org/abs/2012.00034v1) | **Debated** | 8/8/4 | Which paths lifted by a potential admit a physical distance and an exponentially light tower? |
 | <a name="d10"></a>D10 | [Generalized distance in configuration space](https://arxiv.org/abs/2212.06169v2) | **Debated** | 8/7/4 | Metric and flux deformations may support a distance principle beyond ordinary scalar moduli. |

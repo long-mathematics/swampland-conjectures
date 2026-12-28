@@ -161,3 +161,4 @@
 - [hx:2612.04681v1](https://hexagonmath.org/2612.04681v1) · Zheng, On the Kimura–O’Sullivan, Hodge and Voisin conjectures for Dwork hypersurfaces
 - [2407.09866v1](https://arxiv.org/abs/2407.09866v1) · A Property of Geodesics in Special Kähler Geometry
 - [2610.00470v1](https://arxiv.org/abs/2610.00470v1) · No Shortcuts to Infinity: Weil-Petersson Distance in Calabi-Yau Complex Structure Moduli Space
+- [2605.26212v1](https://arxiv.org/abs/2605.26212v1) · EFTs with Symmetric Moduli Spaces: the Landscape and the Swampland

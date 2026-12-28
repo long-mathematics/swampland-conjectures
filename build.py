@@ -112,6 +112,8 @@ for area,k in zip(sections,counts):
             desc+=' [Proof](papers/orbit-population.pdf) · [Audit and checks](research/d15/README.md)'
         if ident=='D06':
             desc+=' [Derivation](papers/dense-directions.pdf) · [Audit and checks](research/d06/README.md)'
+        if ident=='D07':
+            desc+=' [Proof](papers/tower-alignment.pdf) · [Audit and checks](research/d07/README.md)'
         if ident=='D05':
             desc+=' [Proof](papers/tower-scalar.pdf) · [Audit and checks](research/d05/README.md)'
         if ident=='A03':

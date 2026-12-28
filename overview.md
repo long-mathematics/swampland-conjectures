@@ -160,6 +160,14 @@ Hypermultiplet directions and quantum BPS indices are not covered. The statement
 
 If geodesics are reflected at finite-distance boundaries, no failure is shown for the full moduli space. For the first examples that question is equivalent to the one for the hypermultiplet space. External review is pending in [issue #47](https://github.com/long-mathematics/swampland-conjectures/issues/47).
 
+### Towers along geodesics
+
+**D07 · Disproved here (draft).** [PDF](papers/tower-alignment.pdf) · [TeX](papers/tower-alignment.tex) · [Audit](research/d07/README.md) · [Checks](research/d07/verify_d07.py) · [Catalog entry D07](#d07)
+
+[Etheredge](https://arxiv.org/abs/2308.01331v1) conjectures, for maximal supergravity and possibly beyond, that along every geodesic going to infinite distance one fixed tower becomes light with a rate of at least $1/\sqrt{d-2}$ at every point. This is false in every maximal supergravity with $4\le d\le9$. The string coupling, or the volume of a torus, can go to infinity while the shape of the torus runs around a closed geodesic. The geodesic then escapes, but its length grows faster than the distance, and no fixed charge keeps the required rate. In nine dimensions the note determines all geodesics with an aligned BPS tower. At every point a fraction $7\sqrt2/16\approx62\%$ of all directions has none. For geodesics that are eventually shortest paths the conjecture is true in these theories, with a constant rate along the whole geodesic. The distance conjecture itself is not affected.
+
+For neutral states the counterexamples use the standard spectrum at weak coupling and large volume. Theories with eight supercharges are not treated. External review is pending in [issue #61](https://github.com/long-mathematics/swampland-conjectures/issues/61).
+
 ### Finitely many charges for all limits
 
 **D16 · Proved here (submitted).** [PDF](papers/finite-towers.pdf) · [TeX](papers/finite-towers.tex) · [Audit](research/d16/README.md) · [Checks](research/d16/verify_d16.py) · [Catalog entry D16](#d16)
