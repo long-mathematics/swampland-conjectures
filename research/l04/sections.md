@@ -2,6 +2,8 @@
 
 **L04, conditional result.** In the charge model below the exact maximum is **$T=193$**. This recovers a known number for an explicit system of local rules. The upper proof does not import any bound on tree size, the SCFT or LST lists, or any lens-space linear program. It uses the gravitational inequality, positive null decompositions, a short table of allowed incidences and an attachment hypothesis. The result and code need independent review.
 
+The [mixed-attachment extension](attachments.md) removes the restriction to multiplicity-one sites and treats clusters split between sectors.
+
 [Kim–Vafa–Xu, §4.1](https://arxiv.org/abs/2411.19155v3) give 193 in a broader physical program and describe the maximizing spectrum. [Hamada–Jeon–Kim, §3 and Appendix B](https://arxiv.org/abs/2607.05496v1) discuss gluing, including external generators beyond the section case. We do **not** deduce that every physical theory obeys the specific local model here. The [weaker decomposition test](probe.md) covers more general attachments with a much larger conditional cap.
 
 ## Model and statement

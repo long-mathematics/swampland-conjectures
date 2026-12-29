@@ -27,6 +27,8 @@ A [mixed-spectrum bound](research/l04/probe.md) adds positive integral decomposi
 
 The [local section model](research/l04/sections.md) has maximum T=193. A finite recurrence handles supports of arbitrary size, including a final lattice check on the distance between external sections. The [equality check](research/l04/sharp193.py) reconstructs the known spectrum with 12 neutral hypermultiplets at the level of its lattice and anomaly counts.
 
+The [mixed-attachment proof](research/l04/attachments.md) keeps 193 sharp for the specified cluster and current rules even with arbitrary-multiplicity sites, split clusters and the extra frozen configurations. The unspecialized vertical inequality is sharp at 1237/45 anomaly units per independent direction. An optional check verifies the vertical inputs on all 12,762 published supports.
+
 In the separate [ruled-surface problem](research/l04/README.md) with exact order ten on all selected E8 curves, the sharp maximum is two blocks. A [Weierstrass equation](research/l04/example.md) attains T=22 with the stated marked intersection data. Its vertical graph is already catalogued by Hamada, Jeon and Kim.
 
 ### Dwork sextic exceptional fibres and attractor projectors
