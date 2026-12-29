@@ -370,6 +370,14 @@ For any fixed polarized integral variation of even weight, the draft bounds the 
 
 When all exact-square pair counts are finite, their upper growth exponent is $\max(0,R/2-1)$, where $R$ is the largest Hodge lattice rank at those isolated points. The same exponent holds for indivisible classes. At rank at least five the draft gives a local-density formula with a power-saving error. The weaker maximality convention requires a separate level hypothesis.
 
+### Arithmeticity and special coordinates at attractors
+
+**F15 and F16 · Conditional classification for Calabi–Yau threefolds.** [Proof](research/f16/README.md) · [Comparison and audit](research/f16/comparison.md) · [Lean check of the field argument](research/f16/Derivations.lean)
+
+A single rational charge in the extreme plane forces the Hodge group on the simple top summand to be symplectic if the charge rank is one. This step uses only Hodge theory. Under the stated comparison input every ratio of rational periods in rank one is rational or transcendental. The [field table](research/f16/README.md) determines how many projected ratios are algebraically independent. It handles the full column as well as a chosen half-basis.
+
+In rank two a projection of rank one gives rational ratios. A projection of rank two gives an imaginary quadratic field at CM points and a transcendental slope otherwise, under comparison. Under the inputs of the [arithmeticity theorem](https://hexagonmath.org/2612.11170v1) the polarized pair has a number-field model precisely in rank two. These conditional deductions still await independent review.
+
 ### Rank-two attractors
 
 **Counting Rank-Two Attractors: A Subpolynomial Bound by Charge Discriminant**
@@ -529,9 +537,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 55 |
+| Unsolved | 54 |
 | Debated | 36 |
-| Partial | 44 |
+| Partial | 45 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -698,8 +706,8 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="f12"></a>F12 | [BPS black-hole cone](https://arxiv.org/abs/2108.08309v1) | **Proved here (draft)** | 9/10/6 | For a fixed BPS orientation in the two-derivative spherical single-centre ansatz, the flow from every vacuum has a regular positive-area horizon with the scalar interior throughout and at the horizon exactly for interior charges of the dual effective cone. The geometric theorem uses Lehmann and Xiao. [Proof](papers/black-hole-cone.pdf) · [Audit and checks](research/f12/README.md) |
 | <a name="f13"></a>F13 | [Holomorphic curve towers](https://arxiv.org/abs/2108.08309v1) | **Partial** | 9/10/7 | Does every nonzero integral charge in the dual effective cone have a multiple represented by a holomorphic curve? For interior charges q, every positive multiple of some Nq has a smooth connected representative on the original threefold. *[Positive-volume walls](research/f13/wall.md) admit smooth towers. [All rays](research/f13/boundary.md) admit maps from smooth curves under the movable covering assumption. Connected reduced curves can fail.* [Proof](papers/curve-towers.pdf) · [Audit and checks](research/f13/README.md) |
 | <a name="f14"></a>F14 | [Finite-index curve support](https://arxiv.org/abs/2108.08309v1) | **Partial** | 9/10/6 | Can one finite index work on the entire dual cone? A common index gives smooth connected representatives on any closed cone of interior directions. For Mori dream spaces it gives effective cycles with connected support on the whole cone. *[One index on the closed cone](research/f13/boundary.md) follows for connected effective cycles assuming Li’s two covering assertions. Independent audit pending. [Proof](papers/curve-towers.pdf)* |
-| <a name="f15"></a>F15 | [Moore attractor arithmeticity](https://arxiv.org/abs/2009.12650v2) | **Partial** | 9/10/5 | Which Calabi–Yau attractors admit a number-field model? Shimura cases and conditional higher-dimensional counterexamples constrain a blanket claim. *Some Shimura cases give CM points. The cited negative result assumes Zilber–Pink.* |
-| <a name="f16"></a>F16 | [Special coordinates at attractors](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Unsolved** | 9/10/6 | When do normalized period coordinates at an attractor have algebraic values? |
+| <a name="f15"></a>F15 | [Moore attractor arithmeticity](https://arxiv.org/abs/2009.12650v2) | **Partial** | 9/10/5 | Which Calabi–Yau attractors admit a number-field model? Shimura cases and conditional higher-dimensional counterexamples constrain a blanket claim. *Under comparison theorems, a polarized Calabi–Yau threefold attractor has a number-field model exactly in rank two. Other charge conditions in higher dimension have different scope.* |
+| <a name="f16"></a>F16 | [Special coordinates at attractors](https://hexagonmath.org/2612.01933v2) | **Partial** | 9/10/6 | When do normalized period coordinates at an attractor have algebraic values? *The rank-one symmetry lemma is unconditional. The classification of projected period fields uses joint comparison on the threefold and its conjugate.* |
 | <a name="f17"></a>F17 | [Rank-two attractor counting and finiteness](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) | **Partial** | 9/10/6 | When are rank-two points finite outside special subfamilies without fixing the charge discriminant? Our draft counts them: O(X^ε) points of discriminant at most X at level three outside special subvarieties, in particular on every one-parameter family with full symplectic monodromy. *Our draft proves the subpolynomial count unconditionally. The symmetric cube over Y(3) shows the level hypothesis is needed. Finiteness remains conditional.* [Counting theorem](papers/rank-two-attractors.pdf) |
 | <a name="f18"></a>F18 | [Integral charge descent](https://hexagonmath.org/2612.04513v1) | **Partial** | 8/10/7 | Which attractor charge lattices or discriminants survive Galois conjugation of a model? Our draft shows that the charge discriminant and the whole integral charge lattice survive whenever the charge-plane projector is absolute Hodge. Only the Hodge metric can move, through an ideal class at CM points. Our cube-law note proves that conjugation over K moves that class by the inverse cube of the Artin class, under an extra abelian-type hypothesis (AT); the Proposition 4 hypotheses alone do not suffice for the argument. *Our draft proves descent of the discriminant and of the integral lattice. It is unconditional for products of singular K3 surfaces with CM elliptic curves and their free quotients, and assumes the absolute Hodge property of the charge plane in general. A conditional follow-up derives this property and (AT) from degree-three comparison inputs.* [Descent theorem](papers/charge-descent.pdf) |
 | <a name="f19"></a>F19 | [Connectivity of flux sectors](https://arxiv.org/abs/2612.22035v1) | **Unsolved** | 8/9/5 | When can distinct quantized vacua be joined through open-string field space or controlled topology change? |
