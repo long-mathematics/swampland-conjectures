@@ -168,3 +168,6 @@
 - [2605.26212v1](https://arxiv.org/abs/2605.26212v1) · EFTs with Symmetric Moduli Spaces: the Landscape and the Swampland
 - [hx:2612.04513v1](https://hexagonmath.org/2612.04513v1) · S. Barez, Mixed Mumford–Tate comparison at every prime from affine monodromy over ℚ
 - [hx:2612.01812v3](https://hexagonmath.org/2612.01812v3) · D. Goel, Deligne’s Absolute Hodge Conjecture Holds for All Smooth Projective Complex Varieties
+- [hx:2612.01933v2](https://hexagonmath.org/2612.01933v2) · C. D. Long, Arithmeticity and transcendence of Calabi–Yau threefold attractors
+- [hx:2612.01663v1](https://hexagonmath.org/2612.01663v1) · C. D. Long and A.-A. Le Blanc, A relative Grothendieck–André period theorem for arbitrary mixed Nori motives
+- [hx:2612.11170v1](https://hexagonmath.org/2612.11170v1) · C. D. Long, Arithmeticity of Calabi–Yau attractors and Moore’s weak conjecture

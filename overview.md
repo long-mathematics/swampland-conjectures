@@ -370,6 +370,14 @@ For any fixed polarized integral variation of even weight, the draft bounds the 
 
 When all exact-square pair counts are finite, their upper growth exponent is $\max(0,R/2-1)$, where $R$ is the largest Hodge lattice rank at those isolated points. The same exponent holds for indivisible classes. At rank at least five the draft gives a local-density formula with a power-saving error. The weaker maximality convention requires a separate level hypothesis.
 
+### Arithmeticity and special coordinates at attractors
+
+**F15 and F16 · Conditional classification for Calabi–Yau threefolds.** [Proof](research/f16/README.md) · [Comparison and audit](research/f16/comparison.md) · [Lean check of the field argument](research/f16/Derivations.lean)
+
+A single rational charge in the extreme plane forces the Hodge group on the simple top summand to be symplectic if the charge rank is one. This step uses only Hodge theory. Under the stated comparison input every ratio of rational periods in rank one is rational or transcendental. The [field table](research/f16/README.md) determines how many projected ratios are algebraically independent. It handles the full column as well as a chosen half-basis.
+
+In rank two a projection of rank one gives rational ratios. A projection of rank two gives an imaginary quadratic field at CM points and a transcendental slope otherwise, under comparison. Under the inputs of the [arithmeticity theorem](https://hexagonmath.org/2612.11170v1) the polarized pair has a number-field model precisely in rank two. These conditional deductions still await independent review.
+
 ### Rank-two attractors
 
 **Counting Rank-Two Attractors: A Subpolynomial Bound by Charge Discriminant**

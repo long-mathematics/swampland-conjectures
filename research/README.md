@@ -46,6 +46,12 @@ In the full primitive integral fourth cohomology of $E_x^3\times E_y$, the proje
 
 The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projection separate. The [BGST theorem](https://arxiv.org/abs/2112.06995) on o-minimal definability stands. The local obstruction uses earlier functional transcendence theorems. The marked closure result uses standard Nash and fixed-part arguments. No general conclusion on sharp complexity (F21) follows.
 
+### F15 and F16 · Projected periods at attractors
+
+[Group calculation and period fields](f16/README.md) · [Comparison hypotheses](f16/comparison.md) · [Lean check](f16/Derivations.lean)
+
+A rank-one charge forces a full symplectic Hodge group on the simple top summand. Under the stated comparison theorem the rational rank of the projected rows determines the number of independent ratios in rank one. Imaginary quadratic values require a CM plane in rank two.
+
 ### F07 · A non-isolated flux at the charge budget
 
 [Paper](../papers/fermat-curve.pdf) · [TeX](../papers/fermat-curve.tex) · [Audit and prior work](referee-f07.md)
