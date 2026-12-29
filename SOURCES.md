@@ -201,3 +201,6 @@
 - [2407.16756v2](https://arxiv.org/abs/2407.16756v2) · Fully stabilized Minkowski vacua in the 2⁶ Landau-Ginzburg model
 - [2606.28511v1](https://arxiv.org/abs/2606.28511v1) · Orientifolds of Gepner models without Kähler moduli
 - [2204.05327v3](https://arxiv.org/abs/2204.05327v3) · Exploring the landscape of (anti-) de Sitter and Minkowski solutions: group manifolds, stability and scale separation
+- [2504.16984v5](https://arxiv.org/abs/2504.16984v5) · EFT strings and dualities in 4d N = 1
+- [2607.21700v1](https://arxiv.org/abs/2607.21700v1) · EFT (String) Tower Building
+- [2607.22519v1](https://arxiv.org/abs/2607.22519v1) · Integral Scaling for EFT Strings from the Bottom-Up

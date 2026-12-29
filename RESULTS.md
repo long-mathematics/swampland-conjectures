@@ -287,6 +287,10 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 **W03 · 29 December research draft.** [Quantized convex hull condition](research/w03/README.md) and [exact two-charge cutoff](research/w03/plane.md). In a two-torus momentum sector any mass cutoff can be checked on at most six short charge lines. [Rectangular truncations](research/w03/box.md) admit a sharpness criterion in all ranks. The distinction between real and quantized boundary directions was already made by [Heidenreich, Reece and Rudelius](https://arxiv.org/pdf/1906.02206v2#page=6). The physical condition remains open in general.
 
+### Integral scaling with competing monomials
+
+**D13 · Conditional theorem, independent review pending.** The [leading weight](research/d13/README.md) is one, two or three exactly through degree seven under the stated rational homogeneity, frame and constituent grid assumptions. [Lean](research/d13/Frames.lean) checks the finite implication. There are [51 arithmetic supports](research/d13/models.py), and [one-ray lattice data](research/d13/one_ray.py) can give weight 13/5. Five of 66 elementary candidates violate the [all-site extension](research/d13/lattice.md) on unrestricted grids. The physical conjecture remains open.
+
 ### Tower fans and torus sections
 
 **E07 · 29 December research draft.** The [complete fixed fan classification](research/e07/classification.md) gives 826 marked geometries. Three arithmetic tests characterize the 115 [good torus sections](research/e07/section-theorem.md) in dimensions three through nine and select the two ten-dimensional string segments. The classification includes two [polygon counts](research/e07/polygons.md), [87 certified spheres](research/e07/complete3.md) and [exact coordinate checks](research/e07/develop.py) for the exceptional higher ranks. General physical necessity of the arithmetic tests remains open.
@@ -601,9 +605,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 50 |
+| Unsolved | 49 |
 | Debated | 36 |
-| Partial | 49 |
+| Partial | 50 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -720,7 +724,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d10"></a>D10 | [Generalized distance in configuration space](https://arxiv.org/abs/2212.06169v2) | **Debated** | 8/7/4 | Metric and flux deformations may support a distance principle beyond ordinary scalar moduli. |
 | <a name="d11"></a>D11 | [Emergent string conjecture](https://arxiv.org/abs/2309.10024v2) | **Partial** | 10/9/5 | An infinite-distance limit is decompactification or a limit with a weakly coupled asymptotically tensionless critical string in a suitable dual frame. *The Kähler limits studied include M-theory and type IIA on Calabi–Yau threefolds.* |
 | <a name="d12"></a>D12 | [Distant axionic string](https://arxiv.org/abs/2210.10797v2) | **Unsolved** | 9/9/6 | Every suitable 4D minimal supersymmetric infinite-distance end can be reached by an effective axionic string flow. |
-| <a name="d13"></a>D13 | [Integral weight](https://arxiv.org/abs/2210.10797v2) | **Unsolved** | 8/9/7 | Along those flows the leading tower mass squared scales as an integral power of tension. The stronger version restricts weights to 1, 2 or 3. |
+| <a name="d13"></a>D13 | [Integral weight](https://arxiv.org/abs/2104.05726v3) | **Partial** | 8/9/7 | Along those flows the leading tower mass squared scales as an integral power of tension. The stronger version restricts weights to 1, 2 or 3. *The [sector theorem](research/d13/README.md) proves leading weights one to three through degree seven for rational homogeneous potentials with constituent lattice conditions. A [stronger all-site proposal](research/d13/lattice.md) fails on the full grids. General applicability and independent review are open.* |
 | <a name="d14"></a>D14 | [Moduli-space Laplacian spectrum](https://arxiv.org/abs/2607.20603v1) | **Unsolved** | 8/9/6 | Leading light tower masses are proposed asymptotic Laplacian eigenfunctions with quantized eigenvalues. |
 | <a name="d15"></a>D15 | [Stable monodromy towers](https://arxiv.org/abs/1811.02571v3) | **Disproved here (draft)** | 9/10/7 | Do infinite light charge orbits in Calabi–Yau degenerations yield infinitely many populated stable one-particle states? For BPS states not in general. On every threefold with h¹¹ ≥ 2 some infinite light D2–D0 orbits carry no BPS state at large volume, and for K3 × E some carry none at any point. The orbit whose curve class is a multiple of L² for the ample class L of the limit is populated by stable sheaves at every step. [Proof](papers/orbit-population.pdf) · [Audit and checks](research/d15/README.md) |
 | <a name="d16"></a>D16 | [Multi-parameter distance limits](https://arxiv.org/abs/2206.00697v1) | **Proved here (draft)** | 9/10/7 | Can a finite list of towers cover all allowed paths and faces with uniform asymptotic estimates? Yes at the level of charges, for the complex structure moduli of Calabi–Yau varieties. Finitely many integral charges have central charge at most C·exp(−Δ/√2) at every point, with sharp exponent for threefold Hodge norms. Sector lists contain all shortest vectors on bounded angular branches. [Proof](papers/finite-towers.pdf) · [Audit and checks](research/d16/README.md) |

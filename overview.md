@@ -287,6 +287,10 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 **W03 · 29 December research draft.** [Quantized convex hull condition](research/w03/README.md) and [exact two-charge cutoff](research/w03/plane.md). In a two-torus momentum sector any mass cutoff can be checked on at most six short charge lines. [Rectangular truncations](research/w03/box.md) admit a sharpness criterion in all ranks. The distinction between real and quantized boundary directions was already made by [Heidenreich, Reece and Rudelius](https://arxiv.org/pdf/1906.02206v2#page=6). The physical condition remains open in general.
 
+### Integral scaling with competing monomials
+
+**D13 · Conditional theorem, independent review pending.** The [leading weight](research/d13/README.md) is one, two or three exactly through degree seven under the stated rational homogeneity, frame and constituent grid assumptions. [Lean](research/d13/Frames.lean) checks the finite implication. There are [51 arithmetic supports](research/d13/models.py), and [one-ray lattice data](research/d13/one_ray.py) can give weight 13/5. Five of 66 elementary candidates violate the [all-site extension](research/d13/lattice.md) on unrestricted grids. The physical conjecture remains open.
+
 ### Tower fans and torus sections
 
 **E07 · 29 December research draft.** The [complete fixed fan classification](research/e07/classification.md) gives 826 marked geometries. Three arithmetic tests characterize the 115 [good torus sections](research/e07/section-theorem.md) in dimensions three through nine and select the two ten-dimensional string segments. The classification includes two [polygon counts](research/e07/polygons.md), [87 certified spheres](research/e07/complete3.md) and [exact coordinate checks](research/e07/develop.py) for the exceptional higher ranks. General physical necessity of the arithmetic tests remains open.

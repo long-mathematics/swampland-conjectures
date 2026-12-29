@@ -74,6 +74,7 @@ totals.append(f'| **Total** | **{len(rows)}** |')
 register=[' · '.join(f'[{a}](#area-{k.lower()})' for a,k in zip(sections,counts)),
     '', 'The three scores in each row give **importance / research fit / approachability**, each out of 10. A 10 for importance means a breakthrough. Approachability rates a first check. Click a title for its source, or see the [full catalog](CATALOG.md) for all references.']
 primary={
+    'D13':'2104.05726v3',
     'S01':'1810.05338v2', 'S04':'1810.05338v2', 'W06':'2201.08380v2',
     'F01':'2112.06995v3', 'F10':'2010.09769v2', 'F12':'2108.08309v1', 'F13':'2108.08309v1', 'F15':'2009.12650v2',
     'G05':'2412.03640v3', 'G09':'2405.11611v3', 'G10':'2405.11611v3', 'G18':'2210.10057v2', 'A01':'1906.05225v2', 'C03':'1810.05506v2',
