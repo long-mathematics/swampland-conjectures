@@ -17,9 +17,9 @@ Minkowski equations $W=\partial W=0$.
 The statement takes the model equations of
 [Becker et al., v2](https://arxiv.org/pdf/2407.16758v2#page=12) and
 [Rajaguru, Sengupta and Wrase, v2](https://arxiv.org/pdf/2407.16756v2#page=14)
-as inputs. These charges are properties of a period lattice. Filling
-the remaining charge 17 at $Q=23$ solely by mobile brane-image pairs of
-charge two is impossible. The results do not establish a brane completion,
+as inputs. These charges are properties of a period lattice. The [cutoff comparison](budgets.md) excludes the charge-23 orbit for
+a budget of 20. Its residual charge of five or seventeen for budgets
+28 and 40 cannot be filled solely by brane-image pairs of charge two. The results do not establish a brane completion,
 fix open-sector fields or settle generic and asymptotic tadpole bounds.
 
 ## Verification and scope

@@ -1,0 +1,1199 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\N}{\mathbb N}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\two}{\mathbf 2}
+\newcommand{\A}{\mathcal A}
+\newcommand{\D}{\mathcal D}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\repo}{\href{https://github.com/long-mathematics/swampland-conjectures/tree/72d311ec2bd208ae715eb434facc87d91c696fd1/research/f06}{companion archive}}
+\title{Sharp charge thresholds for mass and isolation\\in the quartic Fermat flux lattice}
+\author{Christopher D. Long}
+\date{29 December 2026}
+\hypersetup{pdftitle={Sharp charge thresholds for mass and isolation in the quartic Fermat flux lattice},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the $2^6$ Landau--Ginzburg period lattice at the Fermat point
+with axiodilaton $\tau=\ii$, we determine the least covering-space
+flux charge giving a nonsingular closed-sector Hessian and the least
+giving an isolated critical germ. The answers are 24 and 23.
+At the latter charge there is a single isolated orbit under the
+stated monomial symmetries. Its local algebra has length six.
+The largest Hessian rank per unit charge is $45/11$. Two orbits
+attain it, each with a smooth critical curve. The same sharp ratio
+holds for local codimension at even charge. With a cutoff of 20 the
+maximum Hessian rank is 74 and the critical germ always has dimension
+at least ten. The proofs combine a finite lattice enumeration,
+exact rank certificates and analytic families for the full Taylor
+series. The charge cutoffs are compared with the lattice and closed
+equations held fixed.
+\end{abstract}
+
+\section{Mass, isolation and charge}
+
+At a supersymmetric Minkowski point a nonsingular holomorphic Hessian
+suffices for local isolation. A singular one leaves a question about
+the higher derivatives. We ask how much flux charge is required for
+each outcome in a fixed lattice, allowing all supports. We also ask how
+many directions can be fixed per unit of charge, with a separate count
+for quadratic mass and local codimension.
+
+The motivation comes from the tadpole problem of Bena, Bl{\aa}b\"ack,
+Gra\~na and L\"ust~\cite{bena}. Becker et al.~\cite{becker} studied
+the $2^6$ model at its Fermat point. Their four-term example has
+68 massive fields at charge 20, and the lowest charge of a full-rank
+example in their data was 39. Rajaguru, Sengupta and Wrase~\cite{rsw}
+analyzed stabilization beyond the Hessian in this model, including
+isolated examples with several quadratic zero modes.
+We use the period and charge rules of~\cite{becker} and the
+all-orders superpotential of~\cite{rsw}. These are physical inputs.
+
+The variables are the 90 marginal deformations and the axiodilaton.
+For a nonzero quantized flux of type $(2,1)$ at the specified point,
+let $Q$ denote its covering-space charge, $r$ the complex Hessian rank
+and $d$ the dimension of the complex analytic germ cut out by the
+superpotential and its first derivatives. Write $c=91-d$.
+Thus $r\le c\le91$. A germ of dimension zero may be nonreduced.
+
+\begin{thm}\label{thm:main}
+For the lattice and equations in Section~\ref{sec:equations}, with
+$\tau=\ii$ and the monomial group in \eqref{eq:group}, the following
+statements hold.
+\begin{enumerate}
+\item The least positive charge is 9. The least charge for $r=91$ is
+24, and every integer from 24 to 40 occurs with $r=91$.
+\item The maximum of $r/Q$ is $45/11$. Exactly two orbits attain it,
+with $Q=22$, $r=90$ and supports of sizes 11 and 17. Both local
+algebras are isomorphic to $\C\{t\}$.
+\item The least charge for isolation is 23. Exactly one orbit at
+charge 23 is isolated. It has $r=90$, a reduced one-variable
+potential of order seven and local algebra $\C\{t\}/(t^6)$.
+At even charge the least charge for isolation is 24.
+\item For even $Q$ the maximum of $c/Q$ is $45/11$. For arbitrary
+$Q$ the maximum lies in $[45/11,30/7]$. Only five orbits, all
+at charge 21, can exceed the lower endpoint.
+\item For $Q\le20$ the maximum of $r$ is 74, the maximum of $r/Q$
+is $37/10$, and both are attained by the same single orbit.
+Throughout this range $d\ge10$, with $d\ge11$ at the maximizer.
+\end{enumerate}
+\end{thm}
+
+The proof is computer-assisted. Section~\ref{sec:search} gives a
+complete enumeration through charge 23. Section~\ref{sec:local}
+determines the three rank-90 germs in that range.
+Sections~\ref{sec:families}--\ref{sec:square} give positive-dimensional
+families for every other orbit. Sections~\ref{sec:dimensions}
+and~\ref{sec:forms} give quantitative dimension bounds.
+Section~\ref{sec:proof} combines the counts and describes reproduction.
+
+\subsection{Interpreting the cutoff}
+
+Let $B$ be the absolute value of the O-plane charge, so that
+$Q+N_{\rm D3}=B$ in covering-space units. Becker et al.~\cite[Appendix A]{becker}
+distinguish the value 20 on the quotient from 40 on the cover.
+Morros, Walcher and You~\cite[Tables 7--8 and Section 5.2]{mwy}
+give two geometric interpretations. In the $2^6\times0^3$ presentation
+with dressed parity $\widetilde\sigma_0$, corresponding to the mirror
+of $T^6/(\Z_4\times\Z_4)$, they obtain 20 \emph{on the cover}.
+For $2^6\times0$ with undressed $\sigma_0$ and the mirror of
+$(T^2\times K3)/\Z_4$, they obtain 28. Both have 90 complex-structure
+modes. The change from 40 to 20 persists after matching conventions.
+
+If the same integral lattice and closed equations apply, the cutoff
+20 therefore precludes isolation even at higher order. With either
+28 or 40 there is a full-rank witness at saturation. If the only
+additional sources allowed are brane-image pairs of total charge two,
+the odd charge 23 leaves an odd deficit for each larger budget.
+The integer lattice calculation alone cannot decide which parity
+dressing, point-brane class or completion applies. In particular the
+charge-36 cubic-sextic construction of De Luca and Rajaguru~\cite{dlr}
+uses a different model. We draw no conclusion about its spectrum,
+about open fields, or about a generic large-dimensional bound.
+
+\section{The period lattice and the analytic germ}\label{sec:equations}
+
+\subsection{Integral coordinates}
+
+Use six variables and put
+\[
+ \A=\{\alpha\in\{0,1,2\}^6:|\alpha|=4\},\qquad
+ \ell=\one+\alpha,\qquad d_\alpha=\tfrac12\#\{j:\alpha_j=1\}.
+\]
+Here $|\alpha|$ is the sum of the entries. Order $\A$ by $d_\alpha$
+and then lexicographically. Its three blocks have sizes 15, 60 and 15.
+Set $\lambda=1+\ii$, $\zeta=\exp(\pi\ii/4)$. In the notation of
+\cite[(3.19), (3.21)]{becker} write
+\begin{equation}\label{eq:change}
+ P_\ell=\prod_j(1-\ii^{\ell_j})=-\ii\,2^{3+d_\alpha},\qquad
+ b_\alpha=P_\ell A_\ell,\qquad u_\alpha=\lambda^{6-d_\alpha}b_\alpha .
+\end{equation}
+The charge is $\sum_\alpha 2^{6-d_\alpha}|b_\alpha|^2$.
+Quantization means that $\sum_\alpha b_\alpha x^\alpha$ is Gaussian
+integral on the grid of fourth roots of unity. The shift by $\one$
+only multiplies a value by a unit.
+
+To see the equivalence with the basis-cycle test, let
+$E_{n\ell}=\ii^{n\cdot\ell}$ for all 182 labels in $\{1,2,3\}^6$
+with sum congruent to two modulo four. Fourier expansion of the
+single-factor cyclic differences in \cite[Appendix B]{becker}
+and summation over the common alternating shift give
+$I=4^{-5}E\operatorname{diag}(P_\ell)\bar E^t$ for the full
+intersection array. Let $J$ index the first 182 ternary words.
+The checker verifies an integral inverse of $I_{JJ}$ by integer
+multiplication. Thus $E_J$ is invertible and
+$E_n=I_{nJ}I_{JJ}^{-1}E_J$. Every grid row is an integral combination
+of the basis rows.
+
+\begin{lem}\label{lem:integral}
+The lattice consists precisely of the $u\in\Z[\ii]^{90}$ satisfying
+\begin{equation}\label{eq:grid}
+ \sum_{\alpha\in\A}\ii^{n\cdot\alpha}\lambda^{d_\alpha}u_\alpha
+   \equiv0\pmod{8},\qquad n\in\{0,1,2,3\}^5\times\{0\}.
+\end{equation}
+In these coordinates $Q=\sum_\alpha |u_\alpha|^2$.
+\end{lem}
+\begin{proof}
+The polynomials
+\[
+ N_0=1,\qquad N_1=(x-1)/\lambda,\qquad
+ N_2=(x-1)(x-\ii)/\lambda^3
+\]
+take Gaussian integral values on the grid. Their evaluation on
+$1,\ii,-1$ is triangular with units on the diagonal.
+Hence the coefficients in the product Newton basis are integral.
+Distinct leading monomials show first that terms above degree four
+vanish, then that the degree-four coefficients are the $u_\alpha$.
+Since $\lambda^6=-8\ii$, the grid condition is \eqref{eq:grid}.
+Homogeneity permits the last phase to be fixed. The norm identity
+follows from \eqref{eq:change}.
+\end{proof}
+
+\subsection{Removing the transcendental factors}
+
+Put $a_\alpha=\zeta^{d_\alpha}u_\alpha$, extended by zero outside
+$\A$. For $m=r+4k$, with $0\le r_j\le3$, define two linear
+functionals on polynomials by
+\begin{equation}\label{eq:moments}
+ L_0(x^m)=a_{\two-r}\prod_j\big((1+r_j)/4\big)_{k_j},\qquad
+ L_1(x^m)=\bar a_r\prod_j\big((1+r_j)/4\big)_{k_j},
+\end{equation}
+where $(b)_n$ is the rising factorial. In coordinates $z_\beta$
+indexed by $\A$ and a coordinate $y$ for the axiodilaton, put
+\begin{equation}\label{eq:potential}
+ T=\sum_{\beta\in\A} z_\beta x^\beta,\qquad
+ f=L_0(e^T)+yL_1(e^T),\qquad
+ \mathcal I=(f,\partial_y f,(\partial_{z_\beta}f)_{\beta\in\A}).
+\end{equation}
+Every surviving moment of a monomial of $T^n$ has rising factorial
+product bounded by $n!$, since the initial parameters are at most one
+and $\sum k_j\le n$. This proves convergence near zero. The same
+estimate applies to quartics in all 126 coefficients.
+
+To obtain \eqref{eq:potential} from \cite[(2.38)--(2.42)]{rsw}, the
+two congruences on $1+m_j$ select $4-\ell_j$ and $\ell_j$
+respectively. The Gamma recurrence gives the rising factorials.
+By reflection, the remaining Gamma products are $C_j2^{-d_\alpha/2}$,
+where
+\[
+ C_0=2\pi^2\Gamma(3/4)^2,\qquad C_1=2\pi^2\Gamma(1/4)^2.
+\]
+The first phase product times $A_\ell$ is
+$A_\ell\overline{P_\ell}=-\ii\,2^{d_\alpha/2}a_\alpha/8$.
+The second term uses the conjugate. With $\delta=\tau-\ii$
+divide by the unit $(-\ii C_0/8)(1/2-\ii\delta/4)$ and take
+$y=-\ii\delta C_1/((2-\ii\delta)C_0)$. Its derivative at zero
+is nonzero. Multiplication by a holomorphic unit preserves the
+ideal of a function and its first derivatives.
+
+The function and its first derivatives vanish at zero by degree.
+Its Hessian is the symmetric matrix
+\begin{equation}\label{eq:hessian}
+ H_{\beta\gamma}=a_{\two-\beta-\gamma},\qquad
+ H_{\beta y}=\bar a_\beta,\qquad H_{yy}=0 .
+\end{equation}
+The group used throughout is generated by permutations of the six
+coordinates and by
+\begin{equation}\label{eq:group}
+ u_\alpha\longmapsto \ii^{b+n\cdot\alpha}u_\alpha,\qquad
+ b\in\Z/4,\quad n\in(\Z/4)^6 .
+\end{equation}
+These phases translate the evaluation grid up to a common unit.
+By the residues in \eqref{eq:moments}, the transformation multiplies
+$f$ by $\ii^{b+2\sum n_j}$ and substitutes
+$\ii^{-n\cdot\beta}z_\beta$ and $\ii^{-2b-2\sum n_j}y$.
+The charge, rank and local algebra are therefore constant on each
+orbit. The orbit counts make no assertion about dualities beyond
+this group.
+
+\section{Exhaustion through charge 23}\label{sec:search}
+
+\begin{prop}\label{prop:table}
+Table~\ref{tab:rank} lists all positive charges below 24 and the
+indicated counts. At every integer charge between 24 and 40 inclusive
+there is a nonsingular Hessian.
+\end{prop}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{rrrrrr}
+\toprule
+$Q$ & Orbits & Vectors & Max $r$ & Maximal orbits & Maximal vectors\\
+\midrule
+9  &1&2,880&19&1&2,880\\
+12 &10&118,560&36&2&14,400\\
+15 &8&468,480&36&2&53,760\\
+16 &55&2,622,060&52&12&471,600\\
+17 &22&2,848,320&39&22&2,848,320\\
+18 &38&4,677,120&38&9&1,477,440\\
+19 &99&64,742,400&55&8&1,244,160\\
+20 &1,407&516,149,232&74&1&46,080\\
+21 &752&520,919,040&78&2&552,960\\
+22 &1,747&2,039,316,480&90&2&276,480\\
+23 &7,024&7,110,904,320&90&1&368,640\\
+\bottomrule
+\end{tabular}
+\caption{The last two columns count those attaining the maximum
+rank at that charge. Vectors retain their coordinate labels.}
+\label{tab:rank}
+\end{table}
+
+We give the finite procedure proving Proposition~\ref{prop:table}.
+The \repo~\cite{data} contains the implementation and the output
+distribution by charge and rank. Filters used during generation are
+necessary conditions. The final test on every orbit is \eqref{eq:grid}.
+
+\subsection{The first two binary layers}
+
+In $x^a=\sum_{b\le a}\lambda^{h(a,b)}N_b(x)$ the three rows of $h$
+are $(0),(0,1),(0,2,3)$. For each $\beta\in\{0,1,2\}^6$ of degree
+below four put
+\[
+ e_{\alpha\beta}=\sum_j\big(h(\alpha_j,\alpha_j)-h(\alpha_j,\beta_j)\big)
+ \quad(\alpha\ge\beta),\qquad
+ D_\beta=\max_{\alpha\ge\beta}e_{\alpha\beta}.
+\]
+Let $L_{\beta\alpha}=\lambda^{D_\beta-e_{\alpha\beta}}$
+on this range and zero elsewhere. The Newton coefficients give
+$L_\beta u\equiv0\bmod\lambda^{D_\beta}$.
+
+Write $X=(\Re u+\Im u)\bmod2$, $Y=\Im u\bmod2$. The 78 rows
+above give a binary system on $X$ upon reduction modulo $\lambda$.
+Call the blocks $A,B,C$ in increasing order of $d_\alpha$.
+Eliminating columns in order $B,A,C$ gives rank 50, with 16 kernel
+generators supported in $B$, nine more in $A\cup B$ and fifteen
+more in $B\cup C$. The latter two lists have independent projections
+to $A$ and $C$ respectively. Enumerate the three spans in order of
+the masks $A,C,B$. Keep the least binary mask under the permutations
+fixing earlier masks. This is exhaustive by permutation invariance and
+the unique expansion in the kernel basis. The Hamming weight of $X$
+bounds $Q$ from below. Through weight 23 there are 11,451 classes,
+including zero.
+
+Now $u\equiv X+\lambda Y\bmod2$. Retain the rows indexed by zero,
+the first five unit vectors and all fifteen pairs of distinct unit
+vectors added together. Their $D_\beta$ are $6,4,3$ respectively.
+The next condition is
+\[
+  (\Re L_\beta+\Im L_\beta)Y=\Re(L_\beta X)\pmod2.
+\]
+The other component agrees by the preceding layer. A pair row
+selects the four labels in $B$ with ones in those two positions.
+Adding the incident pair rows to each singleton row leaves the
+labels in $A$ with a two at that singleton. The zero row selects
+all of $A$. This leaves 512 choices on $A$, eight for each
+four-element group in $B$, and all of $C$. The remaining singleton
+test on $A$ is implied since every member has two twos.
+Enumerate this product with the phase normalizations below, discarding
+a partial choice when its minimum possible cost exceeds 23.
+The number of odd real or imaginary slots is
+$o=|X|+2|Y\setminus X|$, identifying masks with sets.
+For $X=0$ also reduce completed $Y_A$ and then $Y_B$ by the
+appropriate permutation stabilizers. All $Y_C$ are retained within
+the budget.
+
+\subsection{Phases, signs and integer lifts}
+
+Select independent binary rows $(1,\alpha\bmod2)$ greedily on $X$.
+Extend on $Y\setminus X$ in a fixed block order. For the $k$ rows
+selected, an odd minor gives surjectivity onto the $k$ independent
+quarter-turns modulo four. At each first-stage position choose the
+unique turn making the real part $1\bmod4$ and the imaginary part
+even. At the added positions make both parts $1\bmod4$.
+These rules work for all lifts. The two sets used to select the
+rows are unchanged by phases. Thus we can fix $Y=0$ on the first
+selected positions before solving for signs. Counting with weight
+$4^k$ restores the choices, since each setting is a translate of the
+normalized slice.
+
+
+Represent every odd slot initially by $+1$ and every even slot by
+zero. Each selected pair row already has both components even.
+Divisibility by $\lambda^3$ requires their sum to be zero modulo
+four. For each singleton and the zero row impose the sum test and
+also vanishing of the real component modulo four. The latter
+combination gives divisibility by $\lambda^4$. This gives 27 even
+quantities whose halves modulo two are the right side of a binary
+system. Changing an odd sign or adding two in an even slot adds
+a column of this system.
+
+Choose each subset of at most $\lfloor(23-o)/4\rfloor$ even slots
+to be two modulo four. On the fifteen pair tests each column meets
+at most one row. An unsatisfied pair row untouched by odd columns
+thus requires its own as yet unchosen even slot. Use this lower
+bound for pruning. For each subset solve the remaining linear system
+for the unforced odd signs and enumerate its kernel.
+
+With $e$ selected even slots the starting cost is $o+4e$. Take
+both signs of each two. Replacing $\pm1$ by $\mp3$ costs eight
+more, and a zero can lift to $\pm4$ for sixteen more.
+At most two odd replacements or one zero replacement fit.
+Larger absolute values already cost at least 25. Check both parts
+of the zero row modulo eight and omit the zero vector.
+
+The enumeration visits 23,918,274 second-layer assignments and
+276,677 normalized solutions modulo four, producing 1,250,710
+nonzero vectors before the final orbit calculation.
+Multiplying the phase weight by the permutation orbit size of
+the masks actually reduced gives 10,262,768,892 labelled vectors.
+
+\subsection{Canonical representatives and rank certification}
+
+Send each support to its least sorted permuted image. For every
+permutation doing this, normalize phases on that image. The available
+phase vectors are generated modulo four by the all-ones row and the
+six exponent rows. Eliminate from left to right. The image at a
+position is all of $\Z/4$, its order-two subgroup, or zero.
+For a unit pivot normalize it to one before clearing the other
+rows. For a pivot of two also keep twice the pivot row as a kernel
+generator after clearing. Normalize the coefficient $x+\ii y$
+to $x>0$, $y\ge0$ in the first case, and to $x>0$ or
+$(x=0,\ y>0)$ in the second. The choice is unique up to the
+subgroup fixing that and all earlier positions. The least resulting
+vector is canonical.
+
+If $h$ permutations carry the support to its minimum and give $m$
+distinct phase-normalized images, the orbit size is
+$(720/h)m\prod_p(4/p)$, over nonzero pivots $p$. Indeed there
+are $720/h$ supports and $m$ phase orbits at each, all of the
+indicated size. For each of 11,163 keys this agrees with the sum
+of the weights from the generating calculation. The checker
+re-evaluates all 1,024 congruences \eqref{eq:grid} on each key.
+
+Each coefficient occurs at most 38 times in \eqref{eq:hessian},
+including both mixed entries. This bound follows by counting the
+pairs $\beta+\gamma=\two-\alpha$ in the three blocks.
+For every embedding of $\Z[\zeta]$ the squared Frobenius norm is
+therefore at most $38Q$. For $Q\le23$ Hadamard's inequality and
+the arithmetic-geometric mean inequality bound each minor of size $h$
+by
+\[
+ (874/h)^{h/2}\le (874/91)^{91/2}<2^{150}.
+\]
+The first bound is increasing in $h$ up to $874/\mathrm e>91$.
+The last inequality is checked after squaring and clearing denominators.
+
+Compute the maximum rank over all four primitive eighth roots in
+each of five different prime fields of order greater than $2^{30}$.
+The program checks primality by trial division and verifies the roots.
+Each larger minor vanishes at all four roots in every field. Thus its
+four integer coordinates in the power basis of $\zeta$ are divisible
+by the product of the primes. If nonzero, division by this product
+would give an algebraic integer with every conjugate of modulus
+less than one, contradicting its nonzero integer norm.
+A nonzero reduced minor gives the complementary lower bound.
+For the seventeen full-rank witnesses above the enumerated range
+one nonsingular reduction suffices.
+
+The check of Table~\ref{tab:rank} also recomputes the original
+periods, charge pairing and ranks of all 62 maximizing representatives
+and the seventeen higher-charge witnesses. It uses integer elimination
+on the $364$-dimensional rational restriction of scalars for the ranks.
+This finishes the proof of Proposition~\ref{prop:table}.
+
+\subsection{Examples in integer coordinates}
+
+For a short specification write $[J]$ for the sum of the coordinate
+vectors with indices in a list $J$, numbered from one in the order
+of Section~\ref{sec:equations}. The following are representatives
+at charges $20,22,23,24$ with ranks $74,90,90,91$ respectively.
+\begin{align*}
+ u_{20}={}&(1+\ii)([16,20,58,60,87]-\ii[23,27,59]+\ii[61,88]),\\
+ u_{22}={}&(1+\ii)([1,2,5,40,45,66,87,88]-[6,71,76]),\\
+ u_{23}={}&[1,20,27]-[6]+\ii([2,5,16,76]-[23])\\
+          &+(1+\ii)([40,58]-[45,66,71])+(1-\ii)([61]-[87]),\\
+ u_{24}={}&[2,5,21,33,40,50,60,83,85]-[8,11,59,80,90]\\
+          &+\ii([3,12,22,38,55,58,66]-[4,7,61]).
+\end{align*}
+The second orbit attaining $90/22$ and all other representatives
+at the maxima appear in \texttt{best.txt} in~\cite{data}.
+
+
+\section{The three corank-one germs}\label{sec:local}
+
+\begin{prop}\label{prop:local}
+At charge 22 the two rank-90 orbits have smooth one-dimensional
+critical germs. The rank-90 orbit at charge 23 is isolated with
+local algebra $\C\{t\}/(t^6)$.
+\end{prop}
+
+\begin{proof}
+For the first two orbits put
+\[
+ p=(0,0,0,2,0,2),\quad b=(0,0,2,0,2,0),\quad
+ h=(2,2,0,0,0,0).
+\]
+Take $T=t(x^p-x^b)$ and $y=0$. The representatives have
+$a_p=a_b\ne0$. For exponents $jp+kb$ only the parities of $j,k$
+matter in the support tests. The potential has no surviving label.
+At equal parities no derivative survives. At parities $(1,0)$
+the $y$ derivative reads label $p$ and the only possible ordinary
+derivative has insertion $x^h$ and reads label $b$. At $(0,1)$
+these labels are exchanged. These assertions are direct finite
+tests on the two supports. Interchanging the two pairs of variables
+preserves all rising factors and fixes $h$. The two terms then
+cancel by their opposite signs. Hence the whole line solves
+\eqref{eq:potential}. The zero set of 90 independent derivatives
+is a smooth curve containing the line, so the germs agree. Every
+remaining equation vanishes identically there.
+
+At charge 23 write $T(t)=\sum_{j=1}^3 t^jP_j$ with
+$z_{(0,0,0,0,2,2)}=4t$ and $y=0$. The coefficients of
+the three quartics are given by \texttt{jet23.txt} in~\cite{data}
+using the unshifted six-digit labels $\ell$ and the four power-basis
+coordinates in $\Z[\zeta]$. This small certificate can alternatively
+be obtained by solving the 90 transverse derivative equations
+successively in degrees one to three. With
+$E_n=n![t^n]\exp T(t)$ compute
+\[
+ E_0=1,\qquad E_n=\sum_{j=1}^{\min(n,3)}
+     \frac{j(n-1)!}{(n-j)!}P_j E_{n-j}.
+\]
+The exact tests, clearing denominators by $4^7$, give
+\begin{align*}
+ L_1(E_n)&=L_0(x^\beta E_n)=0
+     &&(0\le n\le3,\ \beta\in\A),\\
+ L_0(E_n)&=0 &&(0\le n\le6),\\
+ L_0(E_7)&=256\cdot7! .
+\end{align*}
+Thus $\nabla f=O(t^4)$ on the arc and $f=256t^7+O(t^8)$.
+
+The tangent of the arc spans the radical by the rank calculation.
+The hyperplane with first coordinate zero is complementary to the
+radical, so the Hessian restricted to it is nonsingular.
+Fix the first coordinate at $4t$ and solve the other 90 derivative
+equations. By the implicit function theorem the solution differs
+from the arc by $O(t^4)$. Taylor expansion changes the function by
+$O(t^8)$ because of the gradient estimate. The restricted function
+is therefore $\psi(t)=256t^7+O(t^8)$, and the remaining derivative
+equals $\psi'(t)/4$. The ideal $(\psi,\psi')$ is $(t^6)$.
+\end{proof}
+
+\section{Families in the critical set}\label{sec:families}
+
+To prove uniqueness at the least charge we must exclude isolated
+points even when many Hessian directions remain. The principal
+construction produces families by restricting quartics to linear
+subspaces. Its tangent space is conveniently computed before
+choosing the 90 coordinates.
+
+\subsection{All quartic coefficients}
+
+Put $F_0=\sum_{j=0}^5 x_j^4$ and allow $F=F_0-T$ with $T$ any
+homogeneous quartic. Write
+$I_j(F)=L_j(\exp(F_0-F))$ and $R=\C[x_0,\ldots,x_5]/(x_i^3:0\le i<6)$.
+The allowed 90 monomials form the standard basis of $R_4$.
+For either functional $L$, the recurrence in \eqref{eq:moments}
+gives $L(\partial_j h)=4L(x_j^3h)$ on polynomials. In particular,
+for a constant matrix $A$, applying this identity to
+$(Ax)_j\exp(F_0-F)$ and summing gives
+\[
+ L\big(((Ax)\cdot\nabla F)\exp(F_0-F)\big)=\tr(A)I(F).
+\]
+By integration on a path of invertible matrices near the identity,
+with $A=B^{-1}B'$, we get
+\begin{equation}\label{eq:coord}
+ I(F(Bx))=(\det B)^{-1}I(F).
+\end{equation}
+This holds for both moments and, by the chain rule, transports
+vanishing of the quartic derivatives.
+
+The map taking an allowed quartic perturbation and a nearby change
+of coordinates to a general quartic is a local analytic isomorphism.
+Its extra tangent vectors at the origin are the 36 distinct
+$4x_i^3x_j$. Thus any family solving the extended equations projects
+to a family in the marked variables. A lower bound on the rank of
+its derivative modulo cubes is a dimension lower bound by taking
+a complementary parameter slice. When $y=0$ the equations to check
+in extended coordinates are $I_0=I_1=0$ and vanishing of every
+quartic derivative of $I_0$.
+
+\subsection{A divisibility construction}
+
+Choose one or two disjoint pairs $(i,j)$, $i<j$, each with a fourth
+root phase $\ii^k$. Write $\rho=\zeta\ii^k$, $\eta=\rho^{-1}$ on
+each pair. Let $D$ be the subspace cut out by $x_i=\eta x_j$.
+In $u$ coordinates take, on each pair, the three entries
+\begin{equation}\label{eq:paired}
+ (\alpha_i,\alpha_j)=(m,2-m),\quad m=0,1,2,\qquad
+ (1,\ii^k,\ii^{1+2k}).
+\end{equation}
+Multiply the factors when there are two pairs and fix the remaining
+exponents to give total degree four. Call any scalar multiple a
+paired summand. We use arbitrary complex scalars for these decompositions.
+The corresponding scaled amplitudes have ratios $1,\rho,\rho^2$.
+
+\begin{lem}\label{lem:pair}
+For a paired summand every sufficiently small quartic $T$ vanishing
+on $D$ gives a solution at $y=0$ in the extended coordinates.
+\end{lem}
+\begin{proof}
+Fix all unpaired exponents and the total degree in each pair.
+Each pair degree must be $4h+2$ with $h\ge0$. On
+$x_i^m x_j^{4h+2-m}$ either functional has dependence on $m$
+proportional to
+\begin{equation}\label{eq:euler}
+ \eta^m\big((3-m)/4\big)_h .
+\end{equation}
+Indeed write $m=4b+r$. For $0\le r\le2$ the phase in $L_0$ is
+$\rho^{2-r}$ and in $L_1$ it is $\bar\rho^r$, each a constant
+times $\eta^r$. The rising factors are
+$((1+r)/4)_b((3-r)/4)_{h-b}$. Reversing the first $b$ factors
+in \eqref{eq:euler} gives $(-1)^b$, cancelled by $\eta^{4b}$.
+For $r=3$ one has $b<h$ and the expression is zero.
+
+Thus evaluation is restriction to $D$ after application of a
+polynomial of degree $h$ in $x_i\partial_i$ for each pair.
+For $T^n$ in either moment and $x^\beta T^n$ in $L_0$ with
+$|\beta|=4$, the sum of the pair shifts $h$ is at most $n-1$.
+This follows by subtracting the required total residue degree,
+8 for $L_0$ and 4 for $L_1$, and dividing by four.
+A negative bound means the moment vanishes by degree.
+Every component in the selected multidegrees remains in the
+$n$th power of the ideal of $D$ because its generators are
+homogeneous for these degrees. All operators of total order at
+most $n-1$ give zero upon restriction.
+\end{proof}
+
+For each of 10,738 representatives a line in \texttt{pair-sets.txt}
+lists one to four hyperplanes. Hyperplanes are numbered from zero
+in lexicographic order on $(i,j,k)$. The checker tests that the flux
+lies in the span of the associated single-pair summands by Gaussian
+integer elimination. It also tests that the product of the linear
+equations survives in $R$ at $\zeta=192$ modulo 1009, hence in
+characteristic zero. Multiply by a monomial to degree four if
+necessary, keeping one nonzero monomial below the cube bounds.
+This is possible since the total capacity is twelve.
+The resulting quartic vanishes on every listed hyperplane.
+Apply Lemma~\ref{lem:pair} to each summand and use additivity,
+including conjugation in the second functional. By \eqref{eq:coord}
+the resulting curve is nonconstant in the marked variables.
+
+Two further representatives, indices 3668 and 3670 in the
+zero-based enumeration, use nine subspaces each with two pairs.
+Here \texttt{flat.py} supplies a single nonzero standard quartic for
+each representative, checks vanishing on every indicated subspace
+and verifies the required span membership.
+
+
+\subsection{Dimension from symmetry and intersections}\label{sec:system}
+
+Here and below we use the local dimension theorem in two forms.
+Imposing $k$ analytic equations through a point costs at most $k$
+dimensions. Two germs of dimensions $d_1,d_2$ in a smooth germ of
+dimension $m$, both containing its base point, intersect in dimension
+at least $d_1+d_2-m$. The second statement follows from the first
+on their product by imposing the diagonal.
+
+Suppose a finite-order monomial map $g$ on the variables has
+$f(gv)=\ii^w f(v)$ with $w\ne0\bmod4$. Let $d_j$ count eigenvalues
+$\ii^j$ with multiplicity. On the fixed subspace $f$ vanishes and
+only derivatives in the $\ii^w$ eigenspace may be nonzero. Thus
+\begin{equation}\label{eq:fixed}
+ d\ge d_0-d_w .
+\end{equation}
+For example, if $n\cdot\alpha=t\bmod4$ on the support, take
+$z_\beta$ of weight $n\cdot\beta$ and $y$ of weight
+$2\sum n_j-2t$. The potential has weight $w=2\sum n_j-t$.
+Testing $n$ with last coordinate zero gives 173 further
+positive-dimensional orbits after the product and axis tests.
+For an axis $T=t x^\beta$ at $y=0$, it suffices to test
+$n\beta\bmod4$ for $0\le n<4$. Require zero support contributions
+in \eqref{eq:moments} for both moments and for $L_0$ after every
+standard quartic insertion. This accounts for 218 other orbits.
+The opposite-parameter line in Proposition~\ref{prop:local} works
+on seven orbits in total.
+
+For one or two disjoint pairs the corresponding restriction on
+quartics takes the 36 coordinate directions $x_i^3x_j$ onto the
+span of the analogous monomials in five or four variables.
+Thus the image in $R_4$ of its kernel has codimension 45 or 19
+respectively, by counting standard monomials in the remaining
+variables. Lemma~\ref{lem:pair} gives dimensions at least 45 and
+71 at $y=0$. If a flux omits a variable, say $\alpha_0=0$ on
+its support, omit $x_0$ in $T$. This leaves 45 parameters at $y=0$.
+The first moment is zero and only the 15 ordinary derivatives
+with $\beta_0=2$ and the $y$ derivative may survive. The dimension
+is at least 29. For indices 7537 and 7538 adding the two-pair
+summand with hyperplane indices 11 and 23 gives the omitted-variable
+case. Intersect the corresponding germs in dimension 90. This gives
+at least $71+29-90=10$ dimensions for the original flux.
+
+\subsection{Ternary families}
+
+Choose three active variables and allow a preliminary phase change
+$X_j=\rho_j x_j$ by fourth roots of unity. Use weights
+$w_\alpha=\rho^{-\alpha}a_\alpha$, with inactive phases one.
+Indeed after a derivative insertion $x^\beta$ the phase for $L_0$
+is $\rho^{\two-\alpha-\beta}$ and that for $L_1$ without insertion
+is $\rho^\alpha$. The extra factor independent of the support
+label has no effect on vanishing.
+
+Take $T$ supported on the active variables at $y=0$. Write $j$
+for the active degree of a support label $\alpha$. The first moment
+is identically zero since it would need three inactive twos.
+The second needs $j=4$. For an ordinary derivative each inactive
+entry of $\alpha+\beta$ must be two, so the active degree of
+$\beta$ is $2-j$. All the tests below use the finite lists of
+triples and phases in \texttt{flat.py}.
+
+For seven orbits at charge 22 take the symmetric family
+\[
+ T=s\sum_{i<j} X_i^2 X_j^2+
+       tX_1X_2X_3(X_1+X_2+X_3),
+\]
+temporarily numbering the active variables from one.
+The support has no $j=0$. At $j=1,2,4$ the weights sum to
+zero for each fixed inactive part and unordered active triple.
+The second moment and the ordinary derivatives at $j=2$ vanish
+by symmetry. At $j=1$ both active parts are unit vectors.
+The moment depends only on whether these vectors agree.
+The same two analytic functions $A(s,t)$ and $B(s,t)$ apply
+to all inactive parts since no inactive Gamma factor is shifted.
+The zero-sum condition makes each derivative a multiple of $A-B$.
+The terms of degree one are $s$ and $t$ respectively by inspection
+of the two monomial types. Thus $A=B$ gives a smooth curve.
+
+For fourteen other orbits impose only exchange of the first two
+active variables, giving four parameters among the six standard
+ternary quartics. These are the twelve charge-23 indices and the
+two charge-21 indices 3360 and 3909 in the transposition test.
+Only $j=1,2,3$ occur. At $j=1$ the three weights for each inactive
+part are a multiple of $(1,-1,0)$. The analytic matrix taking this
+vector to the three derivatives commutes with exchange. Its action
+on the antisymmetric line is scalar and independent of the inactive
+part, giving at most one equation. At $j=2$ the active insertion
+is constant. Summing the weights within exchange orbits gives
+rows spanning at most one dimension as the inactive part varies.
+This gives at most one more equation, leaving at least two dimensions.
+
+\section{The exceptional quadratic square}\label{sec:square}
+
+One remaining curve uses a varying axiodilaton. For orbit 2100,
+of charge 23 and rank 82, use coordinates $(a,b,c,d,e,f)$ for the
+six polynomial variables in this section. Put
+\[
+ P=\sqrt2\,ab+c^2-d^2+\ii(e^2+f^2),\qquad F=F_0-uP^2,
+ \qquad p=(0,0,0,0,2,2).
+\]
+Here $u$ denotes a scalar curve parameter. Write
+$h_\beta=\bar a_\beta$ for the conjugate flux amplitudes, with $h_p=1$.
+We will certify for $j=0,1$ the identities
+\begin{equation}\label{eq:square}
+ L_j(e^{sP})=0,\qquad
+ L_j(x^\beta e^{sP})=h_\beta L_j(x^p e^{sP})\quad(\beta\in\A).
+\end{equation}
+Keeping even powers and sending $s^{2k}/(2k)!$ to $u^k/k!$ gives the
+same identities with $e^{uP^2}$. The resulting series converge near
+zero by the quartic bound. Set $H_j(u)=L_j(x^p e^{uP^2})$.
+We have $H_1(0)=1$, $H_0(0)=0$, $H_0'(0)=2$.
+Consequently $y(u)=-H_0(u)/H_1(u)$ kills all standard derivatives,
+and both moments vanish. At each small $u$ the standard variations
+and the 36 coordinate variations still span the quartics, by openness.
+The latter derivatives vanish by \eqref{eq:coord}. Projecting back to
+the marked variables gives a nonconstant curve since $y'(0)=-2$.
+
+
+\begin{lem}\label{lem:order}
+Let $U'=B(s)U$ be a system of dimension $m$ with polynomial
+matrix of degree at most two. For a polynomial row $r$ of degree
+at most two, $rU$ is identically zero or has order at zero at
+most $m^2+2m-1$.
+\end{lem}
+\begin{proof}
+Set $r_0=r$ and $r_{j+1}=r_j'+r_jB$. Let $k$ be the length
+of the initial independent sequence over $\C(s)$, assuming a
+nonzero output. Once dependence occurs the span is stable under
+this operation. The exterior product of the first $k$ rows is
+nonzero of degree at most $\sum_{j=0}^{k-1}(2+2j)=k(k+1)$.
+Right multiplication by an analytic fundamental matrix invertible
+at zero preserves the order of that exterior product.
+
+The resulting minors are Wronskians of scalar outputs. As the
+initial condition varies these outputs span $k$ dimensions over
+the constants. A nonzero minor gives the lower bound and row
+dependence gives an order-$k$ scalar equation at an ordinary point
+for the upper bound. Thus all nonzero minors are constant multiples
+of one another. Include an output of order $b$ in a basis of
+outputs. Its Wronskian has order at least $b-k+1$ by expansion
+in that column. Hence $b\le k^2+2k-1\le m^2+2m-1$.
+\end{proof}
+
+For the proof of \eqref{eq:square}, take the 365 standard monomials
+of even total degree and form the column
+$Y_j(s)_m=L_j(x^m e^{sP})$. Both columns solve $Y'=A(s)Y$ with
+$\deg A\le2$. Differentiate by inserting $P$. Whenever $b_i\ge3$,
+integration by parts gives
+\begin{align*}
+ 4L_j(x^b e^{sP})={}&(b_i-3)L_j(x^{b-4e_i} e^{sP})\\
+ &+sL_j(x^{b-4e_i}x_i\partial_i P\, e^{sP}),
+\end{align*}
+omitting the first term when its multiplier vanishes.
+After a square insertion one step suffices. For the insertion $ab$,
+reducing an excessive entry leaves it at zero and can increase the
+other to at most four. A second step suffices. This proves the
+degree bound and gives analytic solutions of the initial value
+problems.
+
+The exact computation in \texttt{curve.py} forms the columns
+$4^{n+2}L_j(x^m P^n)$ for $0\le n\le120$ by the same recurrence.
+It checks \eqref{eq:square} on these columns and verifies that their
+combined span $S$ has dimension ten. A second computation in
+\texttt{expand.py} expands powers of $4P$ by the multinomial formula,
+grouping the five terms on disjoint sets of variables. It agrees
+on all 88,330 entries.
+
+Let $\pi$ be any constant projection onto $S$. Solve
+$U'=\pi A(s)U$ on $S$ with either initial value. Induction gives
+agreement with the corresponding $Y_j$ through degree 120, since
+all those coefficients belong to $S$. It follows that
+$(1-\pi)A(s)U=O(s^{120})$. Each component is an output of the
+kind in Lemma~\ref{lem:order} with $m=10$. Its order would be at
+most 119 if nonzero. Thus the residual is identically zero.
+Uniqueness gives $U=Y_j$, proving \eqref{eq:square} at every order.
+
+\section{Bounding the codimension}\label{sec:dimensions}
+
+For $Q<22$ our target is
+\begin{equation}\label{eq:goal}
+ d\ge91-\lfloor45Q/11\rfloor.
+\end{equation}
+We detail methods for verifying \eqref{eq:goal} and record the
+finite assignments in Section~\ref{sec:proof}. Linear span tests
+are exact over the Gaussian rationals or $\mathbb Q(\zeta)$.
+A lower bound on the rank of a family in $R_4$ may be checked
+by reduction at $\zeta=192$ modulo 1009.
+
+\subsection{Products, intersections and monomial actions}
+
+For a product of $k$ defining linear forms use all multiples by
+monomials of degree $4-k$. Their span in $R_4$ gives the required
+rank test. We also use the omitted-variable and intersection
+arguments of Section~\ref{sec:system}. In particular adding one
+two-pair summand costs at most 19 dimensions at $y=0$.
+
+For a sharper estimate consider the two-pair subspaces indexed
+by $(38,57)$ and $(41,52)$. The respective equations are
+\[
+ x_2=\zeta^{-5}x_3,\quad x_4=\zeta^{-3}x_5
+ \qquad\text{and}\qquad
+ x_2=\zeta^{-3}x_4,\quad x_3=\zeta^{-1}x_5 .
+\]
+They meet in dimension three since both chains give
+$x_2=\zeta^{-6}x_5$. The quartic restrictions agree on the
+intersection, so their combined rank is at most $35+35-15=55$.
+Already the 36 monomials $x_i^3x_j$ have combined rank at least 23
+by direct reduction. Projecting the kernel to $R_4$ gives dimension
+at least $90-55+23=58$. Intersecting with a further single-pair
+family still gives at least 13.
+
+For the more general symmetry certificates let $\sigma$ permute
+the coordinates and let $n,b$ be as in \eqref{eq:group}. Test
+\[
+ u_{\sigma\alpha}=\ii^{b+n\cdot\alpha}u_\alpha,\qquad
+ w=b+2\sum n_j\not\equiv0\pmod4.
+\]
+Send $z_\beta$ to the position $\sigma\beta$ with multiplier
+$\ii^{n\cdot\beta}$ and multiply $y$ by $\ii^{w+b}$.
+The residues give $f(gv)=\ii^w f(v)$, so \eqref{eq:fixed} applies.
+A monomial cycle of length $k$ contributes one eigenvector for
+$\ii^j$ exactly if the sum of its exponents $n\cdot\beta$ is $kj$
+modulo four. Include the $y$ entry. When a two-pair summand is
+first subtracted, impose $y=0$ at cost at most one, then intersect
+with the family for that summand. This gives $d\ge d_0-d_w-1-19$.
+
+
+\subsection{An alternating triple}
+
+On three active variables $(a,b,c)$, possibly after a fourth-root
+phase change, take the six permutations of $(0,1,2)$ with coefficients
+proportional to their signs. Fix the inactive part of degree one.
+The phase convention is as for the ternary families. Both active
+functionals alternate, since complementation also permutes $(0,1,2)$.
+They vanish outside active degrees $3+4k$.
+
+\begin{lem}\label{lem:alternating}
+Every quartic $T$ divisible by $a+b+c$ works at $y=0$ for this
+summand.
+\end{lem}
+\begin{proof}
+Let $e_1,e_2,e_3$ be elementary symmetric polynomials in $a,b,c$.
+Put
+\[
+ D=(b-c)\partial_a+(c-a)\partial_b+(a-b)\partial_c,\qquad
+ \Delta=De_3 .
+\]
+Then $\Delta$ is a Vandermonde up to sign, $De_1=De_2=0$ and $D$
+has zero divergence. The expression
+$a^4+b^4+c^4=e_1^4-4e_1^2e_2+2e_2^2+4e_1e_3$
+gives $DF_0=4e_1\Delta$. For a symmetric polynomial $h$,
+integration by parts gives
+\[
+ 4L(e_1\Delta h)=L(Dh)=L(\Delta\,\partial h/\partial e_3).
+\]
+In degree $3+4k$, take the alternating projection of a multiple of
+$e_1^{k+1}$. The result is $\Delta$ times a symmetric polynomial
+of weight $4k$ still divisible by $e_1^{k+1}$, since $e_1$ is
+coprime to $\Delta$. After extracting this factor the degree in
+$e_3$ is at most $k-1$. Repeated application of the displayed
+identity gives zero. As in Lemma~\ref{lem:pair} the active shift
+$k$ in the relevant powers $T^n$ and insertions is at most $n-1$.
+Each component remains divisible by $e_1^n$.
+\end{proof}
+
+The checks use this factor alone or with one other alternating or
+paired factor. The ranks in $R_4$ are 49 for one alternating factor
+and at least 20 for the products used.
+
+\section{Reflection and deformation of forms}\label{sec:forms}
+
+Seven additional estimates require the following construction.
+Use polynomial variables $(a,b,c,d,e,f)$ and keep $y=0$.
+Reflect by negating one coordinate or by
+$\sigma(d,e)=(\ii e,-\ii d)$. The same substitution acts on
+$\sum u_\alpha x^\alpha$. Both involutions preserve $F_0$ and
+the sum of the phase exponents is even. Equivariance of both
+functionals follows from \eqref{eq:moments}. Split the flux into
+even and odd parts. The corresponding eigenspace dimensions on the
+90 quartics are 60 and 30. For a sign change the odd monomials
+have exponent one in that variable. For the interchange the trace
+counts equal exponents in the pair, giving $19+10+1=30$.
+
+On the fixed subspace the two moments and all even ordinary
+derivatives vanish for the odd part. It therefore costs at most
+30 equations on any even family for the even part.
+The local separation of coordinate changes is equivariant, by
+uniqueness and preservation of the two complementary tangent spaces.
+For index 2015 negate $a$. The even part is in the span of the
+two-pair summands on $(44,48)$ and $(46,50)$. Each costs at most
+12 dimensions on the fixed subspace, since 12 of the 19 standard
+quartics on the four remaining variables are even in $a$.
+Restriction and projection commute with averaging. Thus the
+dimension is at least $60-24-30=6$.
+
+\subsection{Six cases of charge 20}
+
+Write $H_k(x,y)=y^2+\ii^k xy+\ii^{1+2k}x^2$, using $x,y$
+as formal arguments here. The table gives the even part up to a
+nonzero scalar in $u$ coordinates, verified over $\Z[\ii]$.
+\begin{center}
+\begin{tabular}{rll}
+\toprule
+Index & Reflection & Even part\\
+\midrule
+4294, 4300 & Negate $b$ & $H_0(d,e)(c^2+f^2)$\\
+9777 & $\sigma$ & $H_0(a,b)(f-\ii c)(e-\ii d)$\\
+9779 & $\sigma$ & $H_1(a,b)(f+\ii c)(e-\ii d)$\\
+10661 & Negate $c$ & $H_0(a,f)d(e+b)$\\
+11053 & Negate $a$ & $H_3(c,f)de$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the $H_k(x,y)$ factor take
+\[
+ U=x-\eta y,\qquad V=(x^4+y^4)/U,\qquad \eta=\zeta^{-1-2k}.
+\]
+Make two more quadratics $R,S$ and two leftover linear coordinates
+$p,t$ from the remaining factors on disjoint variables as follows.
+\begin{itemize}
+\item For $x^2+y^2$ take $R=x^2-y^2$, $S=xy$. The quartic
+on this pair equals $R^2+2S^2$.
+\item A single factor $x$ gives $x^2$.
+\item For $y+\mu x$ with $\mu^4=1$ put $s=\mu x+y$,
+$l=\mu x-y$. Take the quadratic $B=s^2+3l^2$ and the leftover
+coordinate $l$. Then $x^4+y^4=B^2/8-l^4$.
+\item Each unused variable is a leftover coordinate.
+\end{itemize}
+Write $t$ for the reflected coordinate. For $\sigma$ it is
+$-\ii d-e$. The reflection negates $t$ and fixes the four forms
+and $p$. Thus
+\[
+ F_0=G(U,V,R,S)+\epsilon p^4+\delta t^4,\qquad
+ G=UV+\kappa R^2+\nu S^2
+\]
+with all scalar coefficients nonzero.
+
+\begin{lem}\label{lem:forms}
+For each displayed even part one may deform the four forms
+$U,V,R,S$ arbitrarily in degrees $1,3,2,2$ respectively, near the
+base point and with the two leftover terms fixed. The resulting
+quartics solve the extended equations at $y=0$.
+\end{lem}
+
+\begin{proof}
+Write $q=(U,V,R,S,p,t)$ with weights $(1,3,2,2,1,1)$. The original
+polynomial ring is free over the polynomial ring in $q$.
+We give bases on the separate sets of variables and take their
+products.
+For $U,V$ use $1,y,y^2$, since $x=U+\eta y$ gives a cubic equation
+for $y$ with leading coefficient $4\eta^3$. For $x^2-y^2,xy$
+use $1,x,y,y^2$. The rules $x^2=R+y^2$, $xy=S$, $y^3=Sx-Ry$
+give spanning, and $(1+2z+z^2)/(1-z^2)^2=1/(1-z)^2$ gives freeness
+by the Hilbert series. Use $1,x$ for a single square, $1,s$ for
+$B,l$ and just 1 for each unused variable.
+
+There is a unique top basis element of degree four. Let $\mathcal T$
+extract its coefficient. This map is linear over the ring in $q$
+and lowers weighted degree by four. It satisfies
+\begin{equation}\label{eq:trace}
+ \mathcal T(\partial_j h)=\sum_i\partial_{q_i}
+          \mathcal T(h\,\partial_j q_i)
+\end{equation}
+for each original coordinate $x_j$. For a basis element the left
+side is zero. Inside the derivative on the right the degree is
+strictly below the weight of $q_i$. Multiplication by polynomials
+in $q$ preserves the identity by the product rule.
+
+
+On the four forms take the normalized functional $M$ for $G$ with
+$M(1)=1$ and $M(\partial_i h)=M(h\,\partial_iG)$. Explicitly
+the $U,V$ moments vanish unless the two exponents agree and then
+give their common factorial. For $\kappa R^2$ the odd moments
+vanish and $M(R^{2n})=(2n-1)!!/(2\kappa)^n$, with the analogous
+rule for $S$. Take products on independent factors. For each
+leftover coordinate, say $p$, use
+\[
+ N_r(p^{r+4k})=\epsilon^{-k}((1+r)/4)_k,
+\]
+zero on the other residues. Use residue two on both leftover
+coordinates in the first functional and zero on both in the second.
+Call the product functionals $M_0,M_1$.
+
+The functionals $M_j\mathcal T$ agree with $L_j$ up to nonzero
+scalars for the displayed flux. Indeed, \eqref{eq:trace} and
+integration by parts in the six $q$ coordinates give
+\[
+ (M_j\mathcal T)(\partial_k h)=(M_j\mathcal T)(h\,\partial_k F_0).
+\]
+It suffices to compare on the monomials with entries at most two.
+For $U,V$, extraction from $x^m y^{2-m}$ gives $\eta^m$ for
+$m=0,1,2$. These are the required ratios by \eqref{eq:paired}.
+For $R=x^2-y^2,S=xy$ the two squares give one and the product
+zero. A single square selects exponent one. For $B,l$, substitute
+$x=(s+l)/(2\mu)$, $y=(s-l)/2$, $s^2=B-3l^2$ and extract
+the coefficient of $s$. The second functional gives
+$1/2,\mu^{-1}/2$ on $y,x$ and the first gives
+$-\mu^{-2}/2,-\mu^{-1}/2$ on $x^2y,xy^2$. These ratios correspond
+to $y+\mu x$ in the indicated order. Unused variables have the
+specified single residues. Other standard degrees vanish by the
+degree shift and residue conditions. When two linear factors are
+present they supply two entries equal to one, contributing a common
+phase on passing from $u$ to $a_\alpha$.
+
+Now perturb the first four forms by polynomials $D_i$ homogeneous
+of the respective degrees, allowing all six variables. With the
+resulting quartic $F$, the expansion in the perturbations is
+\[
+ h e^{F_0-F}=\sum_{\alpha\in\N^4}
+       \frac{hD^\alpha}{\alpha!}\,e^G\partial^\alpha e^{-G}.
+\]
+The last factor is a polynomial in the four forms and passes
+through $\mathcal T$. Integration by parts transfers the derivatives
+to $\mathcal T(hD^\alpha)$ with sign $(-1)^{|\alpha|}$.
+The resulting polynomial has weight $\deg h-4$. For $h=1$ it
+is zero, proving vanishing of both moments. For $h$ quartic it is
+constant, killed by $M_0$ because of its leftover residues.
+The identities are coefficientwise and converge near the origin
+by the quartic estimate.
+\end{proof}
+
+Restrict these perturbations to the even eigenspace.
+The unrestricted first variation has image the degree-four part of
+$(U,V,R,S)$, and averaging gives its full even part. After projection
+modulo cubes the cokernel is the degree-four part of the quotient
+by $(U,V,R,S,p^3,t^3)$. Indeed modulo the four forms the derivatives
+of $F_0$ span $p^3,t^3$ by the chain rule and independence of $p,t$.
+All the free basis elements above are even in $t$. The even
+dimension of the cokernel is the coefficient of $z^4$ in
+\[
+ (1+z+z^2)^2(1+z)^2(1+z^2),
+\]
+which is 16. The first two factors with three terms are from
+the cubic relation for $y$ in the pair construction and the
+leftover $p$. The last factor keeps only even powers of $t$.
+The rank of the projected family is $60-16=44$. On an injective
+parameter slice impose the 30 odd derivative equations. The
+dimension is at least 14 for each of the six cases.
+
+\section{Completing the comparison}\label{sec:proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+By Proposition~\ref{prop:table} the largest ratio through 23
+is $90/22$, since $Q$ and the maximal ranks are known separately.
+For $Q\ge24$, $r/Q\le91/24<45/11$. The same table and the
+explicit witnesses give the two assertions about positive charge
+and full rank.
+
+The positive-dimensional tests of Sections~\ref{sec:local}--\ref{sec:square}
+give the following disjoint assignment. Here the two charge-21
+cases having both a moving subspace certificate in the archive and
+a transposition proof are counted under transpositions.
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Family or argument & Orbits\\
+\midrule
+Product of linear forms & 10,738\\
+Single axis & 218\\
+Phase symmetry & 173\\
+Opposite-parameter line & 7\\
+Simultaneous vanishing on nine subspaces & 2\\
+Symmetric ternary family & 7\\
+Ternary transposition & 14\\
+Intersection with an omitted-variable family & 2\\
+Quadratic square & 1\\
+\midrule
+Total & 11,162\\
+\bottomrule
+\end{tabular}
+\end{center}
+These include all 4,139 orbits below 23. The single remaining
+index 2099 is the isolated example of Proposition~\ref{prop:local}.
+Its orbit has 368,640 labelled vectors. This proves the minimum
+for isolation and the corollary for even charges.
+
+For $Q\ge23$ we have $c/Q\le91/23<45/11$.
+At $Q=22$ the families give $c\le90$, with equality in the two
+rank-90 orbits. Below 22 the following disjoint assignments
+verify \eqref{eq:goal}.
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Dimension estimate & Orbits\\
+\midrule
+Multiples of products & 1,197\\
+Omission of a variable & 521\\
+Monomial symmetry & 575\\
+Two-pair summand with symmetry & 66\\
+Two-pair summand with omission or a single pair & 5\\
+One to three two-pair summands & 3\\
+Joint restrictions, possibly with a further pair & 5\\
+Alternating triples, possibly with a further factor & 8\\
+Reflections & 7\\
+\midrule
+Total & 2,387\\
+\bottomrule
+\end{tabular}
+\end{center}
+Of the 2,392 orbits in this range, indices 3192, 3193, 3194,
+3195 and 3769 remain for the comparison. All have $Q=21$.
+Their positive-dimensional families give $c\le90$ and therefore
+$c/Q\le30/7$. The even-charge assertion follows. A lower bound
+$d\ge6$ on these five would settle the same ratio on the entire
+lattice.
+
+Finally there are 1,640 orbits at $Q\le20$.
+Table~\ref{tab:rank} gives both Hessian maxima there.
+Inequality~\eqref{eq:goal} gives $d\ge10$ throughout, and the
+monomial symmetry certificate gives $d\ge11$ for index 11043,
+the unique maximizer. These dimension lower bounds are not
+asserted to be sharp.
+\end{proof}
+
+
+\subsection{Reproduction and verification status}
+
+Use Python 3.10 or newer and a C++17 compiler with GCC-compatible bit
+operations. Keep assertions enabled. From the root of the repository
+at the revision linked in~\cite{data} run
+\begin{verbatim}
+python3 research/f06/run.py --ranks ranks.txt
+sha256sum -c research/f06/ranks.sha256
+python3 research/f06/critical.py
+python3 research/f06/flat.py ranks.txt
+python3 research/f06/expand.py ranks.txt
+python3 research/f06/dimensions.py ranks.txt
+python3 research/f06/budget.py ranks.txt
+\end{verbatim}
+The first command generates the Newton rows, enumerates, canonicalizes
+and verifies the ranks. It compares the distribution with the saved
+table. The resulting file has one line per orbit through 23 and one
+witness per integer charge from 24 to 40. Indices of orbits in the text
+start at zero. Each line gives rank, orbit size (zero for an additional
+witness), charge, then signed entries with indices from one to 90 for
+real parts and from 91 to 180 for imaginary parts. The later commands
+use the recorded digest to fix representative order or work directly
+with the supplied vectors. They verify the local certificates and
+the two assignments. As an additional finite test of the product
+families run
+\begin{verbatim}
+g++ -O3 -std=c++17 research/f06/moments.cpp -o moments
+./moments research/f06/pair-sets.txt < ranks.txt
+\end{verbatim}
+This tests both moments and all 126 ordinary derivatives through fifth
+order for all 10,738 families without the span calculation. The
+all-orders argument is Lemma~\ref{lem:pair}.
+
+\paragraph{Disclosure.}
+ChatGPT generated the mathematical arguments, code and text and
+assisted with the literature search and computational checks. This
+is a research draft awaiting independent verification. In particular,
+the internal checks do not independently derive the physical inputs
+or replace an independent audit of the exhaustive search.
+
+\begingroup\small\raggedright
+\begin{thebibliography}{9}
+\bibitem{becker}
+K.~Becker, N.~Brady, M.~Gra\~na, M.~Morros, A.~Sengupta and Q.~You,
+Tadpole conjecture in non-geometric backgrounds.
+\arxiv{2407.16758v2}.
+\bibitem{bena}
+I.~Bena, J.~Bl{\aa}b\"ack, M.~Gra\~na and S.~L\"ust,
+The tadpole problem. \arxiv{2010.10519v3}.
+\bibitem{dlr}
+G.~B.~De Luca and M.~Rajaguru,
+Isolated $\mathcal N=1$, $D=4$ Minkowski vacua.
+\arxiv{2612.19035v1}.
+\bibitem{mwy}
+M.~Morros, J.~Walcher and Q.~You,
+Orientifolds of Gepner models without K\"ahler moduli.
+\arxiv{2606.28511v1}.
+\bibitem{rsw}
+M.~Rajaguru, A.~Sengupta and T.~Wrase,
+Fully stabilized Minkowski vacua in the $2^6$ Landau--Ginzburg model.
+\arxiv{2407.16756v2}.
+\bibitem{data}
+C.~D.~Long, \repo\ for the quartic Fermat period lattice.
+Code, witness data, finite certificates and instructions at revision
+\texttt{72d311ec2bd208ae715eb434facc87d91c696fd1}.
+\end{thebibliography}
+\endgroup
+\end{document}
