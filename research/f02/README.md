@@ -172,6 +172,16 @@ The same leading term holds for open and closed sides. Adding the bulk
 and multiplying by six proves the claim. In particular a volume-only
 argument loses one seventh of the main term.
 
+## Two independently varying curves
+
+For both [three copies and one](pairs.md) and [two copies
+of each](balanced.md), the full primitive count has main
+term $K L^{11}$ and error $O(L^{21/2})$, with different
+constants. Isolated pairs above centers with complex
+multiplication by orders in a common imaginary quadratic
+field account for the leading term. [Exact checks](pairs.py)
+include both kernel determinants and tail enclosures.
+
 ## Geometric extension and checks
 
 [For the entire primitive lattice](geometric.md) of the fourth fiber
