@@ -54,6 +54,10 @@ For the 16-integer problem in [Antoniadis, Guillen and Lacombe, §4](https://arx
 
 With [vanishing superpotential](f09/zero.md) the maximum inverse coupling is $N/(2\sqrt3)$ at multiples of three and $\sqrt{(N^2-4)/12}$ otherwise for $N\ge3$. We also prove the [numerical symmetric bounds](f09/symmetric.md) in [Betzler and Plauschinn, (4.13)–(4.14)](https://arxiv.org/pdf/1905.08823v1#page=37), including the refined residue dependence, and give [sharp thresholds for simultaneous large heights](f09/threshold.md). [Checks](f09/zero.py) · Independent review pending.
 
+### Integral scaling with competing monomials
+
+**D13 · Conditional theorem, independent review pending.** The [leading weight](d13/README.md) is one, two or three exactly through degree seven under the stated rational homogeneity, frame and constituent grid assumptions. [Lean](d13/Frames.lean) checks the finite implication. There are [51 arithmetic supports](d13/models.py), and [one-ray lattice data](d13/one_ray.py) can give weight 13/5. Five of 66 elementary candidates violate the [all-site extension](d13/lattice.md) on unrestricted grids. The physical conjecture remains open.
+
 ### F01 and F02 · One-modulus cubic approximation
 
 [Least coupling and height thresholds](f09/cubic-extrema.md) · [Critical zeros](f09/cubic-zero.md) · [Projection counts](f02/cubic-periods.md) · [SageMath checks](f09/cubic_extrema.py) · [Prime comparison](f09/cubic_zero.py) · [Enumeration](f02/cubic_periods.py)

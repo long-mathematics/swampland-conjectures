@@ -17,6 +17,7 @@ G18	The perturbative result treats each fixed loop order in renormalizable theor
 D01	Locally symmetric results assume compactifiability and spectrum conditions. The [G09 follow-up](papers/fibre-diameter.pdf) gives an exponential bound for ordered scalar eigenfrequencies in fixed-polarization algebraic families. Quantum stability remains open.
 D03	Examples and asymptotic bounds depend on the tower and normalization.
 D11	The Kähler limits studied include M-theory and type IIA on Calabi–Yau threefolds.
+D13	The [sector theorem](research/d13/README.md) proves leading weights one to three through degree seven for rational homogeneous potentials with constituent lattice conditions. A [stronger all-site proposal](research/d13/lattice.md) fails on the full grids. General applicability and independent review are open.
 D17	The two-dimensional result concerns a closing operator gap.
 E02	Tower-loop examples give scaling tests within a fixed prescription.
 E03	The cutoff definition affects comparisons of thresholds.
