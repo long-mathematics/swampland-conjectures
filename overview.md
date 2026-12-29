@@ -31,6 +31,8 @@ The [mixed-attachment proof](research/l04/attachments.md) keeps 193 sharp for th
 
 An [exact matter identity](research/l04/branching.md) corrects a further 28-unit discrepancy at symplectic junctions. The [extension to orthogonal and symplectic factors](research/l04/junctions.md) retains 193 under the stated incidence and slot rules and gives 179 if a three-way junction occurs. The [classical enhancement theorem](research/l04/classical.md) allows arbitrary multiplicities of the specified defining bifundamentals and unitary factors in the same components.
 
+The [negative-square theorem](research/l04/negative.md) proves the conditional sharp tensor bound of 193 across the stated simple matter table, including spinors and all 27 possible product blocks with three or more factors. It derives the matter estimate directly under explicit null-string, current and incidence tests.
+
 In the separate [ruled-surface problem](research/l04/README.md) with exact order ten on all selected E8 curves, the sharp maximum is two blocks. A [Weierstrass equation](research/l04/example.md) attains T=22 with the stated marked intersection data. Its vertical graph is already catalogued by Hamada, Jeon and Kim.
 
 ### Dwork sextic exceptional fibres and attractor projectors

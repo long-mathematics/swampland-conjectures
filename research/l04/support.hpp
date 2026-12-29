@@ -241,14 +241,16 @@ inline const map<int,int> reward = {{20,11},{40,28},{52,52},{60,78},{70,133},{80
 inline map<Profile,int> upper;
 inline int nprofiles = 0;
 
-inline void enumerate(Profile p={}, int total=0, int y=0) {
+inline void enumerate(Profile p={}, int total=0, int y=0, bool bonus=false) {
     ++nprofiles;
     Profile key(p.begin(),p.begin()+min<size_t>(p.size(),3));
-    upper[key] = max(upper[key],y);
+    // In the enlarged test the budget is in tenths, 4/3 reward per unit unused.
+    int unassigned = bonus ? 2*(200-total)/15 : 0;
+    upper[key] = max(upper[key],y+unassigned);
     for (auto [c,gain] : reward)
         if (total+c<=200 && (p.empty() || c<=p.back())) {
             p.push_back(c);
-            enumerate(p,total+c,y+gain);
+            enumerate(p,total+c,y+gain,bonus);
             p.pop_back();
         }
 }
