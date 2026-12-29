@@ -25,8 +25,8 @@ int price(const Profile& p) {
 
 // An entry can alternatively use one of these dedicated sites, at most
 // one entry per site. U sites use the additive neighbor budget instead.
-bool accepts(int t, int label) {
-    return (label==20 && (t==P2 || t==P3)) || (label==40 && t==SO4)
+bool accepts(int t, int label, bool extra) {
+    return (label==20 && (t==P2 || t==P3)) || (label==40 && (t==SO4 || (extra && t==P2)))
         || (label==60 && t==P7);
 }
 
@@ -38,14 +38,15 @@ template<int P> struct Attachments {
     Search<P,true> base;
     map<Profile,unique_ptr<Table>> cache;
 
-    Attachments(int r, int d): base(r,d) {}
+    bool extended;
+    Attachments(int r, int d, bool extra=false): base(r,d), extended(extra) {}
 
     // To add the vertex w, combine an interval and its own branches.
     // label=0 leaves w unoccupied. Otherwise one entry uses w directly.
     bool middle(Table& dest, const Parts& sources, int label) {
         bool changed=false;
         for (auto [w,i,j,b]:base.rules) {
-            if (label && !accepts(w,label)) continue;
+            if (label && !accepts(w,label,extended)) continue;
             const V& list = sources.right->branches[b];
             if (!list.any) continue;
             V weight = base.add_vertex(list,w);
@@ -131,7 +132,7 @@ template<int P> struct Attachments {
         V out;
         for (int u=0; u<N; ++u) {
             root_type(out,u,p);
-            for (size_t i=0; i<p.size(); ++i) if (accepts(u,p[i])) {
+            for (size_t i=0; i<p.size(); ++i) if (accepts(u,p[i],extended)) {
                 Profile q=p;
                 q.erase(q.begin()+i);
                 root_type(out,u,q);
@@ -143,12 +144,14 @@ template<int P> struct Attachments {
     }
 };
 
-void mixed() {
+void mixed(bool extra=false) {
+    nprofiles=0;
+    upper.clear();
     auto potential=make_unique<Attachments<1>>(1237,45);
     auto value=potential->total({});
     assert(value.maximum(false)<=0 && value.maximum(true)==0);
     cout << "Vertical reward bound 1237/45 per independent direction.\n";
-    enumerate();
+    enumerate({},0,0,extra);
     assert(nprofiles==192 && upper.size()==76);
     // Exclude vertical E at these two rates.
     auto plain=make_unique<Attachments<1>>(255,10);
@@ -161,7 +164,7 @@ void mixed() {
     }
     map<Profile,int> best;
     for (int r:{265,268,271,273,275}) {
-        auto model=make_unique<Attachments<1>>(r,10);
+        auto model=make_unique<Attachments<1>>(r,10,extra);
         for (const auto& [p,y]:upper) {
             auto scores=model->total(p);
             assert(scores.maximum(false)<=0);
@@ -176,15 +179,15 @@ void mixed() {
         margin=min(margin,best[p]);
         ++checked;
     }
-    assert(checked==74 && margin==171);
+    assert(checked==74 && margin==(extra?25:171));
     cout << "192 profiles. 74 mixed prefixes pass, minimum gap " << margin << "/10.\n";
 }
 
 // For junctions.md the large rank Sp/SO charges use their full
 // physical current before erasure. These are numerical site tests only.
-void junctions() {
+void junctions(bool extra=false) {
     for (auto [rate,den]:vector<pair<int,int>>{{53,2},{55,2}}) {
-        auto model=make_unique<Attachments<1>>(rate,den);
+        auto model=make_unique<Attachments<1>>(rate,den,extra);
         auto check=[&](Profile p,int bound){
             auto v=model->total(p);
             assert(v.maximum(false)<=bound && v.maximum(true)<=bound);
@@ -195,9 +198,10 @@ void junctions() {
             assert(1+(2*(244+112)+178)/5==179);
         } else {
             check({},0);
-            check({40},-38);
-            for (int extra:{20,40,52,60}) check({extra,40},-55);
-            assert(1+(2*(244+28)-3*38)/3==144);
+            check({40},extra?-12:-38);
+            for (int x:{20,40,52,60}) check({x,40},-55);
+            if (extra) assert(1+(2*(244+36)-3*12)/3==175);
+            else assert(1+(2*(244+28)-3*38)/3==144);
             assert(1+(2*(244+106)-3*55)/3==179);
         }
     }
@@ -225,4 +229,8 @@ int main() {
     mixed();
     junctions();
     exceptional();
+    cout << "Allowing P2 at price 40 and 4/3 extra reward per unused current unit.\n";
+    mixed(true);
+    assert(upper.at({80})==264 && upper.at({80,80})==501);
+    junctions(true);
 }

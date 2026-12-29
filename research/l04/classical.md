@@ -2,6 +2,8 @@
 
 **L03/L04 theorem, pending independent audit.** In the [null-decomposition and attachment model](attachments.md), the sharp tensor maximum remains **193** with the following enlargement. It allows arbitrary connected graphs of the indicated classical factors subject to the slot, level and incidence rules. We derive the gravitational estimate for the added factors without a simultaneous Higgsing assumption. No rank or component-size limit is imposed in this theorem.
 
+The [negative-square extension](negative.md) adds spinors, exceptional rows and products on more than two factors.
+
 ## Input
 
 Keep the [junction model's hypotheses](junctions.md#added-hypotheses) on null decompositions, sites and actual currents, replacing the added sectors by the ones below. They exchange no charged matter with the preexisting sectors. Apply $29T\le273+Y_{\rm old}-\Delta$ with their **full** $\Delta=H_{\rm ch}-V$. The previous sectors keep their stated reward assumptions. Current on the null charge totals at most 20 and incident current at a genuinely unpaired $-1$ at most eight. Use
