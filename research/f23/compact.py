@@ -174,7 +174,7 @@ def conifold_coeff(k,N):
     return r,[arb(v) for v in a]
 
 
-def conifold(ms,N=164,verbose=False):
+def branch_basis(N=164):
     assert N>=64
     # Inductive control at radius 1/8 after truncation.
     s=0
@@ -211,29 +211,41 @@ def conifold(ms,N=164,verbose=False):
     _,g,tail=basis[4]
     R=arb(1)/16
     assert sum(abs(v)*R**i for i,v in enumerate(g) if i)+tail<1
+    return coef,basis,N
+
+
+def branch_rows(data,n):
+    assert n>=2
+    coef,basis,N=data
+    # w^2=x, disk |w|<=2^-n
+    rad=arb(1)/2**n
+    P,Q,E=[],[],[]
+    for j in range(5):
+        p=[acb(0)]*(2*N+4)
+        q=[acb(0)]*(2*N+4)
+        tail=arb(0)
+        for k,(r,a,e) in enumerate(basis):
+            tail+=abs(coef[k,j])*e
+            for i,v in enumerate(a):
+                h=2*i+int(2*r)
+                p[h]+=coef[k,j]*v*rad**h
+                if h>=2:
+                    q[h-2]+=coef[k,j]*v*arb(i+r)*rad**(h-2)
+        P.append(acb_poly(p))
+        Q.append(acb_poly(q))
+        E.append(tail)
+    return P,Q,E,E
+
+
+def conifold(ms,N=164,verbose=False):
+    data=branch_basis(N)
     fixed=(5184,[2,6,15,20,15,6,6])
     from periods import times_B
     assert times_B([2,-6,15,-20,15])==[2592,0,0,0,0]
     assert fixed in ms[1]
     branch_tests=ms[0],[v for v in ms[1] if v!=fixed]
     for n in [2,3,4,5,6,7,8]:
-        # w^2=x, disk |w|<=2^-n
-        rad=arb(1)/2**n
-        P,Q,E=[],[],[]
-        for j in range(5):
-            p=[acb(0)]*(2*N+4)
-            q=[acb(0)]*(2*N+4)
-            tail=arb(0)
-            for k,(r,a,e) in enumerate(basis):
-                tail+=abs(coef[k,j])*e
-                for i,v in enumerate(a):
-                    h=2*i+int(2*r)
-                    p[h]+=coef[k,j]*v*rad**h
-                    if h>=2:
-                        q[h-2]+=coef[k,j]*v*arb(i+r)*rad**(h-2)
-            P.append(acb_poly(p))
-            Q.append(acb_poly(q))
-            E.append(tail)
+        P,Q,E,_=branch_rows(data,n)
         if test(P,Q,E,E,branch_tests,order=22,verbose=verbose):
             return fmpq(6,4**n)
     raise ValueError('no conifold disk')

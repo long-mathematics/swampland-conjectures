@@ -7,6 +7,13 @@ $Q(G,G)/2\le435/4$. Write $A$ for the product-one diagonal
 average. No mass rank or equivalence under automorphisms is
 imposed.
 
+**Stronger result for mixed flux.** The [full complex cover](mixed.md)
+gives at most three values of $a$ over all complex parameters,
+even without comparison. They are real. It also removes the
+rationality condition from the exact list in (3) under transport,
+or for algebraic invariant projections. The arithmetic route
+below is a separate check in the rational case.
+
 ## Result, pending independent audit
 
 1. At **every complex** parameter with a flux as above, $|m|<10^6$.

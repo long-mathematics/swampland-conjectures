@@ -46,7 +46,7 @@ def ode(r):
     return coeff
 
 
-def periods(kind,row,N=260):
+def periods(kind,row,N=260,neighborhood=False):
     r,phase=cases[kind]
     D=gram(kind)
     d=D.nrows()
@@ -64,6 +64,9 @@ def periods(kind,row,N=260):
     for w in wpaths[row]:
         jets=transport(z,w,jets,N,coeff=ode(r))
         z=w
+    if neighborhood:
+        from near import widen
+        return widen(z,jets,ode(r))
     return [v[0] for v in jets]
 
 
@@ -94,10 +97,11 @@ def short_relations(D, tests, maximum, scale=10**30):
     return [[int(U[i,j]) for j in range(d)] for i in keep]
 
 
-def check(kind,row):
-    p=periods(kind,row)
+def check(kind,row,neighborhood=False):
+    p=periods(kind,row,neighborhood=neighborhood)
     D=gram(kind)
-    out=short_relations(D,[[x.real for x in p],[x.imag for x in p]],10**6)
+    out=short_relations(D,[[x.real for x in p],[x.imag for x in p]],10**6,
+                        scale=10**23 if neighborhood else 10**30)
     for line in out:
         t=fmpz_mat([line])
         print(row,kind,line,"norm numerator",(t*D*t.transpose())[0,0],
@@ -106,13 +110,13 @@ def check(kind,row):
     return out
 
 
-def run():
+def run(neighborhood=False):
     ctx.prec=896
     expected={(12,'two'):[5,4,1,2],(13,'three'):[2,4,3,1],
               (13,'pair'):[21,19,21]}
     for row in [11,12,13]:
         for kind in cases:
-            out=check(kind,row)
+            out=check(kind,row,neighborhood)
             v=expected.get((row,kind))
             if v is None:
                 assert not out
