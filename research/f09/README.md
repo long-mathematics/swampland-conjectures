@@ -45,6 +45,11 @@ the [minimum coupling theorem](coupling.md) determines the largest
 axiodilaton height at every positive charge admitting an isolated
 solution, including the [small charges](small.md).
 
+With $W=0$ the [sharp bound](zero.md) is linear in charge.
+The [symmetric model](symmetric.md) and the [simultaneous
+height threshold](threshold.md) distinguish the effect of
+imposing identical torus fluxes.
+
 ## 1. The two periods and the approximation
 
 Near the cusp $\lambda=0$ write $z=x+iy$,
