@@ -53,9 +53,9 @@ The catalog distinguishes core conjectures, variants and related questions. Each
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 57 |
+| Unsolved | 56 |
 | Debated | 36 |
-| Partial | 42 |
+| Partial | 43 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
