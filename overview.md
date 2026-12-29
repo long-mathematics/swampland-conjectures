@@ -301,6 +301,10 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/e07/README.md) forces a unique complete fixed tower fan under the frame hypotheses. The [toroidal construction](research/e07/model.md) realizes all chambers using standard duality inputs. [Exact checks through rank eight](research/e07/verify.py). The [rank-three classification](research/e07/rank3.md) gives ten fans across dimensions five through eight. Two asymmetric fans pass the geometric test and fail a [repeated circle test](research/e07/circles.md). The physical argument requires the indicated circle extension.
 
+### Quantization on ordered cubic sectors
+
+**D14 · Partial, independent review pending.** [Hessian ranks](research/d14/ranks.md) give the [Laplacian coefficients](research/d14/flags.md) for the indicated classical tower functions in all four ordered cubic patterns, including three different factors. [Exact checks](research/d14/flags.py) cover 223 orderings. On a [blown-up bicubic](research/d14/probes.md), changing the divisor can give fractional coefficients despite matching leading behavior. The proposed path fails the geodesic test. [Constituent projections](research/d14/lattice.md) give a separate sufficient condition under stronger sector hypotheses.
+
 ### Tower Laplacians on cubic ends
 
 **D14/E06 · 29 December research draft.** [Rank formulas and the species pairing](research/d14/README.md) · [Geodesic analysis](research/d14/geodesics.md). A kernel correction can survive on scaling paths with the expected mass slope. On controlled circle geodesics the correction vanishes. Identifying physical principal towers and treating other kinds of limits remain open.

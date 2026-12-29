@@ -54,6 +54,10 @@ For the 16-integer problem in [Antoniadis, Guillen and Lacombe, §4](https://arx
 
 With [vanishing superpotential](f09/zero.md) the maximum inverse coupling is $N/(2\sqrt3)$ at multiples of three and $\sqrt{(N^2-4)/12}$ otherwise for $N\ge3$. We also prove the [numerical symmetric bounds](f09/symmetric.md) in [Betzler and Plauschinn, (4.13)–(4.14)](https://arxiv.org/pdf/1905.08823v1#page=37), including the refined residue dependence, and give [sharp thresholds for simultaneous large heights](f09/threshold.md). [Checks](f09/zero.py) · Independent review pending.
 
+### Quantization on ordered cubic sectors
+
+**D14 · Partial, independent review pending.** [Hessian ranks](d14/ranks.md) give the [Laplacian coefficients](d14/flags.md) for the indicated classical tower functions in all four ordered cubic patterns, including three different factors. [Exact checks](d14/flags.py) cover 223 orderings. On a [blown-up bicubic](d14/probes.md), changing the divisor can give fractional coefficients despite matching leading behavior. The proposed path fails the geodesic test. [Constituent projections](d14/lattice.md) give a separate sufficient condition under stronger sector hypotheses.
+
 ### Scalar Kaluza–Klein levels on Kähler rays
 
 **D13 · Geometric theorem, independent review pending.** [Triple intersections](d13/polar.md) give weights one and two in the stated unwarped model. [Each fixed scalar level](d13/spectrum.md) has a positive limiting coefficient for positive index. A uniform estimate also controls movable string tensions. For smooth threefolds with a klt Calabi–Yau boundary the general argument assumes a recent cone theorem. [One pencil](d13/fibration.md) suffices without it. [An example without the boundary](d13/bundles.md) has fractional numerical weight $3/2$. Other possible lighter states and corrections remain open.

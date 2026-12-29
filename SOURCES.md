@@ -211,3 +211,4 @@
 - [1109.4382v3](https://arxiv.org/abs/1109.4382v3) · Numerical triviality and pullbacks
 - [1911.07315v2](https://arxiv.org/abs/1911.07315v2) · Geometry of twisted Kähler–Einstein metrics and collapsing
 - [2612.34995v1](https://arxiv.org/abs/2612.34995v1) · A short proof of the uniform Sobolev inequality on Kähler spaces
+- [math/0006187v1](https://arxiv.org/abs/math/0006187v1) · The Hard Lefschetz Theorem and the topology of semismall maps

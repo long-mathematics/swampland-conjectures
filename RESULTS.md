@@ -301,6 +301,10 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/e07/README.md) forces a unique complete fixed tower fan under the frame hypotheses. The [toroidal construction](research/e07/model.md) realizes all chambers using standard duality inputs. [Exact checks through rank eight](research/e07/verify.py). The [rank-three classification](research/e07/rank3.md) gives ten fans across dimensions five through eight. Two asymmetric fans pass the geometric test and fail a [repeated circle test](research/e07/circles.md). The physical argument requires the indicated circle extension.
 
+### Quantization on ordered cubic sectors
+
+**D14 · Partial, independent review pending.** [Hessian ranks](research/d14/ranks.md) give the [Laplacian coefficients](research/d14/flags.md) for the indicated classical tower functions in all four ordered cubic patterns, including three different factors. [Exact checks](research/d14/flags.py) cover 223 orderings. On a [blown-up bicubic](research/d14/probes.md), changing the divisor can give fractional coefficients despite matching leading behavior. The proposed path fails the geodesic test. [Constituent projections](research/d14/lattice.md) give a separate sufficient condition under stronger sector hypotheses.
+
 ### Tower Laplacians on cubic ends
 
 **D14/E06 · 29 December research draft.** [Rank formulas and the species pairing](research/d14/README.md) · [Geodesic analysis](research/d14/geodesics.md). A kernel correction can survive on scaling paths with the expected mass slope. On controlled circle geodesics the correction vanishes. Identifying physical principal towers and treating other kinds of limits remain open.
@@ -609,9 +613,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 49 |
+| Unsolved | 48 |
 | Debated | 36 |
-| Partial | 50 |
+| Partial | 51 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -729,7 +733,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="d11"></a>D11 | [Emergent string conjecture](https://arxiv.org/abs/2309.10024v2) | **Partial** | 10/9/5 | An infinite-distance limit is decompactification or a limit with a weakly coupled asymptotically tensionless critical string in a suitable dual frame. *The Kähler limits studied include M-theory and type IIA on Calabi–Yau threefolds.* |
 | <a name="d12"></a>D12 | [Distant axionic string](https://arxiv.org/abs/2210.10797v2) | **Unsolved** | 9/9/6 | Every suitable 4D minimal supersymmetric infinite-distance end can be reached by an effective axionic string flow. |
 | <a name="d13"></a>D13 | [Integral weight](https://arxiv.org/abs/2104.05726v3) | **Partial** | 8/9/7 | Along those flows the leading tower mass squared scales as an integral power of tension. The stronger version restricts weights to 1, 2 or 3. *The [sector theorem](research/d13/README.md) gives leading weights one to three through degree seven under rational homogeneity and constituent lattice conditions. Separately the [scalar KK theorem](research/d13/polar.md) gives weights one and two in an unwarped geometric model, with a [single-pencil criterion](research/d13/fibration.md). Completeness of the physical spectrum and independent review are open.* |
-| <a name="d14"></a>D14 | [Moduli-space Laplacian spectrum](https://arxiv.org/abs/2607.20603v1) | **Unsolved** | 8/9/6 | Leading light tower masses are proposed asymptotic Laplacian eigenfunctions with quantized eigenvalues. |
+| <a name="d14"></a>D14 | [Moduli-space Laplacian spectrum](https://arxiv.org/abs/2607.22519v1) | **Partial** | 8/9/6 | Leading light tower masses are proposed asymptotic Laplacian eigenfunctions with quantized eigenvalues. *The [rank theorem](research/d14/flags.md) proves quantization for specified classical masses in ordered cubic sectors. [Divisor substitutions](research/d14/probes.md) can fail on scaling paths. Actual spectra, general geodesics and independent review remain open.* |
 | <a name="d15"></a>D15 | [Stable monodromy towers](https://arxiv.org/abs/1811.02571v3) | **Disproved here (draft)** | 9/10/7 | Do infinite light charge orbits in Calabi–Yau degenerations yield infinitely many populated stable one-particle states? For BPS states not in general. On every threefold with h¹¹ ≥ 2 some infinite light D2–D0 orbits carry no BPS state at large volume, and for K3 × E some carry none at any point. The orbit whose curve class is a multiple of L² for the ample class L of the limit is populated by stable sheaves at every step. [Proof](papers/orbit-population.pdf) · [Audit and checks](research/d15/README.md) |
 | <a name="d16"></a>D16 | [Multi-parameter distance limits](https://arxiv.org/abs/2206.00697v1) | **Proved here (draft)** | 9/10/7 | Can a finite list of towers cover all allowed paths and faces with uniform asymptotic estimates? Yes at the level of charges, for the complex structure moduli of Calabi–Yau varieties. Finitely many integral charges have central charge at most C·exp(−Δ/√2) at every point, with sharp exponent for threefold Hodge norms. Sector lists contain all shortest vectors on bounded angular branches. [Proof](papers/finite-towers.pdf) · [Audit and checks](research/d16/README.md) |
 | <a name="d17"></a>D17 | [CFT distance conjecture](https://arxiv.org/abs/2405.00674v2) | **Partial** | 10/8/5 | The higher-dimensional CFT distance conjecture links infinite distance to higher-spin symmetry and exponential gap closure. A two-dimensional analog is proved in the gap-closing direction. *The two-dimensional result concerns a closing operator gap.* |
