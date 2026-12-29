@@ -51,6 +51,13 @@ mathematical results and await independent review.
    only finitely many fibres. This gives no list of those parameters
    or representing surfaces.
 
+**Follow-up.** At charge at most $435/4$, the [cusp and period tests](../f23/charge.md)
+exclude $|6s|\ge10^6$ unconditionally. For rational $(6s)^6$,
+under the comparison hypotheses, only three smooth parameter
+values in that coordinate remain for mixed shifted flux, including
+Fermat. The only invariant solutions under those assumptions are
+the two signs of $F$ at Fermat.
+
 ## 1. A half-integral pairing
 
 Let $D=\mu_6^6/\mu_6$ be the Fermat diagonal group, $J\subset D$
