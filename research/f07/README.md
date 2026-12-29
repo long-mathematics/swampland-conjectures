@@ -1,5 +1,7 @@
 # Higher obstructions for the shifted Fermat flux
 
+For the separate $2^6$ Landau–Ginzburg model, see [two smooth curves and a length-six point](../f06/critical.md).
+
 For the **specific** 38-term $G_b$ of [the curve paper, §2](../../papers/fermat-curve.tex),
 the local dimension $d$ of its complex Hodge locus in a marked deformation
 space at the Fermat sextic satisfies

@@ -13,6 +13,10 @@ on the 90 deformations and the axiodilaton. Allow every support.
 * The least positive charge is 9. All 2,880 vectors of that charge are
   equivalent under the actions below.
 
+[At higher order](critical.md) the two maximizers have a smooth critical
+curve. The rank-90 orbit at charge 23 is isolated with local length six
+in these closed-sector equations.
+
 The finite part of the proof is the following table, obtained by enumerating
 the entire period lattice through charge 23. All omitted positive charges
 below 24 have no vectors. For $Q\ge24$ the inequality
