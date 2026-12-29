@@ -26,7 +26,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/boundary.py", "
            "checks/cones.py", "checks/twins.py", "checks/twin_caps.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/walls.py",
-           "checks/link.py", "checks/symmetry.py", "checks/braided_orbits.py", "checks/rotating_link.py", "checks/collision_test.py", "checks/missing_label.py", "checks/chamber_braids.py", "checks/single_orbit.py", "checks/total_clutch.py", "checks/normal_flux.py",
+           "checks/link.py", "checks/symmetry.py", "checks/braided_orbits.py", "checks/rotating_link.py", "checks/collision_test.py", "checks/missing_label.py", "checks/chamber_braids.py", "checks/single_orbit.py", "checks/total_clutch.py", "checks/normal_flux.py", "checks/zero_winding.py",
            "checks/geometry.py", "checks/parity.py", "checks/instability.py",
            "checks/current.py", "checks/transverse.py", "checks/pulse.py",
            "checks/weyl_chain.py", "checks/finite_chain.py", "checks/traction.py",
