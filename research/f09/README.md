@@ -40,6 +40,11 @@ and additional physical constraints.
 
 [Integral flux lattice](threefold.md) · [First isolated fluxes](minimum.md) · [Exact count algorithm and separation](effective.md) · [Boundary losses](crossing.md) · [Rational checks](truncation.py) · [Cubic height](cubic.py)
 
+For a separate extremal problem with the same tensor equations,
+the [minimum coupling theorem](coupling.md) determines the largest
+axiodilaton height at every positive charge admitting an isolated
+solution, including the [small charges](small.md).
+
 ## 1. The two periods and the approximation
 
 Near the cusp $\lambda=0$ write $z=x+iy$,

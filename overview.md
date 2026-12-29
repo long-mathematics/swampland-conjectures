@@ -361,6 +361,10 @@ Every rigid double octic in the eight-plane classification also has real graviph
 
 These positive cases and their [original deposit record](research/hexagon-dec25.md) are independent of the G21 III construction. The priority search did not identify an earlier proof of nonreality for the integral periods of a rigid threefold. It cannot establish priority.
 
+### Minimum string coupling at every charge on the untwisted orbifold
+
+**F01 · Research theorem, pending review.** We obtain the [exact minimum](research/f09/coupling.md) for the 16-integer untwisted problem in [Antoniadis, Guillen and Lacombe, §4](https://arxiv.org/pdf/2404.18995v3#page=28). The three tori vary independently. A symmetric solution always attains the minimum. At $N=N_{\rm flux}=4p$ for $p\ge2$ this proves their (4.34), $g_{s,\min}=16/N^2$. The other charges use a fourth root for $3\le N\le7$ and a single cubic with the nearest integer to $N^3/32$ for $N\ge9$. Below three there are no isolated solutions. For positive charge all reduced flux integers have magnitude below $2N$. Additional source conditions and twisted fluxes are outside this calculation. [Small charges](research/f09/small.md) · [Exact checks](research/f09/coupling.py)
+
 ### First isolated fluxes on a smooth threefold family
 
 **F01 and F02 · Research theorem, pending review.** On the [resolved even-sign quotient of three elliptic curves](research/f09/threefold.md) with independent axiodilaton the [least isolating square](research/f09/minimum.md) for the imaginary self-dual three-form equation is $Q=2\int F\wedge H=6$. All four periods then have $j=0$. There are 240 integral labels per such fiber, 72 of Hodge type. The separate modular groups give eight orbits, four of Hodge type. On the ordered Legendre base there are 3840 marked pairs. These counts use the free integral lattice with no additional orientifold or source constraints. [Exact enumeration](research/f09/minimum.py)

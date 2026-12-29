@@ -46,6 +46,12 @@ In the full primitive integral fourth cohomology of $E_x^3\times E_y$, the proje
 
 The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projection separate. The [BGST theorem](https://arxiv.org/abs/2112.06995) on o-minimal definability stands. The local obstruction uses earlier functional transcendence theorems. The marked closure result uses standard Nash and fixed-part arguments. No general conclusion on sharp complexity (F21) follows.
 
+### F01 · Minimum string coupling at every charge in the untwisted orbifold problem
+
+[Sharp bound and extremizers](f09/coupling.md) · [Small charges](f09/small.md) · [Exact checks](f09/coupling.py)
+
+For the 16-integer problem in [Antoniadis, Guillen and Lacombe, §4](https://arxiv.org/pdf/2404.18995v3#page=28), the symmetric minimum $g_s=16/N^2$ at $N=4p$, $p\ge2$ holds with all three tori independent. We also give the exact answer for every other charge. A symmetric vacuum attains each minimum. All reduced fluxes have magnitude below $2N$ for $N>0$, even without isolation. This uses the authors' charge before orientifold conversion. Independent review is pending.
+
 ### F01 and F02 · First isolated fluxes on a smooth threefold family
 
 [Integral lattice and equations](f09/threefold.md) · [Minimum and orbit count](f09/minimum.md) · [Exact certificate](f09/minimum.py)
