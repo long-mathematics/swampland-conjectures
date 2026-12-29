@@ -275,6 +275,81 @@ def triples(rows):
     return set(table)
 
 
+def transpositions(rows):
+    # On three active variables impose only a single interchange.
+    # First and second active positions are exchanged after the twist.
+    targets = {
+        ((0, 5, 2), 2): [2389, 2390, 2393, 2394, 2422, 3551],
+        ((1, 3, 4), 2): [3185, 3344],
+        ((0, 3, 4), 2): [3360],
+        ((0, 3, 4), 3): [3906, 3909],
+        ((0, 3, 4), 1): [3907],
+        ((0, 5, 1), 3): [8203, 9603],
+    }
+    result = set()
+    for (active, h), ids in targets.items():
+        for j in ids:
+            q, r, v = rows[j]
+            assert q in (21, 23)
+            degree = {1: {}, 2: {}}
+            for a, c in amplitudes(v).items():
+                m = tuple(a[t] for t in active)
+                if sum(m) == 3:
+                    continue
+                assert sum(m) in degree
+                # Apply the inverse phase in the first active variable.
+                for _ in range((-2*h*m[0]) % 8):
+                    c = times(c, z)
+                outside = tuple(a[i] for i in range(6) if i not in active)
+                d = degree[sum(m)].setdefault(outside, {})
+                key = m if sum(m) == 1 else min(m, (m[1], m[0], m[2]))
+                d[key] = tuple(x+y for x, y in zip(d.get(key, (0,)*4), c))
+            for d in degree[1].values():
+                assert (0, 0, 1) not in d
+                assert d[1, 0, 0] == tuple(-x for x in d[0, 1, 0])
+            # Every degree-two projection is a multiple of one row.
+            base = None
+            for d in degree[2].values():
+                w = {k: x for k, x in d.items() if any(x)}
+                if not w:
+                    continue
+                if base is None:
+                    base = w
+                    k = next(iter(w))
+                assert base.keys() == w.keys()
+                assert all(times(base[k], w[l]) == times(w[k], base[l]) for l in w)
+            result.add(j)
+    return result
+
+
+def further_planes(rows):
+    v = rows[3670][2]
+    assert rows[3670][:2] == (23, 63)
+    pairs = [(1, 51), (2, 51), (2, 59), (3, 56), (12, 33),
+             (14, 35), (16, 51), (17, 51), (44, 51)]
+    poly = {(0, 2, 0, 0, 2, 0): (1, 0, 0, 0),
+            (0, 2, 0, 1, 1, 0): (0, 0, 0, 1),
+            (1, 1, 0, 0, 1, 1): (0, 0, 1, 0),
+            (1, 1, 0, 1, 0, 1): (0, -1, 0, 0)}
+    assert set(poly) <= set(A) and all(not restrict(poly, t) for t in pairs)
+    assert in_span(v, map(double_row, pairs))
+    return [3670]
+
+
+def intersections(rows):
+    d = double_row((11, 23))
+    assert HYP[11] == (0, 3, 3) and HYP[23] == (1, 2, 3)
+    for i in [7537, 7538]:
+        q, r, v = rows[i]
+        assert (q, r) == (23, 54)
+        assert all(add(v.get(t, (0, 0)), d.get(t, (0, 0))) == (0, 0)
+                   for t in A if t[0])
+    assert sum(a[0] == 0 for a in A) == 45
+    assert sum(a[0] == 2 for a in A) == 15
+    assert sum(sum(a) == 4 for a in product(range(3), repeat=4)) == 19
+    return [7537, 7538]
+
+
 def verify(path):
     rows = list(read_rows(path))
     assert len(rows) == 11163
@@ -305,6 +380,24 @@ def verify(path):
         proofs[i] = "triple"
     assert all(i in proofs for i, (q, _, _) in enumerate(rows) if q <= 22)
     assert len(proofs) == 11146
+    for i in transpositions(rows):
+        if i in (3360, 3909):
+            assert proofs[i] == "planes"
+            continue
+        assert i not in proofs
+        proofs[i] = "transposition"
+    for i in further_planes(rows):
+        assert i not in proofs
+        proofs[i] = "planes"
+    for i in intersections(rows):
+        assert i not in proofs
+        proofs[i] = "intersection"
+    from curve import verify_curve
+    assert 2100 not in proofs and rows[2100][:2] == (23, 82)
+    verify_curve(amplitudes(rows[2100][2]))
+    proofs[2100] = "square"
+    assert set(range(len(rows))) - proofs.keys() == {2099}
+    assert sum(q == 23 for q, _, _ in rows) == 7024
     print("Classes with a positive-dimensional germ", len(proofs), Counter(proofs.values()))
     missing = Counter((q, r) for i, (q, r, _) in enumerate(rows) if i not in proofs)
     print("Outside these families (charge,rank) and number of orbits", sorted(missing.items()))
@@ -313,7 +406,7 @@ def verify(path):
     a = amplitudes(rows[2099][2])
     lower_rank(a, 90)
     isolated23(a)
-    print("Minimum isolated charge 23, minimum even isolated charge 24")
+    print("Unique isolated orbit at minimum charge 23, minimum even isolated charge 24")
     return proofs
 
 

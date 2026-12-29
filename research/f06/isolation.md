@@ -10,8 +10,9 @@ Minkowski equations $W=\partial W=0$.
   charges the answer is **24**.
 * Every positive charge below 23 leaves at least one exact flat
   direction, in the sense of a positive-dimensional complex germ.
-  The [charge-23 example](critical.md) is isolated with length six.
-  Full Hessian rank first occurs at charge 24.
+  Of the 7,024 orbits at charge 23, **exactly one is isolated**.
+  Its [local algebra](critical.md) has length six. The orbit contains
+  368,640 labelled fluxes. Full Hessian rank first occurs at charge 24.
 
 The statement takes the model equations of
 [Becker et al., v2](https://arxiv.org/pdf/2407.16758v2#page=12) and
@@ -32,13 +33,14 @@ root and use Python 3.10+ and a C++17 compiler.
 python3 research/f06/run.py --ranks ranks.txt
 python3 research/f06/critical.py
 python3 research/f06/flat.py ranks.txt
+python3 research/f06/expand.py ranks.txt
 g++ -O3 -std=c++17 research/f06/moments.cpp -o moments
 ./moments research/f06/pair-sets.txt < ranks.txt
 ~~~
 
 [flat.py](flat.py) checks the ranks-file digest and verifies
 positive-dimensional families on **all 4,139 orbits through 22** and
-7,007 further orbits at 23. The following assignments are disjoint.
+7,023 further orbits at 23. The following assignments are disjoint.
 Orbits are indexed from zero in the reproduced ranks file.
 
 | Argument | Orbits |
@@ -49,10 +51,13 @@ Orbits are indexed from zero in the reproduced ranks file.
 | Two disjoint pairs with opposite parameters | 7 |
 | Fixed or moving subspaces at charge 21 | 3 |
 | Symmetric ternary quartics at charge 22 | 7 |
-| **Total** | **11,146** |
+| Ternary quartics with one interchange at 23 | 12 |
+| Simultaneous restriction at 23 | 1 |
+| Intersection of solution germs at 23 | 2 |
+| Square deformation at 23 | 1 |
+| **Total** | **11,162** |
 
-Of the remaining 17 at charge 23, orbit 2099 is the isolated rank-90
-example. The status of the other 16 is immaterial for the lower bound.
+The single remaining orbit 2099 is the isolated rank-90 example.
 The last two shell commands are an additional finite test of the product
 families. The arguments below prove the all-orders assertions.
 
@@ -292,3 +297,151 @@ Consequently $A=B$ defines a smooth solution curve through zero.
 
 This closes the lower bound. The length-six point at charge 23 and
 the nonsingular Hessian at charge 24 supply the two upper bounds.
+
+## Completing the census at the minimum
+
+**Interchanging two active variables.** Use the active triples in the
+function **transpositions** of [flat.py](flat.py), in the order given.
+Multiply the first variable by $\mathrm i^h$. Use the phase-adjusted
+weights from the preceding argument. Impose just the exchange of the
+first two active variables on the allowed ternary quartics. Among the
+six monomials, two are fixed and two pairs are exchanged. This gives
+four parameters at $y=0$.
+
+The active degrees $j$ of the support are in $\{1,2,3\}$. Both
+potentials vanish for degree reasons and the ordinary derivative still
+requires active degree $2-j$ in its insertion. Fix the inactive part of
+the support label. For $j=1$ the three weights are a multiple of
+$(1,-1,0)$. The same matrix of analytic functions takes this vector
+to the three derivatives for every such inactive part, up to constant
+phases. The matrix commutes with the exchange. It acts by one scalar
+on the antisymmetric line, giving at most one equation. For $j=2$
+there is only the constant active insertion. Sum the weights within
+each exchange orbit of active monomials. The checker verifies that the
+resulting rows for all inactive parts span at most a line. This gives
+at most one further equation. The germ has dimension at least two.
+This covers twelve new cases at 23 and also gives a second proof for
+3360 and 3909 at 21.
+
+**A joint restriction and two intersections.** For 3670 the checker
+gives the same kind of nine-subspace certificate as for 3668. For 7537
+and 7538 decompose the flux as $B-D'$, where $D'$ is the two-pair
+summand on indices 11 and 23 and $B$ has support only at $\alpha_0=0$.
+Work at $y=0$ in the same 90 variables for both summands.
+
+For $D'$ the quartics vanishing on its linear subspace project to
+dimension $90-19=71$ in $R_4$. In fact restriction to the four remaining
+variables is surjective and takes the span of the $x_i^3x_j$ precisely
+to the span of the corresponding monomials in four variables. Its
+degree-four quotient has 19 standard monomials. Choose a 71-dimensional
+linear family in the kernel of restriction with injective projection.
+The coordinate change above and the inverse function theorem give a
+smooth 71-dimensional family in the 90 coordinates.
+
+For $B$ omit $x_0$ from $T$, leaving 45 parameters. The ordinary
+potential vanishes, since a nonzero moment would require exponent two
+modulo four in the omitted variable. Only the 15 ordinary derivatives
+with $\beta_0=2$ and the $y$ derivative can survive. The dimension is
+at least $45-16=29$. Both families contain the origin. Their intersection
+has dimension at least $71+29-90=10$ by the local dimension theorem.
+It solves the equations for the difference by additivity.
+
+### A square of a quadratic and a varying axiodilaton
+
+Orbit 2100 has rank 82. In coordinates $(a,b,c,d,e,f)$ put
+$$
+ P=\sqrt2\,ab+c^2-d^2+\mathrm i(e^2+f^2),\qquad
+ F=F_0-uP^2.
+$$
+Here $\sqrt2=\zeta-\zeta^3$. This quartic family initially uses the
+extended coordinates. Write $h_\beta=\overline{a_\beta}$ for the
+amplitudes of the orbit and let $p=(0,0,0,0,2,2)$, so that $h_p=1$.
+For both $j=0,1$ we prove the identities
+$$
+ L_j(e^{sP})=0,\qquad
+ L_j(x^\beta e^{sP})=h_\beta L_j(x^p e^{sP})
+ \quad(\beta\in R_4\text{ a standard monomial}).
+ \tag{1}
+$$
+
+Compare even coefficients, replacing $s^{2k}/(2k)!$ by $u^k/k!$.
+The same identities follow for $e^{uP^2}$ and the resulting series
+converge near zero by the quartic estimate. Put
+$H_j(u)=L_j(x^p e^{uP^2})$. We have $H_1(0)=1$, $H_0(0)=0$ and
+$H_0'(0)=2$. Thus
+$$
+ y(u)=-H_0(u)/H_1(u)
+$$
+solves every standard derivative equation. Both moments vanish, so
+the remaining equations, including the $y$ derivative, hold. At each
+small $u$ the standard variations and the 36 changes of variables
+are still complementary by openness. The latter derivatives vanish
+by the coordinate identity and the vanishing of the moments. This
+proves criticality in the extended coordinates even though $y$ varies.
+Pass back to the prescribed 91 variables. The curve is nonconstant
+since $y'(0)=-2$.
+
+### Certifying the moment identities
+
+Take all 365 exponent vectors $m\in\{0,1,2\}^6$ of even total degree
+and form the columns $Y_j(s)_m=L_j(x^m e^{sP})$. They satisfy the same
+linear system $Y'=A(s)Y$ with polynomial matrix of degree at most two.
+Indeed differentiate by inserting $P$ and use
+$$
+ 4 L_j(x^b e^{sP})=(b_i-3)L_j(x^{b-4e_i}e^{sP})
+ + s L_j(x^{b-4e_i}\,x_i\partial_i P\,e^{sP})
+ \quad(b_i\ge3).
+$$
+Omit the first term when its multiplier vanishes. This is integration
+by parts applied to $x^{b-3e_i} e^{sP}$. After a square insertion,
+only the increased entry can need reduction and one step suffices.
+After $ab$, reducing one excessive entry can raise the other to at
+most four and leaves the first at zero. Reducing the second then
+finishes. This proves the degree bound and gives analytic solutions
+of the initial value problems, or equivalently their formal series.
+
+[**curve.py**](curve.py) computes exactly
+$4^{n+2} L_j(x^m P^n)$ for $0\le n\le120$ by the same recurrence,
+with a factor $n$ when differentiation hits $P^n$. It checks the
+linear identities (1) on these columns over $\mathbb Q(\zeta)$.
+Crucially, it also checks that the span $S$ of **all** these columns
+for the two initial conditions has dimension ten. Multiplication by
+the nonzero scaling factors does not affect this span.
+
+As a separate check, [expand.py](expand.py) computes the same 88,330
+entries by expanding powers of $4P$ with the multinomial formula.
+The five monomials use disjoint sets of variables. Within each set,
+test the residues and multiply the rising factorials for every possible
+multiplicity. Combine the five contributions with binomial coefficients,
+then sum over the support. This second computation bypasses integration
+by parts and agrees entry by entry.
+
+We include the analytic argument that makes this finite test decisive.
+In a system $U'=B(s)U$ of dimension $d$ with matrix degree at most two,
+let $r(s)$ be a polynomial row of degree at most two. If $rU$ is
+nonzero then its order at zero is at most $d^2+2d-1$. To prove this,
+form $r_0=r$ and $r_{i+1}=r_i'+r_iB$. Let $t$ be the length of the
+initial independent sequence over $\mathbb C(s)$. Once dependence
+occurs all later rows lie in that span by differentiation. The
+exterior product of the first $t$ rows is nonzero of degree at most
+$\sum_{i=0}^{t-1}(2+2i)=t(t+1)$. Right multiplication by an analytic
+fundamental matrix invertible at zero preserves the order of this
+exterior product.
+
+The resulting minors are Wronskians of $t$ scalar outputs. Those
+outputs, as the initial condition varies, span exactly $t$ dimensions
+over the constants. A nonzero minor gives the lower bound, and the
+row dependence gives an order-$t$ scalar equation at an ordinary point
+for the upper bound. Consequently all nonzero minors are constant
+multiples of one another. Include a chosen nonzero output of order $m$
+in a basis of outputs. Its Wronskian has order at least $m-t+1$.
+This yields $m\le t^2+2t-1\le d^2+2d-1$.
+
+Now project by any constant projection $\pi$ onto $S$. On $S$ solve
+$U'=\pi A(s)U$ with either original initial value. Induction on
+Taylor coefficients gives agreement with the original solution
+through degree 120 since all those coefficients lie in $S$. Hence
+$(1-\pi)A(s)U=O(s^{120})$. Each coordinate is an output as above for
+$d=10$, with order bound **119** if nonzero. The residual vanishes
+identically. Uniqueness gives $U=Y_j$ and proves (1) at every order.
+This completes the classification.
