@@ -29,7 +29,7 @@ The [local section model](research/l04/sections.md) has maximum T=193. A finite 
 
 The [mixed-attachment proof](research/l04/attachments.md) keeps 193 sharp for the specified cluster and current rules even with arbitrary-multiplicity sites, split clusters and the extra frozen configurations. The unspecialized vertical inequality is sharp at 1237/45 anomaly units per independent direction. An optional check verifies the vertical inputs on all 12,762 published supports.
 
-An [exact matter identity](research/l04/branching.md) corrects a further 28-unit discrepancy at symplectic junctions. The [extension to orthogonal and symplectic factors](research/l04/junctions.md) retains 193 under the stated incidence and slot rules and gives 179 if a three-way junction occurs.
+An [exact matter identity](research/l04/branching.md) corrects a further 28-unit discrepancy at symplectic junctions. The [extension to orthogonal and symplectic factors](research/l04/junctions.md) retains 193 under the stated incidence and slot rules and gives 179 if a three-way junction occurs. The [classical enhancement theorem](research/l04/classical.md) allows arbitrary multiplicities of the specified defining bifundamentals and unitary factors in the same components.
 
 In the separate [ruled-surface problem](research/l04/README.md) with exact order ten on all selected E8 curves, the sharp maximum is two blocks. A [Weierstrass equation](research/l04/example.md) attains T=22 with the stated marked intersection data. Its vertical graph is already catalogued by Hamada, Jeon and Kim.
 
