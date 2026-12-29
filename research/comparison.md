@@ -30,6 +30,8 @@ For the original CSV, distinguish the disproved pair count from the subsequent [
 
 ## F02 and F09. Components and a boundary certificate
 
+For independent Legendre variables see the [joint cusp heights](f09/regions.md) and [sharp Hodge bounds](f09/hodge.md).
+
 The following component estimate is already [Long, Theorem 6](https://hexagonmath.org/pdf/2612.02826v1#page=8). In the finite chart system and under the flat-label estimate in [the project’s F21 note](https://github.com/long-mathematics/swampland-conjectures/blob/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a/F21-SHARP-FLUX.md), uniform definable finiteness of connected components for one real label gives the same $O_V(L^{N/2}(1+\log L)^r)$ upper bound on total connected components. Here $N$ is the variation rank and $r$ its rational Witt index. Sum over charts and participating labels. Every local connected piece lies in one global component. This does not compute the uniform constants.
 
 For a square period system holomorphic on a neighborhood of the compact closure of a bounded domain avoiding the singular divisor, let $P$ be a truncation and $E$ the tail. If $\|E\|<\|P\|$ on the boundary, $P+tE$ has nonzero boundary values throughout $0\le t\le1$. The degree at zero is unchanged. A compact analytic zero set in an open subset of complex affine space is finite, and each local holomorphic degree equals its multiplicity. The exact total therefore agrees with the truncated total. For real systems only signed degree is preserved.

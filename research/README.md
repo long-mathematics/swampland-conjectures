@@ -54,6 +54,12 @@ For all one- and two-parameter products of four Legendre curves the full primiti
 
 At square two, the [complete locus](f02/minimum.md) for any even number of factors from four on has $3^k$ projected components and $3^k 2^{2n}$ marked ones for $k$ independent variables and $2n$ factors. [Direct enumeration](f02/minimum.py) checks the minimum at sample centers.
 
+### F02 and F09 · Cusp heights on elliptic products
+
+[Joint height regions](f09/regions.md) · [Hodge exponents](f09/hodge.md) · [Integer certificates](f09/escape.py) · [Vertex checks](f09/hodge.py)
+
+In four independent Legendre variables the largest reduced imaginary part at isolated pairs in primitive fourth cohomology grows as $L^5$ for self-duality and $L^{5/2}$ for Hodge classes. The exponents are sharp in every variable. The joint height regions apply in arbitrary dimension.
+
 ### F21 · Sharp complexity on elliptic products
 
 [Main result](f21/README.md) · [Period arcs](f21/arcs.md) · [Compact limits](f21/limits.md) · [Remaining comparison](f21/comparison.md)
