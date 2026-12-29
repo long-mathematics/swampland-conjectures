@@ -200,3 +200,4 @@
 - [2612.36249v1](https://arxiv.org/abs/2612.36249v1) · Arithmetic Structure of Type IIB Flux Vacua: Complex Multiplication, Hecke Correspondences and Farey Structures
 - [2407.16756v2](https://arxiv.org/abs/2407.16756v2) · Fully stabilized Minkowski vacua in the 2⁶ Landau-Ginzburg model
 - [2606.28511v1](https://arxiv.org/abs/2606.28511v1) · Orientifolds of Gepner models without Kähler moduli
+- [2204.05327v3](https://arxiv.org/abs/2204.05327v3) · Exploring the landscape of (anti-) de Sitter and Minkowski solutions: group manifolds, stability and scale separation
