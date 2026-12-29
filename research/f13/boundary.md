@@ -16,7 +16,9 @@ rational polyhedral cone in $E$ cover the big cone. These are the two
 covering assertions supplied by [Xingying Li, Theorem A, v2](https://hexagonmath.org/pdf/2612.03531v2#page=1)
 with zero boundary. We use the theorem as a hypothesis. We checked its
 statement and have not independently certified the proof. No claim
-about disjoint interiors is required.
+about disjoint interiors is required. [The F11 dependency audit](../f11/README.md)
+checks a second source, Liu v3, and reduces both hypotheses to a single
+cover of the movable interior by translates of an effective polyhedral cone.
 
 **Conclusion.** One integer $k=k(X)>0$ works for every integral
 $q\in H_2(X,\mathbb Z)$ with nonzero real image in $C$. There is an
