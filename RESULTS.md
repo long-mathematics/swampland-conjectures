@@ -289,7 +289,7 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 ### Integral scaling with competing monomials
 
-**D13 · Conditional theorem, independent review pending.** The [leading weight](research/d13/README.md) is one, two or three exactly through degree seven under the stated rational homogeneity, frame and constituent grid assumptions. [Lean](research/d13/Frames.lean) checks the finite implication. There are [51 arithmetic supports](research/d13/models.py), and [one-ray lattice data](research/d13/one_ray.py) can give weight 13/5. Five of 66 elementary candidates violate the [all-site extension](research/d13/lattice.md) on unrestricted grids. The physical conjecture remains open.
+**D13 · Conditional theorem, independent review pending.** The [leading weight](research/d13/README.md) is one, two or three exactly through degree seven under the stated rational homogeneity, frame and constituent grid assumptions. [Lean](research/d13/Frames.lean) checks the finite implication. There are [51 arithmetic supports](research/d13/models.py), and [one-ray lattice data](research/d13/one_ray.py) can give weight 13/5. [Varying frames](research/d13/rays.md) suffice off proper algebraic loci. A [positive cubic](research/d13/cubic.py) gives weight $9/4$ on a single ray. Five of 66 elementary candidates violate the [all-site extension](research/d13/lattice.md) on unrestricted grids. The physical conjecture remains open.
 
 ### Tower fans and torus sections
 

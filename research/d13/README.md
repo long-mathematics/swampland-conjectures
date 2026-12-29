@@ -2,7 +2,7 @@
 
 29 December 2026. Research draft. Independent adversarial review pending.
 
-[Arithmetic in Lean](Frames.lean) · [Second enumeration](frames.py) ·
+[Varying frames and the cubic obstruction](rays.md) · [Arithmetic in Lean](Frames.lean) · [Second enumeration](frames.py) ·
 [Realizations](models.py) · [All-site counterexamples and repair](lattice.md)
 
 **Result.** For the local homogeneous model below, the leading squared
@@ -10,6 +10,13 @@ mass has weight in $\{1,2,3\}$ if and only if the degree is at most
 seven. The result allows bound states of several strings, competing
 monomials, spectators, and field-dependent vectors. The individual
 weight of an active, subleading KK tower can be $5/2$.
+
+**An alternative hypothesis.** [A rigidity argument](rays.md) allows a
+different frame at each ray. On a relatively compact patch we obtain
+the same conclusion outside finitely many proper algebraic loci. A
+continuous leading rate and a dense set of tested directions suffice
+for the conclusion everywhere. Even a [strictly positive cubic](cubic.py)
+can have a one-ray model with leading weight $9/4$.
 
 **What remains open.** The lattice input below concerns the constituent
 strings against the active towers throughout a sector of field ratios.
@@ -247,6 +254,7 @@ python3 research/d13/frames.py
 python3 research/d13/models.py
 python3 research/d13/picard.py
 python3 research/d13/one_ray.py
+python3 research/d13/cubic.py
 ~~~
 
 The Lean file imports only Std. It reports the three standard axioms
