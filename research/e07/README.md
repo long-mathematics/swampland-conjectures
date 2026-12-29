@@ -3,6 +3,12 @@
 29 December 2026. Research draft, independent audit pending.
 [Exact incidence checks](verify.py) · [Picard model and duality frames](model.md)
 
+**All ranks.** The [section criterion](section-theorem.md) gives an
+equivalence between the three pair tests and realization as a good
+torus section. [Polygon enumeration and change of frame](polygons.md)
+gives two ways to verify the finite input. The maximal theorem below
+requires no such pair tests.
+
 ## Statement
 
 Fix $3\le d\le9$, $m=d-2$, $c=1/m$ and $r=11-d$.
