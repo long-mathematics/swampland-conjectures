@@ -8,8 +8,9 @@ $7\le d\le10$ and $416\le426-d\le419$.
 
 We construct an eight-dimensional family of sextics. Most of the class
 moves as unions of ruled surfaces. A correspondence reduces the Hodge
-condition for the rest to at most one scalar equation. This is a local
-dimension estimate. It does not require a smooth hypersurface of solutions
+condition for the rest to at most one scalar equation. The [three-conic construction](conics.md) subsequently removes that
+last equation by moving the other classes as complete intersections.
+This note proves a local dimension estimate. It does not require a smooth hypersurface of solutions
 in the eight parameters.
 
 ## 1. The class to be transported
@@ -293,6 +294,5 @@ python3 research/f07/cubics.py
 
 The computation checks the cyclotomic identity and the polynomial
 factorizations in §§2–3. The incidence, gluing and dimension arguments
-are mathematical arguments. Independent review is pending. It remains
-to decide whether the last period vanishes identically and whether
-there are larger components outside the constructed family.
+are mathematical arguments. Independent review is pending. See the [continuation](conics.md) for
+the remaining classes. The existence of larger components is open.

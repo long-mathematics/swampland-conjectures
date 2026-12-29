@@ -5,9 +5,9 @@ the local dimension $d$ of its complex Hodge locus in a marked deformation
 space at the Fermat sextic satisfies
 
 $$
- 7\le d\le10,\qquad
- 416\le 426-d\le419,\qquad
- \frac{435}{1676}\le\frac{Q}{426-d}\le\frac{435}{1664}.
+ 8\le d\le10,\qquad
+ 416\le 426-d\le418,\qquad
+ \frac{435}{1672}\le\frac{Q}{426-d}\le\frac{435}{1664}.
 $$
 
 Here $Q=435/4$. The rank of the Hessian is 415. Hence even at this
@@ -16,9 +16,10 @@ constraint. The dimension is that of the analytic support, whereas the
 Hodge equations have an eleven-dimensional Zariski tangent space. These
 are local equations in a slice before a possible finite stabilizer quotient.
 
-The [moving triples construction](cubics.md) gives the lower bound
-seven. It reduces the Hodge condition to at most one equation in an
-eight-dimensional family. Below we give an elementary two-parameter
+The [moving triples construction](cubics.md) reduces the Hodge
+condition to at most one equation in eight parameters. A [second
+decomposition using three conics](conics.md) shows that all eight
+parameters work simultaneously. Below we give an elementary two-parameter
 family and a computer-assisted upper bound by eliminating 415 variables. The prior
 [three-parameter calculation](../referee-f07.md) still determines the
 intersection with its particular slice. No general tadpole inequality
