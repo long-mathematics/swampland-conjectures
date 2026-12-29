@@ -31,6 +31,9 @@ No Hessian rank condition is imposed.
    and multipliers are given below. The general special-locus
    and algebraicity questions F24 and F23 stay open.
 
+**Further restrictions.** The [order-six periods and cost test](lifts.md)
+leave only $|k|=3,9$ in row 12 and $|k|=1,3$ in row 13 of §1.
+
 ## 1. Reduction to a finite set of tiny disks
 
 Use the [lattice notation](../f24/lattice.md). The product-one

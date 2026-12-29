@@ -60,7 +60,7 @@ The local argument produces a sphere in the analytic space at a pole. A Frobeniu
 
 ### Dwork sextic at the physical budget
 
-[Result and scope](f23/charge.md) · [Cusp estimate](f23/cusp.md) · [Period checks](f23/periods.md) · [Noninvariant characters](f23/blocks.md)
+[Result and scope](f23/charge.md) · [Charge exclusions](f23/lifts.md) · [Cusp estimate](f23/cusp.md) · [Period checks](f23/periods.md) · [Noninvariant characters](f23/blocks.md)
 
 At charge at most $435/4$ the [global invariant bound](f23/global.md) leaves $\pm F$ at Fermat for invariant shifted Hodge flux. The [mixed cover](f23/mixed.md) limits all shifted solutions over the complex pencil to at most three real values of $(6s)^6$. Exact centres follow under comparison or for algebraic projections.
 
