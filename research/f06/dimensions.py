@@ -209,10 +209,15 @@ def verify(path):
         assert in_span(rows[i][1], (u for h in hs for u in block(h))), i
         accept(i, multiples(hs), "alternating")
 
+    from reflections import check, two_doubles
+    for i in check(rows):
+        accept(i, 60-16-30, "reflection and quadratic forms")
+    accept(2015, two_doubles(rows), "reflection and two doubles")
+
     remaining = sorted(set(rows)-found.keys())
     print(len(found), "orbits satisfy the dimension bound", Counter(c for _, c in found.values()))
     print("Remaining", [(q, [i for i in remaining if rows[i][0] == q]) for q in (20, 21)])
-    assert remaining == [2015, 3192, 3193, 3194, 3195, 3769, 4294, 4300, 9777, 9779, 10661, 11053]
+    assert remaining == [3192, 3193, 3194, 3195, 3769]
     return found
 
 

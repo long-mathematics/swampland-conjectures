@@ -15,16 +15,15 @@ $Q=22$ non-isolation gives $c\le90$. The remaining question is
 $$
  d\ \ge\ 91-\lfloor45Q/11\rfloor,\qquad 0<Q<22.
 $$
-The certificates here prove this for **2,380 of the 2,392 orbits**
+The certificates here prove this for **2,387 of the 2,392 orbits**
 in this range. They give the following list of open checks, with
 indices starting at zero as in the [isolation proof](isolation.md).
 
 | Charge | Required dimension | Orbits still to check |
 |---:|---:|---|
-|20|10|4294, 4300, 9777, 9779, 10661, 11053|
-|21|6|2015, 3192, 3193, 3194, 3195, 3769|
+|21|6|3192, 3193, 3194, 3195, 3769|
 
-These twelve already have positive-dimensional germs. A proof of the
+These five already have positive-dimensional germs. A proof of the
 displayed dimension lower bound for each would give the same sharp
 constant as for the Hessian. Conversely a germ of smaller dimension
 in the table would give a strictly larger ratio. No claim here depends
@@ -53,6 +52,12 @@ The assignments are disjoint.
 | One to three two-pair summands |3|
 | Joint restrictions, possibly with one further pair |5|
 | Alternating triples, possibly with a second factor |8|
+| [Reflections and deformations of forms](reflections.md) |7|
+
+In particular **all even charges** satisfy the bound. The optimal
+ratio on the even lattice is $45/11$ at charge 22. The known
+positive-dimensional germs at 21 put the unrestricted optimum
+between $45/11$ and $90/21=30/7$, inclusive.
 
 ## Dimension estimates
 
