@@ -46,6 +46,12 @@ In the full primitive integral fourth cohomology of $E_x^3\times E_y$, the proje
 
 The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projection separate. The [BGST theorem](https://arxiv.org/abs/2112.06995) on o-minimal definability stands. The local obstruction uses earlier functional transcendence theorems. The marked closure result uses standard Nash and fixed-part arguments. No general conclusion on sharp complexity (F21) follows.
 
+### F17 and F18 · Finiteness and charge descent
+
+[Orbit dimension test](f17/README.md) · [Origin of F18](f18/provenance.md) · [Integral transport](f18/README.md)
+
+For rank two outside positive-dimensional strict special subvarieties, a conditional classification gives finiteness or analytic density according to the top-line orbit and existence of a point. It gives finiteness for non-CM planes in either case. The F18 history distinguishes the invariant of a saturated plane from the discriminants of its individual charges.
+
 ### F15 and F16 · Projected periods at attractors
 
 [Group calculation and period fields](f16/README.md) · [Comparison hypotheses](f16/comparison.md) · [Lean check](f16/Derivations.lean)

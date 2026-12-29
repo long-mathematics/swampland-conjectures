@@ -392,11 +392,13 @@ A Calabi–Yau threefold is a rank-two attractor when $H^{3,0}\oplus H^{0,3}$ is
 | How many rank-two points have discriminant at most $X$? | **Theorems 1–2 · Solved here in the draft.** $O_\varepsilon(X^\varepsilon)$ at points isolated in the rank-two locus, with no hypothesis on the monodromy. If the monodromy has level at least three, the bound holds at every rank-two point outside positive-dimensional strict special subvarieties. |
 | Does this cover the one-parameter families of Candelas, de la Ossa, Elmi and van Straten? | **Corollary 3.** Yes, at every rank-two point of a curve with Zariski-dense symplectic monodromy, including all fourteen hypergeometric families. No comparison hypothesis is used. |
 | Can the level hypothesis be dropped? | **Proposition 4 · No.** For $\mathrm{Sym}^3$ of the universal elliptic curve over $Y(3)$ the rank-two points are the CM points, $d=3\lvert D\rvert/\gcd(3,D)$, and the count grows like $X^{3/2}$. |
-| Are there finitely many? | **Open.** Finiteness follows from a polynomial lower bound for Galois orbits (Corollary 9). [Paper I](https://hexagonmath.org/2612.01933v1) proves it under comparison hypotheses. Under the absolute Hodge conjecture, conjugates keep the discriminant exactly and orbits have size $O_\varepsilon(d^\varepsilon)$, so finiteness is equivalent to the orbit bound ([charge descent](papers/charge-descent.pdf), Corollary 5). |
+| Are there finitely many? | **Conditional classification.** In the [dimension test](research/f17/README.md) assume finiteness of $e$-optima as in [Goel, Theorem 1.1(2)](https://hexagonmath.org/2612.05291v3). For effective odd weight at least three, positive base dimension and rank two absent generically, unequal dimensions of the base and the top-line orbit imply finiteness outside positive-dimensional strict special subvarieties. In the equal case one surviving point implies analytic density. Only finitely many non-CM points survive in either case. Independent review is pending. |
 
 Counting by the entropy of the shortest charge instead of the lattice discriminant is open in general, because a long thin charge lattice has a short vector and a large covolume. At CM points it now reduces to the discriminant count, conditionally: see the [cube law](#cube-law-for-cm-rank-two-attractors) below.
 
 ### Integral charge descent
+
+[Origin of F18 and Moore’s fixed-discriminant statement](research/f18/provenance.md) · [Full conditional answer for rank-two threefolds](research/f18/README.md)
 
 **Integral Charge Descent for Rank-Two Attractors: the Charge Discriminant is a Galois Invariant**
 
@@ -426,7 +428,7 @@ Let a rank-two attractor $X$ over $\overline{\mathbb Q}$ have CM by an order $\m
 | Shortest charges (F17) | On families of level at least three, at CM rank-two points outside special subvarieties, assuming absolute Hodge for fibre powers times abelian varieties: $\lvert D_{\mathcal O}\rvert\ll_\varepsilon d^\varepsilon$ and $d\ll_\varepsilon S_{\min}^{1+\varepsilon}$, so the count by shortest charge is $O(Y^\varepsilon)$. Ineffective through Siegel; uses Ellenberg–Venkatesh 3-torsion bounds. |
 | Graviphoton (G21) | A rigid CY of abelian type with CM by $\mathcal O$, where $\mathrm{Pic}(\mathcal O)^3$ is not 2-torsion, has a conjugate with non-real graviphoton invariant. No such CY is known. |
 
-This argument leaves the finiteness of non-CM rank-two points open. Independent review of the comparison hypotheses and their application is pending.
+The cube law alone leaves non-CM points open. The separate [F17 dimension argument](research/f17/README.md) gives conditional finiteness there. Independent review of both arguments and their inputs is pending.
 
 ### Earlier counterexample
 
