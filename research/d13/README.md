@@ -5,6 +5,13 @@
 [Varying frames and the cubic obstruction](rays.md) · [Arithmetic in Lean](Frames.lean) · [Second enumeration](frames.py) ·
 [Realizations](models.py) · [All-site counterexamples and repair](lattice.md)
 
+**A second approach.** [Triple intersections](polar.md) give weights
+one or two for the [scalar KK spectrum](spectrum.md) and movable
+oscillator scales in an unwarped Kähler model. [One pencil](fibration.md)
+suffices in place of the threefold cone conjecture on many rays.
+The assumptions on the spectrum and the geometry are independent
+of the following argument.
+
 **Result.** For the local homogeneous model below, the leading squared
 mass has weight in $\{1,2,3\}$ if and only if the degree is at most
 seven. The result allows bound states of several strings, competing

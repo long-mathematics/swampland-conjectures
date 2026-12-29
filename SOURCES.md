@@ -204,3 +204,10 @@
 - [2504.16984v5](https://arxiv.org/abs/2504.16984v5) · EFT strings and dualities in 4d N = 1
 - [2607.21700v1](https://arxiv.org/abs/2607.21700v1) · EFT (String) Tower Building
 - [2607.22519v1](https://arxiv.org/abs/2607.22519v1) · Integral Scaling for EFT Strings from the Bottom-Up
+- [2205.04532v1](https://arxiv.org/abs/2205.04532v1) · Large Field Distances from EFT strings
+- [hx:2612.03531v2](https://hexagonmath.org/2612.03531v2) · The Morrison–Kawamata cone conjecture in dimension three
+- [1607.05337v1](https://arxiv.org/abs/1607.05337v1) · Positivity functions for curves on algebraic varieties
+- [0901.3361v2](https://arxiv.org/abs/0901.3361v2) · The cone conjecture for Calabi–Yau pairs in dimension two
+- [1109.4382v3](https://arxiv.org/abs/1109.4382v3) · Numerical triviality and pullbacks
+- [1911.07315v2](https://arxiv.org/abs/1911.07315v2) · Geometry of twisted Kähler–Einstein metrics and collapsing
+- [2612.34995v1](https://arxiv.org/abs/2612.34995v1) · A short proof of the uniform Sobolev inequality on Kähler spaces
