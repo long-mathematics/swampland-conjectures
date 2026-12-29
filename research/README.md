@@ -52,6 +52,8 @@ The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projec
 
 For all one- and two-parameter products of four Legendre curves the full primitive counts of isolated pairs and components have a leading term of order $L^{11}$ with error $O(L^{21/2})$. The constants distinguish the multiplicities of the factors.
 
+At square two, the [complete locus](f02/minimum.md) for any even number of factors from four on has $3^k$ projected components and $3^k 2^{2n}$ marked ones for $k$ independent variables and $2n$ factors. [Direct enumeration](f02/minimum.py) checks the minimum at sample centers.
+
 ### F21 · Sharp complexity on elliptic products
 
 [Main result](f21/README.md) · [Period arcs](f21/arcs.md) · [Compact limits](f21/limits.md) · [Remaining comparison](f21/comparison.md)
