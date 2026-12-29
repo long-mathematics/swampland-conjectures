@@ -138,6 +138,12 @@ For rank two outside positive-dimensional strict special subvarieties, a conditi
 
 A rank-one charge forces a full symplectic Hodge group on the simple top summand. Under the stated comparison theorem the rational rank of the projected rows determines the number of independent ratios in rank one. Imaginary quadratic values require a CM plane in rank two.
 
+### F08 · A charge-36 cubic-sextic vacuum
+
+[Exact reconstruction](f08/README.md) · [Lattice and ranks](f08/witness.py) · [Determinant](f08/expand.py)
+
+One De Luca–Rajaguru example has charge 36, nonsingular 84-field Hessian and a nonzero mass for the twisted field if present, under the stated couplings. The broader physical audit and original classical question remain open.
+
 ### F07 · A non-isolated flux at the charge budget
 
 [Paper](../papers/fermat-curve.pdf) · [TeX](../papers/fermat-curve.tex) · [Audit and prior work](referee-f07.md)
