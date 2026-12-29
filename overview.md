@@ -17,6 +17,8 @@ The [25 December review](research/README.md) covers the new proofs, computationa
 
 ### Six-dimensional anomaly certificates
 
+**L03 · Partial.** The [tree energy proof](research/l03/README.md) derives sharp bounds of 480 on rank and 489 on rank plus tensors in the specified classical matter model. It treats all support and external allocations together. A second enumeration checks the 170 possible support shapes, and [the equality reconstruction](research/l03/saturation.py) verifies the known rank-480 spectrum in an integral unimodular lattice.
+
 **L04 · Partial (exact arithmetic obstruction).** [Proof and scope](L04-ANOMALY-CERTIFICATES.md) · [Exact checks](check_l04.py) · [Catalog entry L04](#l04).
 
 The Hamada–Loges anomaly extremizer at T=3003 has an explicit 11-dimensional integral block embedding. In this embedding a gauge-neutral primitive heterotic-type null-charge candidate exists exactly from 134 repetitions onward. Even existential numerical coverage of every simple gauge factor by a separate unitarity-compatible null probe does not improve 3003. An explicit candidate with level one on three E8 factors requires central charge 24, exceeding 20; if realized as a suitable BPS string, it excludes 136 or more repetitions of this block (conditional T<=1485 for this family only). No actual BPS realization is proved. Global BPS-cone and little-string constraints are the remaining obstacle; no general improvement to T<=193 is claimed. Independent specialist review and exhaustive priority checking remain pending.
