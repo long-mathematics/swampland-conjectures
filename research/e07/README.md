@@ -29,7 +29,9 @@ and the three-circle dualities described in [the model](model.md).
 
 The dimension and rank matter. At $d=10$ a one-dimensional fan just has
 two endpoints. The numerical rules alone allow KK/KK, KK/oscillator
-and oscillator/oscillator. For lower ranks see the [rank-three classification](rank3.md) and [circle test](circles.md).
+and oscillator/oscillator. For lower ranks see the [classification one and two ranks below
+maximum](deficit.md), [rank-three classification](rank3.md) and
+[circle test](circles.md).
 It does not imply that an arbitrary theory admits a flat slice, that
 its identified moduli space is a Euclidean space, or that a theory
 with these frame data has a unique UV completion.
