@@ -247,7 +247,7 @@ Fix the two-derivative, static, spherical single-centre branch $H=h+q/r^2$. From
 
 [Alim, Heidenreich and Rudelius](https://arxiv.org/abs/2108.08309v1) ask for curve representatives of multiples of all integral charges in the dual cone. For each interior charge $q$ all positive multiples of some $Nq$ have smooth connected representatives on the original threefold. One $N$ works simultaneously on any closed cone whose nonzero elements lie in the interior. The proof uses only the geometric results of F12. It factors each charge on a suitable nef model, transfers the curves and keeps track of integral torsion.
 
-On a Mori dream space a common index works on the full cone for effective cycles with connected support, allowing reducible cycles and multiplicities. The general boundary case and uniformity near it remain open. These results imply neither a nonzero Gopakumar–Vafa invariant nor a quantum BPS state. [Review #38](https://github.com/long-mathematics/swampland-conjectures/issues/38).
+On a Mori dream space a common index works on the full cone for effective cycles with connected support, allowing reducible cycles and multiplicities. The [29 December extension](research/f13/boundary.md) gives one index on the full cone under two covering assertions from Li, Theorem A. Connected reduced representatives fail on a bicubic. The [positive-volume wall theorem](research/f13/wall.md) gives smooth towers without these assumptions. These results imply neither a nonzero Gopakumar–Vafa invariant nor a quantum BPS state. [Review #38](https://github.com/long-mathematics/swampland-conjectures/issues/38).
 
 ### Duality actions on charge lattices
 
