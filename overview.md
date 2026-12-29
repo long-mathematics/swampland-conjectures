@@ -255,7 +255,7 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 ### Tower fans and torus sections
 
-**E07 · 29 December research draft.** The [all-rank section theorem](research/e07/section-theorem.md) gives 115 marked geometries in dimensions three through nine. Three arithmetic tests are necessary and sufficient for a good section of the maximal torus hull. Two [polygon counts](research/e07/polygons.md) agree on all 531 geometric words and the 34 lattice words. General physical necessity of the tests remains open.
+**E07 · 29 December research draft.** The [complete fixed fan classification](research/e07/classification.md) gives 826 marked geometries. Three arithmetic tests characterize the 115 [good torus sections](research/e07/section-theorem.md) in dimensions three through nine and select the two ten-dimensional string segments. The classification includes two [polygon counts](research/e07/polygons.md), [87 certified spheres](research/e07/complete3.md) and [exact coordinate checks](research/e07/develop.py) for the exceptional higher ranks. General physical necessity of the arithmetic tests remains open.
 
 For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/e07/README.md) forces a unique complete fixed tower fan under the frame hypotheses. The [toroidal construction](research/e07/model.md) realizes all chambers using standard duality inputs. [Exact checks through rank eight](research/e07/verify.py). The [rank-three classification](research/e07/rank3.md) gives ten fans across dimensions five through eight. Two asymmetric fans pass the geometric test and fail a [repeated circle test](research/e07/circles.md). The physical argument requires the indicated circle extension.
 
