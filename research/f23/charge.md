@@ -12,17 +12,17 @@ imposed.
 1. At **every complex** parameter with a flux as above, $|m|<10^6$.
    This is an unconditional [cusp exclusion](cusp.md) using
    certified enclosures and exact rational tests.
-2. At the three non-Fermat parameters in the
-   [Frobenius table](frobenius.md), the [period and lattice proof](periods.md)
-   unconditionally excludes purely invariant flux within budget.
-   The [character calculation](blocks.md) unconditionally excludes
-   mixed flux at the first of these as well.
+2. At **every complex** parameter the [global period exclusion](global.md)
+   leaves only $G=\pm F$ at Fermat for purely invariant flux.
+   At the three non-Fermat parameters in the [Frobenius table](frobenius.md),
+   the [period and lattice proof](periods.md) restricts the projection
+   of any mixed solution. The [character calculation](blocks.md)
+   excludes mixed flux at the first of these. These statements
+   require no conjectural inputs.
 3. Assume the [all-prime transport hypotheses](README.md), for
    instance the specified dyadic results of Goel and the affine
-   input for Barez's transport. **For rational $a$, without an
-   imposed size limit, the only purely invariant shifted Hodge
-   fluxes within budget are the two signs of $F$ at Fermat**.
-   For general shifted Hodge flux the only remaining parameter
+   input for Barez's transport. **For rational $a$**, without an
+   imposed size limit, the only remaining parameter
    possibilities in this coordinate are
    $a=0,1000000,-23887872000$.
    The table below lists necessary possibilities for the two
@@ -69,6 +69,8 @@ required once the software is available.
 python3 periods.py
 python3 blocks.py
 python3 cusp.py
+python3 compact.py
+python3 exterior.py
 ~~~
 
 * [periods.py](periods.py) computes the invariant period matrix,
@@ -87,6 +89,9 @@ python3 cusp.py
   the character test from $10^{30}$ to $10^{35}$. It gave the
   same vectors up to signs, the same exclusions and the same
   final integer gap.
+
+See [the global check](global.md#5-reproduction-and-scope) for
+the last two scripts and their separate reruns.
 
 A candidate surviving ball arithmetic need not be Hodge. A
 projected vector passing the stated congruences need not admit

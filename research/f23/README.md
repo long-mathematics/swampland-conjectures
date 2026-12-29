@@ -42,8 +42,9 @@ exclusion for algebraic classes is independent of that transport.
 
 **Physical charge bound.** The [period and character argument](charge.md)
 removes the size cutoff for shifted Hodge flux when $a$ is rational.
-Under the same comparison inputs only Fermat can carry a purely
-invariant flux within budget. Two mixed cases remain besides Fermat.
+The [global invariant bound](global.md) gives the two purely invariant
+solutions at Fermat for all complex parameters without comparison.
+For rational $a$, under comparison, two mixed cases remain besides Fermat.
 
 ## 1. Isolated Hodge endomorphisms and descent
 

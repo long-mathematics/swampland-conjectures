@@ -55,8 +55,9 @@ mathematical results and await independent review.
 exclude $|6s|\ge10^6$ unconditionally. For rational $(6s)^6$,
 under the comparison hypotheses, only three smooth parameter
 values in that coordinate remain for mixed shifted flux, including
-Fermat. The only invariant solutions under those assumptions are
-the two signs of $F$ at Fermat.
+Fermat. The [global invariant bound](../f23/global.md) leaves only
+the two signs of $F$ at Fermat for purely invariant solutions over
+all complex parameters, independently of the comparison hypotheses.
 
 ## 1. A half-integral pairing
 

@@ -47,7 +47,7 @@ Under the comparison hypotheses, nonscalar Hodge endomorphisms of the invariant 
 
 **Dwork sextic at charge at most $435/4$.** [Result and checks](research/f23/charge.md) · [Cusp proof](research/f23/cusp.md) · [Period bounds](research/f23/periods.md) · [Mixed cases](research/f23/blocks.md)
 
-Every shifted primitive Hodge flux in budget satisfies $|6s|<10^6$ by the period and lattice test. For rational $a=(6s)^6$, under all-prime transport, the only purely invariant solutions are $\pm F$ at Fermat. Mixed solutions outside Fermat can occur only at $a=1000000,-23887872000$. No existence assertion is made for either remaining case. For algebraic fluxes the same exclusions require no new comparison assumptions. Independent review is pending.
+For all smooth complex parameters, the [global period and lattice proof](research/f23/global.md) leaves exactly $\pm F$ at Fermat for purely invariant shifted Hodge flux. For mixed flux away from Fermat it forces a projection denominator of at least four in the invariant dual lattice. Every solution satisfies $|6s|<10^6$. For rational $a=(6s)^6$ under all-prime transport, mixed solutions outside Fermat can occur only at $a=1000000,-23887872000$. No existence assertion is made for either remaining case. For algebraic fluxes the same exclusions require no new comparison assumptions. Independent review is pending.
 
 **F04 and F05 · Exact integral splitting.** The [paired coset calculation](research/f24/lattice.md) gives Smith factors $3,144,1296,1296,1296$. Every shifted primitive flux has nonzero invariant projection. On its own, invariant Hodge flux gives Hessian rank 141 at Fermat and 306 elsewhere on the smooth pencil. Mixed stabilization is open.
 
