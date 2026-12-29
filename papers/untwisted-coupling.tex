@@ -1,0 +1,560 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\C}{\mathcal C}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\eplus}{e_+}
+\newcommand{\eminus}{e_-}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\title{The least string coupling at each flux charge\\on a toroidal orbifold}
+\author{Christopher D. Long}
+\date{29 December 2026}
+\hypersetup{pdftitle={The least string coupling at each flux charge on a toroidal orbifold},pdfauthor={Christopher D. Long}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the least string coupling among isolated solutions of the untwisted type IIB equations on the factorized toroidal orbifold with sixteen integral flux entries. The three tori vary independently. A permutation-invariant flux attains the minimum at every charge admitting a solution. We prove the formula $16/N^2$ for multiples of four starting at eight and give the other values by a fourth root or a single cubic. With vanishing superpotential the greatest inverse coupling is instead $N/(2\sqrt3)$ at multiples of three and $\sqrt{(N^2-4)/12}$ otherwise. We also determine the least charge for all four periods to reach a prescribed integral height, and prove the numerical height bounds for the symmetric vanishing-superpotential problem.
+\end{abstract}
+
+\section{The extremal problem}
+
+Antoniadis, Guillen and Lacombe~\cite[\S4]{agl} studied the untwisted moduli of $T^6/(\mathbb Z_2\times\mathbb Z_2)$ with background fluxes. A search at fixed flux charge can miss solutions because large terms of opposite signs can cancel in the charge. Their equation (4.34) gives an exact prediction for the minimum string coupling at certain charges. Their Tables 13 and 15 suggest that one can find the minimum with three identical tori even when symmetry is relaxed. We prove both assertions and determine the minimum at all positive integral charges, without assuming a range for the flux entries.
+
+We use the conventions of \cite[(2.15), (4.7)--(4.9)]{agl}. Let $S\in\HH$, $-U_i\in\HH$ for $1\le i\le3$, where $\HH$ is the upper half-plane. Set
+\begin{equation}\label{poly}
+\begin{split}
+ W&=n_0+\sum_{i=1}^3 n_i U_i+\sum_{i=1}^3 m_i U_jU_k-m_0 U_1U_2U_3,\\
+ m_a&=m_a^F+S m_a^H,\qquad n_a=n_a^F+S n_a^H,\qquad 0\le a\le3,\\
+ N&=\sum_{a=0}^3(m_a^H n_a^F-m_a^F n_a^H),\qquad g_s=(\im S)^{-1}.
+\end{split}
+\end{equation}
+In a spatial sum $j,k$ are the two indices other than $i$. The sixteen superscripted coefficients are arbitrary integers. The four equations are
+\begin{equation}\label{eq}
+ W-(Z-\overline Z)\partial_Z W=0,\qquad Z=S,U_1,U_2,U_3.
+\end{equation}
+Each left side is $W$ with that variable conjugated. A solution is isolated if it is isolated at fixed flux in these four complex variables. We write $Y(N)$ for the largest $\im S$ at an isolated solution, and $Y_0(N)$ for the same problem with the further equation $W=0$. In the latter case the equations become $W=\partial W=0$.
+
+\begin{thm}\label{main}
+Both problems have solutions with isolation exactly at integers $N\ge3$. The maxima are
+\begin{align}
+ Y(N)&=
+ \begin{cases}
+ \tfrac12\sqrt[4]{(N-2)^3(N+6)}&3\le N\le7,\\
+ \sqrt{(N-3t)t^3}&N\ge8,
+ \end{cases} \label{height}\\
+ Y_0(N)&=
+ \begin{cases}
+ N/(2\sqrt3)&3\mid N,\\
+ \sqrt{(N^2-4)/12}&3\nmid N.
+ \end{cases} \label{hodge}
+\end{align}
+In \eqref{height} take the unique solution of
+\begin{equation}\label{cubic}
+ t^2(N-2t)=\left\lfloor\frac{N^3+16}{32}\right\rfloor,\qquad 0<t<N/3.
+\end{equation}
+A permutation-invariant label with $U_1=U_2=U_3$ attains $Y(N)$ at every such charge. It can attain $Y_0(N)$ exactly when $3\mid N$.
+\end{thm}
+
+For $N\ge8$ one has $Y(N)\le N^2/16$, with equality exactly at multiples of four. At $N=4p$ a simple example is
+\begin{equation}\label{balanced}
+ W=pS-S\sum_i U_i+p\sum_{j<k}U_jU_k+U_1U_2U_3,\qquad
+ S=\ii p^2,\quad U_i=-\ii p .
+\end{equation}
+The small values of \eqref{height} compare directly with \cite[Tables 13 and 15]{agl}.
+\begin{center}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+$N$ &3&4&5&6&7&8&9&10\\
+\midrule
+$Y(N)$ &0.8660&1.495&2.076&2.632&3.175&4&5.061&6.249\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{thm}\label{joint}
+Let $c$ be a positive integer. Require $\im S,-\im U_1,-\im U_2,-\im U_3$ all to be at least $c$. The least charge admitting an isolated solution is
+\begin{equation}\label{threshold}
+ \begin{cases}
+ \lceil 2\sqrt3\,c\rceil &\text{for \eqref{eq}},\\
+ 2c^2+2 &\text{for \eqref{eq} with }W=0,\\
+ 12c^2 &\text{for \eqref{eq} with }W=0\text{ and permutation symmetry}.
+ \end{cases}
+\end{equation}
+In the last line both the flux and the three spatial periods are invariant under permutations. The first line can also be attained with this symmetry.
+\end{thm}
+
+\paragraph{Charge and scope.}
+Our $N$ is $N_{\rm flux}$ before the orientifold conversion in \cite[\S4.3]{agl}. For instance the additional constraint $8N\le16$ of \cite[(4.37)]{agl} leaves no isolated solution by Theorem~\ref{main}. The unrestricted maxima do not assert the existence of sources realizing arbitrary charges. We consider neither twisted fluxes nor the stabilization of further fields. A different normalization, in which each entry of \eqref{poly} is multiplied by eight, is used in \cite[\S4]{bp}. There $Q^0=64N$. We return to the distinction in Section~\ref{sym}.
+
+\paragraph{Method.}
+The four two-dimensional factors and the vanishing of the odd components in a complex basis occur in L\'evay's description of flux attractors~\cite[(92)]{levay}. We retain the integral lattice in real frames. One three-factor slice has a discriminant which either bounds the height linearly or forces an explicit eight-entry pattern after translation. Integrality in that pattern explains the rounding in \eqref{cubic}. With $W=0$ a binary quartic obtained by contracting any one factor is a multiple of a square. This gives a common discriminant bound even for unequal tori. In the symmetric case we use the common quadratic of DeWolfe, Giryavets, Kachru and Taylor~\cite[\S4.3.3]{dgkt}, also used in \cite[Appendix A]{bp} and in the recent arithmetic study \cite[\S3]{kkmno}.
+
+\section{Real frames and isolation}
+
+Set $z_0=S$, $z_i=-U_i$, $z_\nu=x_\nu+\ii y_\nu$ and $y=y_0$. Let $e_+,e_-$ be the first and second standard basis vectors. A word is indexed by the subset of slots occupied by $e_+$. The identity
+\begin{equation}\label{tensor}
+ W=\left(\bigotimes_{\nu=0}^3(1,-z_\nu)\right)v
+\end{equation}
+identifies the fluxes with an arbitrary integral tensor $v\in(\Z^2)^{\otimes4}$ by a signed permutation of coordinates. Use
+\[
+ B=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+ G(z)=\frac1{\im z}\begin{pmatrix}1&-\re z\\-\re z&|z|^2\end{pmatrix},
+ \qquad J(z)=B G(z).
+\]
+Write $J_\nu=J(z_\nu)$ and $G_\nu=G(z_\nu)$. The rows $(1,-z)$ and $(1,-\overline z)$ are left eigenvectors of $J(z)$ of eigenvalues $\ii$ and $-\ii$. Equations \eqref{eq} and their conjugates kill precisely the eight evaluations with an odd number of conjugations. Matching opposite words gives
+\begin{equation}\label{sd}
+ (\bigotimes_\nu J_\nu)v=v,\qquad
+ v^t B^{\otimes4}v=2N=v^t(\bigotimes_\nu G_\nu)v .
+\end{equation}
+Thus only zero flux has charge zero at a solution, and it fixes nothing.
+
+A determinant-one real basis change $g$ acts on a period by fractional linear transformation, since $J(gz)=gJ(z)g^{-1}$. The evaluating row transforms up to a nonzero scalar. Integral changes preserve the flux lattice. Write $v=e_+\otimes F+e_-\otimes H$. The second row of $J_0$ in \eqref{sd} gives the equivalent equation and the charge formula
+\begin{equation}\label{slice}
+ F=x_0 H+y(J_1\otimes J_2\otimes J_3)H,\qquad
+ N=y H^t(G_1\otimes G_2\otimes G_3)H .
+\end{equation}
+Here $F,H$ are tensor slices in the convention \eqref{tensor}.
+
+\begin{prop}\label{finite}
+After reducing each period to $|x_\nu|\le1/2$, $|z_\nu|\ge1$, every flux entry at positive charge has magnitude strictly below $2N$, even at nonisolated solutions.
+\end{prop}
+\begin{proof}
+Each $G_\nu$ is a nonnegative combination of $ww^t$ for $w=e_+,e_-,e_+\pm e_-$. Indeed both diagonal entries dominate the absolute off-diagonal entry, which one can account for first. In the tensor product $G=G_1\otimes G_2\otimes G_3$ we thus have the same property with vectors of entries $0,\pm1$. It follows that $|(GH)_T|\le H^t G H$ for each coordinate $T$, since $|w^tH|\le(w^tH)^2$ for the integral contractions.
+
+Take a word of maximum magnitude $M$ and any slot. Use the slot first in \eqref{slice}, swapping its letters by a signed rotation if necessary to put the word in $F$. The transformed real part in this case is $-x_\nu/|z_\nu|^2$, still of magnitude at most $1/2$. The other slots are unchanged. As $B^{\otimes3}$ is a signed permutation, \eqref{slice} gives $M\le M/2+N$. At equality the adjacent entry differing in that slot must also have magnitude $M$. This propagates to the entire cube, so $(2N)^2$ divides $N$ by the sum of the eight integral opposite products with signs. This is impossible.
+\end{proof}
+
+\begin{prop}\label{flat}
+At fixed flux there is at most one isolated solution upstairs. Every nonisolated solution admits a deformation moving $S$. In the presence of permutation symmetry of the flux, a solution on the corresponding diagonal is isolated there exactly when it is isolated in all four variables.
+\end{prop}
+\begin{proof}
+Move a solution to the center $(\ii,\ii,\ii,\ii)$ and denote its tensor by $h$. By polar decomposition any other point is reached by $\exp X$, where $X$ is a tuple of symmetric traceless real two-by-two matrices. Write $\widehat X$ for the sum of their actions on the tensor. It anticommutes with $B^{\otimes4}$. Self-duality at the second point says that $\exp(-\widehat X)h$ is fixed by $B^{\otimes4}$, equivalently $\exp(2\widehat X)h=h$. Symmetry makes this equivalent to $\widehat Xh=0$. Such $X$ give the entire paths $\exp(tX)$ of solutions. They also form exactly the tangent kernel, by differentiation at zero. If $W=0$ holds, every such path preserves it since the normalized tensor stays fixed.
+
+For nonzero flux suppose a nonzero $X$ in the kernel has $X_0=0$. Rotate the remaining frames to diagonalize the three matrices. Each supported word gives a signed sum of at most three positive numbers equal to zero. For two numbers they are equal, and for three the largest equals the sum of the other two. Thus some pair of slots has a fixed relative sign throughout the support. Rotating by a right angle if necessary, the support on this pair lies in the span of $++$ and $--$.
+
+On that pair $R=B\otimes B$ has one eigenline of each sign in this span. By self-duality, on the other pair, containing slot 0, the tensor uses at most one line in each of the two-dimensional eigenspaces of $R$. In each eigenspace choose a unit vector perpendicular to the support. The symmetric map exchanging these vectors and killing their orthogonal complement anticommutes with $R$ and kills the support. Every symmetric map anticommuting with $R$ has the form $X_0\otimes I+I\otimes X_i$ for symmetric traceless matrices. Inclusion follows directly, injectivity by partial traces, and both dimensions are four. Both matrices for our map are nonzero since a single nonzero one would give an invertible map. We have obtained a path moving slot 0.
+
+For a point and label invariant under a group permuting spatial slots, use equal frames on equal slots. Average the infinitesimal symmetry just obtained, or any one moving slot 0, over this group. Its central component survives, and its exponential stays on the diagonal. The zero label is immediate.
+\end{proof}
+
+In particular there are finitely many isolated solutions at bounded charge modulo the four modular groups. This also rules out the large hierarchies of reduced flux entries at fixed charge considered in \cite[\S4.4]{agl}.
+
+\section{A discriminant and four positive terms}
+
+In each slot take the frame sending $\ii$ to $z_\nu$ by translation after diagonal scaling. In tensor notation write
+\begin{equation}\label{frame}
+ v=n_x u=n_x a_y h,\qquad
+ n_x=\bigotimes_\nu\begin{pmatrix}1&x_\nu\\0&1\end{pmatrix},\qquad
+ a_y=\bigotimes_\nu\diag(\sqrt{y_\nu},1/\sqrt{y_\nu}).
+\end{equation}
+The tensor $h$ is fixed by $B^{\otimes4}$. Its entries on complementary words are equal up to $(-1)^{|T|}$, and one squared entry from each opposite pair sums to $N$.
+
+\begin{lem}\label{disc}
+Let $L_+,L_-$ be the two matrix slices of $H$ in the first spatial slot. Write
+\[
+ \Delta=\operatorname{disc}\det(XL_++YL_-).
+\]
+If $\Delta\ne0$ then $y\le N/(2\sqrt{|\Delta|})$. At an isolated solution with $\Delta=0$ we can arrange by integral determinant-one changes in the three spatial slots that the only possibly nonzero entries of $H$ are $H_{\{j,k\}}$ and $H_{\{1,2,3\}}$.
+\end{lem}
+\begin{proof}
+The discriminant is invariant under determinant-one changes in the three slots. It equals the negative determinant of the Gram matrix of $L_+,L_-$ for $B\otimes B$, since the corresponding quadratic form is twice the determinant. Change to the spatial frames at the center. As $B\otimes B$ is orthogonal there, Cauchy--Schwarz on the exterior square gives
+\[
+ |\Delta|\le \|L_+\wedge L_-\|^2\le \|H\|^4/4,
+\]
+where the last norm is in those frames. Apply \eqref{slice}.
+
+At an isolated solution the two slices in any spatial slot must be independent. Otherwise choose a basis there making $H$ supported on $+$. This property persists in the central minus slice after passing to $h$ by \eqref{frame}. Complementation then forces the two slots to have opposite signs on every supported word. Simultaneous diagonal scaling in the two slots fixes $h$, contradicting isolation.
+
+If the pencil is identically singular, its two independent rank-one matrices must share a row or column factor, again impossible. When $\Delta=0$, put the primitive rational double root first in an oriented integral basis. Move the resulting rank-one matrix onto $++$ by integral determinant-one changes in the other slots. Vanishing of the linear term of the pencil forces the second slice to have zero $--$ entry. This gives the asserted support.
+\end{proof}
+
+\begin{lem}\label{masses}
+Suppose the empty entry and three spatial singletons of $v$ vanish. At isolation, $u$ in \eqref{frame} has exactly the entries
+\[
+ u_{\{0\}}=A,\qquad u_{\{j,k\}}=C_i,\qquad
+ u_{\{0,i\}}=B_i,\qquad u_{\{1,2,3\}}=D.
+\]
+They are all nonzero and $A,C_i$ are integral. With $t_0=-AD$, $t_i=C_i B_i$, $P=|AC_1 C_2 C_3|$ one has
+\begin{equation}\label{four}
+ t_\nu>0,\qquad \sum_\nu t_\nu=N,\qquad
+ y_i=\frac{\sqrt{t_0 t_i}}{|A C_i|},\qquad
+ y=\frac{\sqrt{t_0t_1t_2t_3}}{P}\le\frac{N^2}{16P}.
+\end{equation}
+Conversely these data with positive $t_\nu$ and arbitrary translations give isolation for the resulting label.
+\end{lem}
+\begin{proof}
+The four zeros persist under inverse translation and force four opposite zeros by self-duality. Proper subsets of the words of $A,C_i$ vanish, so these entries are unchanged. If any of the four remaining pairs were absent, at most three opposite pairs would support $h$. Their sign vectors in $\R^4$ would have a nonzero common perpendicular, giving an infinitesimal diagonal symmetry. Thus they are present. The norm and opposite relations give positive $t_\nu$ with sum $N$. In particular
+\[
+ \frac{y}{y_1 y_2 y_3}=|A/D|,\qquad
+ \frac{y\,y_i^2}{y_1 y_2 y_3}=|B_i/C_i|.
+\]
+These are equivalent to the height formulas, and the bound is the arithmetic-geometric mean inequality.
+
+For the converse these formulas impose self-duality. With $A,C_i$ fixed, the other eight potentially nonzero coordinates of $v$ have absolute Jacobian $2|D B_1B_2B_3|$ in the variables $B_i,D,x_\nu$. Indeed apply $n_{-x}$ to the differential, a triangular operation of determinant one on these coordinates. The first four columns now form an identity block followed by zeros. The last four rows on the translation columns give
+\[
+ \begin{pmatrix}
+ C_1&0&B_3&B_2\\ C_2&B_3&0&B_1\\ C_3&B_2&B_1&0\\
+ D&0&0&0
+ \end{pmatrix}.
+\]
+Every nearby solution at this label has the same forced zeros and fixed $A,C_i$. The nonzero Jacobian and \eqref{four} therefore imply isolation.
+\end{proof}
+
+\section{The rounding law at charges at least eight}\label{large}
+
+By Lemmas~\ref{disc} and \ref{masses}, the height is bounded by $\max(N/2,N^2/16)$. Formula \eqref{balanced} comes from $A=C_i=1$, $t_\nu=p$ and zero translations. It attains $N^2/16$ at $N=4p$, including the case $N=8$. We now assume $N\ge9$.
+
+\begin{lem}\label{unit}
+When $P=1$ in Lemma~\ref{masses}, integral translations give
+\begin{equation}\label{trans}
+\begin{split}
+ v_{\{0,i\}}&=0,\qquad x_i=-A C_i t_i,\qquad v_{\{1,2,3\}}=-A N,\\
+ v_{\{0,j,k\}}&=C_i x_0-A x_jx_k,\qquad
+ v_{\{0,1,2,3\}}=-A N x_0+2 C_1 C_2 C_3 t_1t_2t_3 .
+\end{split}
+\end{equation}
+In particular $t_j(t_i-t_k)$ is integral. If $t_1=t_2=t_3=t$, then $f(t)=t^2(N-2t)$ is integral. Conversely, if $0<t<N/3$ and $f(t)=k\in\Z$, an isolated solution is
+\begin{equation}\label{family}
+\begin{split}
+ W&=-k+NS-S\sum_i U_i+U_1U_2U_3,\\
+ S&=t^2+\ii\sqrt{(N-3t)t^3},\qquad U_i=t-\ii\sqrt{(N-3t)t}.
+\end{split}
+\end{equation}
+\end{lem}
+\begin{proof}
+As $A$ is a unit, spatial translations can set $B_i+A x_i=0$. Expand $v=n_xu$ to get \eqref{trans}. The triples give $x_0\equiv A C_1 C_2 C_3 t_jt_k\bmod1$ for all three pairs. Subtraction and the full word give the two integrality assertions. For \eqref{family} set $A=C_i=1$, $t_i=t$, $t_0=N-3t$ and $x_0=t^2$.
+\end{proof}
+
+Put $X=N/4\ge9/4$ and $H(t)=(N-3t)t^3$ in this section. The function $f$ is strictly increasing on $(0,N/3)$. The nearest integer $k_*$ to $f(X)=N^3/32$ is unique since a cube cannot have 2-adic valuation four. Write $d=t-X$ and $r=d/X$. Then
+\begin{equation}\label{loss}
+\begin{split}
+ f(t)-f(X)&=2X^2 d(1-r-r^2),\\
+ X^4-H(t)&=X^2 d^2(6+8r+3r^2).
+\end{split}
+\end{equation}
+At $d=\pm d_0$, $d_0=4/(15X^2)$, we have $|r|<1/40$ and the change of $f$ exceeds $1/2$ in magnitude. Hence $f(t_*)=k_*$ has a unique solution with $|t_*-X|<d_0$. Its height $y_*=\sqrt{H(t_*)}$ satisfies
+\begin{equation}\label{gap}
+ X^2-y_*<\delta^2,\qquad \delta=\frac{12}{25X^2}.
+\end{equation}
+Indeed $6+8r+3r^2<25/4$ there and $y_*>0.99 X^2$. Divide the second loss in \eqref{loss} by $X^2+y_*$ and use $\delta=9d_0/5$.
+
+The lower bound \eqref{gap} exceeds both $N/2$ and $X^2/2$ already at $X=9/4$, with increasing margins. Every competitor of height at least $y_*$ therefore has $\Delta=0$ and $P=1$ after the spatial changes. Let $m$ be the mean of any two of the four $t_\nu$. Taking geometric means on the two pairs gives
+\[
+ y\le m(2X-m)=X^2-(m-X)^2 .
+\]
+Hence $|m-X|<\delta$. Differences of means give $|t_i-t_k|<4\delta$. Adding two means and subtracting a third gives $t_j<X+3\delta$. As $4\delta(X+3\delta)<1$ at $9/4$ and decreases thereafter, the integers $t_j(t_i-t_k)$ vanish. Lemma~\ref{unit} now applies with a common $t$.
+
+We compare the losses on the two sides of $X$. If $H(t)\ge H(t_*)$, the second line of \eqref{loss} first gives $|r|<1/16$, using $6+8r+3r^2\ge1$ on $-1<r<1/3$. The polynomial is then greater than five, giving $|r|<1/32$ by the same estimate. Bounding numerator and denominator separately yields
+\[
+ \frac{27}{20}<\frac{6+8r+3r^2}{4(1-r-r^2)^2}<\frac{17}{10}.
+\]
+Multiplying the middle term by $(f(t)-f(X))^2/X^2$ gives $X^4-H(t)$. The nearest integer lies within $15/32$ and every other integer is at least $17/32$ away. Since $(17/10)15^2<(27/20)17^2$, only $k_*$ maximizes. This proves \eqref{height} at these charges. Equality $Y(N)=X^2$ requires $t=X$, or $32\mid N^3$, equivalently $4\mid N$.
+
+\section{Charges below eight}\label{small}
+
+We give a direct argument at the remaining charges. Reduce the central period, which can only increase its height. Put $V=y^2$ and $L_N=\sqrt{(N-2)^3(N+6)}/4$ for $N\ge3$. For $N=1,2$ use $V\ge3/4$. At $N=3$ it suffices to exclude $V>3/4$. For $4\le N\le7$ consider $V\ge L_N$. The bound $y\le N^2/16$ excludes $\Delta=0$. A nonzero discriminant is one or has magnitude at least three, by reduction modulo four. The latter case is excluded by Lemma~\ref{disc}, which also excludes charge one. Thus $2\le N\le7$ and $\Delta=1$.
+
+\paragraph{Integral normal form.}
+Put a primitive root of the determinant pencil first in an oriented integral basis. The pencil becomes $\pm XY+bY^2$, and an integral shear kills $b$. The two rank-one slices now pair to $\pm1$ under $B\otimes B$. Take a signed swap to give pairing $+1$ if needed. Writing each as an integral multiple of a primitive pure tensor shows the multipliers are units and the two sets of factors give integral bases, since the pairing is the product of the multipliers and two determinants. Choose the first factors to give the first slice and the signs of the second factors for determinant one. The positive pairing gives the second slice with the correct sign. We obtain
+\[
+ H=e_{+++}+e_{---}.
+\]
+Translate $S$ by an integer to set $F_{---}=0$. Then $F_{+++}=N$. Write $F_{\{j,k\}}=-p_i$, $F_{\{i\}}=q_i$ and $r_i=p_i q_i$. Set
+\[
+ G_i=\begin{pmatrix}a_i&b_i\\ b_i&c_i\end{pmatrix},\qquad
+ \A=\prod_i a_i,\quad \B=\prod_i b_i,\quad \C=\prod_i c_i.
+\]
+Here $a_i c_i=1+b_i^2$ and $a_i,c_i>0$. Equation \eqref{slice} becomes
+\begin{equation}\label{products}
+ \begin{aligned}
+ N&=y(\A+\C+2\B),&x_0&=y(\A+\B),\\
+ p_i&=y(a_i b_j b_k+b_i c_j c_k),&
+ q_i&=y(c_i b_j b_k+b_i a_j a_k).
+ \end{aligned}
+\end{equation}
+
+\paragraph{A common shift.}
+Let $h_i=V b_i^2$, $E=y(\A-\C)/2$, $T=N^2/4-V$ and
+\[
+ \kappa=V\left(\sum_{i<j} b_i^2 b_j^2+\frac Ny\B\right).
+\]
+Expansion of \eqref{products} gives
+\begin{equation}\label{identities}
+\begin{aligned}
+ r_i&=h_i+\kappa,\\
+ T&=\sum h_i+\kappa+E^2=\sum r_i-2\kappa+E^2,\\
+ \prod p_i-\prod q_i&=-2E\kappa,\\
+ V\kappa&=\sum_{i<j}h_i h_j+N\,\sgn(\B)\sqrt{h_1h_2h_3}.
+\end{aligned}
+\end{equation}
+The second identity uses $\A\C=\prod(1+b_i^2)$. For the third, expand $\prod p_i/y^3$ and subtract its version with $a,c$ interchanged. The terms with two factors $a_i b_j b_k$ cancel. The remaining terms give $(\A-\C)$ times
+$\B^2-(\A+\C)\B-\sum_i(1+b_i^2)b_j^2b_k^2$.
+
+Squaring the bounds on $V$ gives
+\begin{equation}\label{smallbounds}
+ T<109/50,\qquad T<2\ \text{if }N\le5,\qquad
+ V>N^4/256,\qquad V>N^2/12.
+\end{equation}
+At $N=3$ the last inequality uses the strict improvement under consideration. At $N=2$ we also have $T\le1/4$, and at $N=6,7$ we have $V>6$.
+
+Put $w=(h_1h_2h_3)^{1/6}$. Then $V\kappa\ge3w^4-Nw^3\ge-N^4/256$ by minimization at $N/4$. Thus $\kappa>-1$ and all $r_i$ are nonnegative integers. At $\kappa=0$, some $h_i=r_i$ vanishes since $T<3$. The last line of \eqref{identities} forces at least two zeros, say $h_j=h_k=0$. Now $p_j=p_k=q_j=q_k=0$ by \eqref{products}. All supported words have equal letters in slots $j,k$, so opposite diagonal scalings fix the tensor and move the periods. This contradicts isolation.
+
+\paragraph{Negative shift.}
+Write $\kappa=-k<0$. Some $r_i$ vanishes by the bound on $T$. Order them as $(0,u,v)$, $0\le u\le v$, $u+v\le2$. Necessarily $\B<0$. If $u=v=0$, \eqref{identities} gives $V=N\sqrt k-3k\le N^2/12$, impossible. Otherwise $2k+E^2=T-u-v<59/50$. Maximizing $(59/50-E^2)|E|$ gives
+\[
+ |2kE|\le2(59/150)^{3/2}<1 .
+\]
+By \eqref{identities} this is an integer, so $E=0$. Substitute $V=N^2/4-u-v-2k$ and $(h_1,h_2,h_3)=(k,k+u,k+v)$ in the last line there. This gives
+\[
+ k\left(\frac N2-\sqrt{(k+u)(k+v)/k}\right)^2=0 .
+\]
+For $u=0$ this requires $k=N^2/4-v$. At $N=2$ we already have $T\le1/4$, at $N=3$ one must have $v=1$, and at $N\ge4$ we have $v\le2$. These exclude the case since $2k<59/50$. The alternative is $u=v=1$, giving $k<9/100$ and $(1+k)^2/k>(1.09)^2/0.09>49/4$, again impossible.
+
+\paragraph{Positive shift.}
+Now all $r_i\ge1$ and $T\ge\sum r_i-2\min r_i\ge\max r_i$. This excludes $N=2$. The only sorted triples are $(1,1,1)$, $(1,1,2)$ and $(2,2,2)$. For the last two we need $N\ge6$ and $\kappa\ge(4-T)/2>91/100$. Thus $\sum h_i\le T-\kappa<4/3$. The last identity in \eqref{identities} gives
+\[
+ V\kappa\le (4/3)^2/3+7(4/9)^{3/2}=8/3 ,
+\]
+contrary to $V>6$.
+
+Consequently $p_i=q_i=\pm1$ and $|b_i|=b>0$ for every $i$. We must have $\B>0$, since otherwise $\kappa=V b^3(3b-N/y)<0$ by $yb=\sqrt{1-\kappa}<1$. Equality of $p_i,q_i$ gives
+\[
+ a_i\left(b+\frac{\C}{1+b^2}\right)=c_i\left(b+\frac{\A}{1+b^2}\right).
+\]
+The ratios and products of $a_i,c_i$ are independent of $i$. Write $a_i=a$, $c_i=c$. Then $(a-c)(b-a-c)=0$, so $a=c$. Put $t=a/b>1$. We find
+\begin{equation}\label{smallpars}
+ 1=yab(a+b),\qquad N=2(t+t^{-1}-1),\qquad
+ y^2=\frac{(t-1)^3(t+1)}{t^2}=L_N .
+\end{equation}
+
+\paragraph{Attainment.}
+For each $3\le N\le7$ take the unique $t>1$ in \eqref{smallpars}, $b=1/\sqrt{t^2-1}$, $a=tb$ and all $a_i=c_i=a$, $b_i=b$. Then $S=N/2+\ii y$ and $U_i=(b-\ii)/a$ solve the equations with $p_i=q_i=1$, or
+\[
+ W=N-\sum_i U_i+\sum_{j<k} U_jU_k-S(1+U_1U_2U_3).
+\]
+In a nearby solution for this label the $b_i$ stay positive. Since $r_i=1$ they must again be equal. The ratio argument and \eqref{smallpars} force the same metrics, and \eqref{products} fixes $x_0$. This proves isolation, including at charge three. Formula \eqref{height} follows.
+
+\section{Vanishing superpotential and a common discriminant}\label{hodgesect}
+
+At a solution with $W=0$ use the normalized tensor $h$ of \eqref{frame}. In the orthonormal complex basis $f_\pm=(1,\pm\ii)^t/\sqrt2$ in each slot let $c_T$ denote its coefficients, with $T$ giving the locations of $f_+$. Opposite coefficients are conjugate. The evaluating row $(1,-\ii)$ picks out $f_+$ with multiplier $\sqrt2$. Self-duality allows only even $|T|$ and the condition $W=0$ removes the two extreme words. Put
+\begin{equation}\label{K}
+ u_i=|c_{\{0,i\}}|^2,\qquad N=u_1+u_2+u_3,\qquad
+ K=N^2-2\sum u_i^2,\qquad -N^2\le K\le N^2/3.
+\end{equation}
+Here the identity for $N$ follows from the norm.
+
+\begin{prop}\label{common}
+Isolation is equivalent to $K\ne0$. At isolation $K$ is an integer congruent to $-N^2$ modulo four. Every period is imaginary quadratic and the absolute value of its primitive discriminant divides $|K|$.
+\end{prop}
+\begin{proof}
+At the normalized point the holomorphic Hessian has diagonal zero. Its entry in two distinct slots is $-c_{\{j,k\}}$ for the complementary slots $j,k$, since the differentiated rows each give $\ii/\sqrt2$ on $f_-$. Its determinant equals $\sum u_i^2-2\sum_{i<j}u_i u_j=-K$. At a critical zero this Hessian tests the full derivative of $W=\partial W=0$. A kernel gives a real tangent to \eqref{eq} by differentiation, hence an actual deformation preserving $W=0$ by Proposition~\ref{flat}. This proves the isolation test.
+
+Use any slot $\nu$ first and write $F,H$ for its two integral slices. Write $\Delta(L)$ for the discriminant of the determinant pencil of a three-factor tensor $L$. We claim
+\begin{equation}\label{quartic}
+ \Delta(XF+YH)=\frac{K}{4y_\nu^2}
+           \big((Y+x_\nu X)^2+y_\nu^2 X^2\big)^2 .
+\end{equation}
+Indeed the contracting row in the normalized frame is
+$(X\sqrt{y_\nu},(Y+x_\nu X)/\sqrt{y_\nu})$. Denote its squared length by $R$. In the complex basis of the remaining three slots the contracted tensor has no extreme words, and the three products of opposite coefficients are $R u_i/2$ in some order. For a cube supported there with opposite products $P_i$, the pencil discriminant expands to $\sum P_i^2-2\sum_{i<j}P_i P_j$. Each basis change scales the discriminant by its squared determinant. This follows from the binary discriminant law in the pencil slot and scaling the matrix determinant in the others. Returning to the real basis contributes $(-\ii)^6=-1$. The remaining real changes have determinant one. This proves \eqref{quartic}.
+
+At isolation compare the $XY^3$ and $X^2Y^2$ coefficients with that of $Y^4$ to see that $x_\nu$ and $x_\nu^2+y_\nu^2$ are rational. Write the quadratic inside the square as $(aY^2+bXY+cX^2)/a$ with $a>0$ and coprime integral coefficients. Set $D=4ac-b^2>0$. Then $a z_\nu^2-b z_\nu+c=0$. The square of a primitive polynomial is primitive. Thus the quartic is $k(aY^2+bXY+cX^2)^2$ for an integer $k\ne0$, and
+\begin{equation}\label{Kd}
+ \Delta(H)=ka^2,\qquad 4 y_\nu^2=D/a^2,\qquad K=kD .
+\end{equation}
+The quadratic takes an odd value at one of $(1,0),(0,1),(1,1)$. Thus $k\equiv0,1\bmod4$ by the pencil discriminant congruence. Modulo two the discriminant of a cube is the square of the sum of its four opposite products, by the middle coefficient of the determinant pencil. In the cube $XF+YH$ the mixed coefficient of that sum reduces to $N$ by \eqref{sd}. Comparing the $X^2Y^2$ coefficient gives $kb^2\equiv N^2\bmod2$. Both residues are zero or one modulo four, so the congruence holds modulo four as well. Use \eqref{Kd} to finish.
+\end{proof}
+
+\begin{proof}[Proof of \eqref{hodge}]
+For $K>0$ we have $4y_\nu^2\le K\le N^2/3$. The difference $N^2-3K$ is divisible by four, and is positive if $3\nmid N$. For $K<0$ one has $|\Delta(H)|\ge3$, so $4y_\nu^2\le -K/3\le N^2/3$. When $3\nmid N$ and $K>-N^2$, divisibility of $N^2+K$ by four again saves at least four in the numerator. At $K=-N^2$ with $3\nmid N$, $\Delta(H)=-3$ would force $k=-3$ and $3\mid K$, impossible. Hence $4y_\nu^2\le N^2/4\le(N^2-4)/3$ for $N\ge4$. This proves the upper bound.
+
+Take three positive integers $m_i$ summing to $N$, differing by at most one. With indices cyclically ordered put
+\[
+ p_i=m_{i+1},\qquad q_i=m_{i+2},\qquad d_i=N/2-m_i,\qquad
+ y^2=(N^2-2\sum m_i^2)/4.
+\]
+The positive $y$ equals the right side of \eqref{hodge}. Take
+\begin{equation}\label{zeroexample}
+ \begin{split}
+ W&=N-\sum_i p_i U_i+\sum_i q_i U_j U_k-S(1+U_1 U_2 U_3),\\
+ S&=N/2+\ii y,\qquad U_i=(d_i-\ii y)/p_i .
+ \end{split}
+\end{equation}
+The charge is $N$. We have $\sum d_i=N/2$, $\sum_{i<j}d_i d_j=y^2$, $d_i^2+y^2=p_i q_i$ and $\prod(d_i-\ii y)=-\prod m_i$. Hence $\prod U_i=-1$ and $q_i/U_i=d_i+\ii y$. Substitution gives $W=\partial W=0$. Moreover $W_{S U_i}W_{U_j U_k}=q_i/U_i-S=-m_i$, so the Hessian determinant is $-4y^2\ne0$. At multiples of three this label is symmetric. The necessity of this divisibility for symmetry follows below.
+\end{proof}
+
+\section{The symmetric critical zeros}\label{sym}
+
+Here write $U=-U_i$ in the upper half-plane, $\tau=S$, $U_2=\im U$ and $\tau_2=\im\tau$, following \cite[\S4]{bp}. Assume both the three torus parameters and their fluxes are permutation invariant. The replacement of all eight flux entries of \cite[(4.2)]{bp} by their values divided by eight gives the normalization of \eqref{poly}.
+
+\begin{prop}\label{BP}
+Write $x=Q^0/192=N/3$. The admissible $x$ are exactly the positive integers. At each such $x$ the separate maxima satisfy
+\begin{equation}\label{bpformula}
+ \max\tau_2=\frac{\sqrt3}{2}x,\qquad
+ \max(\tau_2 U_2)=\frac34 x,\qquad
+ \max U_2^2=C(x)x ,
+\end{equation}
+where the coefficients are given below.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+$x$ & $0,1\bmod4$ & $2\bmod8$ & $3,7\bmod8$ & $6\bmod8$\\
+\midrule
+$C(x)$ & $3/4$ & $3/8$ & $1/4$ & $1/8$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{prop}
+
+These are the numerical bounds of \cite[(4.13)--(4.14) and footnote 2]{bp}, including the refined dependence on $x$.
+
+\begin{proof}
+Write $W=P(U)-\tau R(U)$ on the diagonal. The two integral polynomials have degree at most three and their linear and quadratic coefficients are divisible by three. Conversely these conditions suffice to recover symmetric integral labels. The critical zero equations are $P=R=P'-\tau R'=0$. As in \cite[(4.41)--(4.46)]{dgkt}, the nonreal root and its conjugate give an exact quadratic gcd since the polynomials are independent by positivity of charge. By Gauss's lemma
+\[
+ \begin{gathered}
+ P(T)=(aT+b)q(T),\qquad R(T)=(rT+s)q(T),\\
+ q(T)=A T^2+B T+C,\qquad A>0,\quad \gcd(A,B,C)=1,\quad D=4AC-B^2>0 .
+ \end{gathered}
+\]
+Let $m=as-br$. By substitution in the charge and derivative equations
+\begin{equation}\label{symdata}
+ U=\frac{-B+\ii\sqrt D}{2A},\qquad \tau=\frac{aU+b}{rU+s},
+ \qquad 3N=mD .
+\end{equation}
+Indeed the charge expression for $3N$ in polynomial coefficients is $3(P_3R_0-P_0R_3)+P_1R_2-P_2R_1$. The middle-coefficient congruences say
+\begin{equation}\label{mod}
+ \begin{pmatrix}B&A\\ C&B\end{pmatrix}
+ \begin{pmatrix}a&r\\ b&s\end{pmatrix}\equiv0\bmod3.
+\end{equation}
+Conversely \eqref{symdata} and \eqref{mod} with $m>0$ suffice. Each spatial derivative in the upper half-plane variables is one third of the diagonal one. The diagonal critical zero is isolated since $q$ has a simple root and $R'(U)\ne0$. Proposition~\ref{flat} gives full isolation.
+
+The first matrix in \eqref{mod} has rank at least one modulo three. Thus $3\mid m$. If $3\nmid D$ it has rank two, forcing $9\mid m$. Either way $3\mid N$, completing Theorem~\ref{main}. Further,
+\[
+ M=A s^2-Brs+C r^2=A|rU+s|^2
+\]
+is a positive multiple of three, since $M\equiv-3Brs\bmod3$ by \eqref{mod}. It follows that
+\begin{equation}\label{jointprod}
+ U_2^2=\frac{9x}{4m A^2},\qquad \tau_2 U_2=\frac{9x}{4 A M}\le\frac34 x .
+\end{equation}
+Reducing $U$ simultaneously in the three slots preserves the symmetric conditions and gives $U_2\ge\sqrt3/2$. This yields the first bound in \eqref{bpformula}. For every $x\ge1$, take $q=T^2+T+1$ and $(a,b,r,s)=(0,-3x,1,-1)$. Then $M=3$ and $U_2=\sqrt3/2$, attaining the first two bounds.
+
+Write $m=3e$. The integer $D=3x/e$ must be zero or three modulo four. The least possible $e$ in the four columns of the table is respectively $1,2,3,6$. Indeed $e=1$ requires $x\equiv0,1\bmod4$, and $e=2$ is impossible for odd $x$. When $x\equiv6\bmod8$, $e=2,3$ give forbidden residues, $e=4$ fails divisibility, and $e=5$ would give $D\equiv2\bmod4$ if integral.
+
+For attainment take $A=1$, $B=0$ or 1 according as $D\equiv0$ or $3\bmod4$, and $C=(D+B^2)/4$. When $e=1,2$ we have $3\mid D$ and can use $(a,b,r,s)=(0,-m,1,-B)$. For $e=3,6$ take $(a,b,r,s)=(m/3,0,0,3)$. These choices satisfy \eqref{mod} at the required determinant. Substitution in \eqref{jointprod} gives the last maximum.
+\end{proof}
+
+\section{A simultaneous height cut}
+
+We prove Theorem~\ref{joint}. Return to the four upper half-plane variables and put $P_y=\prod y_\nu$. In \eqref{frame} a nonzero empty entry costs at least $P_y\ge c^4$ in the sum of squared entries, one per opposite pair. If the empty entry vanishes, the singleton entries of $u$ are integers $s_\nu=v_{\{\nu\}}$ and
+\[
+ h_{\{\nu\}}=s_\nu\sqrt{P_y}/y_\nu .
+\]
+Some singleton must occur since otherwise common diagonal scaling fixes $h$. Two nonzero singletons in slots $i,j$ contribute together at least $2|s_i s_j|P_y/(y_i y_j)\ge2c^2$.
+
+\subsection{Unrestricted superpotential}
+
+With exactly one singleton take its slot first. Lemma~\ref{masses} gives
+\begin{equation}\label{jointupper}
+ 3c^2\le\sum_{i=1}^3 y_i^2\le t_0(N-t_0)\le N^2/4 .
+\end{equation}
+Together these bounds require $N\ge2\sqrt3\,c$ for $c\ge2$. At $c=1$ Theorem~\ref{main} excludes charges below four and \eqref{balanced} with $p=1$ works by Lemma~\ref{masses}.
+
+\begin{prop}\label{commonheight}
+For $N\ge6$ the greatest possible minimum of the four heights in \eqref{eq} is
+\begin{equation}\label{round2}
+ L=\sqrt{t(N-3t)},\qquad f(t)=\operatorname{nearest}(N^3/54),
+ \qquad 0<t<N/3,
+\end{equation}
+where $f(t)=t^2(N-2t)$. Either choice in a tie gives the same value.
+\end{prop}
+\begin{proof}
+Write $t=N/6+d$. Then
+\[
+ f(t)-N^3/54=(N^2/6)d-2d^3,\qquad t(N-3t)=N^2/12-3d^2 .
+\]
+The first expression is odd and strictly increasing on $|d|<N/6$. At $d=1/6$ it exceeds $1/2$. Thus \eqref{round2} gives $|d|<1/6$ and $t\ge1$, with $t=1$ at $N=6$. The example \eqref{family} has spatial heights $L$ and central height $tL$. Moreover
+\[
+ L^2>(N^2-1)/12,\qquad L^2\ge N/2,\qquad L^4>N.
+\]
+A strict improvement requires vanishing empty entry and exactly one singleton by the bounds at the start of this section. In \eqref{four} we get $\sum_i(AC_i)^2\le N^2/(4L^2)<4$, so the three products are units. Also $|t_0-N/2|<1/2$ and
+\[
+ \sum_{i=1}^3(t_0t_i-L^2)\le N^2/4-3L^2<1/4.
+\]
+Consequently $t_j|t_i-t_k|\le(N+1)/(4(N-1))<1$. Lemma~\ref{unit} forces the three $t_i$ to be equal and their common value to have $f(t)$ integral. The centered cubic above makes the nearest integer optimal even for the spatial minimum alone.
+\end{proof}
+
+Take $N=\lceil2\sqrt3\,c\rceil$ for $c\ge2$. Then $N\ge7$ and $N^2-12c^2$ is a positive integer. Thus $L^2>(N^2-1)/12\ge c^2$. This proves the first line of \eqref{threshold}.
+
+\subsection{Vanishing superpotential}
+
+For $c=1$, \eqref{hodge} already requires $N\ge4$. Let $c\ge2$. A nonzero empty entry costs at least $c^4\ge2c^2+2$. Otherwise $W=0$ in the central frame gives
+\begin{equation}\label{two}
+ \sum_\nu h_{\{\nu\}}=0,\qquad
+ h_{\{0,1\}}+h_{\{0,2\}}+h_{\{0,3\}}=0
+\end{equation}
+by evaluating opposite pairs at $\ii$. At least two singletons occur. At least three cost at least $3c^2$ by summing the pairwise bounds. With two, if either integer has magnitude at least two we get $4c^2$. Thus it suffices to consider units in slots 0 and 1. Then $y_0=y_1$ by \eqref{two}.
+
+Write $R=y_2 y_3$. The singletons contribute $2R$. Also $u_{\{2,3\}}=v_{\{2,3\}}$ is integral and nonzero. Otherwise all supported words have opposite signs in slots 0 and 1, giving a flat direction. Hence $|h_{\{0,1\}}|=|h_{\{2,3\}}|\ge y_0/\sqrt R$. The second relation in \eqref{two} and Cauchy--Schwarz give
+\[
+ N\ge2R+\frac{3c^2}{2R}\ge2c^2+\frac32,
+\]
+since the middle expression is increasing for $R\ge c^2$. Now use integrality. For every $c\ge1$ take
+\[
+ W=(z_0-z_1)(z_2z_3+c^2)+z_0z_1+z_2z_3-z_0z_3-z_1z_2,
+ \qquad z_\nu=\ii c.
+\]
+This critical zero has Hessian determinant $-4c^2$ and charge $2c^2+2$. Its periods agree but the flux distinguishes the tori.
+
+\subsection{Symmetric critical zeros}
+
+Return to Section~\ref{sym}. If $AM\ge9$ then \eqref{jointprod} implies $x\ge4c^2$. This applies for $r=0$ since $AM=A^2 s^2$ and $3\mid As$. For $r\ne0$ and $c\ge3$, again $AM\ge A^2r^2c^2\ge9$.
+
+At $c=2$ an exception would have $AM=6$, $A=|r|=1$. Now $s-rB/2$ is a multiple of $3/2$ by \eqref{mod}, and its square is at most two. It vanishes, so $U_2=\sqrt6$, $D=24$, $\tau_2=m/\sqrt6$. Thus $m\ge6$ by $3\mid m$ and $x=mD/9\ge16$. At $c=1$ the spatial maxima at $x=1,2,3$ in Proposition~\ref{BP} are below one.
+
+Finally $q(T)=T^2+c^2$ and $(a,b,r,s)=(3,0,0,3)$ give $U=\tau=\ii c$, $x=4c^2$ and $N=12c^2$. This completes Theorem~\ref{joint} and accounts for the three numerical onsets in \cite[Fig.~10]{bp}.
+
+\paragraph{Checks and disclosure.}
+The proofs require no enumeration. Two optional scripts~\cite{scripts} verify polynomial identities, including direct substitution and Jacobian tests for the examples. ChatGPT generated the mathematical arguments and text and assisted with the literature search and symbolic checks. This is a research draft awaiting independent verification.
+
+\begingroup\small\raggedright
+\begin{thebibliography}{9}
+\bibitem{agl}
+I.~Antoniadis, A.~Guillen and O.~Lacombe,
+Flux vacua in type IIB compactifications on orbifolds: their finiteness and minimal string coupling. \arxiv{2404.18995v3}.
+\bibitem{bp}
+P.~Betzler and E.~Plauschinn, Type IIB flux vacua and tadpole cancellation. \arxiv{1905.08823v1}.
+\bibitem{dgkt}
+O.~DeWolfe, A.~Giryavets, S.~Kachru and W.~Taylor,
+Enumerating flux vacua with enhanced symmetries. \arxiv{hep-th/0411061v2}.
+\bibitem{kkmno}
+T.~Kobayashi, T.~Kori, S.~Miyamoto, R.~Nishida and H.~Otsuka,
+Arithmetic structure of type IIB flux vacua: complex multiplication, Hecke correspondences and Farey structures. \arxiv{2612.36249v1}.
+\bibitem{levay}
+P.~L\'evay, Qubits from extra dimensions. \arxiv{1109.0361v1}.
+\bibitem{scripts}
+Companion symbolic checks,
+\href{https://github.com/long-mathematics/swampland-conjectures/blob/350e02bbf1f1d482737f79f5b9f7d8ce8a70b57b/research/f09/coupling.py}{\texttt{coupling.py}}
+and
+\href{https://github.com/long-mathematics/swampland-conjectures/blob/350e02bbf1f1d482737f79f5b9f7d8ce8a70b57b/research/f09/zero.py}{\texttt{zero.py}}.
+\end{thebibliography}
+\endgroup
+\end{document}

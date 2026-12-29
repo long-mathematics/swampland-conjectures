@@ -196,3 +196,5 @@
 - [2404.18995v3](https://arxiv.org/abs/2404.18995v3) · Flux vacua in type IIB compactifications on orbifolds: their finiteness and minimal string coupling
 - [hep-th/0411061v2](https://arxiv.org/abs/hep-th/0411061v2) · Enumerating Flux Vacua with Enhanced Symmetries
 - [2011.09154v1](https://arxiv.org/abs/2011.09154v1) · Landscape of Modular Symmetric Flavor Models
+- [1109.0361v1](https://arxiv.org/abs/1109.0361v1) · Qubits from extra dimensions
+- [2612.36249v1](https://arxiv.org/abs/2612.36249v1) · Arithmetic Structure of Type IIB Flux Vacua: Complex Multiplication, Hecke Correspondences and Farey Structures

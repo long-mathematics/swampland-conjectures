@@ -1,5 +1,7 @@
 # The minimum string coupling at every flux charge
 
+[Self-contained manuscript](../../papers/untwisted-coupling.pdf) · [Source bundle](../../papers/untwisted-coupling-source.zip)
+
 **F01 research theorem, pending independent review.** This is
 the untwisted problem of [Antoniadis, Guillen and Lacombe,
 §§4.2–4.4](https://arxiv.org/pdf/2404.18995v3#page=28).
