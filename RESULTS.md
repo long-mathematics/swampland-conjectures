@@ -255,7 +255,7 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 ### Maximal tower fans
 
-**E07 · 29 December research draft.** For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/e07/README.md) forces a unique complete fixed tower fan under the frame hypotheses. The [toroidal construction](research/e07/model.md) realizes all chambers using standard duality inputs. [Exact checks through rank eight](research/e07/verify.py). Lower ranks and the two-KK ten-dimensional segment require separate arguments.
+**E07 · 29 December research draft.** For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/e07/README.md) forces a unique complete fixed tower fan under the frame hypotheses. The [toroidal construction](research/e07/model.md) realizes all chambers using standard duality inputs. [Exact checks through rank eight](research/e07/verify.py). The [rank-three classification](research/e07/rank3.md) gives ten fans across dimensions five through eight. Two asymmetric fans pass the geometric test and fail a [repeated circle test](research/e07/circles.md). The physical argument requires the indicated circle extension.
 
 ### Tower Laplacians on cubic ends
 
@@ -507,9 +507,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 57 |
+| Unsolved | 56 |
 | Debated | 36 |
-| Partial | 42 |
+| Partial | 43 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -652,7 +652,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="e04"></a>E04 | [Species gradient bound](https://arxiv.org/abs/2310.07213v2) | **Partial** | 8/8/6 | The logarithmic slope of the species scale remains bounded in Planck units even away from infinity. The sharp form, with squared slope at most 1/(d−2) at every point, fails in six dimensions at every point of the tensor moduli space with ten or more tensor multiplets, if the scale is read off from the protected R² term. *The sharp constant 1/(d−2) is excluded for the scale defined by protected R² terms. The bound with an unspecified constant, and other definitions of the scale, remain open. [Proof](papers/species-slope.pdf)* [Derivation](papers/species-slope.pdf) · [Audit and checks](research/e04/README.md) |
 | <a name="e05"></a>E05 | [Species scale distance](https://arxiv.org/abs/2306.16450v2) | **Unsolved** | 8/8/6 | At infinite distance the cutoff decays exponentially with dimension-dependent upper and lower rate bounds. |
 | <a name="e06"></a>E06 | [Universal tower–species relation](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 9/9/7 | At an asymptotic limit the metric inner product of the log gradients of leading mass and species scale tends to 1/(d−2). |
-| <a name="e07"></a>E07 | [Realizability of tower polytopes](https://arxiv.org/abs/2405.20332v1) | **Unsolved** | 8/9/8 | Which combinations allowed by the conditional classification arise from actual duality frames? |
+| <a name="e07"></a>E07 | [Realizability of tower polytopes](https://arxiv.org/abs/2405.20332v1) | **Partial** | 8/9/8 | Which combinations allowed by the conditional classification arise from actual duality frames? *[Maximal rank](research/e07/README.md) is rigid in dimensions three through nine. [Rank three](research/e07/rank3.md) has ten fixed fans across dimensions five through eight. [Circle continuation](research/e07/circles.md) excludes the seven extra six-dimensional polygons under additional assumptions. Unrestricted realizability remains open.* |
 | <a name="e08"></a>E08 | [BPS desert](https://arxiv.org/abs/2112.11467v1) | **Unsolved** | 8/9/6 | The maximal BPS gap falls faster with massless multiplicity than naive species scaling suggests in the proposed families. |
 | <a name="e09"></a>E09 | [Operational definition of the cutoff](https://arxiv.org/abs/2405.00083v2) | **Debated** | 8/8/5 | When do the loop breakdown, higher-derivative and black-hole definitions agree parametrically? |
 

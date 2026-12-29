@@ -255,7 +255,7 @@ On a Mori dream space a common index works on the full cone for effective cycles
 
 ### Maximal tower fans
 
-**E07 · 29 December research draft.** For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/e07/README.md) forces a unique complete fixed tower fan under the frame hypotheses. The [toroidal construction](research/e07/model.md) realizes all chambers using standard duality inputs. [Exact checks through rank eight](research/e07/verify.py). Lower ranks and the two-KK ten-dimensional segment require separate arguments.
+**E07 · 29 December research draft.** For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/e07/README.md) forces a unique complete fixed tower fan under the frame hypotheses. The [toroidal construction](research/e07/model.md) realizes all chambers using standard duality inputs. [Exact checks through rank eight](research/e07/verify.py). The [rank-three classification](research/e07/rank3.md) gives ten fans across dimensions five through eight. Two asymmetric fans pass the geometric test and fail a [repeated circle test](research/e07/circles.md). The physical argument requires the indicated circle extension.
 
 ### Tower Laplacians on cubic ends
 
