@@ -33,6 +33,10 @@ These are counts for the full imaginary self-dual equation,
 including the $(0,3)$ possibility. They do not count only
 supersymmetric solutions or distinct projected points.
 
+The [projection theorem](projection.md) deduces a different
+constant for distinct stabilized points and for all connected
+components of the projected locus.
+
 **One quarter of the leading count escapes to the cusps.**
 Take the reduced imaginary parts $y_j$ in the four variables
 and put $t_j=\max(1,y_j)$. For a uniformly sampled marked
