@@ -58,6 +58,12 @@ The marked result for one elliptic variable and the projected result for indepen
 
 The local argument produces a sphere in the analytic space at a pole. A Frobenius square-class test then leaves just three smooth non-Fermat candidates for rational $(6s)^6$ up to absolute value $10^{36}$. The statements for Hodge classes require comparison.
 
+### Dwork sextic at the physical budget
+
+[Result and scope](f23/charge.md) · [Cusp estimate](f23/cusp.md) · [Period checks](f23/periods.md) · [Noninvariant characters](f23/blocks.md)
+
+For rational $(6s)^6$, comparison and explicit exclusions leave only Fermat for purely invariant shifted Hodge flux, and two additional possibilities for mixed flux. The charge bound is $435/4$.
+
 ### F24 · The Dwork half-shift and exceptional parameters
 
 [Parameter bound](f24/README.md) · [Integral splitting](f24/lattice.md) · [Global marked counts](f24/counts.md) · [Exact checks](f24/check.py)

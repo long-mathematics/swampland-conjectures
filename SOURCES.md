@@ -187,3 +187,4 @@
 - [hx:2612.01812v2](https://hexagonmath.org/2612.01812v2) · D. Goel, Deligne’s Absolute Hodge Conjecture Holds for All Smooth Projective Complex Varieties
 - [1111.4914v1](https://arxiv.org/abs/1111.4914v1) · P. Scholze, Perfectoid spaces
 - [1708.04284v1](https://arxiv.org/abs/1708.04284v1) · A. Vezzani, The Berkovich realization for rigid analytic motives
+- [1803.08068v2](https://arxiv.org/abs/1803.08068v2) · E. C. Sertöz, Computing Periods of Hypersurfaces
