@@ -54,6 +54,12 @@ For the 16-integer problem in [Antoniadis, Guillen and Lacombe, §4](https://arx
 
 With [vanishing superpotential](f09/zero.md) the maximum inverse coupling is $N/(2\sqrt3)$ at multiples of three and $\sqrt{(N^2-4)/12}$ otherwise for $N\ge3$. We also prove the [numerical symmetric bounds](f09/symmetric.md) in [Betzler and Plauschinn, (4.13)–(4.14)](https://arxiv.org/pdf/1905.08823v1#page=37), including the refined residue dependence, and give [sharp thresholds for simultaneous large heights](f09/threshold.md). [Checks](f09/zero.py) · Independent review pending.
 
+### F01 and F02 · One-modulus cubic approximation
+
+[Least coupling and height thresholds](f09/cubic-extrema.md) · [Critical zeros](f09/cubic-zero.md) · [Projection counts](f02/cubic-periods.md) · [SageMath checks](f09/cubic_extrema.py) · [Prime comparison](f09/cubic_zero.py) · [Enumeration](f02/cubic_periods.py)
+
+With the integral coefficients in [Kobayashi et al., §4](https://arxiv.org/html/2612.36249v1#S4) and spatial height at least one, the coupling and height bounds are sharp at each allowed charge. At zero superpotential, charge through 2,000 gives 1,507,859 distinct axiodilatons. Independent review and the effect of changes to the cubic periods remain open.
+
 ### F01 and F02 · First isolated fluxes on a smooth threefold family
 
 [Integral lattice and equations](f09/threefold.md) · [Minimum and orbit count](f09/minimum.md) · [Exact certificate](f09/minimum.py)

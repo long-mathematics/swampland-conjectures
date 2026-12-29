@@ -50,6 +50,10 @@ The [symmetric model](symmetric.md) and the [simultaneous
 height threshold](threshold.md) distinguish the effect of
 imposing identical torus fluxes.
 
+The [one-modulus cubic approximation](cubic-extrema.md)
+uses a different integral lattice. Its [critical zeros](cubic-zero.md)
+have a separate charge restriction and coupling law.
+
 ## 1. The two periods and the approximation
 
 Near the cusp $\lambda=0$ write $z=x+iy$,
