@@ -4,6 +4,8 @@
 
 The [older numerical examples](../../L04-ANOMALY-CERTIFICATES.md) show why a null lattice vector and its current budget alone leave $3003$ possible. The [two-block theorem](README.md) makes much more specific geometric assumptions. Here we assume neither a discriminant nor a surface, and we do not enumerate little string theories.
 
+**Matter caveat.** The [chain audit](matter.md) gives two local counterexamples to the simple-row reading of (4.6) and an auxiliary-coordinate repair for isolated chains. Keep the four inequalities below as explicit premises.
+
 ## Exact input to the implication
 
 Use the nonnegative integral counts $N$ from [Hamada–Loges v1, Table 2 and (2.12)–(2.14)](https://arxiv.org/abs/2507.20949v1), in column order
