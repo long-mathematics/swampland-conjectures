@@ -212,3 +212,5 @@
 - [1911.07315v2](https://arxiv.org/abs/1911.07315v2) · Geometry of twisted Kähler–Einstein metrics and collapsing
 - [2612.34995v1](https://arxiv.org/abs/2612.34995v1) · A short proof of the uniform Sobolev inequality on Kähler spaces
 - [math/0006187v1](https://arxiv.org/abs/math/0006187v1) · The Hard Lefschetz Theorem and the topology of semismall maps
+- [1107.5862v3](https://arxiv.org/abs/1107.5862v3) · Birational automorphism groups and the movable cone theorem for Calabi–Yau manifolds of Wehler type via universal Coxeter groups
+- [2406.07307v2](https://arxiv.org/abs/2406.07307v2) · The effective cone conjecture for Calabi–Yau pairs

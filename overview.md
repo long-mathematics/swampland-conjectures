@@ -190,6 +190,8 @@ Hypermultiplet directions and quantum BPS indices are not covered. The statement
 
 Theorem 9 applies to geodesics that minimize between every two sufficiently late points and stay in one rational polyhedral nef cone on a tail. It gives a fixed product $q$ with $A_q(s)=\beta s+a_0+O(e^{-cs})$ and $\beta\ge1/\sqrt3$. If $\beta<1$, a fixed square-zero nef divisor gives $B_L(s)=\alpha s+b_0+O(e^{-cs})$ with $\alpha\ge1$. The Enriques example shows sharpness at one for curves and divisors, even modulo automorphisms.
 
+[Further research notes](research/d08/rates.md) give the eventual pointwise bound $-(\log(qt))'\ge1/\sqrt3$ for a fixed numerical charge. At the critical rate the ray agrees exactly with a gradient integral curve on a tail. The [quotient theorem](research/d08/quotient.md) extends the result to the movable interior with flop walls under a finite effective nef covering up to symmetry. [Comparisons across models](research/d08/comparison.md) and [exact tetraquadric checks](research/d08/wehler.md) accompany the proof. Independent review and the physical tower interpretation are open.
+
 Semiampleness supplies fibrations. A genus-one fibre need not be a D05 tower class, as the bicubic demonstrates. The spectrum of particles and fundamental strings remains a separate input. The six-dimensional statements concern curve pairings. See [issue #63](https://github.com/long-mathematics/swampland-conjectures/issues/63).
 
 ### Directions of infinite distance
