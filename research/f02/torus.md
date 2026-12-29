@@ -15,6 +15,10 @@ uses the divided flux integers. Write $U$ for the common
 torus period and $\tau$ for the axiodilaton. Our notation
 interchanges the two modulus names used by some of the papers.
 
+For the projections see [distinct period pairs and their
+multiplicities](period-pairs.md) and [the exact charges of a
+fixed axiodilaton](axiodilaton.md).
+
 ## What is being counted
 
 * $R(X)$ reduces the torus period to a unique representative

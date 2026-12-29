@@ -70,6 +70,10 @@ The [projected count](f02/projection.md) gives leading constant $\pi^8/(8!\,\zet
 
 At charge cutoff $Q^0/192=10$, 108 row lattices give 53 orbits and 42 distinct period pairs. The full orbit result conflicts with [Table 1 of Ishiguro, Kobayashi and Otsuka](https://arxiv.org/pdf/2011.09154v1#page=14) and reproduces the probabilities of Table 2. The secondary term is common to the two label counts. Independent review is pending.
 
+[Distinct period pairs](f02/period-pairs.md) · [Growth and multiplicities](f02/period-asymptotic.md) · [Constant bounds](f02/period-mass.md) · [Exact spectra](f02/period_pairs.py) · [Direct checks](f02/period_direct.py)
+
+For a [fixed axiodilaton](f02/axiodilaton.md), the first charge is realized by one full flux orbit. We give an exact test for every later charge and a [two-term expansion](f02/axiodilaton-growth.md) for the number of distinct values. The [checks](f02/axiodilaton.py) reproduce every orientifold charge percentage in [Table 5 of Kobayashi et al.](https://arxiv.org/html/2612.36249v1#S4.T5).
+
 ### F02 · Leading constants for marked self-dual flux counts
 
 [Symmetric fourth power](f02/README.md) · [Diagonal primitive cohomology](f02/geometric.md) · [Three copies and one](f02/pairs.md) · [Two copies each](f02/balanced.md) · [Lattice and tail checks](f02/pairs.py)
