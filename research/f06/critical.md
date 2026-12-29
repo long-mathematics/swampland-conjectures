@@ -23,8 +23,9 @@ test also gives a line for both rank-78 maximizers at charge 21. The
 [all-support certificate](isolation.md) subsequently excludes isolation
 through charge 22 and proves uniqueness up to the stated symmetries at 23.
 This concerns the stated lattice, including odd charges. In particular
-a residual covering-space charge of 17 at $Q=23$ cannot be filled using
-only pairs of charge two. No claim about open fields or a completed
+the [residual covering-space charge](budgets.md) at $Q=23$ is 17 with
+the original cutoff of 40 and five with a cutoff of 28. Neither can be
+filled using only pairs of charge two. A cutoff of 20 excludes this orbit. No claim about open fields or a completed
 brane sector follows.
 
 [The standalone checker](critical.py) reads the [rank maxima](best.txt),
