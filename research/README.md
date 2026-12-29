@@ -54,6 +54,10 @@ For the 16-integer problem in [Antoniadis, Guillen and Lacombe, §4](https://arx
 
 With [vanishing superpotential](f09/zero.md) the maximum inverse coupling is $N/(2\sqrt3)$ at multiples of three and $\sqrt{(N^2-4)/12}$ otherwise for $N\ge3$. We also prove the [numerical symmetric bounds](f09/symmetric.md) in [Betzler and Plauschinn, (4.13)–(4.14)](https://arxiv.org/pdf/1905.08823v1#page=37), including the refined residue dependence, and give [sharp thresholds for simultaneous large heights](f09/threshold.md). [Checks](f09/zero.py) · Independent review pending.
 
+### Scalar Kaluza–Klein levels on Kähler rays
+
+**D13 · Geometric theorem, independent review pending.** [Triple intersections](d13/polar.md) give weights one and two in the stated unwarped model. [Each fixed scalar level](d13/spectrum.md) has a positive limiting coefficient for positive index. A uniform estimate also controls movable string tensions. For smooth threefolds with a klt Calabi–Yau boundary the general argument assumes a recent cone theorem. [One pencil](d13/fibration.md) suffices without it. [An example without the boundary](d13/bundles.md) has fractional numerical weight $3/2$. Other possible lighter states and corrections remain open.
+
 ### Integral scaling with competing monomials
 
 **D13 · Conditional theorem, independent review pending.** The [leading weight](d13/README.md) is one, two or three exactly through degree seven under the stated rational homogeneity, frame and constituent grid assumptions. [Lean](d13/Frames.lean) checks the finite implication. There are [51 arithmetic supports](d13/models.py), and [one-ray lattice data](d13/one_ray.py) can give weight 13/5. Five of 66 elementary candidates violate the [all-site extension](d13/lattice.md) on unrestricted grids. The physical conjecture remains open.
