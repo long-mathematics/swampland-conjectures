@@ -404,7 +404,7 @@ Which integral data of a rank-two attractor survive Galois conjugation of a mode
 | What changes? | **Proposition 4.** At a CM point the entropies of the charges are $\pi d/\sqrt{\lvert D_{\mathcal O}\rvert}$ times the values of the norm form of an ideal class. The order is preserved and only the class moves. This accounts for the least per-charge discriminant rising from 20 to 80 in [Paper II](https://github.com/long-mathematics/moore-attractor-conjectures/tree/5f2dc75bfe1fbcf82c12adc9d2790f51b294df89) while $d=20$ on both sides. |
 | What does this give for counting? | **Corollary 5.** Under the absolute Hodge conjecture, on families of level at least three, conjugates of rank-two points keep their discriminant. Corollary 9 of the rank-two paper then holds with exponent one, and Galois orbits have size $O_\varepsilon(d^\varepsilon)$. |
 
-The checks verify $d=m\lvert D\rvert$ on 1,176 product lattices with every pair of form classes, reproduce all three rows of the Paper II table and test Proposition 4 charge by charge. The ideal class obeys the cube law below under an abelian-type hypothesis. The absolute Hodge hypothesis for the hypergeometric families remains open.
+The checks verify $d=m\lvert D\rvert$ on 1,176 product lattices with every pair of form classes, reproduce all three rows of the Paper II table and test Proposition 4 charge by charge. The ideal class obeys the cube law below under an abelian-type hypothesis. A [degree-three comparison argument](research/f18/README.md) now supplies both the charge projector and (AT) conditionally, including hypergeometric fibres. Over number fields the graph of each map suffices under the stated OpenAI transport input. A second route uses dyadic conjugation and rational linear identities on affine cohomology. Arbitrary complex models require an additional de Rham assertion. [Two Lean lemmas](research/f18/Transfer.lean) check the linear transfer and the pairing ideal. The geometric inputs still need independent verification.
 
 ### Cube law for CM rank-two attractors
 
@@ -418,7 +418,7 @@ Let a rank-two attractor $X$ over $\overline{\mathbb Q}$ have CM by an order $\m
 | Shortest charges (F17) | On families of level at least three, at CM rank-two points outside special subvarieties, assuming absolute Hodge for fibre powers times abelian varieties: $\lvert D_{\mathcal O}\rvert\ll_\varepsilon d^\varepsilon$ and $d\ll_\varepsilon S_{\min}^{1+\varepsilon}$, so the count by shortest charge is $O(Y^\varepsilon)$. Ineffective through Siegel; uses Ellenberg–Venkatesh 3-torsion bounds. |
 | Graviphoton (G21) | A rigid CY of abelian type with CM by $\mathcal O$, where $\mathrm{Pic}(\mathcal O)^3$ is not 2-torsion, has a conjugate with non-real graviphoton invariant. No such CY is known. |
 
-Finiteness of rank-two points, non-CM points and (AT) for the hypergeometric families remain open. Internal audit only; independent review pending.
+This argument leaves the finiteness of non-CM rank-two points open. Independent review of the comparison hypotheses and their application is pending.
 
 ### Earlier counterexample
 
