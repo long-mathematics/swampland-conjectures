@@ -8,6 +8,8 @@ Equality in either forces equality in both and the dimensions and charge graph o
 
 The [unpaired-vertex extension](unpaired.md) removes the extra slot condition at empty sites using a current test at uncharged type 1 vertices. It also includes two additional unitary matter choices.
 
+The [minimal cluster theorem](clusters.md) treats a separate class with exceptional groups. It gives sharp bounds of 296 on rank and 489 on rank plus tensors in that class.
+
 ## Test and scope
 
 Use a primitive null charge $f$ with $b_0\cdot f=2$ and the [positive decomposition hypotheses and tree lemma](../l04/probe.md#the-tree-follows-from-the-charge-test). The ambient signature is $(1,T)$ and all distinct generator pairings are nonnegative integers. All gauge charges have nonnegative levels on $f$. Every vertical gauge factor (level zero) occurs in a support. The other factors are horizontal. The rank and dimension of a simple group count once each, independently of level. Impose
