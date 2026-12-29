@@ -21,6 +21,8 @@ The [25 December review](research/README.md) covers the new proofs, computationa
 
 The Hamada–Loges anomaly extremizer at T=3003 has an explicit 11-dimensional integral block embedding. In this embedding a gauge-neutral primitive heterotic-type null-charge candidate exists exactly from 134 repetitions onward. Even existential numerical coverage of every simple gauge factor by a separate unitarity-compatible null probe does not improve 3003. An explicit candidate with level one on three E8 factors requires central charge 24, exceeding 20; if realized as a suitable BPS string, it excludes 136 or more repetitions of this block (conditional T<=1485 for this family only). No actual BPS realization is proved. Global BPS-cone and little-string constraints are the remaining obstacle; no general improvement to T<=193 is claimed. Independent specialist review and exhaustive priority checking remain pending.
 
+A [mixed-spectrum bound](research/l04/probe.md) adds positive integral decompositions of the null probe, adjunction and a local E8 neighbor rule to the current budget and four specified Hamada–Loges inequalities. It gives T ≤ 1939. The [certificate](research/l04/cap.py) is sharp for the resulting five aggregate inequalities. Attainability with the full probe constraints remains open.
+
 In the separate [ruled-surface problem](research/l04/README.md) with exact order ten on all selected E8 curves, the sharp maximum is two blocks. A [Weierstrass equation](research/l04/example.md) attains T=22 with the stated marked intersection data. Its vertical graph is already catalogued by Hamada, Jeon and Kim.
 
 ### Dwork sextic exceptional fibres and attractor projectors
