@@ -365,6 +365,8 @@ These positive cases and their [original deposit record](research/hexagon-dec25.
 
 **F02 · Partial, pending independent review.** In primitive fourth cohomology the number of isolated self-dual pairs and the total number of components at positive square at most $L$ both grow as $K L^{11}+O(L^{21/2})$. This holds for [four identical curves](research/f02/geometric.md), [three copies and one independent curve](research/f02/pairs.md) and [two copies of each independent curve](research/f02/balanced.md). The constants differ. [Exact lattice and tail checks](research/f02/pairs.py) cover both two-parameter cases. For the [rank-five symmetric variation](research/f02/README.md) the exponent is $5/2$. These are marked counts, including classes outside the middle Hodge type. The projected and general problems remain open.
 
+At square two the [entire complex locus](research/f02/minimum.md) is classified for every grouping of $2n\ge4$ factors into $k$ independently varying Legendre curves. There are $3^k 2^{2n}$ marked components and $3^k$ projected components. The projection is contained in the real base. Only one independent variable permits isolated pairs, and none of these minimum classes is of middle Hodge type. [Direct tests](research/f02/minimum.py) accompany the proof, pending independent audit.
+
 ### Self-dual loci need not be semialgebraic
 
 **F03 · Disproved here (draft).** Earlier marked paper on [Hexagon 2612.04655v1](https://hexagonmath.org/2612.04655v1). [PDF](papers/self-dual-semialgebraicity.pdf) · [TeX](papers/self-dual-semialgebraicity.tex) · [Proof and priority audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py) · [Catalog entry F03](#f03)

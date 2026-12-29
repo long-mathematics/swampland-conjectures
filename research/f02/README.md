@@ -172,6 +172,14 @@ The same leading term holds for open and closed sides. Adding the bulk
 and multiplying by six proves the claim. In particular a volume-only
 argument loses one seventh of the main term.
 
+## Exact minimum for the entire primitive cohomology
+
+[All groupings and every even number of factors from four on](minimum.md)
+admit a complete count at square two. The proof reduces the
+tensor to two complementary words in integral bases, forcing
+the periods onto modular translates of the imaginary axis.
+The projection and marked component counts are different.
+
 ## Two independently varying curves
 
 For both [three copies and one](pairs.md) and [two copies

@@ -32,6 +32,11 @@ These statements concern fixed tensor variations. The proofs
 do not establish Conjecture 2 for all Calabi–Yau fourfolds.
 There are no claims of effective coefficient heights or priority.
 
+**Minimum shell.** The [global classification at square two](../f02/minimum.md)
+puts all the marked solutions for four factors on the real axes.
+The [real arc argument](arcs.md) therefore covers this shell
+without the comparison condition that arises at square four.
+
 ## Setting and complexity convention
 
 Let $X=\mathbb P^1\setminus\{0,1,\infty\}$, let
