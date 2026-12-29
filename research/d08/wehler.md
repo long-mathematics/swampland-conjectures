@@ -26,6 +26,10 @@ have simple representatives in the reduced charts. The numerical
 assertion about sufficiently late points does not depend on the
 lift staying in a fixed chart.
 
+For the projection to two factors,
+[the separate fiber calculation](fiber-tests.md) gives indices
+$(128,4)$ at every positive fiber multiple.
+
 ## Exact checks
 
 Use coordinates $(x,y,z,w)$ and divide the cubic by twelve so that

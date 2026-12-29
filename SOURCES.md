@@ -214,3 +214,11 @@
 - [math/0006187v1](https://arxiv.org/abs/math/0006187v1) · The Hard Lefschetz Theorem and the topology of semismall maps
 - [1107.5862v3](https://arxiv.org/abs/1107.5862v3) · Birational automorphism groups and the movable cone theorem for Calabi–Yau manifolds of Wehler type via universal Coxeter groups
 - [2406.07307v2](https://arxiv.org/abs/2406.07307v2) · The effective cone conjecture for Calabi–Yau pairs
+- [1610.07303v4](https://arxiv.org/abs/1610.07303v4) · Gopakumar–Vafa invariants via vanishing cycles
+- [0806.2034v2](https://arxiv.org/abs/0806.2034v2) · Moduli Spaces of Semistable Sheaves on Singular Genus 1 Curves
+- [2010.02910v1](https://arxiv.org/abs/2010.02910v1) · Towards Refining the Topological Strings on Compact Calabi–Yau 3-folds
+- [1710.01843v4](https://arxiv.org/abs/1710.01843v4) · Gopakumar–Vafa invariants and wall-crossing
+- [2508.16507v2](https://arxiv.org/abs/2508.16507v2) · Higher direct images of dualizing sheaves III
+- [2001.00113v2](https://arxiv.org/abs/2001.00113v2) · Orientation data for moduli spaces of coherent sheaves over Calabi–Yau 3-folds
+- [math/0609282v1](https://arxiv.org/abs/math/0609282v1) · On the classification of complex vector bundles of stable rank
+- [1306.6538v4](https://arxiv.org/abs/1306.6538v4) · The Brauer group is not a derived invariant

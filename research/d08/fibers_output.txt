@@ -1,0 +1,6 @@
+bicubic: e(X)=-162, (n0,n1)=(162,3), perverse=(3, 168, 3)
+tetraquadric: e(X)=-128, (n0,n1)=(128,4), perverse=(4, 136, 4)
+Enriques quotient: e(X)=0, (n0,n1)=(0,12), perverse=(12, 24, 12)
+Koszul virtual ranks and determinant weights cancel in codimensions 2 and 3.
+Whitney calculation: 320 admissible cyclic cases, 64 require correction.
+Triple-point linear system: 20 tangent coefficients, 10 fiber coefficients off center.
