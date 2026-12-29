@@ -28,7 +28,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/boundary.py", "
            "checks/walls.py",
            "checks/link.py", "checks/symmetry.py", "checks/braided_orbits.py", "checks/rotating_link.py", "checks/collision_test.py", "checks/missing_label.py", "checks/chamber_braids.py", "checks/single_orbit.py", "checks/total_clutch.py", "checks/normal_flux.py", "checks/zero_winding.py", "checks/fermat_link.py", "checks/circuit_flux.py", "checks/shear_criterion.py", "checks/triangle_flows.py",
            "checks/geometry.py", "checks/parity.py", "checks/instability.py",
-           "checks/current.py", "checks/centerless.py", "checks/pauli_flux.py", "checks/quarter_flux.py", "checks/quarter_gravity.py", "checks/transverse.py", "checks/pulse.py",
+           "checks/current.py", "checks/centerless.py", "checks/pauli_flux.py", "checks/quarter_flux.py", "checks/quarter_gravity.py", "checks/quarter_signals.py", "checks/transverse.py", "checks/pulse.py",
            "checks/weyl_chain.py", "checks/finite_chain.py", "checks/traction.py",
            "checks/rotating.py", "checks/balance.py", "checks/dilaton_cap.py",
            "checks/images.py", "checks/dilaton_neck.py", "checks/thermal_probe.py", "checks/round_cuts.py", "checks/matched_temperature.py", "checks/polarization.py",
