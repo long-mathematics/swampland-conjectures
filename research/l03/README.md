@@ -6,6 +6,8 @@ $$
 $$
 Equality in either forces equality in both and the dimensions and charge graph of [Kim–Vafa–Xu (4.9), Appendix B.1](https://arxiv.org/abs/2411.19155v3). The numbers and example are known. This proof uses a quadratic inequality, derives all possible supports for its hypotheses, and treats all support multiplicities and external flavor allocations at once. It does not assume maximal gauging, one support, a classification of little strings, or the rank bounds being proved. See [energy.py](energy.py) and [saturation.py](saturation.py).
 
+The [unpaired-vertex extension](unpaired.md) removes the extra slot condition at empty sites using a current test at uncharged type 1 vertices. It also includes two additional unitary matter choices.
+
 ## Test and scope
 
 Use a primitive null charge $f$ with $b_0\cdot f=2$ and the [positive decomposition hypotheses and tree lemma](../l04/probe.md#the-tree-follows-from-the-charge-test). The ambient signature is $(1,T)$ and all distinct generator pairings are nonnegative integers. All gauge charges have nonnegative levels on $f$. Every vertical gauge factor (level zero) occurs in a support. The other factors are horizontal. The rank and dimension of a simple group count once each, independently of level. Impose
@@ -141,6 +143,6 @@ python3 research/l03/crosscheck.py
 python3 research/l03/saturation.py
 ~~~
 
-[crosscheck.py](crosscheck.py) also generates the trees by a second method. Root at a type 1. For a branch with top weight $b$ and child responses $r_i$, the multiplicity ratio to its parent is $1/(b-\sum r_i)$ by balance. Require a positive denominator, a ratio at most the parent weight, and response sum one at the root. Keep primitive weights with adjunction sum two. This finds the same 170 shapes directly, with at most two children at a type 1 and otherwise at most four neighbors by the weighted star test. The script also checks the coefficients of the completed square by solving the anchored linear system and evaluating the raw quadratic form. These are internal checks.
+[crosscheck.py](crosscheck.py) also generates the trees by a second method. Root at a type 1. For a branch with top weight $b$ and child responses $r_i$, the multiplicity ratio to its parent is $1/(b-\sum r_i)$ by balance. Require a positive denominator, a ratio at most the parent weight, and response sum one at the root. Keep primitive weights with adjunction sum two. This finds the same 170 shapes through 49 and continues to all 238 through 68 for the extension, with at most two children at a type 1 and otherwise at most four neighbors by the weighted star test. The script also checks the coefficients of the completed square by solving the anchored linear system and evaluating the raw quadratic form. These are internal checks.
 
 This does not yet bound rank for arbitrary enhanced exceptional clusters, charged matter beyond the table, or unrestricted unpaired $-2$ contacts. The broader [negative-square tensor result](../l04/negative.md) does not use (2).

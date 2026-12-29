@@ -124,7 +124,7 @@ def check_energy(name):
 
 
 if __name__=="__main__":
-    check_shapes(49)
-    for name in names():
+    check_shapes(68)
+    for name in names(68):
         check_energy(name)
     print("All anchored linear systems and raw quadratic checks passed.")

@@ -17,7 +17,7 @@ The [25 December review](research/README.md) covers the new proofs, computationa
 
 ### Six-dimensional anomaly certificates
 
-**L03 · Partial.** The [tree energy proof](research/l03/README.md) derives sharp bounds of 480 on rank and 489 on rank plus tensors in the specified classical matter model. It treats all support and external allocations together. A second enumeration checks the 170 possible support shapes, and [the equality reconstruction](research/l03/saturation.py) verifies the known rank-480 spectrum in an integral unimodular lattice.
+**L03 · Partial.** The [tree energy proof](research/l03/README.md) derives sharp bounds of 480 on rank and 489 on rank plus tensors in the specified classical matter model. It treats all support and external allocations together. The [extension to empty sites](research/l03/unpaired.md) replaces the extra slot assumption with a current bound at uncharged $-1$ vertices and includes the additional $SU(3)$ and $SU(6)$ choices. A second enumeration checks all 238 shapes, and [the equality reconstruction](research/l03/saturation.py) verifies the known rank-480 spectrum in an integral unimodular lattice.
 
 **L04 · Partial (exact arithmetic obstruction).** [Proof and scope](L04-ANOMALY-CERTIFICATES.md) · [Exact checks](check_l04.py) · [Catalog entry L04](#l04).
 
