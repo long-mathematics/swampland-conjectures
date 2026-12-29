@@ -175,3 +175,5 @@
 - [2303.16179v2](https://arxiv.org/abs/2303.16179v2) · N. Khelifa and D. Urbanik, Existence and density of typical Hodge loci
 - [hx:2612.01942v1](https://hexagonmath.org/2612.01942v1) · C. D. Long, Galois conjugation and charge discriminants of Calabi–Yau attractors
 - [hx:2612.04662v1](https://hexagonmath.org/2612.04662v1) · C. D. Long, Integral Charge Descent for Rank-Two Attractors
+- [1005.1733v1](https://arxiv.org/abs/1005.1733v1) · E. Looijenga, Fermat varieties and the periods of some hypersurfaces
+- [2512.04491v1](https://arxiv.org/abs/2512.04491v1) · D. Urbanik, On the Complexity of Atypical Special Points
