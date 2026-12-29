@@ -2,6 +2,10 @@
 
 29 December 2026. Research draft, pending independent review. [Symbolic checks](verify.py).
 
+For three independent elliptic curves and an axiodilaton see the
+[smooth threefold asymptotic](threefold.md), including the integral
+contribution at the cusps. The present note treats a rank-five lattice.
+
 Take the Legendre elliptic family over the thrice punctured sphere. Use the
 permutation **invariants** in the tensor fourth power of integral first
 cohomology, with the fourth tensor power of the alternating polarization,

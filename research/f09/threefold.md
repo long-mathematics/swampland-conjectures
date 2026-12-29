@@ -15,6 +15,10 @@ and apply the [height analysis](regions.md) to this smaller lattice.
 A [companion calculation](minimum.md) determines the first square
 at which isolation occurs and gives complete counts at that square.
 
+The [global counting theorem](../f02/threefold.md) gives the
+leading constants for both isolated pairs and all marked components.
+It includes a separate contribution escaping to the cusps.
+
 ## 1. Resolution and integral tensor lattice
 
 Let $S$ be the Kummer surface of $E_1\times E_2$. Blow up the

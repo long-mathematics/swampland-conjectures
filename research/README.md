@@ -52,6 +52,8 @@ The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projec
 
 For the resolved even-sign quotient of three elliptic curves with independent axiodilaton, the first isolated imaginary self-dual fluxes have $Q=2\int F\wedge H=6$. At this square all four elliptic moduli have $j=0$. Under separate full modular groups there are four Hodge and four other orbits. The calculation uses free integral three-forms and keeps the variables ordered.
 
+**Global asymptotic.** In this threefold family the [marked count](f02/threefold.md) of isolated pairs and the total count of components both have leading term $2\pi^8 L^8/8!$ on the Legendre base. The [continuous volume](f02/measure.md) gives three quarters and the [integral cusp sum](f02/boundary.md) gives one quarter. [Exact symbolic checks](f02/flux_volume.py) · Independent review pending.
+
 ### F02 · Leading constants for marked self-dual flux counts
 
 [Symmetric fourth power](f02/README.md) · [Diagonal primitive cohomology](f02/geometric.md) · [Three copies and one](f02/pairs.md) · [Two copies each](f02/balanced.md) · [Lattice and tail checks](f02/pairs.py)
