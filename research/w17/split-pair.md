@@ -10,6 +10,8 @@ There are smooth source-free initial data of the two-derivative bosonic theory w
 
 In the small-radius comparison $-h$ tends to $-D_1/4$. The radius is held fixed in the length experiment. The shift in four-form quantization is integral on the constructed spin space. There are no singular brane currents or prescribed interior walls. The velocity of the metric is an important freedom in this construction.
 
+**Evolution warning.** The product join in this construction has nonzero null shear at zero expansion. The [focusing calculation](split-focus.md) proves null incompleteness in both time directions. This limits what can be inferred from a smooth initial slice and an exterior probe.
+
 ## 1. A three-dimensional exterior with a regular axis
 
 We give details of the adaptation of [the two CHL caps](chl-pair.md) because here the axis is an ordinary rotation axis with an untwisted internal space. All spatial metrics are initially in reference units. Choose $0<a<1/3$. On $\mathbb R_z$ times a two-sphere with one conical pole use
