@@ -44,7 +44,9 @@ exclusion for algebraic classes is independent of that transport.
 removes the size cutoff for shifted Hodge flux when $a$ is rational.
 The [global invariant bound](global.md) gives the two purely invariant
 solutions at Fermat for all complex parameters without comparison.
-For rational $a$, under comparison, two mixed cases remain besides Fermat.
+The [mixed cover](mixed.md) gives at most three real values of $a$
+in all, without comparison. Under comparison only Fermat and two
+explicit candidates remain, even without a rationality condition.
 
 ## 1. Isolated Hodge endomorphisms and descent
 

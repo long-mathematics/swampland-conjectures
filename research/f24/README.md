@@ -51,13 +51,13 @@ mathematical results and await independent review.
    only finitely many fibres. This gives no list of those parameters
    or representing surfaces.
 
-**Follow-up.** At charge at most $435/4$, the [cusp and period tests](../f23/charge.md)
-exclude $|6s|\ge10^6$ unconditionally. For rational $(6s)^6$,
-under the comparison hypotheses, only three smooth parameter
-values in that coordinate remain for mixed shifted flux, including
-Fermat. The [global invariant bound](../f23/global.md) leaves only
+**Follow-up.** At charge at most $435/4$, the [mixed cover](../f23/mixed.md)
+bounds the number of values of $(6s)^6$ by three, all real.
+Under all-prime transport, or for an algebraic invariant projection,
+only $0,1000000,-23887872000$ are possible. The
+[global invariant bound](../f23/global.md) leaves only
 the two signs of $F$ at Fermat for purely invariant solutions over
-all complex parameters, independently of the comparison hypotheses.
+all complex parameters, independently of comparison.
 
 ## 1. A half-integral pairing
 
