@@ -253,6 +253,10 @@ Fix the two-derivative, static, spherical single-centre branch $H=h+q/r^2$. From
 
 On a Mori dream space a common index works on the full cone for effective cycles with connected support, allowing reducible cycles and multiplicities. The [29 December extension](research/f13/boundary.md) gives one index on the full cone under two covering assertions from Li, Theorem A. Connected reduced representatives fail on a bicubic. The [positive-volume wall theorem](research/f13/wall.md) gives smooth towers without these assumptions. These results imply neither a nonzero Gopakumar–Vafa invariant nor a quantum BPS state. [Review #38](https://github.com/long-mathematics/swampland-conjectures/issues/38).
 
+### Maximal tower fans
+
+**E07 · 29 December research draft.** For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/e07/README.md) forces a unique complete fixed tower fan under the frame hypotheses. The [toroidal construction](research/e07/model.md) realizes all chambers using standard duality inputs. [Exact checks through rank eight](research/e07/verify.py). Lower ranks and the two-KK ten-dimensional segment require separate arguments.
+
 ### Tower Laplacians on cubic ends
 
 **D14/E06 · 29 December research draft.** [Rank formulas and the species pairing](research/d14/README.md) · [Geodesic analysis](research/d14/geodesics.md). A kernel correction can survive on scaling paths with the expected mass slope. On controlled circle geodesics the correction vanishes. Identifying physical principal towers and treating other kinds of limits remain open.
