@@ -66,6 +66,12 @@ At square two, the [complete locus](f02/minimum.md) for any even number of facto
 
 In four independent Legendre variables the largest reduced imaginary part at isolated pairs in primitive fourth cohomology grows as $L^5$ for self-duality and $L^{5/2}$ for Hodge classes. The exponents are sharp in every variable. The joint height regions apply in arbitrary dimension.
 
+### F09 · Truncated periods and certified counts
+
+[Count certificate](f09/README.md) · [Exact algorithm](f09/effective.md) · [Losses and lower bounds](f09/crossing.md) · [Rational estimates](f09/truncation.py) · [Cubic-height example](f09/cubic.py)
+
+For a resolved Calabi–Yau threefold family and independent Legendre products, truncating each pair of periods before tensoring gives exact isolated counts at logarithmic order with a boundary test. At square eight an isolated imaginary self-dual pair already has non-CM periods. General threefold periods remain open.
+
 ### F21 · Sharp complexity on elliptic products
 
 [Main result](f21/README.md) · [Period arcs](f21/arcs.md) · [Compact limits](f21/limits.md) · [Remaining comparison](f21/comparison.md)
