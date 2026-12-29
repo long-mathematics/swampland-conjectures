@@ -9,6 +9,8 @@ $$
 $$
 This uses one rank and no prescribed NS displacement, raw interchange or rotation symmetry. If there is even one transverse double collision isolated from the other strands locally, then $16P=[m]$. In contrast, an explicit five-way collision permits $P=0$ coherently over **all** the free spheres $S^{2k-1}$. Thus increasing the dimension of the parameter space alone will not exclude screening.
 
+The [missing-label argument](missing-label.md) removes the local braid restriction if there is no point where all five images coincide.
+
 ## 1. The family and the local equations
 
 Use the [affine conventions](braided-orbits.md#1-a-closed-configuration-without-a-raw-interchange), including the generator $g$ and the specific unfluxed $b$. In an ordinary disk take five points $p_i(s)$, continuously labelled on $S^3\subset\mathbb C^2$, with
