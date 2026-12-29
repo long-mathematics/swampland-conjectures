@@ -56,7 +56,7 @@ $$
 c=d=-ia/\sqrt{1-2a}
 $$
 
-with the square root equal to one at zero. This excludes isolation even allowing higher orders. The ambient dimension is between one and eleven. Other fluxes and the general physical tadpole question remain open. The audit checks signs, normalization, characteristic-zero rank, all ambient rows, convergence and reducedness. The separate 285-dimensional invariant-class example follows from prior complete-intersection theory.
+with the square root equal to one at zero. This excludes isolation even allowing higher orders. A [follow-up calculation](f07/README.md) bounds ambient dimension between two and ten by moving planes and a nonzero quintic in the reduced potential. Other fluxes and the general physical tadpole question remain open. The audit checks signs, normalization, characteristic-zero rank, all ambient rows, convergence and reducedness. The separate 285-dimensional invariant-class example follows from prior complete-intersection theory.
 
 ## Further results and corrections
 

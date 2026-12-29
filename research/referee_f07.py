@@ -237,6 +237,7 @@ def exact_rank(B,z):
     for j in F:
         for k in F:assert (k in solved[j])==(k==j)
     print("All 11 vectors checked by integer arithmetic in the cyclotomic ring. Rank exactly 415.")
+    return solved
 
 
 if __name__=='__main__':
