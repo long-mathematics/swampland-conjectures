@@ -78,4 +78,4 @@ For the displayed maximizer one can also read off the last eight ranks. The four
 
 Run `python3 verify_tadpole.py` using Python 3.10 or later. The checker uses the standard library and no downloaded flux lists. The derivation assumes the cited period, tadpole and mass formulas. The calculation above was run locally and has no external certification.
 
-A ratio strictly above $17/5$ would require $Q\le26$ since $r\le91$. The [five-term search](FIVE-TERM.md) now closes that case with the same maximum. The unrestricted lattice problem remains open. The sparse result depends on the chosen basis.
+A ratio strictly above $17/5$ would require $Q\le26$ since $r\le91$. The [five-term search](FIVE-TERM.md) now closes that case with the same maximum. The [all-support calculation](research/f06/README.md) gives $45/11$ for the unrestricted lattice. The sparse result depends on the chosen basis.

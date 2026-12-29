@@ -2,7 +2,7 @@
 
 Use the covering-space normalization of [Becker et al.](https://arxiv.org/abs/2407.16758v2), as in the project's [four-term](https://github.com/long-mathematics/swampland-conjectures/blob/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a/TADPOLE.md) and [five-term](https://github.com/long-mathematics/swampland-conjectures/blob/e2178d14e3e54ba6936512a6d31ce5a0ca467a7a/FIVE-TERM.md) analyses. Work at $\tau=i$ in the $2^6$ model. Let $r$ be the rank of the complex Hessian on 90 deformations and the axiodilaton. The basis and the physical normalization are fixed.
 
-**Computer-assisted result.** Every flux with exactly six nonzero coefficients satisfies $r/Q<17/5$. The maximum over at most six terms stays $17/5$ by the earlier results. Every possible improvement now has between seven and twenty-six terms. This calculation does not decide the optimum on that remaining range.
+**Computer-assisted result.** Every flux with exactly six nonzero coefficients satisfies $r/Q<17/5$. The maximum over at most six terms stays $17/5$ by the earlier results. A separate [all-support search](f06/README.md) gives $45/11$ on the remaining range.
 
 **Sharper result from the audit.** A [larger search and a separate low-charge proof](referee-f06.md) give a maximum of $19/6$ for exactly six terms and minimum positive charge nine on arbitrary support. The initial $17/5$ exclusion below has a smaller search space and a separate direct enumeration of competitive lifts.
 

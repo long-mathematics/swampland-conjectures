@@ -102,7 +102,7 @@ for area,k in zip(sections,counts):
         if ident=='F18':
             desc+=' [Descent theorem](papers/charge-descent.pdf)'
         if ident=='F06':
-            desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) · [Six terms and minimum charge](research/referee-f06.md)'
+            desc+=' [Four terms](TADPOLE.md) · [Five terms](FIVE-TERM.md) · [Six terms and minimum charge](research/referee-f06.md) · [All supports](research/f06/README.md)'
         if ident=='F07':
             desc+=' [Non-isolation theorem](papers/fermat-curve.pdf)'
         if ident=='E04':
