@@ -23,7 +23,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/window.py", "ch
            "checks/bolt_data.py", "checks/bolt_shell.py", "checks/bolt_local.py",
            "checks/bolt_spin.py", "checks/bolt_caps.py",
            "checks/bolt_null.py", "checks/bolt_pulse.py",
-           "checks/cones.py", "checks/acceleration.py",
+           "checks/cones.py", "checks/twins.py", "checks/acceleration.py",
            "checks/localized.py", "checks/lens.py", "checks/factor.py",
            "checks/walls.py",
            "checks/link.py", "checks/symmetry.py",
