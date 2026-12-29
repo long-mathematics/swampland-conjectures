@@ -62,7 +62,7 @@ The local argument produces a sphere in the analytic space at a pole. A Frobeniu
 
 [Result and scope](f23/charge.md) · [Cusp estimate](f23/cusp.md) · [Period checks](f23/periods.md) · [Noninvariant characters](f23/blocks.md)
 
-For rational $(6s)^6$, comparison and explicit exclusions leave only Fermat for purely invariant shifted Hodge flux, and two additional possibilities for mixed flux. The charge bound is $435/4$.
+At charge at most $435/4$, the [global invariant bound](f23/global.md) leaves exactly $\pm F$ at Fermat for purely invariant shifted Hodge flux over all complex parameters. For rational $(6s)^6$, comparison and explicit exclusions leave two other parameter possibilities for mixed flux.
 
 ### F24 · The Dwork half-shift and exceptional parameters
 
