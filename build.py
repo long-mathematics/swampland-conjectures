@@ -88,6 +88,7 @@ for area,k in zip(sections,counts):
         ref=sources[primary[ident]][1] if ident in primary else refs.split()[-1]
         assert ref in refs.split()
         desc=claim
+        qualifier=''
         if status=='Partial':
             desc+=' *'+scope[ident]+'*'
         if ident=='W24':
@@ -131,6 +132,9 @@ for area,k in zip(sections,counts):
         if ident=='G07':
             desc+=' [Proof](papers/minimal-loop.pdf) · [Audit and checks](research/g07/README.md)'
         if ident=='G08':
+            if status=='Disproved here (draft)':
+                qualifier=' for the specified charge model'
+                desc='Seven hypergeometric charge-marked parameter covers, including the sextic, have free fundamental group of infinite rank. The full all-observables conjecture remains open.'
             desc+=' [Proof](papers/marked-moduli.pdf) · [Audit and checks](research/g08/README.md)'
         if ident=='G09':
             desc+=' [Proof](papers/infinite-distance-geodesics.pdf) · [Audit and checks](research/g09/README.md)'
@@ -143,7 +147,7 @@ for area,k in zip(sections,counts):
         if ident=='D19':
             desc+=' [Comparison](NOTES.md#class-s-diameter)'
         tag=renamed.get(status,status)
-        register.append(f'| {anchor} | [{name}]({ref}) | **{tag}** | {i}/{f}/{a} | {desc} |')
+        register.append(f'| {anchor} | [{name}]({ref}) | **{tag}**{qualifier} | {i}/{f}/{a} | {desc} |')
 overview=(root/'overview.md').read_text(encoding='utf-8')
 for key,items in [('relations',edges),('counts',totals),('register',register)]:
     assert overview.count('@@'+key)==1
