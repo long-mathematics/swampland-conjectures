@@ -198,3 +198,4 @@
 - [2011.09154v1](https://arxiv.org/abs/2011.09154v1) · Landscape of Modular Symmetric Flavor Models
 - [1109.0361v1](https://arxiv.org/abs/1109.0361v1) · Qubits from extra dimensions
 - [2612.36249v1](https://arxiv.org/abs/2612.36249v1) · Arithmetic Structure of Type IIB Flux Vacua: Complex Multiplication, Hecke Correspondences and Farey Structures
+- [2407.16756v2](https://arxiv.org/abs/2407.16756v2) · Fully stabilized Minkowski vacua in the 2⁶ Landau-Ginzburg model

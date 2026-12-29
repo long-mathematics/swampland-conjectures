@@ -86,7 +86,7 @@ def winner(line, basis, inverse):
 
 def check(path, save=False):
     byrank, total, five = Counter(), Counter(), Counter()
-    best, full = [], []
+    best, full, further = [], [], []
     with path.open() as f:
         for line in f:
             r, n, q, flux = record(line)
@@ -99,9 +99,12 @@ def check(path, save=False):
             total[q, r] += n
             if len(flux) == 5:
                 five[q, r] += n
+            if q <= 22 and 80 < r < 90:
+                further.append(line)
             if r == EXPECTED[q][2]:
                 best.append(line)
     assert [record(line)[2] for line in full] == list(range(24, 41))
+    assert "".join(further) == (HERE/"other22.txt").read_text()
     assert sum(byrank.values()) == 11163 and sum(total.values()) == 10262768892
     old = Counter()
     with (ROOT/"five_term_results.csv").open() as f:
