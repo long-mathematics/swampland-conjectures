@@ -23,6 +23,8 @@ The Hamada–Loges anomaly extremizer at T=3003 has an explicit 11-dimensional i
 
 A [mixed-spectrum bound](research/l04/probe.md) adds positive integral decompositions of the null probe, adjunction and a local E8 neighbor rule to the current budget and four specified Hamada–Loges inequalities. It gives T ≤ 1939. The [certificate](research/l04/cap.py) is sharp for the resulting five aggregate inequalities. Attainability with the full probe constraints remains open.
 
+The [local section model](research/l04/sections.md) has maximum T=193. A finite recurrence handles supports of arbitrary size, including a final lattice check on the distance between external sections. The [equality check](research/l04/sharp193.py) reconstructs the known spectrum with 12 neutral hypermultiplets at the level of its lattice and anomaly counts.
+
 In the separate [ruled-surface problem](research/l04/README.md) with exact order ten on all selected E8 curves, the sharp maximum is two blocks. A [Weierstrass equation](research/l04/example.md) attains T=22 with the stated marked intersection data. Its vertical graph is already catalogued by Hamada, Jeon and Kim.
 
 ### Dwork sextic exceptional fibres and attractor projectors
