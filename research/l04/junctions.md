@@ -2,6 +2,8 @@
 
 **Conditional theorem for L03/L04, pending independent audit.** The sharp maximum remains **$T=193$** on adjoining the following sectors to the [mixed-attachment model](attachments.md). If a trivalent symplectic factor occurs then **$T\le179$**. This addresses one case where the original minimal reward and current assignment need not apply. We impose no common spatial form or Weierstrass geometry.
 
+The [classical enhancement theorem](classical.md) extends this to arbitrary multiplicities of the stated defining bifundamentals and includes interacting unitary factors.
+
 ## Added hypotheses
 
 * Keep the primitive null, positive decompositions, nonnegative generator pairings and local rules in the mixed model. Add any number of [isolated orthogonal–symplectic matter sectors](branching.md#local-hypotheses) with exactly those charges, simple incidences and nonnegative slots. Each added gauge charge has nonnegative integral level on $f$. Every level-zero gauge charge is present in a support. Every pair of distinct generators, including horizontal charges against support vertices, has nonnegative integral pairing. Here and below distinct gauge factors in these sectors have distinct charges.
