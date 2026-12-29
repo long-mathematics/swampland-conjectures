@@ -46,6 +46,12 @@ In the full primitive integral fourth cohomology of $E_x^3\times E_y$, the proje
 
 The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projection separate. The [BGST theorem](https://arxiv.org/abs/2112.06995) on o-minimal definability stands. The local obstruction uses earlier functional transcendence theorems. The marked closure result uses standard Nash and fixed-part arguments. No general conclusion on sharp complexity (F21) follows.
 
+### F02 · Leading constants for marked self-dual flux counts
+
+[Symmetric fourth power](f02/README.md) · [Diagonal primitive cohomology](f02/geometric.md) · [Three copies and one](f02/pairs.md) · [Two copies each](f02/balanced.md) · [Lattice and tail checks](f02/pairs.py)
+
+For all one- and two-parameter products of four Legendre curves the full primitive counts of isolated pairs and components have a leading term of order $L^{11}$ with error $O(L^{21/2})$. The constants distinguish the multiplicities of the factors.
+
 ### F21 · Sharp complexity on elliptic products
 
 [Main result](f21/README.md) · [Period arcs](f21/arcs.md) · [Compact limits](f21/limits.md) · [Remaining comparison](f21/comparison.md)

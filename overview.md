@@ -361,6 +361,10 @@ Every rigid double octic in the eight-plane classification also has real graviph
 
 These positive cases and their [original deposit record](research/hexagon-dec25.md) are independent of the G21 III construction. The priority search did not identify an earlier proof of nonreality for the integral periods of a rigid threefold. It cannot establish priority.
 
+### Counts on products of Legendre curves
+
+**F02 · Partial, pending independent review.** In primitive fourth cohomology the number of isolated self-dual pairs and the total number of components at positive square at most $L$ both grow as $K L^{11}+O(L^{21/2})$. This holds for [four identical curves](research/f02/geometric.md), [three copies and one independent curve](research/f02/pairs.md) and [two copies of each independent curve](research/f02/balanced.md). The constants differ. [Exact lattice and tail checks](research/f02/pairs.py) cover both two-parameter cases. For the [rank-five symmetric variation](research/f02/README.md) the exponent is $5/2$. These are marked counts, including classes outside the middle Hodge type. The projected and general problems remain open.
+
 ### Self-dual loci need not be semialgebraic
 
 **F03 · Disproved here (draft).** Earlier marked paper on [Hexagon 2612.04655v1](https://hexagonmath.org/2612.04655v1). [PDF](papers/self-dual-semialgebraicity.pdf) · [TeX](papers/self-dual-semialgebraicity.tex) · [Proof and priority audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py) · [Catalog entry F03](#f03)
