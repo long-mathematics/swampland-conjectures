@@ -5,6 +5,8 @@ Source: Dongzhe Zheng, [On the Kimura–O’Sullivan, Hodge and Voisin conjectur
 
 **29 December follow-up.** The [shift obstruction](research/f24/README.md) now gives a global parameter bound for mixed shifted Hodge fluxes. The [exact integral splitting](research/f24/lattice.md) computes the Smith form left open in §3, and the [global counts](research/f24/counts.md) improve the compact estimate of §4. See also the conditional [F17](research/f17/README.md) and [F18](research/f18/README.md) arguments for the questions in §2.
 
+The [arithmetic obstruction](research/f23/README.md) and [square-class sieve](research/f23/frobenius.md) constrain the possible invariant line. Under the stated comparison hypotheses the remaining smooth non-Fermat candidates for rational $(6s)^6$ up to absolute value $10^{36}$ have $(6s)^6=-262144,1000000,-23887872000$.
+
 ## 1. A reduction at EVERY smooth sextic fibre (conditional on the surface comparisons)
 
 Let X_s be the smooth sextic Dwork pencil, G the diagonal product-one sixth-root group modulo scalars, and H = H^4_prim(X_s,Q). The rational averaging idempotent e=|G|^{-1} sum g acts by algebraic correspondences; W=(1-e)H and V=eH. These are relative rational Hodge sub-local systems. The primitive projector is algebraic: on degree four subtract the component along h² using (h²,h²)=6. Other degrees can be removed by the ambient projectors (weak Lefschetz).
