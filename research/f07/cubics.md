@@ -295,4 +295,4 @@ python3 research/f07/cubics.py
 The computation checks the cyclotomic identity and the polynomial
 factorizations in §§2–3. The incidence, gluing and dimension arguments
 are mathematical arguments. Independent review is pending. See the [continuation](conics.md) for
-the remaining classes. The existence of larger components is open.
+the remaining classes. The [two extra parameters](ten.md) give equality in the upper bound.

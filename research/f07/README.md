@@ -5,9 +5,9 @@ the local dimension $d$ of its complex Hodge locus in a marked deformation
 space at the Fermat sextic satisfies
 
 $$
- 8\le d\le10,\qquad
- 416\le 426-d\le418,\qquad
- \frac{435}{1672}\le\frac{Q}{426-d}\le\frac{435}{1664}.
+ d=10,\qquad
+ 426-d=416,\qquad
+ \frac{Q}{426-d}=\frac{435}{1664}.
 $$
 
 Here $Q=435/4$. The rank of the Hessian is 415. Hence even at this
@@ -19,11 +19,12 @@ are local equations in a slice before a possible finite stabilizer quotient.
 The [moving triples construction](cubics.md) reduces the Hodge
 condition to at most one equation in eight parameters. A [second
 decomposition using three conics](conics.md) shows that all eight
-parameters work simultaneously. Below we give an elementary two-parameter
-family and a computer-assisted upper bound by eliminating 415 variables. The prior
+parameters work simultaneously. [Two more parameters](ten.md) give
+the sharp lower bound ten and imply nonreducedness of the ambient
+period equations. Below we give an elementary two-parameter family and
+a computer-assisted upper bound by eliminating 415 variables. The prior
 [three-parameter calculation](../referee-f07.md) still determines the
-intersection with its particular slice. No general tadpole inequality
-or exact ambient dimension is claimed.
+intersection with its particular slice. The general tadpole question remains open.
 
 ## A two-parameter family
 
@@ -201,5 +202,5 @@ recursively solves the 415 pivot equations through order four and
 recovers the displayed quadratic matrix modulo 1009 by interpolation.
 It checks the normalization and obstruction independently of the tensor
 contractions. It cannot establish characteristic-zero vanishing or
-replace independent mathematical review. An exact dimension would
-require control of the remaining directions after the first obstruction.
+replace independent mathematical review. The [matching lower bound](ten.md)
+uses a geometric construction and a separate weighted factorization.
