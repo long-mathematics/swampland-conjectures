@@ -14,7 +14,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/boundary.py", "
            "checks/fixed_current.py", "checks/screening.py",
            "checks/circle_frame.py", "checks/circle_product.py",
            "checks/circle_open.py", "checks/circle_link.py",
-           "checks/circle_tensor.py", "checks/circle_geometry.py", "checks/circle_fixed.py", "checks/shift_spin.py", "checks/shift_helicity.py", "checks/null_alignment.py", "checks/quintic_periods.py", "checks/quintic_ends.py", "checks/conifold_ends.py", "checks/conifold_flux.py", "checks/higgs_energy.py", "checks/higgs_flux.py",
+           "checks/circle_tensor.py", "checks/circle_geometry.py", "checks/circle_fixed.py", "checks/shift_spin.py", "checks/shift_helicity.py", "checks/null_alignment.py", "checks/quintic_periods.py", "checks/quintic_ends.py", "checks/conifold_ends.py", "checks/conifold_flux.py", "checks/higgs_energy.py", "checks/higgs_flux.py", "checks/higgs_circle.py",
            "checks/chl_filling.py", "checks/chl_periods.py", "checks/chl_handle.py",
            "checks/chl_end.py", "checks/chl_pair.py",
            "checks/chl_selection.py", "checks/chl_probe.py",
