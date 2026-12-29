@@ -15,7 +15,7 @@ on the 90 deformations and the axiodilaton. Allow every support.
 
 [At higher order](critical.md) the two maximizers have a smooth critical
 curve. The rank-90 orbit at charge 23 is isolated with local length six
-in these closed-sector equations. [No smaller charge isolates](isolation.md).
+in these closed-sector equations. It is the [unique orbit at the minimum](isolation.md).
 With only even charges permitted, the minimum for isolation is 24.
 
 The finite part of the proof is the following table, obtained by enumerating

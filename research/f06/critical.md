@@ -21,7 +21,7 @@ than 80 at $Q\le22$, of ranks 84 and 86. Thus **any isolated example at
 charge below 23 must lift at least eleven quadratic zero modes**. The
 test also gives a line for both rank-78 maximizers at charge 21. The
 [all-support certificate](isolation.md) subsequently excludes isolation
-through charge 22, so the minimum is exactly 23.
+through charge 22 and proves uniqueness up to the stated symmetries at 23.
 This concerns the stated lattice, including odd charges. In particular
 a residual covering-space charge of 17 at $Q=23$ cannot be filled using
 only pairs of charge two. No claim about open fields or a completed
