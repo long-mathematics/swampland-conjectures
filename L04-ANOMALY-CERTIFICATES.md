@@ -1,6 +1,6 @@
 # Obstructions to probe-string improvements of six-dimensional anomaly bounds
 
-**29 December 2026 update.** For mixed counts the [decomposition and neighbor test](research/l04/probe.md) gives a conditional $T\le1939$ with an [exact certificate](research/l04/cap.py). The [sharp ruled-surface bound](research/l04/README.md) gives $n\le2$ and an [explicit example](research/l04/example.md) at $T=22$.
+**29 December 2026 update.** The [local model with external sections](research/l04/sections.md) has sharp maximum $T=193$, with a finite recurrence proof and the known extremal lattice. For mixed counts the [decomposition and neighbor test](research/l04/probe.md) gives a conditional $T\le1939$ with an [exact certificate](research/l04/cap.py). The [sharp ruled-surface bound](research/l04/README.md) gives $n\le2$ and an [explicit example](research/l04/example.md) at $T=22$.
 
 **25 December 2026 update.** See the [ruled-surface constraints](research/vertical.md) and [discriminant bound](research/referee-l04.md) for a geometric restriction on this repeated family. These require assumptions beyond the numerical probe tests below.
 
@@ -61,4 +61,4 @@ Put w=-e8. Use 127 blocks u, 5 u+z, one v, three u+w, and zero padding. Since u+
 
 ## 5. Remaining work
 
-The central obstacle is global BPS-cone information: forcing realization of an obstructing charge or deriving LST completion constraints on the level-zero sectors. The 193 bound does not follow from the above facts. No new physical compactification is asserted. The precise neutral threshold concerns the displayed embedding, not every lattice realization of the anomaly Gram. Exact integers and fractions in the companion script reproduce the certificates and check the supporting-line inequalities; the proof supplies the infinite-range argument. Targeted priority screening found no matching explicit probes or threshold, but originality is not exhaustively established.
+The central obstacle is global BPS-cone information: forcing realization of an obstructing charge or deriving LST completion constraints on the level-zero sectors. The 193 bound does not follow from numerical null probes alone. No new physical compactification is asserted. The precise neutral threshold concerns the displayed embedding, not every lattice realization of the anomaly Gram. Exact integers and fractions in the companion script reproduce the certificates and check the supporting-line inequalities; the proof supplies the infinite-range argument. Targeted priority screening found no matching explicit probes or threshold, but originality is not exhaustively established.
