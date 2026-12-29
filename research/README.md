@@ -60,6 +60,12 @@ At square two, the [complete locus](f02/minimum.md) for any even number of facto
 
 The marked result for one elliptic variable and the projected result for independent products include non-Hodge self-dual fluxes. The remaining marked product question requires a real analytic comparison matrix. [Lean](f21/Projection.lean) checks the projection identity and recursion given a dimension drop.
 
+### F22 · Sharp Hodge tadpole bound on elliptic products
+
+[Geometric theorem](f22/elliptic.md) · [Equality and minimum isolating squares](f22/rigidity.md) · [Weighted inequality in Lean](f22/Weighted.lean) · [Exact lattice check](f22/hexagonal.py) · [Abstract examples](f22/README.md)
+
+For product polarizations and primitive integral Hodge classes of any even degree, codimension and first-order rank are at most two thirds of the normalized Lefschetz square. Four elliptic curves of $j$-invariant zero attain the ratio. Independent copies do so in unbounded dimension. General variations and the physical fourfold conjecture remain separate problems.
+
 ### F23 · Arithmetic restrictions and vertical surfaces
 
 [Exceptional parameters](f23/README.md) · [Local obstruction](f23/pole.md) · [Frobenius test](f23/frobenius.md) · [Trace checks](f23/check.py) · [Interval sieve](f23/sieve.py)

@@ -15,6 +15,11 @@ index constraints. This excludes a uniform threshold depending only on
 weight, the two lower Hodge numbers and these conditions. It leaves open
 a threshold using other data, especially geometric realization.
 
+The [complementary geometric result](elliptic.md) proves a uniform
+bound for products of elliptic curves. The [rigidity and optimal
+squares](rigidity.md) determine all equality examples with independent
+Legendre variables in primitive degree four.
+
 ## Statement
 
 For every integer $k\ge2$ set $m=240k-218$, $n=m-4$. There is a smooth

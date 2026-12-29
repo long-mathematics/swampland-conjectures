@@ -35,6 +35,7 @@ L06	The physical deduction uses the six-dimensional spectrum bounds.
 A05	The holographic bound applies to a class of superconformal spectra.
 C13	The logarithmic estimate uses the species cutoff and emergent string inputs.
 F21	For fixed elliptic tensor variations we obtain marked bounds for one elliptic variable and projected bounds for independent products. General marked sharp definability and family-uniform format remain open. Independent review pending.
+F22	Our sharp 2/3 bound uses the normalized Lefschetz square on products of elliptic curves with integral product polarization. The general dependence on the variation and independent review remain open.
 F23	The noninvariant projector uses Zheng’s comparisons. Transport leaves three non-Fermat candidates in the tested rational range. The vertical surface obstruction on every smooth nonzero Dwork sextic leaves dominant surfaces, general fourfolds and independent review open.
 F24	The global Dwork parameter count is subpolynomial. At physical budget at most three real sixth powers of the coefficient support even mixed solutions. Exact centres use comparison or algebraic projections. Non-Fermat existence and independent review remain open.
 D05	Proved in the vector multiplet directions of M-theory on Calabi–Yau threefolds. Hypermultiplet directions, quantum BPS indices and other compactifications remain open. [Proof](papers/tower-scalar.pdf)
