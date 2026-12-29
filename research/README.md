@@ -60,6 +60,8 @@ The local argument produces a sphere in the analytic space at a pole. A Frobeniu
 
 For every smooth nonzero Dwork sextic, the [two elliptic curves](f23/triples.md) give a description of the affine Chow group. Any surface contributing to the invariant primitive summand must dominate all ten planes of triple sums and products. [Exact checks](f23/triples.py) include the sole split correspondence.
 
+The [ninety K3 fibrations](f23/blocksums.md) require dominance over every plane of three block sums. The normalized image at fixed generic product of block sums with the indicated powers must carry a prescribed Jacobian factor. [Checks](f23/blocksums.py) cover all three boundary graphs and the finite-field test for geometric simplicity.
+
 ### Dwork sextic at the physical budget
 
 [Result and scope](f23/charge.md) · [Charge exclusions](f23/lifts.md) · [Cusp estimate](f23/cusp.md) · [Period checks](f23/periods.md) · [Noninvariant characters](f23/blocks.md)
