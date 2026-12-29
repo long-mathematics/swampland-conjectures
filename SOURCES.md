@@ -183,3 +183,7 @@
 - [1810.07682v3](https://arxiv.org/abs/1810.07682v3) · F. Brown and C. Dupont, Single-valued integration and double copy
 - [2004.06411v2](https://arxiv.org/abs/2004.06411v2) · G. Binyamini and N. Vorobjov, Effective cylindrical cell decompositions for restricted sub-Pfaffian sets
 - [2209.10972v2](https://arxiv.org/abs/2209.10972v2) · G. Binyamini, D. Novikov and B. Zak, Sharply o-minimal structures and sharp cellular decomposition
+- [hx:2612.01726v1](https://hexagonmath.org/2612.01726v1) · Y. Zhang and Y. Yang, A conditional comparison of the Tate and Hodge conjectures
+- [hx:2612.01812v2](https://hexagonmath.org/2612.01812v2) · D. Goel, Deligne’s Absolute Hodge Conjecture Holds for All Smooth Projective Complex Varieties
+- [1111.4914v1](https://arxiv.org/abs/1111.4914v1) · P. Scholze, Perfectoid spaces
+- [1708.04284v1](https://arxiv.org/abs/1708.04284v1) · A. Vezzani, The Berkovich realization for rigid analytic motives

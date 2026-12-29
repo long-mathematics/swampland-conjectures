@@ -52,6 +52,12 @@ The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projec
 
 The marked result for one elliptic variable and the projected result for independent products include non-Hodge self-dual fluxes. The remaining marked product question requires a real analytic comparison matrix. [Lean](f21/Projection.lean) checks the projection identity and recursion given a dimension drop.
 
+### F23 · Arithmetic restrictions and a finite search
+
+[Exceptional parameters](f23/README.md) · [Local obstruction](f23/pole.md) · [Frobenius test](f23/frobenius.md) · [Trace checks](f23/check.py) · [Interval sieve](f23/sieve.py)
+
+The local argument produces a sphere in the analytic space at a pole. A Frobenius square-class test then leaves just three smooth non-Fermat candidates for rational $(6s)^6$ up to absolute value $10^{36}$. The statements for Hodge classes require comparison.
+
 ### F24 · The Dwork half-shift and exceptional parameters
 
 [Parameter bound](f24/README.md) · [Integral splitting](f24/lattice.md) · [Global marked counts](f24/counts.md) · [Exact checks](f24/check.py)
