@@ -65,10 +65,13 @@ also analyze higher-order obstructions. This table concerns quadratic masses
 in the specified closed sector. It counts lattice vectors, including odd
 charges. See [Appendix A](https://arxiv.org/pdf/2407.16758v2#page=21) for
 the covering-space convention. Both sharp thresholds 22 and 24 are even.
-If one fills the remaining budget of 40 solely with brane-image pairs of
-charge two, the corresponding deficits are nine and eight pairs.
-Open-sector moduli, other consistency conditions, higher-order obstructions
-and generic or asymptotic conjectures require separate arguments.
+The [revised charge budgets](budgets.md) make a difference. With a
+covering-space cutoff of **20** the sharp ratio is **37/10**, the maximum
+rank is **74**, and the closed solution germ has dimension at least ten
+for every flux. With a cutoff of 28 or 40 there is a full-rank witness
+at saturation. These comparisons keep the same lattice and equations.
+Open-sector moduli, other consistency conditions and generic or
+asymptotic conjectures require separate arguments.
 
 ## Model and arithmetic
 
