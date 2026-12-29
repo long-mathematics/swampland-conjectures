@@ -1,5 +1,7 @@
 # Sharp Hessian ranks in the $2^6$ period lattice
 
+[Research draft](../../papers/quartic-thresholds.pdf) · [LaTeX](../../papers/quartic-thresholds.tex) · [Source bundle](../../papers/quartic-thresholds-source.zip)
+
 **Computer-assisted result, independent review pending.** Fix the Fermat
 point and $\tau=i$. For nonzero quantized $(2,1)$ flux in the model of
 [Becker et al., v2](https://arxiv.org/abs/2407.16758v2), write $Q$ for
