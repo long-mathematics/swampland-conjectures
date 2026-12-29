@@ -29,6 +29,12 @@ interchanges the two modulus names used by some of the papers.
   See also their [(25)–(33)](https://arxiv.org/pdf/2011.09154v1#page=9)
   for the actual transformations. Their $\tau$ is our $U$.
 
+The triangular reduction also appears in [Kobayashi, Kori,
+Miyamoto, Nishida and Otsuka, §3.5 and Appendix F.2.1](https://arxiv.org/html/2612.36249v1#S3.SS5).
+At the two elliptic periods, a triangular basis with reduced
+torus period can still be related to another by a torus
+stabilizer, as the index-two example in §2 illustrates.
+
 The exact values below follow by a [short divisor calculation](torus_counts.py).
 An [independent enumeration of the flux coefficients](torus_direct.py)
 checks the first row. Both algorithms use standard Python.
