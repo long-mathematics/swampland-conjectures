@@ -367,6 +367,8 @@ These positive cases and their [original deposit record](research/hexagon-dec25.
 
 At square two the [entire complex locus](research/f02/minimum.md) is classified for every grouping of $2n\ge4$ factors into $k$ independently varying Legendre curves. There are $3^k 2^{2n}$ marked components and $3^k$ projected components. The projection is contained in the real base. Only one independent variable permits isolated pairs, and none of these minimum classes is of middle Hodge type. [Direct tests](research/f02/minimum.py) accompany the proof, pending independent audit.
 
+**Boundary heights, pending review.** For [isolated pairs on Legendre products](research/f09/regions.md) the joint range of logarithmic cusp heights is a computable union of rational polytopes scaled by $\log L$, up to bounded error. In primitive fourth cohomology on four independent curves, the sharp maximum height grows as $L^5$ for self-dual pairs and $L^{5/2}$ for Hodge pairs. The [Hodge formula](research/f09/hodge.md) covers every grouping and every primitive even degree up to the middle. [Self-dual certificates](research/f09/escape.py) · [Hodge vertex check](research/f09/hodge.py)
+
 ### Self-dual loci need not be semialgebraic
 
 **F03 · Disproved here (draft).** Earlier marked paper on [Hexagon 2612.04655v1](https://hexagonmath.org/2612.04655v1). [PDF](papers/self-dual-semialgebraicity.pdf) · [TeX](papers/self-dual-semialgebraicity.tex) · [Proof and priority audit](SELF-DUAL-AUDIT.md) · [Exact checks](check_self_dual.py) · [Catalog entry F03](#f03)
