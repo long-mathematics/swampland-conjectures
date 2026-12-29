@@ -154,13 +154,13 @@ Hypermultiplet directions and quantum BPS indices are not covered. The statement
 
 ### Particles, strings and distance
 
-**D08 · Partial (draft).** [PDF](papers/brane-distance.pdf) · [TeX](papers/brane-distance.tex) · [Audit](research/d08/README.md) · [Checks](research/d08/verify_d08.py) · [Catalog entry D08](#d08)
+**D08 · Partial (draft).** [PDF](papers/brane-distance.pdf) · [TeX](papers/brane-distance.tex) · [Ray audit](research/d08/theorem-9-audit.md) · [Checks](research/d08/README.md) · [Catalog entry D08](#d08)
 
-[Etheredge, Heidenreich and Rudelius](https://arxiv.org/abs/2407.20316v1) conjecture that at infinite distance some particle tower or brane of spacetime dimension at most $p$ becomes light at rate at least $1/\sqrt{d-p-1}$. For M-theory on a Calabi–Yau threefold, let $A$ and $B$ be the suprema of the logarithms by which M2-branes on curves and M5-branes on divisors become lighter between two Kähler classes at distance $\Delta$. Then $A\ge\Delta/\sqrt3$ and $AB\ge\frac23\Delta^2$. So $\max(A,B)\ge\sqrt{2/3}\,\Delta$, which exceeds the bound $1/\sqrt2$ for $p=2$, and the constant is optimal. For the proof, follow the straight path from $t_0$ to $t_1$ in the Kähler cone and let $P$ be its limiting direction on the boundary of the cone. The rates $c$ of a curve with $q\cdot P=0$ and $b$ of the string from $P$ satisfy $cb=\frac23\sigma^2$ at every point, where $\sigma$ is the speed.
+[Etheredge, Heidenreich and Rudelius](https://arxiv.org/abs/2407.20316) ask for a particle tower or fundamental brane. For two points at distance $\Delta$ on the fixed-volume Kähler slice, let $A,B$ be the supremal logarithmic decreases of volumes over D05 tower classes and prime divisors. Theorem 2 gives $A\ge\Delta/\sqrt3$ and $AB\ge2\Delta^2/3$. The resulting constant $\sqrt{2/3}$ for the maximum is optimal on the bicubic.
 
-In a rational polyhedral cone of Kähler classes the rate at infinite distance is at least $1$, as required for $p=3$. The strings needed there come from classes with $L^2=0$, such as K3 fibres. An example from Enriques surfaces shows that BPS particles and strings do no better. In six dimensions strings on tensor branches have rate at least $1$ between any two points.
+Theorem 9 applies to geodesics that minimize between every two sufficiently late points and stay in one rational polyhedral nef cone on a tail. It gives a fixed product $q$ with $A_q(s)=\beta s+a_0+O(e^{-cs})$ and $\beta\ge1/\sqrt3$. If $\beta<1$, a fixed square-zero nef divisor gives $B_L(s)=\alpha s+b_0+O(e^{-cs})$ with $\alpha\ge1$. The Enriques example shows sharpness at one for curves and divisors, even modulo automorphisms.
 
-Hypermultiplet directions, quantum BPS indices and other compactifications remain open. External review is pending in [issue #63](https://github.com/long-mathematics/swampland-conjectures/issues/63).
+Semiampleness supplies fibrations. A genus-one fibre need not be a D05 tower class, as the bicubic demonstrates. The spectrum of particles and fundamental strings remains a separate input. The six-dimensional statements concern curve pairings. See [issue #63](https://github.com/long-mathematics/swampland-conjectures/issues/63).
 
 ### Directions of infinite distance
 

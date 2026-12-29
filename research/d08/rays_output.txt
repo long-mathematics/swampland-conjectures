@@ -1,0 +1,5 @@
+Redundant-generator orders: {'I': 240, 'II': 384, 'III': 96} case II with k > 3: 48
+Exact tangent-space Gram matrices and both orthonormal frames passed.
+Edge interpolation samples: 120 (both signs, radical lifts, small D and far endpoints).
+Interior chord samples: 36 (including the bisector).
+All Theorem 9 consistency checks passed.

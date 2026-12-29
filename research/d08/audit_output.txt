@@ -1,0 +1,5 @@
+Log projection, Enriques speed, dual matrix and edge coordinates passed.
+Chord identity, concavity, both bicubic extrema and infinite end passed.
+All 10 allowed monomials including three leading terms passed.
+Surface-fibre speed and interior comparison constants passed.
+No test certifies existence of a physical state or convergence of all rays.
