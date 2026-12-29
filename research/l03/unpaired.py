@@ -145,7 +145,7 @@ def unitary(shapes,q,V):
     print("SU",q,V,"other gap",cross[0],"selected gap",*min(result))
 
 
-def orthogonal(shapes,q,V):
+def orthogonal(shapes,q,V,other_cap=8):
     h=Q(q,2)
     selected=[]
     extra=[]
@@ -184,8 +184,8 @@ def orthogonal(shapes,q,V):
         assert addition+worst>0,(q,worst,where,addition,other)
         # If the neighbor is empty and there is only one support,
         # use the direct anomaly calculation instead.
-        assert V-q*(q-1)//2<=8 and h>12
-        direct=q*(q-15)//2-(h-Q(15,2))**2/2-8
+        assert V-q*(q-1)//2<=other_cap and h>12
+        direct=q*(q-15)//2-(h-Q(15,2))**2/2-other_cap
         assert direct>273
         print("SO",q,"second support gap",addition+worst,"direct floor",direct)
 

@@ -8,7 +8,7 @@ Equality in either forces equality in both and the dimensions and charge graph o
 
 The [unpaired-vertex extension](unpaired.md) removes the extra slot condition at empty sites using a current test at uncharged type 1 vertices. It also includes two additional unitary matter choices.
 
-The [minimal cluster theorem](clusters.md) treats a separate class with exceptional groups. It gives sharp bounds of 296 on rank and 489 on rank plus tensors in that class.
+The [minimal cluster theorem](clusters.md) treats a separate class with exceptional groups. It gives sharp bounds of 296 on rank and 489 on rank plus tensors in that class. The [joint result](joint.md) allows both families in the same system, on distinct supports without cross-family matter, using one anomaly budget.
 
 ## Test and scope
 
