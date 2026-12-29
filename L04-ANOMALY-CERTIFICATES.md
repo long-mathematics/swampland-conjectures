@@ -1,6 +1,6 @@
 # Obstructions to probe-string improvements of six-dimensional anomaly bounds
 
-**29 December 2026 update.** The [sharp ruled-surface bound](research/l04/README.md) gives $n\le2$ and an [explicit example](research/l04/example.md) at $T=22$.
+**29 December 2026 update.** For mixed counts the [decomposition and neighbor test](research/l04/probe.md) gives a conditional $T\le1939$ with an [exact certificate](research/l04/cap.py). The [sharp ruled-surface bound](research/l04/README.md) gives $n\le2$ and an [explicit example](research/l04/example.md) at $T=22$.
 
 **25 December 2026 update.** See the [ruled-surface constraints](research/vertical.md) and [discriminant bound](research/referee-l04.md) for a geometric restriction on this repeated family. These require assumptions beyond the numerical probe tests below.
 
