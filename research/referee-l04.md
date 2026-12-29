@@ -1,5 +1,7 @@
 # L04 referee report and a stronger geometric bound
 
+**Subsequent result.** The [sharp bound and construction](l04/README.md) give $n\le2$ under the same hypotheses. The intermediate estimates below are retained for their proofs.
+
 **Verdict.** The identity, the horizontal estimate and the numerical consequences in [vertical.md](vertical.md) check out. With the additional ordinary Kodaira order on the $E_8$ curves one obtains a stronger family-specific bound. It needs no assumption about the existence or unitarity of a probe string. The first count gives $n\le8$. A second count using directed adjacencies sharpens this to **$n\le5$, hence $T\le55$** in this family.
 
 ## A discriminant argument without the current budget

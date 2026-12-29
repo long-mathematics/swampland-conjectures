@@ -61,4 +61,6 @@ Pairing the section with a horizontal $G_2$ gives $S=15$ and $2d^2+11d-15\le9M_d
 
 **Discriminant corollary.** Suppose in addition that an effective divisor of class $-12K$ contains each gauge curve to multiplicity at least two, as in the ordinary Kodaira discriminant test for nonabelian factors ([Morrison–Taylor, §2](https://arxiv.org/abs/1201.1943)). Its degree on a ruling fiber is 24. After the mandatory $E_8$ section this leaves degree at most 22, so no further horizontal gauge curve can have degree twelve or above. Therefore the **only** horizontal gauge curve is one $E_8$ section and all remaining gauge factors lie in at most two fibers. This last conclusion uses effectivity and multiplicities beyond anomaly cancellation.
 
-[Further bound](referee-l04.md). With the exact order-ten condition on every $E_8$ curve the count tightens to one marked fiber and at most five blocks. The proof in the report also dispenses with the current budget under those geometric hypotheses.
+[Sharp bound](l04/README.md). A later calculation gives a maximum of two blocks, attained by a Weierstrass discriminant.
+
+[Earlier bound](referee-l04.md). With the exact order-ten condition on every $E_8$ curve the count tightens to one marked fiber and at most five blocks. The proof in the report also dispenses with the current budget under those geometric hypotheses.
