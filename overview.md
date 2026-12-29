@@ -253,6 +253,10 @@ Fix the two-derivative, static, spherical single-centre branch $H=h+q/r^2$. From
 
 On a Mori dream space a common index works on the full cone for effective cycles with connected support, allowing reducible cycles and multiplicities. The [29 December extension](research/f13/boundary.md) gives one index on the full cone under two covering assertions from Li, Theorem A. Connected reduced representatives fail on a bicubic. The [positive-volume wall theorem](research/f13/wall.md) gives smooth towers without these assumptions. These results imply neither a nonzero Gopakumar–Vafa invariant nor a quantum BPS state. [Review #38](https://github.com/long-mathematics/swampland-conjectures/issues/38).
 
+### Finite spectra and extremal directions
+
+**W03 · 29 December research draft.** [Quantized convex hull condition](research/w03/README.md) and [exact two-charge cutoff](research/w03/plane.md). In a two-torus momentum sector any mass cutoff can be checked on at most six short charge lines. [Rectangular truncations](research/w03/box.md) admit a sharpness criterion in all ranks. The distinction between real and quantized boundary directions was already made by [Heidenreich, Reece and Rudelius](https://arxiv.org/pdf/1906.02206v2#page=6). The physical condition remains open in general.
+
 ### Tower fans and torus sections
 
 **E07 · 29 December research draft.** The [complete fixed fan classification](research/e07/classification.md) gives 826 marked geometries. Three arithmetic tests characterize the 115 [good torus sections](research/e07/section-theorem.md) in dimensions three through nine and select the two ten-dimensional string segments. The classification includes two [polygon counts](research/e07/polygons.md), [87 certified spheres](research/e07/complete3.md) and [exact coordinate checks](research/e07/develop.py) for the exceptional higher ranks. General physical necessity of the arithmetic tests remains open.

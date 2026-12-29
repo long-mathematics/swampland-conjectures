@@ -253,6 +253,10 @@ Fix the two-derivative, static, spherical single-centre branch $H=h+q/r^2$. From
 
 On a Mori dream space a common index works on the full cone for effective cycles with connected support, allowing reducible cycles and multiplicities. The [29 December extension](research/f13/boundary.md) gives one index on the full cone under two covering assertions from Li, Theorem A. Connected reduced representatives fail on a bicubic. The [positive-volume wall theorem](research/f13/wall.md) gives smooth towers without these assumptions. These results imply neither a nonzero Gopakumar–Vafa invariant nor a quantum BPS state. [Review #38](https://github.com/long-mathematics/swampland-conjectures/issues/38).
 
+### Finite spectra and extremal directions
+
+**W03 · 29 December research draft.** [Quantized convex hull condition](research/w03/README.md) and [exact two-charge cutoff](research/w03/plane.md). In a two-torus momentum sector any mass cutoff can be checked on at most six short charge lines. [Rectangular truncations](research/w03/box.md) admit a sharpness criterion in all ranks. The distinction between real and quantized boundary directions was already made by [Heidenreich, Reece and Rudelius](https://arxiv.org/pdf/1906.02206v2#page=6). The physical condition remains open in general.
+
 ### Tower fans and torus sections
 
 **E07 · 29 December research draft.** The [complete fixed fan classification](research/e07/classification.md) gives 826 marked geometries. Three arithmetic tests characterize the 115 [good torus sections](research/e07/section-theorem.md) in dimensions three through nine and select the two ten-dimensional string segments. The classification includes two [polygon counts](research/e07/polygons.md), [87 certified spheres](research/e07/complete3.md) and [exact coordinate checks](research/e07/develop.py) for the exceptional higher ranks. General physical necessity of the arithmetic tests remains open.
@@ -509,9 +513,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 56 |
+| Unsolved | 55 |
 | Debated | 36 |
-| Partial | 43 |
+| Partial | 44 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -554,7 +558,7 @@ The three scores in each row give **importance / research fit / approachability*
 | --- | --- | --- | --- | --- |
 | <a name="w01"></a>W01 | [Electric weak gravity (WGC)](https://arxiv.org/abs/2605.03525v1) | **Partial** | 10/8/4 | A long-range Abelian force admits a charged state at or above the relevant black-hole charge-to-mass threshold. Perturbative bosonic string results have limited scope. *The perturbative bosonic string argument is restricted to its worldsheet assumptions.* |
 | <a name="w02"></a>W02 | [Magnetic WGC](https://arxiv.org/abs/2612.02568v1) | **Partial** | 10/7/4 | In weakly coupled 4D Einstein–Maxwell theory the effective description breaks down at or below order e times the Planck mass. *The December derivation assumes a gravitational path-integral positivity condition.* |
-| <a name="w03"></a>W03 | [Convex hull condition](https://arxiv.org/abs/2505.03868v1) | **Unsolved** | 9/9/8 | For several Abelian factors, the convex hull of charge-to-mass vectors including antiparticles contains the extremality body. |
+| <a name="w03"></a>W03 | [Convex hull condition](https://arxiv.org/abs/1906.02206v2) | **Partial** | 9/9/8 | For several Abelian factors, the convex hull of charge-to-mass vectors including antiparticles contains the extremality body. With infinitely many stable species the physical condition requires the boundary point on every quantized charge ray. *Literal containment of every real boundary point can fail by Heidenreich, Reece and Rudelius, footnote 3. [Quantized test and exact nine-dimensional hull](research/w03/README.md) under the protected spectrum inputs. The general rational-direction statement is open.* |
 | <a name="w04"></a>W04 | [Full lattice WGC](https://arxiv.org/abs/2502.14951v1) | **Disproved** | 8/9/7 | Every nonzero allowed site supports a superextremal particle. String examples violate the unrestricted statement. |
 | <a name="w05"></a>W05 | [Sublattice WGC](https://arxiv.org/abs/2201.08380v2) | **Partial** | 10/9/6 | One finite-index sublattice has a superextremal particle at every nonzero site. *The cited orbifold admits twice every vector.* |
 | <a name="w06"></a>W06 | [Tower WGC](https://arxiv.org/abs/2201.08380v2) | **Partial** | 9/9/6 | For each nonzero lattice vector some positive multiple supports a superextremal particle. The multiple may depend on the vector. *Follows for each example satisfying W05, including the even-sublattice example.* |
