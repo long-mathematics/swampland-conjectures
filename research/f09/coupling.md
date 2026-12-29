@@ -20,6 +20,11 @@ before the orientifold conversion. This is a result on the
 specified equations. It does not assert the availability of
 sources for arbitrary $N$ or stabilization of other fields.
 
+For the additional condition $W=0$ see the [different sharp
+maximum](zero.md) and the [isotropic case](symmetric.md).
+The [joint height threshold](threshold.md) compares the least
+charges needed to make all four imaginary parts large.
+
 ## The answer
 
 There are no isolated solutions for $N<3$. For $N\ge3$ write

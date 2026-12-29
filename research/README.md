@@ -52,6 +52,8 @@ The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projec
 
 For the 16-integer problem in [Antoniadis, Guillen and Lacombe, §4](https://arxiv.org/pdf/2404.18995v3#page=28), the symmetric minimum $g_s=16/N^2$ at $N=4p$, $p\ge2$ holds with all three tori independent. We also give the exact answer for every other charge. A symmetric vacuum attains each minimum. All reduced fluxes have magnitude below $2N$ for $N>0$, even without isolation. This uses the authors' charge before orientifold conversion. Independent review is pending.
 
+With [vanishing superpotential](f09/zero.md) the maximum inverse coupling is $N/(2\sqrt3)$ at multiples of three and $\sqrt{(N^2-4)/12}$ otherwise for $N\ge3$. We also prove the [numerical symmetric bounds](f09/symmetric.md) in [Betzler and Plauschinn, (4.13)–(4.14)](https://arxiv.org/pdf/1905.08823v1#page=37), including the refined residue dependence, and give [sharp thresholds for simultaneous large heights](f09/threshold.md). [Checks](f09/zero.py) · Independent review pending.
+
 ### F01 and F02 · First isolated fluxes on a smooth threefold family
 
 [Integral lattice and equations](f09/threefold.md) · [Minimum and orbit count](f09/minimum.md) · [Exact certificate](f09/minimum.py)

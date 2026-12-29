@@ -21,7 +21,7 @@ D17	The two-dimensional result concerns a closing operator gap.
 E02	Tower-loop examples give scaling tests within a fixed prescription.
 E03	The cutoff definition affects comparisons of thresholds.
 E04	The sharp constant 1/(d−2) is excluded for the scale defined by protected R² terms. The bound with an unspecified constant, and other definitions of the scale, remain open. [Proof](papers/species-slope.pdf)
-F01	The self-dual theorem controls components. Our [untwisted orbifold calculation](research/f09/coupling.md) gives the exact minimum coupling at every charge and a linear bound on reduced fluxes. The full physical finiteness question and independent review remain open.
+F01	The self-dual theorem controls components. Our untwisted model has exact minima [without](research/f09/coupling.md) and [with](research/f09/zero.md) a vanishing superpotential, and a linear bound on reduced fluxes. General physical finiteness and independent review remain open.
 F02	The [smooth threefold case](research/f02/threefold.md) has asymptotics for marked pairs, [distinct points and projected components](research/f02/projection.md), with a quarter of the leading count escaping. More general variations and independent review remain open.
 F09	Our [certificate](research/f09/README.md) uses separate Frobenius period truncations on elliptic products and a smooth threefold family. The order is logarithmic at fixed algebraic height boundaries with a correction for equality. General coupled periods and independent review remain open.
 F10	Boundedness up to codimension one is known in elliptic settings with section and bounded index.
