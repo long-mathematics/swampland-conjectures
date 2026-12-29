@@ -17,6 +17,7 @@ on the 90 deformations and the axiodilaton. Allow every support.
 curve. The rank-90 orbit at charge 23 is isolated with local length six
 in these closed-sector equations. It is the [unique orbit at the minimum](isolation.md).
 With only even charges permitted, the minimum for isolation is 24.
+The [all-orders ratio problem](dimensions.md) reduces to twelve orbits.
 
 The finite part of the proof is the following table, obtained by enumerating
 the entire period lattice through charge 23. All omitted positive charges
