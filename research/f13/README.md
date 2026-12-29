@@ -1,5 +1,7 @@
 # F13 and F14 · Holomorphic curve towers
 
+**29 December extension.** [Boundary theorem and opposite convention](boundary.md) · [Smooth towers on positive-volume walls](wall.md). The new uniform result assumes two polyhedral coverings. The original submission below is unchanged.
+
 27 December 2026 · Christopher D. Long · [PDF](../../papers/curve-towers.pdf) · [TeX](../../papers/curve-towers.tex) · [Program](verify_f13.py) · [Output](output.txt)
 
 **Status.** Submitted to Hexagon as 2612.09908v1. [Submission audit and revised bounds](../hexagon-dec27.md). ChatGPT (OpenAI) revised and checked the submission. The notes below describe the earlier draft. Claude (Anthropic) developed the original argument, program and text. ChatGPT (OpenAI) proposed the shorter integral homology argument and the strengthening of Theorem 2(a) in an [independent AI review](https://github.com/long-mathematics/swampland-conjectures/issues/38#issuecomment-8124072334). This version combines Claude's [parallel revision](https://github.com/long-mathematics/swampland-conjectures/pull/42) with ChatGPT's expanded proofs and index-one example. No independent human verification is claimed. The geometric inputs are Theorem 1 and Proposition 2 of the [F12 draft](../f12/README.md). The correction to F12's discussion of charges outside the cone does not affect either input.
