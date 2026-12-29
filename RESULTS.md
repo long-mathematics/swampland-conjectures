@@ -241,6 +241,10 @@ Fix the two-derivative, static, spherical single-centre branch $H=h+q/r^2$. From
 
 [Review #36](https://github.com/long-mathematics/swampland-conjectures/issues/36) found a counterexample to the original Theorem 3(b). On the opposite ray $q=-ch$ with $c>0$, the warp factor collapses while the scalar stays constant. At a nonzero exit the scalar diverges if the volume vanishes, and reaches a divisorial wall if the volume stays positive. Weyl reflections at enhancement walls can give additional charges outside this branch.
 
+### Cone coverings in dimension three
+
+**F11 · Preprint claims.** [Two theorem statements and the dependency on a single covering](research/f11/README.md). Li v2 and Liu v3 both state the effective, nef and movable results needed here. Full proof audits remain open.
+
 ### Holomorphic curves in black-hole charge directions
 
 **F13/F14 · Partial (submitted).** [PDF](papers/curve-towers.pdf) · [TeX](papers/curve-towers.tex) · [Audit](research/f13/README.md) · [Exact checks](research/f13/verify_f13.py) · [Catalog entries F13](#f13) and [F14](#f14)
