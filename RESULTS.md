@@ -420,6 +420,8 @@ The manuscript is primarily AI-generated and licensed CC BY 4.0.
 
 The preprint gives sharp dimension thresholds at fixed Hodge numbers for isolated Hodge pairs and constructs square-one examples on unimodular lattices. In particular, dimension bounds uniform at fixed weight alone cannot suffice. This is distinct from the physical tadpole conjecture for Calabi–Yau fourfolds.
 
+**29 December draft.** [A tensor construction](research/f22/README.md) gives square two and unbounded Hessian rank with linear middle Hodge number, fixed lower Hodge numbers and an even unimodular primitive lattice. The attached cohomology algebra meets the listed fourfold index and cup-product tests. Geometric realization remains open.
+
 ### Physical tadpole on Calabi–Yau fourfolds
 
 **Physical tadpole bounds for Calabi–Yau fourfolds**
