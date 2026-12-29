@@ -533,12 +533,12 @@ On the Fermat sextic a shifted primitive Hodge flux has rank **415 of 426** at c
 
 ### Numerical tadpole bound in type IIB
 
-**Sparse flux bounds at the Fermat point**
+**Sharp flux bounds at the Fermat point**
 
-**Status:** The special-point extension was disproved by [Becker et al.](https://arxiv.org/abs/2407.16758v2); our ratio calculation covers up to six terms.  
-**Links:** [F06](#f06) · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv) · [Six terms](research/six-terms.md) · [Sharp result and minimum charge](research/referee-f06.md)
+**Status.** [Becker et al.](https://arxiv.org/abs/2407.16758v2) disproved the special-point extension. The new unrestricted optimization is computer-assisted and awaits independent review.
+**Links:** [F06](#f06) · [Four-term proof](TADPOLE.md) · [Five-term result](FIVE-TERM.md) · [Checker](verify_five.py) · [CSV](five_term_results.csv) · [Six terms](research/six-terms.md) · [Minimum charge](research/referee-f06.md) · [All supports](research/f06/README.md) · [Reproduction](research/f06/run.py)
 
-We reproduced 68 massive fields at covering-space charge 20 in the non-geometric $2^6$ model. Our computer-assisted calculation gives a **sharp maximum of $17/5$** at the Fermat point with $\tau=i$ for fluxes using at most six nonzero coefficients in their basis. Exactly five terms tie the record at charge 20. For exactly five at charge 24 the highest rank is 75. For exactly six the maximum ratio is $76/24=19/6$. The least positive charge on arbitrary support is nine. An improvement on $17/5$ requires seven to twenty-six terms and charge at most 26. The unrestricted optimum and the generic questions F04–F05 remain open in this project.
+At the Fermat point of the $2^6$ model with $\tau=i$ the **maximum Hessian rank per unit of covering-space charge is $45/11$**. Two orbits attain $90/22$, on 11 and 17 terms. **Full rank 91 first occurs at charge 24** and is possible at every integer charge through 40. There are 11,163 orbits through charge 23. The minimum positive charge is nine. The earlier maximum through six terms was $17/5$. F04 and F05 remain open.
 
 ## Results by others
 
@@ -571,7 +571,7 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 ## Reproducing the work
 
-Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 check_charge_descent.py` for the charge-descent draft and `python3 check_l04.py` for the L04 certificates. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
+Run `python3 check.py` to regenerate the catalog and check the register, ratings, references and implications. Run `python3 verify_hodge.py` for the pencil, `python3 check_hodge_rank.py` for the rank paper and `python3 check_rank_two.py` for the rank-two attractor paper. Run `python3 check_charge_descent.py` for the charge-descent draft and `python3 check_l04.py` for the L04 certificates. Run `python3 verify_tadpole.py` and `python3 verify_five.py` for the four-term and five-term searches. Run `python3 research/f06/run.py` for all supports. The [verification notes](VERIFICATION.md) describe the clean PDF build and which steps require mathematical review.
 
 Run `python3 check_modular_j.py` with SymPy to verify the Wronskian, both scalar differential equations and the fractional linear action on the fundamental matrix. The [audit](MODULAR-J-AUDIT.md) covers the proof steps beyond these identities.
 
