@@ -2,6 +2,8 @@
 
 **L03/L04 audit, pending independent review.** Equation (4.6) of [Hamada–Loges, arXiv:2507.20949v1](https://arxiv.org/abs/2507.20949v1) fails as a local matter inequality for the two examples below when (2.12) and $N^{(1^\perp)}$ count the simple gauge rows of the irreducible model. We give a repair for a class of isolated chains. These checks neither disprove the numerical cap 3003 nor certify its full derivation. No claim of global consistency is needed for the local test.
 
+The [branching audit](branching.md) gives a different discrepancy and an exact matter identity for symplectic junctions.
+
 ## Two checks
 
 Write $\Delta=H_{\rm ch}-V$, counting each full bifundamental once by its dimension. Use the normalization of equations (2.4)–(2.6). The two gauge algebras here occur in the additional cluster list of [Hamada–Jeon–Kim, equation (3.12)](https://arxiv.org/abs/2607.05496v1). We use dimensions to label the defining representations.
