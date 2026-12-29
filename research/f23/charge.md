@@ -14,6 +14,10 @@ rationality condition from the exact list in (3) under transport,
 or for algebraic invariant projections. The arithmetic route
 below is a separate check in the rational case.
 
+**Further restrictions.** The [full character calculation](lifts.md)
+removes $|k|=15$ at the positive centre and $|k|=5$ at the negative
+centre from the earlier table below. This holds on the whole disks.
+
 ## Result, pending independent audit
 
 1. At **every complex** parameter with a flux as above, $|m|<10^6$.
