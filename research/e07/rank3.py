@@ -1,7 +1,8 @@
 """Exact upper bounds from local links and oriented edges of rank-three fans."""
 from itertools import product
 from collections import defaultdict
-from links import polygons, rotate, dihedral, canon, show
+from links import rotate, dihedral, canon, show
+from lower import all_polygons as polygons
 
 
 def rot(s, i):
@@ -49,8 +50,8 @@ def records(d):
     return {(n,w,b) for n,ws in pool.items() for w in ws for b in around(n,w)}
 
 
-def transitions(d):
-    """Return the unique surviving neighbor record across each rooted edge."""
+def relations(d):
+    """Return every surviving pair of records across a rooted edge."""
     A = records(d)
     candidates = defaultdict(set)
     for t in A:
@@ -78,6 +79,12 @@ def transitions(d):
         if new == E:
             break
         E = new
+    return E
+
+
+def transitions(d):
+    """For d >= 5 each record already has just one successor."""
+    E=relations(d)
     R = {s:t for s,t in E}
     assert len(R) == len(E) and all(R[t] == s for s,t in R.items())
     assert all(reverse(s) in R and R[reverse(s)] == reverse(t) for s,t in R.items())

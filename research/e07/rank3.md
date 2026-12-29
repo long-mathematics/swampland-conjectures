@@ -30,6 +30,8 @@ choice of oriented first edge. It need not count vertices.
 |5|72|14|24|011, 014, 114|no|
 |5|66|13|22|011, 012, 014, 114, 122, 222|no|
 
+For dimensions three and four the [refined enumeration](complete3.md) completes the list.
+
 ## Rank-two input with no angle tolerance
 
 A KK mark of label $n$ has a link satisfying the same rules in
