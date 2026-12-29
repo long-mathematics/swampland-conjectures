@@ -253,6 +253,10 @@ Fix the two-derivative, static, spherical single-centre branch $H=h+q/r^2$. From
 
 On a Mori dream space a common index works on the full cone for effective cycles with connected support, allowing reducible cycles and multiplicities. The [29 December extension](research/f13/boundary.md) gives one index on the full cone under two covering assertions from Li, Theorem A. Connected reduced representatives fail on a bicubic. The [positive-volume wall theorem](research/f13/wall.md) gives smooth towers without these assumptions. These results imply neither a nonzero Gopakumar–Vafa invariant nor a quantum BPS state. [Review #38](https://github.com/long-mathematics/swampland-conjectures/issues/38).
 
+### Growth of vector multiplet balls
+
+**G03/G04 · 29 December research draft.** [Volume growth from intersection cubics](research/g04/README.md) · [Surface fibers](research/g04/surface.md) · [Genus-one fibers](research/g04/genus-one.md). With the indicated cone covering, the unit-volume threefold quotient has finite, linear or quadratic ball growth. A fibration test distinguishes the cases. The rank cutoffs and the treatment of component monodromy await independent review. The full scalar space remains a separate question.
+
 ### Duality actions on charge lattices
 
 **G05 · Disproved here (submitted).** [PDF](papers/semisimple-duality.pdf) · [TeX](papers/semisimple-duality.tex) · [Audit](research/g05/README.md) · [Exact checks](research/g05/verify_g05.py) · [Catalog entry G05](#g05)
@@ -575,7 +579,7 @@ The three scores in each row give **importance / research fit / approachability*
 | --- | --- | --- | --- | --- |
 | <a name="g01"></a>G01 | [No continuous free parameters (OV 0)](https://arxiv.org/abs/hep-th/0605264v1) | **Unsolved** | 9/7/4 | Continuous choices within a quantum-gravity family arise as scalar expectation values. |
 | <a name="g02"></a>G02 | [Infinite diameter (OV 1)](https://arxiv.org/abs/1802.08264v2) | **Unsolved** | 9/9/6 | A positive-dimensional moduli space in the original setting has points arbitrarily far from any base point. |
-| <a name="g03"></a>G03 | [Finite moduli volume](https://arxiv.org/abs/2412.03640v3) | **Partial** | 9/9/6 | The physical scalar space at finite Planck scale should have finite volume, with regulator qualifications in the original proposal. *Finite volume holds in arithmetic locally symmetric examples.* |
+| <a name="g03"></a>G03 | [Finite moduli volume](https://arxiv.org/abs/2412.03640v3) | **Partial** | 9/9/6 | The physical scalar space at finite Planck scale should have finite volume, with regulator qualifications in the original proposal. *Finite volume holds in arithmetic locally symmetric examples. [Vector sector criterion](research/g04/README.md) under cone covering hypotheses.* |
 | <a name="g04"></a>G04 | [Compactifiability](https://arxiv.org/abs/2508.18401v1) | **Unsolved** | 9/9/6 | Metric ball volumes should grow no faster than Euclidean volume in the stated dimension, allowing the proposed subpower slack. |
 | <a name="g05"></a>G05 | [Semisimple duality action](https://arxiv.org/abs/2412.03640v3) | **Disproved here (draft)** | 8/10/7 | Delgado et al. propose semisimple charge representations. At T = 9 with nonzero anomaly vector, an internal duality group preserving the Green–Schwarz coupling has semisimple string-charge action only if the image is finite. In the flux-free Schoen example geometric section translations give infinite image at a fixed neutral background. [Proof](papers/semisimple-duality.pdf) · [Audit and checks](research/g05/README.md) |
 | <a name="g06"></a>G06 | [Asymptotic negative curvature (OV 3)](https://arxiv.org/abs/2405.11611v3) | **Disproved** | 8/9/7 | The physical scalar curvature was expected to be negative near infinity in dimension above one. Calabi–Yau examples have positive divergence. |
