@@ -494,6 +494,8 @@ The preprint gives sharp dimension thresholds at fixed Hodge numbers for isolate
 
 **29 December draft.** [A tensor construction](research/f22/README.md) gives square two and unbounded Hessian rank with linear middle Hodge number, fixed lower Hodge numbers and an even unimodular primitive lattice. The attached cohomology algebra meets the listed fourfold index and cup-product tests. Geometric realization remains open.
 
+**Geometric case, pending review.** For [products of elliptic curves](research/f22/elliptic.md) with any integral product polarization, both codimension and first-order rank are at most $2Q/3$ for primitive integral Hodge classes in every even degree up to the middle. Here $Q$ uses the divided Lefschetz power. [Equality and optimal squares](research/f22/rigidity.md) give exactly 72 four-slot tensors of square six on four hexagonal curves, each isolating all four variables. Taking disjoint blocks gives equality in unbounded dimension. [Lean check of the weighted bound](research/f22/Weighted.lean) · [Exact enumeration](research/f22/hexagonal.py)
+
 ### Physical tadpole on Calabi–Yau fourfolds
 
 **Physical tadpole bounds for Calabi–Yau fourfolds**

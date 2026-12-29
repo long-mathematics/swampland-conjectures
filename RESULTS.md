@@ -494,6 +494,8 @@ The preprint gives sharp dimension thresholds at fixed Hodge numbers for isolate
 
 **29 December draft.** [A tensor construction](research/f22/README.md) gives square two and unbounded Hessian rank with linear middle Hodge number, fixed lower Hodge numbers and an even unimodular primitive lattice. The attached cohomology algebra meets the listed fourfold index and cup-product tests. Geometric realization remains open.
 
+**Geometric case, pending review.** For [products of elliptic curves](research/f22/elliptic.md) with any integral product polarization, both codimension and first-order rank are at most $2Q/3$ for primitive integral Hodge classes in every even degree up to the middle. Here $Q$ uses the divided Lefschetz power. [Equality and optimal squares](research/f22/rigidity.md) give exactly 72 four-slot tensors of square six on four hexagonal curves, each isolating all four variables. Taking disjoint blocks gives equality in unbounded dimension. [Lean check of the weighted bound](research/f22/Weighted.lean) · [Exact enumeration](research/f22/hexagonal.py)
+
 ### Physical tadpole on Calabi–Yau fourfolds
 
 **Physical tadpole bounds for Calabi–Yau fourfolds**
@@ -563,9 +565,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 52 |
+| Unsolved | 51 |
 | Debated | 36 |
-| Partial | 47 |
+| Partial | 48 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -739,7 +741,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="f19"></a>F19 | [Connectivity of flux sectors](https://arxiv.org/abs/2612.22035v1) | **Unsolved** | 8/9/5 | When can distinct quantized vacua be joined through open-string field space or controlled topology change? |
 | <a name="f20"></a>F20 | [Isolated Hodge pairs, Grimm–Monnee 1](papers/isolated-hodge.pdf) | **Disproved here (draft)** | 9/10/9 | Our revised draft disproves the Grimm–Monnee subpolynomial pair bound. Six disjoint planes give square-root growth or greater along a sequence. The full lattice gives exponent 1749/2 at L = 288n. |
 | <a name="f21"></a>F21 | [Sharp flux complexity, Grimm–Monnee 2](https://arxiv.org/abs/2209.10972v2) | **Partial** | 9/10/6 | Self-dual flux loci should admit sharp o-minimal descriptions with format O(h^(3,1)) and degree polynomial in the tadpole limit. *For fixed elliptic tensor variations we obtain marked bounds for one elliptic variable and projected bounds for independent products. General marked sharp definability and family-uniform format remain open. Independent review pending.* |
-| <a name="f22"></a>F22 | [Hodge tadpole, Grimm–Monnee 3](https://arxiv.org/abs/2311.09295v3) | **Unsolved** | 9/10/7 | Above dimension thresholds C₁ and C₂L, every component of the Hodge locus with norm at most L should have positive dimension, with prescribed uniformity. |
+| <a name="f22"></a>F22 | [Hodge tadpole, Grimm–Monnee 3](https://arxiv.org/abs/2311.09295v3) | **Partial** | 9/10/7 | Above dimension thresholds C₁ and C₂L, every component of the Hodge locus with norm at most L should have positive dimension, with prescribed uniformity. *Our sharp 2/3 bound uses the normalized Lefschetz square on products of elliptic curves with integral product polarization. The general dependence on the variation and independent review remain open.* |
 | <a name="f23"></a>F23 | [Hodge conjecture for fourfold fluxes](https://arxiv.org/abs/1708.04284v1) | **Partial** | 10/10/4 | Are rational (2,2) flux classes on smooth projective fourfolds represented by rational combinations of algebraic cycles? *The noninvariant projector uses Zheng’s comparisons. Transport leaves three non-Fermat candidates in the tested rational range. The vertical surface obstruction on every smooth nonzero Dwork sextic leaves dominant surfaces, general fourfolds and independent review open.* |
 | <a name="f24"></a>F24 | [Hodge-theoretic Zilber–Pink](https://arxiv.org/abs/1005.1733v1) | **Partial** | 10/10/5 | Can one control atypical special subvarieties including isolated points relevant to flux and attractor loci? *The global Dwork parameter count is subpolynomial. At physical budget at most three real sixth powers of the coefficient support even mixed solutions. Exact centres use comparison or algebraic projections. Non-Fermat existence and independent review remain open.* |
 
