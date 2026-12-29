@@ -16,25 +16,25 @@
 \newcommand{\Mh}{\widehat{\mathcal M}}\newcommand{\G}{\mathcal G}\newcommand{\OO}{\mathcal O}\newcommand{\C}{\mathbb C}\newcommand{\Hs}{\operatorname{Hom}^\bullet}
 \title{\color{blueink}\bfseries Marked moduli spaces\\ that are not contractible}
 \author{Christopher D. Long}
-\date{27 December 2026}
+\date{29 December 2026}
 \hypersetup{pdftitle={Marked moduli spaces that are not contractible},pdfauthor={Christopher D. Long}}
 \begin{document}\maketitle\thispagestyle{fancy}
 \begin{abstract}\noindent
-Raman and Vafa conjecture that the marked moduli space of a theory of quantum gravity is contractible. For Calabi--Yau compactifications they define the marking as a basis of the integral middle cohomology. We decide the conjecture for the vector multiplet moduli spaces of the fourteen hypergeometric one-parameter families of Calabi--Yau threefolds. In seven families the marked space is contractible. In the other seven its fundamental group is free of infinite rank. We give an explicit loop in each case. The mechanism is simple: two conifold points on the marked space can have vanishing cycles with intersection number zero, and then the commutator of the two conifold monodromies acts trivially on all charges. For the mirror of the sextic in $\mathbb P(1,1,1,1,2)$ these are the conifold points $\psi=1$ and $\psi=-1$. This contradicts the injectivity theorem of Liu and Shen on which the argument for eight supercharges was based. We also show that a containment statement used in its proof fails for all fourteen families, including the mirror quintic, and for every base point. In the sextic example the loop is detected by the D-branes themselves, though not by their charges.
+We study the middle-charge marking of the fourteen rank-four hypergeometric Calabi--Yau variations. Seven marked parameter orbifolds are contractible and seven have free fundamental group of infinite rank. For the mirror sextic, two independent commuting transvections obstruct injectivity on the universal cover of the Hodge-completed level curve. Independently, for every one of the fourteen variations the lifted top Hodge line meets every complex projective hyperplane. On a suitable logarithmic cover of a conifold neighborhood each sufficiently high sheet in either direction has one simple intersection at distance of order $1/|n|$ in the base coordinate. We determine the logarithmic correction and exhibit poles of the normalized period coordinates. This contradicts the specific affine-cell containments of Liu and Shen even for the mirror quintic, whose lifted orbifold period map is injective. A finer marking can distinguish loops invisible to charges, as the sextic D-brane example illustrates.
 \end{abstract}
 
 \section{Results}
-Raman and Vafa \cite{rv} define the marked moduli space $\Mh$ as the space of vacua with a choice of basis of the observables. For a Calabi--Yau $n$-fold $Y$ a marking is a choice of basis of $H_n(Y,\Z)$ modulo torsion. Their Conjecture 1 says that $\Mh$ is contractible. For type IIB string theory on a threefold $Y$ this concerns the space of marked complex structures, which is the vector multiplet moduli space without the identification by monodromies.
+Raman and Vafa \cite{rv} define the marked moduli space $\Mh$ as the space of vacua with a choice of basis of the observables. We study their Calabi--Yau specialization to a basis of middle cohomology modulo torsion, identified with middle homology by duality. Their Conjecture 1 says that $\Mh$ is contractible. For type IIB string theory on a threefold $Y$ this concerns the space of marked complex structures, which is the vector multiplet moduli space without the identification by monodromies.
 
-We consider the fourteen families of threefolds with $h^{2,1}=1$ whose periods satisfy a hypergeometric equation with maximal unipotent monodromy at $z=0$, see \cite{dm}. They are mirror to the complete intersections $X$ in Table~\ref{tab}, so the statements also hold for the K\"ahler moduli of type IIA on $X$. The base is $S=\mathbb P^1\setminus\{0,1,\infty\}$. The monodromies are
+We consider the fourteen rank-four hypergeometric variations of type $(1,1,1,1)$ with maximal unipotent monodromy at $z=0$ in \cite{dm}. Table~\ref{tab} uses the conventional mirror labels. They index period systems throughout. In particular \cite[Theorem 6.4]{fourteen} realizes the exceptional $(1,4)$ case, labelled $X_{2,12}$, on $\operatorname{Gr}^W_3H^3$ of a singular family. No identification of all fourteen bases with full smooth polarized moduli components is assumed. The base is $S=\mathbb P^1\setminus\{0,1,\infty\}$. We choose peripheral orientations so that the generator at infinity is the product below (the inverse of a positive loop for the corresponding product relation). The monodromies are
 \[
  U\ (z=0),\qquad T\ (z=1),\qquad R=TU\ (z=\infty)\qquad\text{in }Sp_4(\Z).
 \]
-$T$ is the conifold transvection $T(x)=x+\langle x,v\rangle v$ with the vanishing cycle $v$. The eigenvalues of $R$ are $e^{2\pi i\alpha_j}$. Let $k$ be the order of $R$ in $PSp_4(\Z)$, with $k=\infty$ allowed. If $k<\infty$, the point $z=\infty$ is at finite distance and is an orbifold point of order $k$. We put
+$T$ is the conifold transvection $T(x)=x+\langle v,x\rangle v$ with the vanishing cycle $v$. The eigenvalues of $R$ are $e^{2\pi i\alpha_j}$. Let $k$ be the order of $R$ in $PSp_4(\Z)$, with $k=\infty$ allowed. If $k<\infty$, the point $z=\infty$ is at finite distance and is an orbifold point of order $k$. We put
 \[
  \G=\langle t\rangle*\langle r\mid r^k=1\rangle\ \cong\ \Z*\Z_k,\qquad \rho\colon\G\to PSp_4(\Z),\quad t\mapsto T,\ r\mapsto R .
 \]
-Then $\Mh$ is the covering of the orbifold with fundamental group $\G$ that belongs to $\ker\rho$. Points with infinite monodromy at finite distance, such as the conifold points, can be added or left out. This does not change the homotopy type (Section~\ref{proofs}). A marking is taken up to sign here. With strict markings the statement is the same (Section~\ref{rem}).
+We define $\Mh$ to be the connected marked parameter cover for $\ker\rho$, using the effective orbifold and a marking up to sign. We keep the infinite-monodromy punctures deleted. Our topology statements concern this space. A physical completion would require a specification of which points are added and their topology. See Section~\ref{rem} for strict markings.
 
 \begin{table}[ht]\centering\small\renewcommand{\arraystretch}{1.15}
 \begin{tabular}{llcl}\toprule
@@ -58,13 +58,13 @@ $X_{3,3}\subset\mathbb P^5$&$\frac13,\frac13,\frac23,\frac23$&$\infty$&$r\,t^{-1
 \end{enumerate}
 \end{theorem}
 
-So Conjecture 1 of \cite{rv} is false with the marking defined there for Calabi--Yau compactifications. The two classes are those for which the monodromy group has finite or infinite index in $Sp_4(\Z)$ by \cite{sv,singh} and \cite{bt}. For part (1) we do not need this fact.
+Thus contractibility fails in seven of the charge-marked parameter models. This bears on Conjecture 1 of \cite{rv} insofar as the specified model describes the marked space. The two classes are those for which the monodromy group has finite or infinite index in $Sp_4(\Z)$ by \cite{sv,singh} and \cite{bt}. For part (1) we do not need this fact.
 
 \begin{theorem}\label{crit}
 For the fourteen families $\Mh$ is contractible if and only if any two conifold charges $u,u'$ in the orbit of $v$ with $u\ne\pm u'$ have $\langle u,u'\rangle\ne0$.
 \end{theorem}
 
-The orbit consists of the charges of the hypermultiplets that become massless at the conifold points of $\Mh$. So the conjecture fails exactly when two different conifold points on the marked space have mutually local massless particles.
+Under the massless hypermultiplet interpretation, the criterion detects distinct mutually local vanishing charges. We do not assume a bijection between charges and ends of a completed space.
 
 \section{The mirror sextic}
 Let $Y_\psi$ be the mirror family of $X_6\subset\mathbb P(1,1,1,1,2)$, obtained from
@@ -79,7 +79,7 @@ These are the coefficients of $(1-q)^4(1-q^2)$ modulo $q^6-1$, as expected for t
 
 \section{Proofs}\label{proofs}
 
-\paragraph{Topology of $\Mh$.} The orbifold with fundamental group $\G$ is $S$, together with the point $z=\infty$ if $k<\infty$. Its universal covering is a contractible surface $H$. An element of finite order in $\G$ is conjugate to a power of $r$, and $\rho$ is injective on $\langle r\rangle$. So $K=\ker\rho$ is torsion free, acts freely on $H$, and $\Mh=H/K$ is a surface with $\pi_1(\Mh)=K$. By Kurosh's theorem $K$ is free, since it meets no conjugate of $\langle t\rangle$ or $\langle r\rangle$. Around a point with monodromy of infinite order the covering $\Mh\to S$ is a half-plane, which is contractible. A neighbourhood of the added point is contractible as well. So adding such points does not change the homotopy type.
+\paragraph{Topology of $\Mh$.} The orbifold with fundamental group $\G$ is $S$, together with the point $z=\infty$ if $k<\infty$. Its universal covering is a contractible surface $H$. An element of finite order in $\G$ is conjugate to a power of $r$, and $\rho$ is injective on $\langle r\rangle$. So $K=\ker\rho$ is torsion free, acts freely on $H$, and $\Mh=H/K$ is a surface with $\pi_1(\Mh)=K$. By Kurosh's theorem $K$ is free, since it meets no conjugate of $\langle t\rangle$ or $\langle r\rangle$. Over a deleted disc with infinite projective monodromy each connected component of the preimage is a logarithmic half-plane. This local description suffices here.
 
 \begin{proof}[Proof of Theorem~\ref{main}]
 (1) With the matrices of \cite{bt} one checks $\langle v,\rho(g)v\rangle=0$ and $\rho(g)v\neq\pm v$ for each $g$ in the table. For the first three families this is part of the list of the numbers $\langle v,R^jv\rangle$. The transvections $T$ and $\rho(g)T\rho(g)^{-1}$ in $v$ and $\rho(g)v$ commute, so $[t,gtg^{-1}]\in K$. Suppose that this commutator is trivial in $\G$. The centralizer of $t$ in the free product is $\langle t\rangle$. Then $gtg^{-1}$ is a power of $t$, and $\rho(g)v$ is a multiple of $v$. This is not the case. So $K\ne1$. The image of $\rho$ is infinite, so $K$ has infinite index. A nontrivial normal subgroup of infinite index in a virtually free group that is not virtually cyclic is not finitely generated. So $K$ has infinite rank.
@@ -95,56 +95,122 @@ If $u=\rho(g)v$ satisfies $\langle v,u\rangle=0$ and $u\neq\pm v$, the argument 
 For eight supercharges the argument in \cite[Section 4]{rv} uses results of Liu and Shen \cite{ls}, see also \cite{lst}. Let $Z_m$ be the moduli space of polarized Calabi--Yau manifolds with level $m$ structure, $m\ge3$, let $Z^H_m$ be its completion in the Hodge metric, and let $T^H_m$ be the universal covering of $Z_m^H$. Corollary 3.12 of \cite{ls} states that the extended period map $\Phi\colon T^H_m\to D$ is injective.
 
 \begin{proposition}\label{tor}
-For the mirror sextic the map $\Phi$ is not injective.
+For the component containing the polarized mirror sextic, the extended map on $T^H_m$ is not injective, for every $m\ge3$.
 \end{proposition}
 \begin{proof}
-Let $B$ be the $\psi$-plane without the six conifold points. The loop $\delta=\ell_+\ell_-\ell_+^{-1}\ell_-^{-1}$ is a commutator of two elements of a free basis of $\pi_1(B)$, so $\delta\ne1$. The threefolds $Y_\psi$ with $\psi\in B$ form a smooth family with a polarization from the ambient toric variety. The deformation $x_1x_2x_3x_4x_5$ is not in the Jacobian ideal at any $\psi\in B$, including $\psi=0$. So the family is a universal deformation at each point, since $h^{2,1}=1$.
+We use the level space and completion of \cite[Theorem 1.3 and Lemma 1.7]{ls}. The component is a curve by deformation theory ($h^{2,1}=1$, $H^2(\OO)=0$), and its Hodge completion is an open subset of a smooth compactification with trivial local monodromy at the added points. Thus the monodromy factors through $\pi_1(Z_m^H)$. This description also follows on a curve by taking a smooth compactification and using the finite-monodromy extension criterion and torsion freeness at level $m$.
 
-Let $B_m\to B$ be the finite covering defined by the level $m$ structure. The map $B_m\to Z_m$ is \'etale. It is proper: the local monodromy at the conifold points and at $\psi=\infty$ has infinite order, so no puncture of $B_m$ goes to a point of $Z_m$, where a smooth family exists. So $B_m\to Z_m$ is a finite covering and $\pi_1(B_m)\to\pi_1(Z_m)$ is injective. For the same reason the Hodge metric completion, which adds only points with trivial local monodromy, adds nothing, and $Z^H_m=Z_m$.
+Use the smooth projective toric mirror family over the smooth parameter open, with a relative polarization \cite[\S3, Table 1]{dm}. We may remove extra points and take a finite cover to choose the model, polarization and level. Indeed the resolved toric hypersurfaces on the nondegenerate locus inherit an ample class from a fixed projective subdivision, and the level framing is a finite local system. The parameter change $z=\psi^{-6}$ is finite \'etale over $S$. Removing further points surjects on the old fundamental group, and a connected finite cover gives a finite-index subgroup. Consequently some positive powers of the two sextic transvections occur in the level family. Its classifying map to $Z_m$ puts both powers in the image of $\pi_1(Z_m^H)$, with the same marking. Equivalently one can use local classifying maps and the period map to $D/\Gamma(m)$, where the principal level group acts freely, to identify the monodromy. No assertion of global versality or properness of the classifying map is needed.
 
-The monodromy of $\delta$ on $H^3(Y,\Z)$ is a commutator of commuting transvections, hence the identity. So $\delta\in\pi_1(B_m)$ for every $m$. It is a nontrivial element of $\pi_1(Z^H_m)$ and acts on $T^H_m$ without fixed points, and by equivariance $\Phi\circ\delta=\Phi$.
+These powers generate $\Z^2$: their logarithms have independent image lines, and both products of the logarithms vanish by (\ref{int}). The image is nonabelian, since it also contains powers of the transvections in $v_0,v_1$ with nonzero pairing. A Riemann surface with nonabelian fundamental group is hyperbolic and has only cyclic abelian subgroups by uniformization (commuting nonidentity deck transformations preserve the same axis or parabolic fixed point and form a discrete subgroup of a one-parameter group). Hence the preimages of the two commuting powers have a nonidentity commutator with trivial monodromy. It moves points of the universal cover and preserves the extended period map by equivariance.
 \end{proof}
 
-The same holds for the other families in the first part of the table for which $Y$ is smooth over $S$. Injectivity of $\Phi$ would imply that the monodromy representation of $\pi_1(Z_m^H)$ is faithful. For a family over a curve with a monodromy group of finite index in $Sp_4(\Z)$ this is impossible, because the fundamental group is virtually free and $Sp_4(\Z)$ is not.
+This argument detects a kernel in the completed level space without identifying it with the kernel for the parameter orbifold. It works for any such moduli curve whose monodromy contains two independent commuting transvections and a noncommuting pair. It says nothing about injectivity after dividing the source by the monodromy kernel.
 
-\paragraph{The containment statement.} The proof in \cite{ls} fails before the injectivity is discussed. Fix a base point $p$. Let $N_+$ be the unipotent group of \cite{ls}, which is identified with an open cell of the compact dual of $D$. If a Hodge filtration $F$ lies in $N_+$, then $F^3$ projects isomorphically to $H^{3,0}_p$. Corollary 2.18 of \cite{ls} states that $\Phi(T)\subset N_+\cap D$ for the Teichm\"uller space $T$, which is the universal covering of $Z_m$, and that the image is bounded. The affine structures and the injectivity in \cite{ls} are built on this. Theorem 4.3 of the recent paper \cite{ls2} states the containment again, for all analytic families of polarized manifolds.
+\paragraph{The containment statement.}
+For a reference flag $p$, the open cell $N_+(p)$ of \cite{ls} is the opposite unipotent orbit in the compact dual. It is denoted $N_-$ in \cite{ls2}. In either convention the projection of $F^3_q$ to $H^{3,0}_p$ along the remaining Hodge summands must be invertible. For local generators $\Omega$ this requires
+\[
+ L_p(\Omega(q))\ne0,\qquad L_p(u)=Q(u,\overline{\Omega(p)}).
+\]
+Indeed $Q$ pairs complementary types and $L_p(\Omega(p))\ne0$. All comparisons use flat transport on the universal cover. We prove a statement for arbitrary complex hyperplanes.
 
-Let $Q$ be the polarization, let $\Omega(p)$ be a generator of $F^3_p$, and put $h(a,b)=Q(a,\bar b)$. The spaces $H^{p,q}$ are orthogonal for $h$. So $\Phi(q)\in N_+$ with base point $p$ implies $h(\Omega(q),\Omega(p))\neq0$.
-
-\begin{proposition}\label{cont}
-Consider a polarized integral variation of Hodge structure of weight three with $h^{3,0}=1$ over a curve $S$, with a monodromy group $\Gamma$ that is Zariski dense in $Sp(H_\C)$. Suppose that the monodromy at one puncture $c$ is a transvection $T(x)=x+\varepsilon Q(x,v)v$ with $v\ne0$ and $\varepsilon\neq0$. Let $\widetilde S$ be the universal covering of $S$. Then for every $p\in\widetilde S$ there are infinitely many $q\in\widetilde S$ with $h(\Omega(q),\Omega(p))=0$. So $\Phi(\widetilde S)\not\subset N_+$ for every base point $p$.
+\begin{proposition}[Quantitative escape]\label{cont}
+Let a polarized integral variation of weight three and types $(3,0),\ldots,(0,3)$ with $h^{3,0}=1$ on a connected smooth curve have Zariski dense monodromy in $Sp(H_\C,Q)$. Suppose a puncture has transvection monodromy
+$T=I+N$ with $Nu=\varepsilon Q(u,v)v$ for $v\ne0$ and $\varepsilon\ne0$.
+For every $0\ne L\in H_\C^\vee$ the lifted line $F^3$ meets $\PP(\ker L)$ transversely infinitely often. More precisely, there are a lift of the local logarithmic cover, a fixed slit and a radius $r>0$ such that on each sufficiently high sheet $n$ in either direction there are exactly $k$ zeros of $L(\Omega)$ in $0<|x|<r$, all simple. Here $k$ is the order of the vanishing period in a nonvanishing frame of the extended line. With $m=|n|$, $\sigma=\operatorname{sgn} n$ and the constants defined below, their coordinates are
+\begin{equation}\label{scale}
+ x_{n,j}=m^{-1/k}\left(\lambda_{\sigma,j}
+ +O(m^{-1/k}+m^{-1}\log m)\right),\qquad
+ \lambda_{\sigma,j}^k=-\frac{A}{\sigma\varepsilon Bd},\quad 1\le j\le k .
+\end{equation}
+The estimates and threshold may be taken uniform in $[L]$ using finitely many choices of lift and slit. In particular no single opposite big cell contains the lifted flags.
 \end{proposition}
 \begin{proof}
-Let $x$ be a local coordinate at $c$ and fix a lift of a punctured disc around $c$ to $\widetilde S$. By the nilpotent orbit theorem we can choose
+The inclusion of the punctured coordinate disc induces an injection on fundamental groups since its generator has infinite-order monodromy. A component of its inverse image in the universal cover is therefore a logarithmic half-plane. Write $x=e^{2\pi i w}$ there, choosing the equivariance convention $w\mapsto w+1$ for $T$. By Schmid \cite[Theorems (4.9), (6.16)]{schmid}, the untwisted line has a holomorphic frame $a(x)$ across zero with $a_0=a(0)\ne0$. Since $\log T=N$ and $N^2=0$,
 \[
- \Omega(x)=a(x)+\frac{\log x}{2\pi i}\,\varepsilon f(x)\,v,\qquad f(x)=Q(a(x),v)=Q(\Omega(x),v),
+ \Omega=e^{wN}a(x)=a(x)+w\varepsilon f(x)v,\qquad f=Q(a,v)=Q(\Omega,v).
 \]
-where $a$ is holomorphic at $x=0$ and $a(0)\neq0$ spans $F^3$ of the limiting mixed Hodge structure. Its weight filtration has $W_2=\C v$, $W_3=v^\perp$ and $W_4=H_\C$. The quotient $W_4/W_3$ has dimension one and so is of type $(2,2)$. Hence $F^3\subset W_3$, that is $f(0)=0$. Since $\Gamma$ acts irreducibly, the vectors $\Omega(q)$ span $H_\C$, and $f$ is not identically zero.
+The monodromy weight filtration centered at three has $W_1=0$, $W_2=\im N=\C v$, $W_3=\ker N=v^\perp$, $W_4=H_\C$. The real pure graded lines in weights four and two have types $(2,2)$ and $(1,1)$ by conjugation. The induced filtration on the top quotient therefore kills $F^3_\infty$, and $F^3_\infty\cap W_2=0$. Thus $f(0)=0$ and $a_0,v$ are independent. If $f$ vanished identically then by analytic continuation all lifted lines would lie in $v^\perp$. Their span is invariant and nonzero, hence all of $H_\C$ by irreducibility. Write $f=x^k b(x)$, $b(0)=d\ne0$, $k\ge1$.
 
-Fix $p$ and put $A=Q(a(0),\overline{\Omega(p)})$ and $B=Q(v,\overline{\Omega(p)})$. We may assume $AB\ne0$. To see this, replace the lift of the disc by its image under a deck transformation over $\gamma\in\Gamma$. This replaces $a$, $v$ by $\gamma a$, $\gamma v$, and $A$, $B$ become polynomial functions of $\gamma\in Sp(H_\C)$. Neither is identically zero, since $Sp(H_\C)$ acts irreducibly. The variety $Sp(H_\C)$ is irreducible, so their product is not identically zero, and it is nonzero for some $\gamma\in\Gamma$ because $\Gamma$ is Zariski dense.
-
-After $n$ turns around $c$ the vector $\Omega(x)$ becomes $\Omega(x)+n\varepsilon f(x)v$. On this sheet
+Replace the component by a deck translate. This replaces $(a,v)$ by $(\gamma a,\gamma v)$ and preserves $f$. The two regular functions $L(\gamma a_0)$ and $L(\gamma v)$ on the complex symplectic group are each nonzero somewhere by irreducibility of its standard representation. Since the group is an irreducible variety, the product is nonzero on a nonempty Zariski open set, which meets the monodromy group. With this single choice put
 \[
- h(\Omega,\Omega(p))=g(x)+n\varepsilon B f(x),\qquad g(x)=Q(a(x),\overline{\Omega(p)})+\frac{\log x}{2\pi i}\,\varepsilon Bf(x),
+ H(x)=L(a(x)),\quad A=H(0)\ne0,\quad B=L(v)\ne0,\quad C=\varepsilon B .
 \]
-with the principal branch of the logarithm, and $g(x)\to A$ for $x\to0$. Let $k\geq1$ be the order of $f$ at $0$. For large $n$ the equation $n\varepsilon Bf(x)=-A$ has a solution $x_n$ with $x_n\to0$. On the disc $\abs{y-1}\le\frac1{2k}$ in the variable $y=x/x_n$ the function $h(\Omega,\Omega(p))/A$ tends uniformly to $1-y^k$, which has a simple zero at $y=1$. By Rouch\'e's theorem it has a zero near $x_n$ for every large $n$. If the disc meets the cut of the logarithm, we take another branch.
+Choose one ray avoiding all $2k$ limiting directions in (\ref{scale}). On its complement use a fixed branch $\operatorname{Log}$ with bounded argument and write
+\[
+ F_n(x)=H(x)+C x^k b(x)\big(n+\operatorname{Log}x/(2\pi i)\big).
+\]
+Shrink $r$ so $H,b$ are bounded above and away from zero. Since the real part of $\operatorname{Log}x/(2\pi i)$ is bounded, a zero must satisfy $m|x|^k=O(1)$. Conversely $|x|^k|\operatorname{Log}x|\to0$, so at a zero the logarithmic term has size at most $|H(x)|/2$ after shrinking $r$. Hence $m|x|^k$ is bounded below by a positive constant.
+
+Put $t=m^{-1/k}$, $x=ty$. On the resulting fixed closed annulus, enlarged to contain all limiting roots in its interior, uniformly up to both banks of the slit,
+\[
+ F_n(ty)=A+\sigma Cd y^k+O(t+m^{-1}\log m).
+\]
+On disjoint small closed discs about the roots avoiding the ray, Rouch\'e's theorem gives one zero counted with multiplicity each. On the rest of the annulus the leading polynomial is bounded away from zero, including on the ray. This excludes extra zeros, even on sheet boundaries. Factoring out the simple linear factor on each disc gives (\ref{scale}). Differentiating locally by Cauchy's estimate gives
+$tF_n'(x_{n,j})=\sigma k Cd\lambda_{\sigma,j}^{k-1}+O(t+m^{-1}\log m)$.
+After shrinking $r$, $f$ has no punctured zero, so subtracting two sheet equations excludes a common projected zero. The points escape compact subsets as $x\to0$.
+
+All choices work on a small closed neighborhood of the given projective covector, using a local normalized representative, continuous root labels and a positive angular margin. Compactness of $\PP(H_\C^\vee)$ gives the finite choices and uniform bounds. Taking $L=L_p$ proves the base-point assertion. More generally every opposite big cell imposes a fixed nonzero linear coordinate on its first line.
 \end{proof}
 
-The reason is simple. The period of $v$ tends to zero at the conifold point, and $n$ turns add $n$ times this small period to the component of $\Omega$ along $H^{3,0}_p$. For large $n$ the two terms cancel at some point. This does not happen for degenerations of curves, where the period of the vanishing cycle has a nonzero limit. No such zero can occur when $D$ is a Hermitian symmetric domain with its Harish-Chandra embedding.
+\paragraph{Convergent refinement.}
+Put $u=m^{-1}\log m$. The exact rescaled equation is
+\[
+ H(ty)+Cy^k b(ty)\left(\sigma-\frac{u}{2\pi i k}
+              +\frac{t^k\operatorname{Log}y}{2\pi i}\right)=0 .
+\]
+It is holomorphic in independent variables $(t,u,y)$ near $(0,0,\lambda_{\sigma,j})$. Thus $y$ has a convergent power series in $t,u$ there by the implicit function theorem. For $k=1$, writing $\lambda=\lambda_{\sigma,1}$, this gives
+\begin{align}
+ x_n&=\frac{\lambda}{m}+\frac{1}{m^2}
+ \left(\frac{\lambda\log m}{2\pi i\sigma}
+ -\frac{H'(0)\lambda+\sigma C b'(0)\lambda^2}{\sigma Cd}
+ -\frac{\lambda\operatorname{Log}\lambda}{2\pi i\sigma}\right)
+ +O\left(\frac{(\log m)^2}{m^3}\right).\label{second}
+\end{align}
+In particular the logarithmic correction in the original coordinate has nonzero coefficient.
 
-The proposition applies to all fourteen families of Section 1. There $T$ is the conifold monodromy, and $\Gamma$ is Zariski dense by a criterion of Beukers and Heckman, see \cite{bt}. For the mirrors of the quintic and of the sextic the $\psi$-plane without the conifold points carries a smooth polarized family as in the proof of Proposition~\ref{tor}. So Corollary 2.18 of \cite{ls} and Theorem 4.3 of \cite{ls2} are false for both, for every base point. This is independent of Proposition~\ref{tor}.
+\paragraph{Order one for all fourteen systems.}
+The conifold monodromy is a transvection and the groups are Zariski dense by Beukers--Heckman as recorded in \cite[p.~2 of the preprint]{bt}. One can also check density directly. In the matrices of \cite{bt}, write $D,K_0>0$ for their parameters $d,k$ and $v=e_2$ in one-based indices. The columns $U^jv$ for $0\le j\le3$ form the matrix
+\[
+ \begin{pmatrix}0&1&2&3\\1&1&1&1\\0&D&3D&6D\\0&-K_0&-D-2K_0&-4D-3K_0\end{pmatrix}
+\]
+of determinant $D^2$. Its last row gives the pairings with $v$, so symplectic invariance gives nonzero pairings for all six pairs. The Lie algebra of the Zariski closure contains the four transvection logarithms by taking the closure of their integer powers. Under $\mathfrak{sp}(H_\C)\simeq\operatorname{Sym}^2 H_\C$ these are the four squares up to scalars. Their brackets give all six mixed products, each multiplied by a nonzero multiple of the corresponding pairing. This gives the full Lie algebra.
 
-\paragraph{Injectivity.} The injectivity itself depends on the family. For the seven families with infinite index Filip \cite[Theorem 7]{filip} proves a strong Torelli theorem, and the period map on the universal covering is injective. For the other seven it is not injective, by Theorem~\ref{main} and equivariance. So for the fourteen families the lifted period map is injective if and only if the monodromy group has infinite index in $Sp_4(\Z)$. Corollary 3.12 of \cite{ls} is thus true for the mirror quintic, but the proof given there does not apply.
+In the hypergeometric frame of \cite[(2.9)]{dm}, the four scalar periods form a solution basis by irreducibility. Set $x=1-z$ and $\theta=z\,d/dz$. Since $\sum\alpha_i=2$, the operator
+$\theta^4-z\prod_i(\theta+\alpha_i)$ has leading terms
+$x(1-x)^4\partial_x^4+(2+O(x))\partial_x^3$ with analytic lower coefficients. Its indicial polynomial is $P(s)=s(s-1)^2(s-2)$. Three analytic solutions have freely prescribed constant, linear and quadratic coefficients: the recursion divides by $P(j)\ne0$ for $j\ge3$ and converges by regular singular theory. They span the invariant subspace. A fourth has the form $U+V\log x$ with $V\ne0$ analytic, by Frobenius theory and rank-one unipotence. Here $U$ is analytic too, since a leading negative power would have nonzero indicial coefficient. Since $V$ is itself a solution, the order $j$ of $V$ is $0,1$ or $2$. The nonlogarithmic coefficient at $x^{j-3}$ from $V\log x$ is its leading coefficient times $P'(j)$, with no possible contribution from $U$. Thus $j=1$. The untwisted period vector is nonzero at zero since some solution has nonzero constant term. Its logarithmic coefficient is a nonzero constant vector times $f$, so $k=1$. This order refers to the unramified coordinate, and multiplies by the local degree under ramified pullback.
 
-\paragraph{Explicit zeros.} We use the base point $\psi=0$. For the mirror quintic, with conifold points $\psi^5=1$, continue $\Omega$ once in the negative direction around $e^{2\pi i/5}$, then once in the positive direction around $1$, and then to $\psi$ in the unit disc. For the mirror sextic continue it in the positive direction around $e^{2\pi i/3}$ and then around $1$. Numerically $h(\Omega(\psi),\Omega(0))$ has simple zeros at
+\paragraph{Actual poles on the period curve.}
+For a fixed reference Hodge flag $p$, let $\pi$ project to $F^2_p$ along $\overline{F^2_p}$. In rank four we can require in addition that $\pi a_0,\pi v$ be independent. Indeed $a_0,v$ span a Lagrangian and the symplectic group can move it to $F^2_p$, so this is one more nonempty Zariski open condition. For $L=L_p$ and $k=1$, along the zeros
+\[
+ \Omega(x_n)\longrightarrow a_0-(A/B)v,\qquad
+ n^{-1}\Omega'(x_n)\longrightarrow\varepsilon d v.
+\]
+By horizontality these vectors before passage to the limit span $F^2$ for large $|n|$. Thus $F^2$ still projects isomorphically at each such crossing. The $H^{2,1}_p$ coordinate of $\Omega$ is nonzero there, while the $H^{3,0}_p$ coordinate has a simple zero. Nearby punctured discs are in the cell: the remaining $F^1$ condition is dual to the $F^3$ condition. The ratio of these two coordinates has a simple pole. This first subdiagonal entry of the normalized flag matrix is unchanged by taking the unipotent logarithm and projecting onto odd Hodge degrees. Thus even the projected logarithm in \cite[(29), Lemma 2.9]{ls} is unbounded on genuine period points.
+
+\paragraph{Which conclusions fail.}
+The argument applies to the fourteen variations and to their parameter orbifolds (one can work on a torsion-free finite cover). For the quintic and sextic take the smooth polarized mirror families over a parameter open as above, and impose level. Finite-index monodromy remains Zariski dense because the symplectic group is connected, and a positive power of a transvection remains a transvection. The family period map lifts through the universal cover of $Z_m$ by the classifying map from the simply connected lifted base. Its flat identification differs at most by a fixed change of frame, harmless since every hyperplane is tested. This contradicts the containment in \cite[Corollary 2.18]{ls} and \cite[Theorem 4.3]{ls2}, independently of Proposition~\ref{tor}. The same obstruction applies to \cite[Corollary 4.3]{lst} and the specific cell in \cite[Theorem 4.1]{lsold} and \cite[Theorem 4.1]{lsbounded}. It leaves open the more flexible question of a natural embedding by other coordinates in Griffiths \cite[Conjecture 10.1]{griff}.
+
+\paragraph{Injectivity on the parameter orbifold.}
+On $H$ the seven thin cases have injective $F^2$ map by Filip \cite[Theorem 7(i), Tables 1--2]{filip}, who verifies his assumption A for these cases. For the other seven, a nontrivial projective kernel acts trivially on flags by Theorem~\ref{main}. Here it is essential to include finite-order orbifold points: on the universal cover of the thrice-punctured sphere even a nontrivial peripheral power $r^k$ acts trivially on flags when $k<\infty$. Filip's theorem on this orbifold does not by itself identify its cover with the universal cover of a completed level-moduli component.
+
+\paragraph{Explicit zeros.} Write $h(u,w)=Q(u,\bar w)$ and use the base point $\psi=0$. For the mirror quintic, with conifold points $\psi^5=1$, continue $\Omega$ once in the negative direction around $e^{2\pi i/5}$, then once in the positive direction around $1$, and then to $\psi$ in the unit disc. For the mirror sextic continue it in the positive direction around $e^{2\pi i/3}$ and then around $1$. Numerically $h(\Omega(\psi),\Omega(0))$ has simple zeros at
 \begin{align*}
  \psi&=0.36474640411462\ldots-0.08713650615253\ldots\,i&&\text{(quintic)},\\
  \psi_*&=0.21671303737917\ldots-0.00073357496953\ldots\,i&&\text{(sextic)}.
 \end{align*}
 
-\paragraph{The steps that fail.} In \cite{ls} the boundedness is derived in Lemma 2.9 with a projection $P_+\colon N_+\cap D\to\exp(\mathfrak p_+)\cap D$, which removes the even part of the logarithm. But $P_+$ does not map to $D$. For Hodge numbers $(1,1,1,1)$ take a basis $e_0,\dots,e_3$ adapted to the base point with $h=\mathrm{diag}(1,-1,1,-1)$ and $Q(e_0,e_3)=1$, $Q(e_1,e_2)=s=\pm1$ up to a common factor. The filtration with $F^3$ spanned by $(1,1,1,0)$ and $F^2$ by $(1,1,1,0)$ and $(0,1,0,s)$ lies in $N_+\cap D$: $F^2$ is isotropic for $Q$, the first vector has norm $1$, and the form $h$ on $F^2$ has determinant $-3$. After the projection $F^3$ is spanned by a vector $(1,1,0,c)$ of norm $-\abs c^2\le0$, so the image is not in $D$. The same happens numerically for the period points of the sextic near $\psi_*$. In \cite{ls2} a Beltrami differential $\varphi$ is considered with $\abs{\varphi(w)}<\abs w$ on tangent vectors. Lemma 3.14 there concludes $\abs{i_\varphi\alpha}<\abs\alpha$ for all forms $\alpha$, and this is used to invert $I+Ti_\varphi$. For $\varphi=c\sum_id\bar z_i\otimes\partial_i$ and $\alpha=dz_1dz_2dz_3$ one has $\abs{i_\varphi\alpha}=\sqrt3\,c\,\abs\alpha$, so the conclusion is false for $1/\sqrt3\le c<1$.
+\paragraph{Two proof checks.}
+In \cite[(29)]{ls} the projection $P_+$ exponentiates the odd part of the unipotent logarithm. Even its proposed target on the whole cell is problematic. In an adapted basis normalize the Hermitian form (a scalar multiple of $h$) to $\mathrm{diag}(1,-1,1,-1)$, and the alternating form up to scale to $Q(e_0,e_3)=1$, $Q(e_1,e_2)=s=\pm1$, with other independent entries zero. Take
+\[
+ g=\begin{pmatrix}1&0&0&0\\1&1&0&0\\1&0&1&0\\0&s&-s&1\end{pmatrix}.
+\]
+It is symplectic and lower unitriangular. The leading line has norm squared $1$ and its first two columns have Gram determinant $-3$, giving the required Hodge signatures on the isotropic flag. Thus $g$ represents a point of $N_+\cap D$. Deleting the second subdiagonal of $\log g$ and exponentiating gives first column $(1,1,0,0)^t$ of norm zero, outside $D$. This linear example tests the target. The preceding pole argument separately tests boundedness on a period image.
 
-\paragraph{Consequence for the conjecture.} The remark in \cite{rv} that the difference between the Torelli space, which is $\Mh$, and the Teichm\"uller space, which is the universal covering, is irrelevant does not apply to the seven families in the first part of Table~\ref{tab}.
+In \cite[Definition 3.10, (38)]{ls2} the norm is the operator norm on tangent vectors. The inference after (44) in the \emph{proof} of Lemma 3.14 extends this contraction to forms. On a flat polarized complex three-torus take $\varphi=c\sum_i d\bar z_i\otimes\partial_i$ and $\alpha=dz_1\wedge dz_2\wedge dz_3$ in unitary coordinates. For $0<c<1$ this is integrable and compatible with the same symplectic form: the graph is Lagrangian with positivity factor $1-c^2$. The tangent norm is $c$, but the three orthogonal terms give $\norm{i_\varphi\alpha}=\sqrt3\,c\norm\alpha$, pointwise and in $L^2$. This invalidates the estimate used for the inverse in the argument leading to Theorem 3.15. It neither refutes the tangent assertion of Lemma 3.14 nor proves that $I+Ti_\varphi$ is singular. The contradiction to Theorem 4.3 comes from Proposition~\ref{cont}.
+
+\paragraph{Consequence for the conjecture.}
+The identification suggested in \cite[\S2.2, note 8]{rv} needs justification. A charge-marked cover and a universal cover can differ even after passage to the Hodge-completed level curve, as in Proposition~\ref{tor}.
 
 \section{Charges and D-branes}
 Definition 2.1 of \cite{rv} speaks of a basis of all observables. We show that in the sextic example the loop is visible in finer data. In type IIA on $X=X_6$ the monodromies act on the category $D^b(X)$ of D-branes. The conifold monodromy is the twist $T_{\OO}$ of Seidel and Thomas \cite{st}, where $T_E(F)$ is the cone of $\Hs(E,F)\otimes E\to F$. Let $\Phi_6=T_{\OO}\circ(\OO(1)\otimes-)$ and $A=\Phi_6^3(\OO)$.
@@ -158,33 +224,37 @@ Since $T_{\OO}(\OO)=\OO[-2]$ we have $\Hs(\OO,\Phi_6F)=H^\bullet(F(1))[-2]$. Let
 Suppose that $T_{\OO}T_A\cong T_AT_{\OO}[s]$, and let $B=T_{\OO}(A)$. Applied to $A$ this gives $T_A(B)\cong B[-2-s]$. Also $\Hs(A,T_AB)=\Hs(A,B)[-2]$. If $\Hs(A,B)=0$, the triangle $\Hs(\OO,A)\otimes\OO\to A\to B$ gives $\Hs(\OO,A)\otimes\Hs(A,\OO)\cong\Hs(A,A)$, which has dimensions $64$ and $2$. So $\Hs(A,B)\ne0$ and $s=0$. The map $B\to T_A(B)\cong B[-2]$ is zero, because $\operatorname{Hom}^{-2}(B,B)=0$. Hence $\Hs(A,B)\otimes A\cong B\oplus B[-3]$, and $B\cong A[n]$ for some $n$, since $A$ and $B$ are indecomposable. From $\Hs(\OO,B)=\Hs(\OO,A)[-2]$ we get $n=-2$. The map $A\to B\cong A[-2]$ is again zero, so $\Hs(\OO,A)\otimes\OO\cong A\oplus A[-3]$ and $A\cong\OO[m]$. Then $\Hs(\OO,A)$ would have dimension $2$ and not $8$.
 \end{proof}
 
-So after the loop some brane returns as a different brane of the same charge. The two conifold branes have four massless strings of each chirality between them at the Gepner point, and the charges see only the difference. If the D-brane category is included in the marking, the loop is no longer closed. For the quintic Brav and Thomas \cite{bt} show that the group acts on the category with no relations other than those for shifts. Whether this holds in all seven families of the first kind is a natural question, and a refined conjecture could be based on it. We do not answer it.
+The commutator functor is therefore nontrivial even modulo shifts, although it fixes numerical charges. A marking detecting this categorical action need not close along the loop. For the quintic Brav and Thomas \cite{bt} show that the group acts on the category with no relations other than those for shifts. Whether this holds in all seven families of the first kind is a natural question, and a refined conjecture could be based on it. We do not answer it.
 
 \section{Remarks}\label{rem}
 
-\paragraph{Strict and larger markings.} With strict markings $K$ is replaced by a subgroup of index at most two, or is unchanged if $-1$ is induced by an automorphism of $Y$, as for $X_8$, $X_{2,12}$ and $X_{10}$. The group of monodromies on $H^2(Y,\Z)$ preserves an ample class $L$ and the form $D\cdot D'\cdot L$, which is negative definite on the primitive part. So it is finite. If the marking contains all integral cohomology of $Y$ modulo torsion, $K$ is replaced by a subgroup of finite index. In all these cases the first seven families still give a free group of infinite rank.
+\paragraph{Strict and larger markings.}
+On the same group a linear lift gives a strict kernel of index at most two in $K$. If we use the actual linear order of $R$ instead of its projective order, the resulting free product surjects onto $\G$. The preimage of $K$ maps to $\{\pm I\}$, hence the strict kernel surjects onto a subgroup of index at most two in $K$. It is free by the same free product argument, thus still of infinite rank in the first seven cases. This last argument does not identify the two kernels. On a polarized smooth threefold family the monodromy on $H^2$ preserves the ample class $L$ and the pairing $D\cdot D'\cdot L$, negative definite on its primitive complement, hence is finite. Adding the even integral cohomology marking modulo torsion therefore imposes only finite index there.
 
-\paragraph{Hypermultiplets.} The theorems concern the vector multiplet factor. Loops in $K$ that act trivially on $H^{\rm even}(Y,\Z)$ close at fixed hypermultiplets. They give closed curves in the marked space of all scalars whose projection to the vector multiplet factor is not contractible.
+\paragraph{Physical scope.}
+The charge-marked vector multiplet model is the subject of Theorems~\ref{main} and~\ref{crit}. A loop surviving in this factor obstructs contractibility of a larger space if it lifts to a closed loop there and the projection is globally defined. Neither condition follows from the period calculation alone. No conclusion about all observables, the topology of arbitrary metric completions, or uniqueness of physical geodesics is needed. The arguments of \cite{rv} for more than eight supercharges and for five dimensions are outside this analysis.
 
-\paragraph{Other forms of the conjecture.} For theories with more than eight supercharges and in five dimensions the arguments of \cite{rv} are not affected. For one-parameter families the universal covering of the moduli space is contractible for trivial reasons. Conjecture 2 of \cite{rv}, which according to \cite{rv} implies Conjecture 1, fails for the first seven families as well.
+\paragraph{Prior work.} Brav and Thomas list relations in five of the first seven cases that show that the monodromy group does not split. For $X_{3,4}$, $X_{4,6}$ and $X_6$ their relation is $[t,gtg^{-1}]$ with the $g$ in our table. In two rows of their table in \ax{1210.0523v1} the values of $d$ and $k$ for $X_{3,4}$ and $X_{4,6}$ appear interchanged. Arithmeticity is due to Singh and Venkataramana. The general complex-covector zero locus already appears in Eskin--Kontsevich--M\"oller--Zorich \cite[\S4, (12)]{ekmz} and Costantini \cite[\S3]{cost}. Filip's real Lagrangian results \cite{filip} concern different incidence conditions, in particular the plane $F^2$. The local ingredients are classical. The specific contribution of Proposition~\ref{cont} is universal hyperplane incidence with an exact count per high sheet and a convergent local expansion, together with the pole test for the proposed containment. The qualitative every-base-point argument appeared in this project's 27 December revision. Targeted searches through 29 December 2026 found no earlier equivalent quantitative statement. This is a limited priority assessment.
 
-\paragraph{Duality acting trivially on charges.} The element $\delta$ preserves the charges and central charges of all BPS states. The suggestion in \cite{rv} that completeness of the spectrum gives a faithful action of the duality group on a basis of observables therefore needs more than the lattice of particle charges.
+\paragraph{Checks.} The program \texttt{verify\_escape.py} checks the cyclotomic factors, Lie algebra ranks, indicial polynomials, projection example and the cancellation in (\ref{second}) exactly. It also tests higher orders on model germs numerically. The program \texttt{verify\_g08.py} checks the characteristic polynomials and orders for all fourteen groups, finds the elements $g$, verifies the relations in $Sp_4(\Z)$ and the nontriviality of the reduced words in $\G$, and confirms the ranks used in Proposition~\ref{cat}. For the seven contractible cases it finds no pair of mutually local conifold charges among short words, in agreement with \cite{bt}. The program \texttt{verify\_periods.py} does not use the group matrices. It continues the solutions of the Picard--Fuchs equation with 34 digits. It confirms that the monodromies around $\psi=\pm1$ commute to $10^{-27}$ while the other pairs do not, and it finds the zero $\psi_*$ with winding number one and tests the projection $P_+$ near it. It also finds the zero for the quintic. The program \texttt{verify\_zeros.py} finds a zero near the conifold point for each of the fourteen families and five base points each. These numerical statements are not certified by interval arithmetic and are not used in the proofs.
 
-\paragraph{Prior work.} Brav and Thomas list relations in five of the first seven cases that show that the monodromy group does not split. For $X_{3,4}$, $X_{4,6}$ and $X_6$ their relation is $[t,gtg^{-1}]$ with the $g$ in our table. In two rows of their table in \ax{1210.0523v1} the values of $d$ and $k$ for $X_{3,4}$ and $X_{4,6}$ appear interchanged. Arithmeticity is due to Singh and Venkataramana. The zeros of $Q(\Omega(q),u)$ on the universal covering for a real vector $u$ are studied as the bad locus by Eskin, Kontsevich, M\"oller and Zorich \cite{ekmz} and by Filip \cite{filip}. New here are the consequences for marked moduli spaces, the uniform description by pairs of conifold charges, the explicit elements for $X_{3,3}$ and $X_{4,4}$, and Propositions~\ref{tor}, \ref{cont} and~\ref{cat}. A targeted search on 27 December 2026 (alphaXiv, OpenAlex with the titles of the works that cite \cite{ls}, and \cite{rv,bt,singh,ls,lst,ls2,ekmz,filip} in the relevant parts) did not find these statements. It was not exhaustive.
-
-\paragraph{Checks.} The program \texttt{verify\_g08.py} checks the characteristic polynomials and orders for all fourteen groups, finds the elements $g$, verifies the relations in $Sp_4(\Z)$ and the nontriviality of the reduced words in $\G$, and confirms the ranks used in Proposition~\ref{cat}. For the seven contractible cases it finds no pair of mutually local conifold charges among short words, in agreement with \cite{bt}. The program \texttt{verify\_periods.py} does not use the group matrices. It continues the solutions of the Picard--Fuchs equation with 34 digits. It confirms that the monodromies around $\psi=\pm1$ commute to $10^{-27}$ while the other pairs do not, and it finds the zero $\psi_*$ with winding number one and tests the projection $P_+$ near it. It also finds the zero for the quintic. The program \texttt{verify\_zeros.py} finds a zero near the conifold point for each of the fourteen families and five base points each. These numerical statements are not certified by interval arithmetic and are not used in the proofs.
-
-\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. No part of the proof has been independently checked by a human at the time of this draft.
+\paragraph{Provenance.} Claude (Anthropic) selected the problem from the author's catalog, developed the argument and the program, wrote the text and searched the literature. The 29 December revision includes an independent AI audit by OpenAI Codex, the quantitative proof and revised scope. No independent human verification is reported.
 
 \begin{thebibliography}{99}\small
 \bibitem{bt} C. Brav and H. Thomas, \emph{Thin monodromy in $Sp(4)$}, Compositio Math. \textbf{150} (2014), 333--343, \ax{1210.0523v1}.
+\bibitem{fourteen} A. Clingher, C. F. Doran, J. Lewis, A. Y. Novoseltsev and A. Thompson, \emph{The 14th case VHS via K3 fibrations}, \ax{1312.6433v3}.
+\bibitem{cost} M. Costantini, \emph{Lyapunov exponents, holomorphic flat bundles and de Rham moduli space}, \ax{1810.12623}.
 \bibitem{dm} C. F. Doran and J. W. Morgan, \emph{Mirror symmetry and integral variations of Hodge structure underlying one-parameter families of Calabi--Yau threefolds}, in Mirror Symmetry V, AMS/IP Stud. Adv. Math. \textbf{38} (2006), 517--537, \ax{math/0505272}.
 \bibitem{ekmz} A. Eskin, M. Kontsevich, M. M\"oller and A. Zorich, \emph{Lower bounds for Lyapunov exponents of flat bundles on curves}, Geom. Topol. \textbf{22} (2018), \ax{1609.01170v2}.
 \bibitem{filip} S. Filip, \emph{Uniformization of some weight 3 variations of Hodge structure, Anosov representations, and Lyapunov exponents}, preprint, \ax{2110.07533v2}.
+\bibitem{griff} P. A. Griffiths, \emph{Periods of integrals on algebraic manifolds: summary of main results and discussion of open problems}, Bull. Amer. Math. Soc. \textbf{76} (1970), 228--296.
+\bibitem{lsold} K. Liu and Y. Shen, \emph{Boundedness of the images of period maps}, \ax{1412.2837v4}.
+\bibitem{lsbounded} K. Liu and Y. Shen, \emph{Boundedness of the images of period maps and applications}, \ax{1507.01860v3}.
 \bibitem{ls} K. Liu and Y. Shen, \emph{Hodge metric completion of the moduli space of Calabi--Yau manifolds}, preprint, \ax{1305.0231v6}.
 \bibitem{ls2} K. Liu and Y. Shen, \emph{Sections of Hodge bundles I: global theory and applications to period maps}, preprint (2026), \ax{2602.13947v2}.
 \bibitem{lst} K. Liu, Y. Shen and A. Todorov, \emph{A global Torelli theorem for Calabi--Yau manifolds}, preprint, \ax{1112.1163v6}.
 \bibitem{rv} S. Raman and C. Vafa, \emph{Swampland and the geometry of marked moduli spaces}, preprint (2024), \ax{2405.11611v3}.
+\bibitem{schmid} W. Schmid, \emph{Variation of Hodge structure: the singularities of the period mapping}, Invent. Math. \textbf{22} (1973), 211--319.
 \bibitem{st} P. Seidel and R. Thomas, \emph{Braid group actions on derived categories of coherent sheaves}, Duke Math. J. \textbf{108} (2001), 37--108, \ax{math/0001043}.
 \bibitem{singh} S. Singh, \emph{Arithmeticity of four hypergeometric monodromy groups associated to Calabi--Yau threefolds}, Int. Math. Res. Not. (2015), \DOI{10.1093/imrn/rnu217}, \ax{1308.4039v6}.
 \bibitem{sv} S. Singh and T. N. Venkataramana, \emph{Arithmeticity of certain symplectic hypergeometric groups}, Duke Math. J. \textbf{163} (2014), \ax{1208.6460}.

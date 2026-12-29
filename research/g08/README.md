@@ -1,36 +1,19 @@
 # G08 · Contractible marked moduli
 
-27 December 2026 · Christopher D. Long · [PDF](../../papers/marked-moduli.pdf) · [TeX](../../papers/marked-moduli.tex) · [Group checks](verify_g08.py) · [Output](output.txt) · [Period checks](verify_periods.py) · [Output](periods-output.txt) · [Zeros for all families](verify_zeros.py) · [Output](zeros-output.txt)
+29 December 2026 · Christopher D. Long · [PDF](../../papers/marked-moduli.pdf) · [TeX](../../papers/marked-moduli.tex) · [Group checks](verify_g08.py) · [Output](output.txt) · [Period checks](verify_periods.py) · [Output](periods-output.txt) · [Zeros for all families](verify_zeros.py) · [Output](zeros-output.txt)
 
-**Status.** Draft, not submitted. The argument, program and text were produced by Claude (Anthropic). No human has independently checked the derivation. External review is pending in [issue #57](https://github.com/long-mathematics/swampland-conjectures/issues/57).
+**Status.** Draft. The [29 December independent AI audit](audit-2026-12-29.md) supersedes the earlier checks below. Claude developed the December 27 argument. OpenAI Codex independently reviewed Propositions 3 and 4 and revised the proofs and scope. No human verification is reported. [Issue 57](https://github.com/long-mathematics/swampland-conjectures/issues/57) tracks external review.
 
-## What is settled
+## Current results
 
-[Raman and Vafa](https://arxiv.org/abs/2405.11611v3) conjecture that marked moduli spaces are contractible. For Calabi–Yau compactifications they define the marking as a basis of the integral middle cohomology. The draft decides this for the vector multiplet moduli spaces of the fourteen hypergeometric one-parameter families of Calabi–Yau threefolds.
+- The charge covers of the fourteen hypergeometric parameter orbifolds split into seven contractible cases and seven with free fundamental group of infinite rank. The classification is for the specified marking and base.
+- Proposition 3 uses independent commuting transvections and the cyclic abelian subgroups of a nonabelian surface group. It avoids the old global covering assertion for the mirror sextic. Its conclusion concerns the universal cover of the Hodge-completed level curve.
+- Proposition 4 proves that the lifted top Hodge line meets every complex hyperplane. A suitable conifold lift gives exactly one simple intersection per sufficiently high sheet in each direction for each of the fourteen systems in the original coordinate. The paper gives a convergent expansion, its logarithmic correction and a simple pole of the projected period coordinate. [Exact and numerical checks](verify_escape.py) · [Output](escape-output.txt)
+- Injectivity on the seven thin orbifold covers follows from [Filip, Theorem 7](https://arxiv.org/abs/2110.07533v2). Containment fails even there. Other bounded embeddings and the all-observables formulation of [Raman–Vafa](https://arxiv.org/abs/2405.11611v3) remain separate questions.
 
-- **Theorem 1.** For the mirrors of X₃,₄, X₄,₆, X₆, X₁₀, X₆,₆, X₄,₄ and X₃,₃ the marked space has a free fundamental group of infinite rank. An explicit loop is given in each case. For the other seven families the marked space is contractible, by [Brav and Thomas](https://arxiv.org/abs/1210.0523v1).
-- **Theorem 2.** For these families the marked space is contractible if and only if any two different conifold charges (up to sign) have nonzero symplectic product. If the product is zero, the two conifold monodromies commute and their commutator is a closed loop.
-- **Example.** For the mirror of the sextic in P(1,1,1,1,2) the conifold points ψ = 1 and ψ = −1 have vanishing cycles with intersection number zero.
-- **Proposition 3.** The injectivity of the extended period map on the universal covering of the Hodge completion, Corollary 3.12 of [Liu and Shen](https://arxiv.org/abs/1305.0231v6), cannot hold for the mirror sextic. Raman and Vafa use this theorem for eight supercharges.
-- **Proposition 4.** For all fourteen families, including the mirror quintic, and for every base point the lifted period map leaves the affine cell N₊ of the period domain. The proof is local at a conifold point: the period of the vanishing cycle tends to zero there, and n turns add n times this period to the (3,0) part of Ω. This contradicts Corollary 2.18 of the same paper, on which its proof rests, and Theorem 4.3 of the newer paper [2602.13947](https://arxiv.org/abs/2602.13947v2) by the same authors. The argument does not use Proposition 3.
-- **Proposition 5.** In the sextic example the loop acts nontrivially on the D-brane category, although it acts trivially on charges.
+## Earlier review history
 
-## Limits
-
-- The result uses the marking by charges. With a marking by all observables, including the D-brane category, the conjecture is not refuted. Whether the action on the category is faithful in all seven families is open.
-- Only the vector multiplet factor is treated. The loops stay closed at fixed hypermultiplets.
-- The arguments of Raman and Vafa for more than eight supercharges and for five dimensions are not affected.
-- For the seven families with a contractible marked space the lifted period map is injective by [Filip](https://arxiv.org/abs/2110.07533v2), Theorem 7. There Proposition 4 affects only the proof of Liu and Shen, not the injectivity.
-- The explicit zeros of the (3,0) coefficient are numerical, with winding number one, but without interval arithmetic. The proof of Proposition 4 does not use them.
-- The two papers of Liu and Shen were read in the parts that are cited, not in full.
-
-## Points to check first
-
-1. **Definition.** The marked space is the covering that belongs to the kernel of the monodromy representation, with points of finite monodromy filled in.
-2. **Free product.** The commutator of t and gtg⁻¹ is nontrivial in Z ∗ Z_k, because the centralizer of t is generated by t.
-3. **Proposition 3.** The ψ-plane without the six conifold points has a finite covering that is also a finite covering of the moduli space with level structure. This uses that the family is smooth and versal at ψ = 0 and that all punctures have infinite local monodromy.
-4. **Proposition 4.** At a conifold point F³ of the limiting mixed Hodge structure is orthogonal to the vanishing cycle, because the top graded piece is one-dimensional and so of type (2,2). The rest is Rouché's theorem and Zariski density.
-5. **Proposition 5.** The computation of Hom(O, A) and the argument that the two twists do not commute up to shift.
+The next two sections record the 27 December assessment of the previous text. See the audit above for the replacement of the covering argument, the distinction between the proof and statement of Lemma 3.14, and the revised priority review.
 
 ## Second check of Proposition 3, 27 December 2026
 

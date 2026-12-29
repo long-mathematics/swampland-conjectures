@@ -1,0 +1,17 @@
+X_5 cyclotomic OK, Lie rank 10, logarithmic order 1
+X_8 cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{2,12} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{2,2,2,2} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{2,2,3} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{2,4} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{2,6} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{3,4} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{4,6} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_6 cyclotomic OK, Lie rank 10, logarithmic order 1
+X_10 cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{6,6} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{4,4} cyclotomic OK, Lie rank 10, logarithmic order 1
+X_{3,3} cyclotomic OK, Lie rank 10, logarithmic order 1
+Projection example verified over the rationals for both signs
+Second coefficient cancels the rescaled first-order residual symbolically
+66 numerical roots tested on model germs, k = 1, 2, 3, 5 and both signs
