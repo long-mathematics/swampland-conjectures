@@ -1,6 +1,9 @@
 # D14 and E06 · Tower Laplacians on cubic ends
 
 29 December 2026. Research draft awaiting independent audit.
+[Four-dimensional cubic sectors](flags.md) · [Rank proof](ranks.md) ·
+[Projection criterion](lattice.md) · [Blowup obstruction and species tables](probes.md)
+
 [Direct metric checks](verify.py) · [Geodesic argument](geodesics.md)
 
 [Aoufia et al., v1, Propositions 3–4 and §4](https://arxiv.org/pdf/2607.20603v1)
