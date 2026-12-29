@@ -253,6 +253,10 @@ Fix the two-derivative, static, spherical single-centre branch $H=h+q/r^2$. From
 
 On a Mori dream space a common index works on the full cone for effective cycles with connected support, allowing reducible cycles and multiplicities. The [29 December extension](research/f13/boundary.md) gives one index on the full cone under two covering assertions from Li, Theorem A. Connected reduced representatives fail on a bicubic. The [positive-volume wall theorem](research/f13/wall.md) gives smooth towers without these assumptions. These results imply neither a nonzero Gopakumar–Vafa invariant nor a quantum BPS state. [Review #38](https://github.com/long-mathematics/swampland-conjectures/issues/38).
 
+### Growth of vector multiplet balls
+
+**G03/G04 · 29 December research draft.** [Volume growth from intersection cubics](research/g04/README.md) · [Surface fibers](research/g04/surface.md) · [Genus-one fibers](research/g04/genus-one.md). With the indicated cone covering, the unit-volume threefold quotient has finite, linear or quadratic ball growth. A fibration test distinguishes the cases. The rank cutoffs and the treatment of component monodromy await independent review. The full scalar space remains a separate question.
+
 ### Duality actions on charge lattices
 
 **G05 · Disproved here (submitted).** [PDF](papers/semisimple-duality.pdf) · [TeX](papers/semisimple-duality.tex) · [Audit](research/g05/README.md) · [Exact checks](research/g05/verify_g05.py) · [Catalog entry G05](#g05)
