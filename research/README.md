@@ -46,6 +46,12 @@ In the full primitive integral fourth cohomology of $E_x^3\times E_y$, the proje
 
 The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projection separate. The [BGST theorem](https://arxiv.org/abs/2112.06995) on o-minimal definability stands. The local obstruction uses earlier functional transcendence theorems. The marked closure result uses standard Nash and fixed-part arguments. No general conclusion on sharp complexity (F21) follows.
 
+### F01 and F02 · First isolated fluxes on a smooth threefold family
+
+[Integral lattice and equations](f09/threefold.md) · [Minimum and orbit count](f09/minimum.md) · [Exact certificate](f09/minimum.py)
+
+For the resolved even-sign quotient of three elliptic curves with independent axiodilaton, the first isolated imaginary self-dual fluxes have $Q=2\int F\wedge H=6$. At this square all four elliptic moduli have $j=0$. Under separate full modular groups there are four Hodge and four other orbits. The calculation uses free integral three-forms and keeps the variables ordered.
+
 ### F02 · Leading constants for marked self-dual flux counts
 
 [Symmetric fourth power](f02/README.md) · [Diagonal primitive cohomology](f02/geometric.md) · [Three copies and one](f02/pairs.md) · [Two copies each](f02/balanced.md) · [Lattice and tail checks](f02/pairs.py)

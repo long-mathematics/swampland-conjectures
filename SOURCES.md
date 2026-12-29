@@ -188,3 +188,6 @@
 - [1111.4914v1](https://arxiv.org/abs/1111.4914v1) · P. Scholze, Perfectoid spaces
 - [1708.04284v1](https://arxiv.org/abs/1708.04284v1) · A. Vezzani, The Berkovich realization for rigid analytic motives
 - [1803.08068v2](https://arxiv.org/abs/1803.08068v2) · E. C. Sertöz, Computing Periods of Hypersurfaces
+- [math/0509424v3](https://arxiv.org/abs/math/0509424v3) · Construction and examples of higher-dimensional modular Calabi-Yau manifolds
+- [hep-th/0105097v2](https://arxiv.org/abs/hep-th/0105097v2) · Hierarchies from Fluxes in String Compactifications
+- [1905.08823v1](https://arxiv.org/abs/1905.08823v1) · Type IIB flux vacua and tadpole cancellation

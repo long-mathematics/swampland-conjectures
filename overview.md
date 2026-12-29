@@ -361,6 +361,10 @@ Every rigid double octic in the eight-plane classification also has real graviph
 
 These positive cases and their [original deposit record](research/hexagon-dec25.md) are independent of the G21 III construction. The priority search did not identify an earlier proof of nonreality for the integral periods of a rigid threefold. It cannot establish priority.
 
+### First isolated fluxes on a smooth threefold family
+
+**F01 and F02 · Research theorem, pending review.** On the [resolved even-sign quotient of three elliptic curves](research/f09/threefold.md) with independent axiodilaton the [least isolating square](research/f09/minimum.md) for the imaginary self-dual three-form equation is $Q=2\int F\wedge H=6$. All four periods then have $j=0$. There are 240 integral labels per such fiber, 72 of Hodge type. The separate modular groups give eight orbits, four of Hodge type. On the ordered Legendre base there are 3840 marked pairs. These counts use the free integral lattice with no additional orientifold or source constraints. [Exact enumeration](research/f09/minimum.py)
+
 ### Counts on products of Legendre curves
 
 **F02 · Partial, pending independent review.** In primitive fourth cohomology the number of isolated self-dual pairs and the total number of components at positive square at most $L$ both grow as $K L^{11}+O(L^{21/2})$. This holds for [four identical curves](research/f02/geometric.md), [three copies and one independent curve](research/f02/pairs.md) and [two copies of each independent curve](research/f02/balanced.md). The constants differ. [Exact lattice and tail checks](research/f02/pairs.py) cover both two-parameter cases. For the [rank-five symmetric variation](research/f02/README.md) the exponent is $5/2$. These are marked counts, including classes outside the middle Hodge type. The projected and general problems remain open.
