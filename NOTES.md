@@ -76,6 +76,8 @@ Equivalently, a thick subset of ambient diameter O(√g) can occupy at most exp(
 
 **F01–F02 (background also used for F03).** [Bakker, Grimm, Schnell and Tsimerman, Theorem 1.1](https://arxiv.org/pdf/2112.06995v3#page=3) consider a polarized integral variation of even weight on a nonsingular complex algebraic variety. For fixed positive integer q, integral classes fixed by the Weil operator with self-pairing q form a closed definable real-analytic locus proper with finite fibers over the base. Definability gives finitely many components and thus finitely many isolated pairs. A fixed finite norm budget permits a finite union. No effective uniform count follows just by taking this union.
 
+**F02, 29 December.** For the Legendre curve we obtain asymptotics for both connected components and isolated self-dual pairs of positive square at most L. The [symmetric fourth power](research/f02/README.md) grows as L^(5/2), and the [whole primitive fourth cohomology of the fourth fiber power](research/f02/geometric.md) as L^11. These are research drafts awaiting independent review.
+
 For a constant rank-three variation of type (2,2) with identity polarization on an affine line, q = 1 gives six copies of the base. Every fiber has six elements, while the total locus has infinitely many points and zero isolated points. This example tests the quantifiers in F01. Its level does not qualify for F20. For a physical application check flux quantization shifts, the sign of the pairing and any additional potential terms.
 
 ## Self-dual semialgebraicity
