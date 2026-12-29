@@ -166,3 +166,5 @@
 - [2407.09866v1](https://arxiv.org/abs/2407.09866v1) · A Property of Geodesics in Special Kähler Geometry
 - [2610.00470v1](https://arxiv.org/abs/2610.00470v1) · No Shortcuts to Infinity: Weil-Petersson Distance in Calabi-Yau Complex Structure Moduli Space
 - [2605.26212v1](https://arxiv.org/abs/2605.26212v1) · EFTs with Symmetric Moduli Spaces: the Landscape and the Swampland
+- [hx:2612.04513v1](https://hexagonmath.org/2612.04513v1) · S. Barez, Mixed Mumford–Tate comparison at every prime from affine monodromy over ℚ
+- [hx:2612.01812v3](https://hexagonmath.org/2612.01812v3) · D. Goel, Deligne’s Absolute Hodge Conjecture Holds for All Smooth Projective Complex Varieties
