@@ -2,7 +2,8 @@
 import json
 from collections import Counter
 from pathlib import Path
-from links import polygons, canon, rotate, show
+from links import canon, rotate, show
+from lower import all_polygons as polygons
 from rank3 import transitions, components, protected
 
 
