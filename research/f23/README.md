@@ -40,6 +40,12 @@ rational invariant line. For rational $a=(6s)^6$ with $|a|\le10^{36}$
 it leaves just Fermat and three smooth candidates. The same
 exclusion for algebraic classes is independent of that transport.
 
+**Geometric obstruction.** On every smooth nonzero complex
+sextic in the family, [vertical surfaces](triples.md) for
+any of ten maps to a plane have zero invariant primitive
+projection. A pair of elliptic curves over a two-variable
+function field describes the remaining affine Chow group.
+
 **Physical charge bound.** The [period and character argument](charge.md)
 removes the size cutoff for shifted Hodge flux when $a$ is rational.
 The [global invariant bound](global.md) gives the two purely invariant
