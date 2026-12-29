@@ -54,6 +54,8 @@ For the resolved even-sign quotient of three elliptic curves with independent ax
 
 **Global asymptotic.** In this threefold family the [marked count](f02/threefold.md) of isolated pairs and the total count of components both have leading term $2\pi^8 L^8/8!$ on the Legendre base. The [continuous volume](f02/measure.md) gives three quarters and the [integral cusp sum](f02/boundary.md) gives one quarter. [Exact symbolic checks](f02/flux_volume.py) · Independent review pending.
 
+The [projected count](f02/projection.md) gives leading constant $\pi^8/(8!\,\zeta(16))$ for distinct points of isolated fluxes, topological isolates of the whole projection and all projected components. A uniform estimate for points supporting independent integral labels is the key step. [Algebra and sieve checks](f02/projection.py)
+
 ### F02 · Leading constants for marked self-dual flux counts
 
 [Symmetric fourth power](f02/README.md) · [Diagonal primitive cohomology](f02/geometric.md) · [Three copies and one](f02/pairs.md) · [Two copies each](f02/balanced.md) · [Lattice and tail checks](f02/pairs.py)
