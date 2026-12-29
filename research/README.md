@@ -148,7 +148,7 @@ $$
 c=d=-ia/\sqrt{1-2a}
 $$
 
-with the square root equal to one at zero. This excludes isolation even allowing higher orders. [Moving triples of planes](f07/cubics.md) and a [three-conic identity](f07/conics.md) transport the class on an eight-dimensional family. A [nonzero quintic in the reduced potential](f07/README.md) gives the upper bound ten. Other fluxes and the general physical tadpole question remain open. The audit checks signs, normalization, characteristic-zero rank, all ambient rows, convergence and reducedness. The separate 285-dimensional invariant-class example follows from prior complete-intersection theory.
+with the square root equal to one at zero. This excludes isolation even allowing higher orders. [Moving triples](f07/cubics.md), a [weighted identity](f07/toric.md) and [two additional parameters](f07/ten.md) attain dimension ten in the ambient space. A [nonzero quintic in the reduced potential](f07/README.md) gives the matching upper bound and implies nonreducedness in combination with the construction. This extension awaits independent review. Other fluxes and the general physical tadpole question remain open. The audit checks signs, normalization, characteristic-zero rank, all ambient rows, convergence and reducedness. The separate 285-dimensional invariant-class example follows from prior complete-intersection theory.
 
 ## Further results and corrections
 

@@ -5,8 +5,8 @@ the local dimension in the marked sextic deformation space is **at least
 eight**. In fact all summands in the decomposition of
 [the moving triples note, §1](cubics.md) stay Hodge on an
 eight-parameter family. This includes the two classes $J_1,J_3$
-separately. The [upper bound ten](README.md) leaves two dimensions
-undecided.
+separately. The [upper bound ten](README.md) is attained
+in the [extension by two parameters](ten.md).
 
 The method is to complete a square in three cubic forms. The remaining
 ternary sextic admits two useful presentations. The first keeps the
