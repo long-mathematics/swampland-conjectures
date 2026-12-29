@@ -569,3 +569,8 @@ coordinate and reverses $2Y+X+1/z$. Conversely these conditions
 produce an affine degree-two point. They do not show that its
 class in (1) is nonzero or that a closure has nonzero primitive
 cohomology. Both tests remain necessary.
+
+The [monomial calculation](monomial.md) excludes all integer
+powers of the product variable for the two distinguished
+normalized coordinates, and kills even the surface classes
+obtained after finite root substitutions.
