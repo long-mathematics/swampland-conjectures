@@ -2,6 +2,8 @@
 
 Research note, 19 December 2026. AI-generated; internal mathematical audit only, no independent human review. **F21 remains open.** This note proves restricted results; it is not a claim of resolution of Grimm–Monnee Conjecture 2.
 
+**29 December follow-up.** The [elliptic tensor argument](research/f21/README.md) now treats the algebraic marked bundle in the one-elliptic-variable case and the projected locus for independent products, including non-Hodge components. It uses a separate [compact-limit argument](research/f21/limits.md).
+
 ## 1. Setup and existing input
 
 Fix a polarized integral variation of Hodge structure of weight 2p on a smooth quasi-projective complex base X of dimension m, with algebraic flat bundle E, rank N and polarization Q of rational Witt index r. Write S_L for the pairs (z,v) with v integral, C_z v=v and Q(v,v)≤L. Write H_L for the sublocus with v of type (p,p). The zero class can either be retained or removed (it is the zero section).

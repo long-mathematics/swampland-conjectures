@@ -177,3 +177,9 @@
 - [hx:2612.04662v1](https://hexagonmath.org/2612.04662v1) · C. D. Long, Integral Charge Descent for Rank-Two Attractors
 - [1005.1733v1](https://arxiv.org/abs/1005.1733v1) · E. Looijenga, Fermat varieties and the periods of some hypersurfaces
 - [2512.04491v1](https://arxiv.org/abs/2512.04491v1) · D. Urbanik, On the Complexity of Atypical Special Points
+- [hx:2612.02826v1](https://hexagonmath.org/2612.02826v1) · C. D. Long, The Generalized Tadpole Conjecture of Grimm and Monnee: Sharp Bounds and Counterexamples
+- [1810.04801v2](https://arxiv.org/abs/1810.04801v2) · B. Bakker, B. Klingler and J. Tsimerman, Tame topology of arithmetic quotients and algebraicity of Hodge loci
+- [2105.11047v1](https://arxiv.org/abs/2105.11047v1) · M. Tamiozzo, Special curves in modular surfaces
+- [1810.07682v3](https://arxiv.org/abs/1810.07682v3) · F. Brown and C. Dupont, Single-valued integration and double copy
+- [2004.06411v2](https://arxiv.org/abs/2004.06411v2) · G. Binyamini and N. Vorobjov, Effective cylindrical cell decompositions for restricted sub-Pfaffian sets
+- [2209.10972v2](https://arxiv.org/abs/2209.10972v2) · G. Binyamini, D. Novikov and B. Zak, Sharply o-minimal structures and sharp cellular decomposition

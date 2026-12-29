@@ -46,6 +46,12 @@ In the full primitive integral fourth cohomology of $E_x^3\times E_y$, the proje
 
 The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projection separate. The [BGST theorem](https://arxiv.org/abs/2112.06995) on o-minimal definability stands. The local obstruction uses earlier functional transcendence theorems. The marked closure result uses standard Nash and fixed-part arguments. No general conclusion on sharp complexity (F21) follows.
 
+### F21 · Sharp complexity on elliptic products
+
+[Main result](f21/README.md) · [Period arcs](f21/arcs.md) · [Compact limits](f21/limits.md) · [Remaining comparison](f21/comparison.md)
+
+The marked result for one elliptic variable and the projected result for independent products include non-Hodge self-dual fluxes. The remaining marked product question requires a real analytic comparison matrix. [Lean](f21/Projection.lean) checks the projection identity and recursion given a dimension drop.
+
 ### F24 · The Dwork half-shift and exceptional parameters
 
 [Parameter bound](f24/README.md) · [Integral splitting](f24/lattice.md) · [Global marked counts](f24/counts.md) · [Exact checks](f24/check.py)
