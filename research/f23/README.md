@@ -45,6 +45,8 @@ sextic in the family, [vertical surfaces](triples.md) for
 any of ten maps to a plane have zero invariant primitive
 projection. A pair of elliptic curves over a two-variable
 function field describes the remaining affine Chow group.
+[Ninety K3 fibrations](blocksums.md) give additional necessary
+dominance and Jacobian conditions on every contributing surface.
 
 **Physical charge bound.** The [period and character argument](charge.md)
 removes the size cutoff for shifted Hodge flux when $a$ is rational.
