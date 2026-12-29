@@ -31,8 +31,13 @@ constexpr Type type[N] = {
 constexpr int NEG = -100000000;
 constexpr int K = 167; // up to 166 endpoint states, numbered from 1
 
-// A finite entry is indexed by (contains E, number of new vertices mod P).
-// Every score is den * reward - rate * number of new vertices.
+// Optional vertex ranks change both the score and its congruence index.
+// Default: mark E, count new vertices mod P, ignore all ranks.
+struct Grading {
+    array<int,N> ranks{};
+    int rank_weight=0;
+    bool omit_E=false, mark_charged=false;
+};
 template<int P> struct Scores {
     int val[2*P];
     bool any;
@@ -76,6 +81,7 @@ template<int P, bool Extended=false> struct Search {
     using V = Scores<P>;
     using Row = array<V,K>;
     int rate, den, count = 0;
+    Grading grading;
     int index[N][13][4]{};
     Endpoint state[K]{};
     vector<pair<int,int>> partitions[K];
@@ -86,16 +92,17 @@ template<int P, bool Extended=false> struct Search {
     // t = -1 means a U. The original vertex contributes no new vertex.
     V add_vertex(const V& x, int t, bool original=false) const {
         V out;
-        // The two low-rate calls concern graphs omitting E throughout.
-        if (2*rate < 53*den && t==E) return out;
+        if ((grading.omit_E || 2*rate < 53*den) && t==E) return out;
+        int r = t<0 ? 0 : grading.ranks[t];
+        bool marked = grading.mark_charged ? r>0 : t==E;
         int shift = original ? 0 : 1;
-        int gain = (t < 0 ? 0 : den * type[t].reward) - shift*rate;
+        int gain = (t < 0 ? 0 : den * type[t].reward) + grading.rank_weight*r - shift*rate;
         for (int i = 0; i < 2*P; ++i) if (x.val[i] != NEG)
-            out.offer((i+shift)%P + (i>=P || t==E ? P : 0), x.val[i]+gain);
+            out.offer((i+(grading.rank_weight ? r : shift))%P + (i>=P || marked ? P : 0), x.val[i]+gain);
         return out;
     }
 
-    Search(int r, int d): rate(r), den(d) {
+    Search(int r, int d, Grading g={}): rate(r), den(d), grading(g) {
         empty.offer(0,0);
         tip = add_vertex(empty,-1);
         for (int t = 0; t < NT; ++t) {

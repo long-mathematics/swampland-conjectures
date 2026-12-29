@@ -85,4 +85,6 @@ assert Counter(b)==Counter({12:15,5:16,3:32,2:64,1:66})
 assert len(a)==32 and 2*80<=200
 Y = 17*248 + 16*52 + 32*9
 assert 273-29*T+Y==12
-print("Integral T=193 example, separation 24, anomaly slack 12.")
+rank=8*(b.count(12)+2)+4*b.count(5)+2*b.count(3)+len(a)
+assert rank==296 and rank+T==489
+print("Integral T=193 example, rank 296, separation 24, anomaly slack 12.")
