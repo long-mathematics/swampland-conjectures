@@ -3,7 +3,9 @@
 29 December 2026. Research draft, independent audit pending.
 [Exact incidence checks](verify.py) · [Picard model and duality frames](model.md)
 
-**All ranks.** The [section criterion](section-theorem.md) gives an
+**All ranks.** The [complete fixed fan classification](classification.md)
+counts 826 marked geometries from three through ten dimensions.
+[Run the full verification](verify_all.py). The [section criterion](section-theorem.md) gives an
 equivalence between the three pair tests and realization as a good
 torus section. [Polygon enumeration and change of frame](polygons.md)
 gives two ways to verify the finite input. The maximal theorem below
