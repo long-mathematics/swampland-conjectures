@@ -46,6 +46,12 @@ In the full primitive integral fourth cohomology of $E_x^3\times E_y$, the proje
 
 The [earlier marked paper](../papers/self-dual-semialgebraicity.pdf) left projection separate. The [BGST theorem](https://arxiv.org/abs/2112.06995) on o-minimal definability stands. The local obstruction uses earlier functional transcendence theorems. The marked closure result uses standard Nash and fixed-part arguments. No general conclusion on sharp complexity (F21) follows.
 
+### F24 · The Dwork half-shift and exceptional parameters
+
+[Parameter bound](f24/README.md) · [Integral splitting](f24/lattice.md) · [Global marked counts](f24/counts.md) · [Exact checks](f24/check.py)
+
+Every shifted primitive flux has nonzero invariant projection. This gives a subpolynomial bound on the number of parameters for all mixtures of Hodge fluxes. The number of shifted pairs on each large allowed shell has exponent 1749/2. Finiteness of the exceptional parameters over all charges still uses an external input.
+
 ### F17 and F18 · Finiteness and charge descent
 
 [Orbit dimension test](f17/README.md) · [Origin of F18](f18/provenance.md) · [Integral transport](f18/README.md)

@@ -3,6 +3,8 @@
 
 Source: Dongzhe Zheng, [On the Kimura–O’Sullivan, Hodge and Voisin conjectures for Dwork hypersurfaces](https://hexagonmath.org/2612.04681v1), specifically §§2, 5–6, 11, 17, 23–25. The following deductions distinguish established elementary/standard arguments from inputs claimed by the preprint.
 
+**29 December follow-up.** The [shift obstruction](research/f24/README.md) now gives a global parameter bound for mixed shifted Hodge fluxes. The [exact integral splitting](research/f24/lattice.md) computes the Smith form left open in §3, and the [global counts](research/f24/counts.md) improve the compact estimate of §4. See also the conditional [F17](research/f17/README.md) and [F18](research/f18/README.md) arguments for the questions in §2.
+
 ## 1. A reduction at EVERY smooth sextic fibre (conditional on the surface comparisons)
 
 Let X_s be the smooth sextic Dwork pencil, G the diagonal product-one sixth-root group modulo scalars, and H = H^4_prim(X_s,Q). The rational averaging idempotent e=|G|^{-1} sum g acts by algebraic correspondences; W=(1-e)H and V=eH. These are relative rational Hodge sub-local systems. The primitive projector is algebraic: on degree four subtract the component along h² using (h²,h²)=6. Other degrees can be removed by the ambient projectors (weak Lefschetz).
