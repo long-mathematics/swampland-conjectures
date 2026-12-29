@@ -17,6 +17,12 @@
 * [Quotient theorem](quotient.md) and [endpoint comparisons](comparison.md) extend the estimates to the movable interior with flop walls modulo numerical pseudo-automorphisms. They assume finitely many rational effective nef charts up to the group. [The tetraquadric](wehler.md) has this property independently of recent preprints.
 * Independent audit is pending. The earlier manuscript contains the fixed-cone expansion. The new notes, including the derivative argument, stand separately. Neither the identification of an entire physical tower through the walls nor fundamental-string status is concluded.
 
+### Stable sheaves at the genus-one levels
+
+* The [full fiber calculation](fibers.md) gives the sheaf scheme and the genus-zero and genus-one indices at every positive multiplicity in a flat genus-one fibration over a smooth surface, including reducible fibers.
+* The [nonflat argument](nonflat.md) gives nonzero vanishing-cycle cohomology at every even multiple for a [specified orientation](orientation.md), with a sufficient condition for odd multiples too. [Examples and limitations](fiber-tests.md) include the Enriques quotient and a bicubic with a surface fiber.
+* These are separate research drafts with independent review pending. The spectral identification and continuation through flops still require physical input.
+
 ## Local reproduction
 
 From the repository root, with Python 3, SymPy, mpmath, and a standard LaTeX installation, run
@@ -26,6 +32,7 @@ python3 research/d08/verify_d08.py
 python3 research/d08/check_d08_audit.py
 python3 research/d08/verify_rays.py
 python3 research/d08/verify_rates.py
+python3 research/d08/verify_fibers.py
 (cd papers && latexmk -pdf -halt-on-error brane-distance.tex)
 ```
 
@@ -35,6 +42,7 @@ python3 research/d08/verify_rates.py
 | [check_d08_audit.py](check_d08_audit.py) | Independent checks of normalization, monomials, bicubic and comparison constants | [audit_output.txt](audit_output.txt) |
 | [verify_rays.py](verify_rays.py) | Exact separation and cometric checks, high-precision comparison paths in §4 | [rays_output.txt](rays_output.txt) |
 | [verify_rates.py](verify_rates.py) | Wall cubics, comparison chord, gradient estimates and critical geodesic | [rates_output.txt](rates_output.txt) |
+| [verify_fibers.py](verify_fibers.py) | Chern numbers, sign and torsion identities, triple-point counts | [fibers_output.txt](fibers_output.txt) |
 
 These scripts check finite statements and examples. The limits and all-ray quantifiers depend on the proofs in the manuscript and notes. No hosted workflow is needed.
 

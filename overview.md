@@ -192,6 +192,8 @@ Theorem 9 applies to geodesics that minimize between every two sufficiently late
 
 [Further research notes](research/d08/rates.md) give the eventual pointwise bound $-(\log(qt))'\ge1/\sqrt3$ for a fixed numerical charge. At the critical rate the ray agrees exactly with a gradient integral curve on a tail. The [quotient theorem](research/d08/quotient.md) extends the result to the movable interior with flop walls under a finite effective nef covering up to symmetry. [Comparisons across models](research/d08/comparison.md) and [exact tetraquadric checks](research/d08/wehler.md) accompany the proof. Independent review and the physical tower interpretation are open.
 
+For a genus-one fibration, a [sheaf calculation](research/d08/fibers.md) gives $n_{1,mF}=e(B)>0$ at every full fiber multiple when the map is flat over a smooth surface $B$. Even with surface fibers, [nonvanishing in three degrees](research/d08/nonflat.md) holds at every even multiple for a [specified choice of sign](research/d08/orientation.md). [Examples and limits](research/d08/fiber-tests.md) include a case with vanishing genus-zero index. These counting statements require independent review and a physical interpretation.
+
 Semiampleness supplies fibrations. A genus-one fibre need not be a D05 tower class, as the bicubic demonstrates. The spectrum of particles and fundamental strings remains a separate input. The six-dimensional statements concern curve pairings. See [issue #63](https://github.com/long-mathematics/swampland-conjectures/issues/63).
 
 ### Directions of infinite distance
