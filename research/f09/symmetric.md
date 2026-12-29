@@ -32,6 +32,10 @@ $$
 |---|---:|---:|---:|---:|
 | $C(x)$ | $3/4$ | $3/8$ | $1/4$ | $1/8$ |
 
+The [orbit count](../f02/torus.md) and [asymptotics](../f02/torus-asymptotic.md)
+use the same parametrization, with particular care at the
+two elliptic periods.
+
 ## 1. The primitive quadratic
 
 We use the classical common-factor parametrization, as in

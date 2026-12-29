@@ -2,6 +2,11 @@
 
 29 December 2026. Research draft, pending independent review. [Symbolic checks](verify.py).
 
+For the symmetric three-torus problem with vanishing
+superpotential, see the [exact orbit count and discrepancy
+in published totals](torus.md) and the [two-term asymptotic
+and simultaneous cuts](torus-asymptotic.md).
+
 For three independent elliptic curves and an axiodilaton see the
 [smooth threefold asymptotic](threefold.md), including the integral
 contribution at the cusps. The present note treats a rank-five lattice.

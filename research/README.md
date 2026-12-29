@@ -64,6 +64,12 @@ For the resolved even-sign quotient of three elliptic curves with independent ax
 
 The [projected count](f02/projection.md) gives leading constant $\pi^8/(8!\,\zeta(16))$ for distinct points of isolated fluxes, topological isolates of the whole projection and all projected components. A uniform estimate for points supporting independent integral labels is the key step. [Algebra and sieve checks](f02/projection.py)
 
+### F02 · Symmetric three-torus counts with vanishing superpotential
+
+[Finite quotient and comparison](f02/torus.md) · [Asymptotics and cuts](f02/torus-asymptotic.md) · [Counts](f02/torus_counts.py) · [Direct audit](f02/torus_direct.py) · [Leading constants](f02/torus_bounds.py)
+
+At charge cutoff $Q^0/192=10$, 108 row lattices give 53 orbits and 42 distinct period pairs. The full orbit result conflicts with [Table 1 of Ishiguro, Kobayashi and Otsuka](https://arxiv.org/pdf/2011.09154v1#page=14) and reproduces the probabilities of Table 2. The secondary term is common to the two label counts. Independent review is pending.
+
 ### F02 · Leading constants for marked self-dual flux counts
 
 [Symmetric fourth power](f02/README.md) · [Diagonal primitive cohomology](f02/geometric.md) · [Three copies and one](f02/pairs.md) · [Two copies each](f02/balanced.md) · [Lattice and tail checks](f02/pairs.py)

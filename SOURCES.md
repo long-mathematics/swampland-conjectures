@@ -195,3 +195,4 @@
 - [2207.03309v2](https://arxiv.org/abs/2207.03309v2) · On average sizes of Selmer groups and ranks in families of elliptic curves having marked points
 - [2404.18995v3](https://arxiv.org/abs/2404.18995v3) · Flux vacua in type IIB compactifications on orbifolds: their finiteness and minimal string coupling
 - [hep-th/0411061v2](https://arxiv.org/abs/hep-th/0411061v2) · Enumerating Flux Vacua with Enhanced Symmetries
+- [2011.09154v1](https://arxiv.org/abs/2011.09154v1) · Landscape of Modular Symmetric Flavor Models
