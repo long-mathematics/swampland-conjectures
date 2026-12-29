@@ -1,6 +1,8 @@
 # Integral charge descent from comparison in degree three
 
-**Conditional result for F18.** Let $X$ be a smooth connected projective
+[The source of the question and Moore’s discriminant](provenance.md)
+
+**Full conditional answer for F18 in the rank-two threefold setting.** Let $X$ be a smooth connected projective
 complex threefold with $h^{3,0}=1$. Write $H=H^3(X,\mathbb Z)/\mathrm{tors}$,
 with its unimodular alternating cup form $Q$. Suppose the sum of the
 extreme Hodge lines is the complexification of a rational plane $P$.

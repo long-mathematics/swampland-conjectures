@@ -171,3 +171,7 @@
 - [hx:2612.01933v2](https://hexagonmath.org/2612.01933v2) · C. D. Long, Arithmeticity and transcendence of Calabi–Yau threefold attractors
 - [hx:2612.01663v1](https://hexagonmath.org/2612.01663v1) · C. D. Long and A.-A. Le Blanc, A relative Grothendieck–André period theorem for arbitrary mixed Nori motives
 - [hx:2612.11170v1](https://hexagonmath.org/2612.11170v1) · C. D. Long, Arithmeticity of Calabi–Yau attractors and Moore’s weak conjecture
+- [hx:2612.05291v3](https://hexagonmath.org/2612.05291v3) · D. Goel, The Strong Zilber-Pink Conjecture Proven for Geometric Variations of Hodge Structure
+- [2303.16179v2](https://arxiv.org/abs/2303.16179v2) · N. Khelifa and D. Urbanik, Existence and density of typical Hodge loci
+- [hx:2612.01942v1](https://hexagonmath.org/2612.01942v1) · C. D. Long, Galois conjugation and charge discriminants of Calabi–Yau attractors
+- [hx:2612.04662v1](https://hexagonmath.org/2612.04662v1) · C. D. Long, Integral Charge Descent for Rank-Two Attractors
