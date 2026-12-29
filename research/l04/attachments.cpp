@@ -180,6 +180,30 @@ void mixed() {
     cout << "192 profiles. 74 mixed prefixes pass, minimum gap " << margin << "/10.\n";
 }
 
+// For junctions.md the large rank Sp/SO charges use their full
+// physical current before erasure. These are numerical site tests only.
+void junctions() {
+    for (auto [rate,den]:vector<pair<int,int>>{{53,2},{55,2}}) {
+        auto model=make_unique<Attachments<1>>(rate,den);
+        auto check=[&](Profile p,int bound){
+            auto v=model->total(p);
+            assert(v.maximum(false)<=bound && v.maximum(true)<=bound);
+        };
+        if (rate==53) {
+            check({},178);
+            check({80},0);
+            assert(1+(2*(244+112)+178)/5==179);
+        } else {
+            check({},0);
+            check({40},-38);
+            for (int extra:{20,40,52,60}) check({extra,40},-55);
+            assert(1+(2*(244+28)-3*38)/3==144);
+            assert(1+(2*(244+106)-3*55)/3==179);
+        }
+    }
+    cout << "Trivalent Sp junctions: T <= 179.\n";
+}
+
 void exceptional() {
     auto model=make_unique<Attachments<12>>(53,2);
     auto one=model->total({80}), two=model->total({80,80});
@@ -199,5 +223,6 @@ void exceptional() {
 
 int main() {
     mixed();
+    junctions();
     exceptional();
 }

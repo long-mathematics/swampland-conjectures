@@ -2,6 +2,8 @@
 
 **L03/L04 theorem, pending independent review.** The sharp maximum is still **$T=193$** when the [section model](sections.md) is enlarged as follows. External entries may use sites of **any multiplicity**, including sites created by subdividing edges. A cluster can cross between the vertical and horizontal sectors. The rules below include the ordinary minimal clusters and the three extra frozen clusters of [Hamada–Jeon–Kim, (3.11)–(3.12)](https://arxiv.org/abs/2607.05496v1), with the specified gluing and anomaly assumptions. We prove a conditional implication. We do not prove that all quantum gravity spectra reduce to these inputs.
 
+The [junction extension](junctions.md) covers additional orthogonal and symplectic factors with half-hypermultiplets, including charged three-way junctions.
+
 ## Numerical test
 
 Keep the primitive positive null decompositions, adjunction and pairings of [the tree lemma](probe.md#the-tree-follows-from-the-charge-test), the gravitational inequality $29T\le273+Y_v+Y_h$ and the [two tables of weights](sections.md#model-and-statement). Use current in tenths. Besides those vertical types allow the following. Where the table specifies partners, those are **all** the neighbors other than $U$.
