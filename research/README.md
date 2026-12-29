@@ -54,6 +54,10 @@ For the 16-integer problem in [Antoniadis, Guillen and Lacombe, §4](https://arx
 
 With [vanishing superpotential](f09/zero.md) the maximum inverse coupling is $N/(2\sqrt3)$ at multiples of three and $\sqrt{(N^2-4)/12}$ otherwise for $N\ge3$. We also prove the [numerical symmetric bounds](f09/symmetric.md) in [Betzler and Plauschinn, (4.13)–(4.14)](https://arxiv.org/pdf/1905.08823v1#page=37), including the refined residue dependence, and give [sharp thresholds for simultaneous large heights](f09/threshold.md). [Checks](f09/zero.py) · Independent review pending.
 
+### Rates of numerical charges on minimizing rays
+
+**D07 and D08 · Geometric draft.** [Further research notes](d08/rates.md) give the eventual pointwise bound $-(\log(qt))'\ge1/\sqrt3$ for a fixed numerical charge. At the critical rate the ray agrees exactly with a gradient integral curve on a tail. The [quotient theorem](d08/quotient.md) extends the result to the movable interior with flop walls under a finite effective nef covering up to symmetry. [Comparisons across models](d08/comparison.md) and [exact tetraquadric checks](d08/wehler.md) accompany the proof. Independent review and the physical tower interpretation are open.
+
 ### Quantization on ordered cubic sectors
 
 **D14 · Partial, independent review pending.** [Hessian ranks](d14/ranks.md) give the [Laplacian coefficients](d14/flags.md) for the indicated classical tower functions in all four ordered cubic patterns, including three different factors. [Exact checks](d14/flags.py) cover 223 orderings. On a [blown-up bicubic](d14/probes.md), changing the divisor can give fractional coefficients despite matching leading behavior. The proposed path fails the geodesic test. [Constituent projections](d14/lattice.md) give a separate sufficient condition under stronger sector hypotheses.

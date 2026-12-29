@@ -1,0 +1,4 @@
+Four wall cubics and tangent derivatives, two reflections fixing L and q.
+Two chamber polynomials agree through order two, normalized chord speed O(T^-1).
+Cometric errors on 24 normalized families satisfy the degree bound.
+Critical gradient ray has unit speed and exact rate, Euler equation verified.

@@ -11,6 +11,12 @@
 - Proposition 8 gives geometric realizations assuming semiampleness. On the general bicubic no fixed D05 tower class shrinks at the genus-one end. A stable sheaf with a multiple fibre cycle does not establish a single-particle spectrum.
 - Theorem 9 fixes a single numerical product on each eventually minimizing ray staying on a tail in one finitely generated rational nef cone in one marked Kähler chamber. The logarithmic decrease is $\beta s+a_0+O(e^{-cs})$ with $\beta\ge1/\sqrt3$. If $\beta<1$, a fixed square-zero divisor gives $\alpha s+b_0+O(e^{-cs})$ with $\alpha\ge1$. The estimates need no semiampleness. They do not give inequalities for derivatives of the remainders.
 
+### Further results in the research notes
+
+* [Derivative estimates and rigidity](rates.md) prove eventual pointwise alignment for a single numerical mass. At the critical decay rate the geodesic agrees exactly with a gradient integral curve on a tail.
+* [Quotient theorem](quotient.md) and [endpoint comparisons](comparison.md) extend the estimates to the movable interior with flop walls modulo numerical pseudo-automorphisms. They assume finitely many rational effective nef charts up to the group. [The tetraquadric](wehler.md) has this property independently of recent preprints.
+* Independent audit is pending. The earlier manuscript contains the fixed-cone expansion. The new notes, including the derivative argument, stand separately. Neither the identification of an entire physical tower through the walls nor fundamental-string status is concluded.
+
 ## Local reproduction
 
 From the repository root, with Python 3, SymPy, mpmath, and a standard LaTeX installation, run
@@ -19,6 +25,7 @@ From the repository root, with Python 3, SymPy, mpmath, and a standard LaTeX ins
 python3 research/d08/verify_d08.py
 python3 research/d08/check_d08_audit.py
 python3 research/d08/verify_rays.py
+python3 research/d08/verify_rates.py
 (cd papers && latexmk -pdf -halt-on-error brane-distance.tex)
 ```
 
@@ -27,7 +34,8 @@ python3 research/d08/verify_rays.py
 | [verify_d08.py](verify_d08.py) | Original symbolic identities and sampled geometries | [output.txt](output.txt) |
 | [check_d08_audit.py](check_d08_audit.py) | Independent checks of normalization, monomials, bicubic and comparison constants | [audit_output.txt](audit_output.txt) |
 | [verify_rays.py](verify_rays.py) | Exact separation and cometric checks, high-precision comparison paths in §4 | [rays_output.txt](rays_output.txt) |
+| [verify_rates.py](verify_rates.py) | Wall cubics, comparison chord, gradient estimates and critical geodesic | [rates_output.txt](rates_output.txt) |
 
-These scripts check finite statements and examples. The limits and all-ray quantifiers are proved in the manuscript. No hosted workflow is needed.
+These scripts check finite statements and examples. The limits and all-ray quantifiers depend on the proofs in the manuscript and notes. No hosted workflow is needed.
 
-Claude (Anthropic) produced the original draft and first script. ChatGPT (OpenAI) produced the revisions, two audit passes and additional scripts. No human verification is claimed. The separate W13 priority update in the original commit is unchanged.
+Claude (Anthropic) produced the original draft and first script. ChatGPT (OpenAI) produced the revisions, two audit passes, further research notes and additional scripts. No human verification is claimed. The separate W13 priority update in the original commit is unchanged.
