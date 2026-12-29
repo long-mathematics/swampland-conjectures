@@ -8,7 +8,9 @@
 
 ## Scope
 
-Hamada–Loges [arXiv:2507.20949v1](https://arxiv.org/abs/2507.20949v1), §§3–4, derive the non-Abelian tensor bound 3003 in their anomaly relaxation (including restrictions on lattice embeddings justified by lens-space tests). Kim–Vafa–Xu [arXiv:2411.19155v3](https://arxiv.org/abs/2411.19155v3), §§2–4, obtain 193 using extra assumptions about the BPS cone and completeness of SCFT/LST classification. We work with the former algebraic relaxation and the numerical anomaly-inflow constraints on candidate null strings; existence of an admissible lattice charge does not imply existence of a physical BPS string.
+Hamada–Loges [arXiv:2507.20949v1](https://arxiv.org/abs/2507.20949v1), §§3–4, report the non-Abelian tensor bound 3003 in their anomaly relaxation (including restrictions on lattice embeddings justified by lens-space tests). Kim–Vafa–Xu [arXiv:2411.19155v3](https://arxiv.org/abs/2411.19155v3), §§2–4, obtain 193 using extra assumptions about the BPS cone and completeness of SCFT/LST classification. We work with the former algebraic relaxation and the numerical anomaly-inflow constraints on candidate null strings; existence of an admissible lattice charge does not imply existence of a physical BPS string.
+
+**Source audit.** The [multi-charged matter estimate](research/l04/matter.md) needs additional counting for two frozen clusters. The note shows how to account for their missing columns on isolated chains. The explicit examples below do not require a universal upper bound.
 
 ## 1. An explicit extremal block
 
