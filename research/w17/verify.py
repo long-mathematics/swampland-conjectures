@@ -31,7 +31,7 @@ scripts = ("checks/spectrum.py", "checks/characters.py", "checks/boundary.py", "
            "checks/current.py", "checks/transverse.py", "checks/pulse.py",
            "checks/weyl_chain.py", "checks/finite_chain.py", "checks/traction.py",
            "checks/rotating.py", "checks/balance.py", "checks/dilaton_cap.py",
-           "checks/images.py", "checks/polarization.py",
+           "checks/images.py", "checks/dilaton_neck.py", "checks/thermal_probe.py", "checks/polarization.py",
            "check_type_k.py")
 if __name__ == "__main__":
     env = os.environ.copy()
