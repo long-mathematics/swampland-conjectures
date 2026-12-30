@@ -13,6 +13,10 @@ many marked chambers, and separates the geometric rank bounds from
 the asymptotic integration. In particular it does not require one
 leading monomial for the Hessian determinant on an entire ordered sector.
 
+The [coefficient theorem](leading.md) sharpens the estimates below to
+two-term asymptotics and an [exact exponential tail](tail.md).
+See the [worked examples](examples.md) and [checks](coefficients.py).
+
 ## Statement
 
 Take a smooth complex projective threefold with trivial canonical

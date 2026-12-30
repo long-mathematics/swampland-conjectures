@@ -62,6 +62,10 @@ For a genus-one fibration, a [sheaf calculation](d08/fibers.md) gives $n_{1,mF}=
 
 [Surface fibers](d08/surfaces.md) give nonzero oriented sheaf cohomology at every positive multiple of a very ample section on K3 fibers and at every eighth multiple on abelian fibers. The [combined statement](d08/transport.md) gives one integral sequence of charges on either branch of the rate theorem. On the genus-one branch a common plane can be identified through flops after sign choices. [Checks and questions for independent review](d08/surface-tests.md) · [Orientation comparison](d08/surface-signs.md) · [Abelian case](d08/abelian.md). The groups are not identified with a physical spectrum.
 
+### Ball volumes through flop walls
+
+**G03/G04 · 30 December research draft.** [Volume growth from intersection cubics](g04/README.md) · [Surface fibers](g04/surface.md) · [Genus-one fibers](g04/genus-one.md). Under the indicated cone covering, the threefold vector quotient has finite, linear or quadratic ball growth. The [two-term expansion](g04/leading.md) identifies the linear leading coefficient with a sum of hyperbolic volumes and the quadratic coefficient with a multiple of $\pi/6$. In finite volume with unbounded diameter the [tail is asymptotic to a single exponential](g04/tail.md). The [examples](g04/examples.md) include a movable quotient with leading volume $4\pi R$. The full scalar space, particle regulator and independent audit remain separate questions.
+
 ### Quantization on ordered cubic sectors
 
 **D14 · Partial, independent review pending.** [Hessian ranks](d14/ranks.md) give the [Laplacian coefficients](d14/flags.md) for the indicated classical tower functions in all four ordered cubic patterns, including three different factors. [Exact checks](d14/flags.py) cover 223 orderings. On a [blown-up bicubic](d14/probes.md), changing the divisor can give fractional coefficients despite matching leading behavior. The proposed path fails the geodesic test. [Constituent projections](d14/lattice.md) give a separate sufficient condition under stronger sector hypotheses.

@@ -317,7 +317,7 @@ For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/
 
 ### Growth of vector multiplet balls
 
-**G03/G04 · 29 December research draft.** [Volume growth from intersection cubics](research/g04/README.md) · [Surface fibers](research/g04/surface.md) · [Genus-one fibers](research/g04/genus-one.md). With the indicated cone covering, the unit-volume threefold quotient has finite, linear or quadratic ball growth. A fibration test distinguishes the cases. The rank cutoffs and the treatment of component monodromy await independent review. The full scalar space remains a separate question.
+**G03/G04 · 30 December research draft.** [Volume growth from intersection cubics](research/g04/README.md) · [Surface fibers](research/g04/surface.md) · [Genus-one fibers](research/g04/genus-one.md). Under the indicated cone covering, the threefold vector quotient has finite, linear or quadratic ball growth. The [two-term expansion](research/g04/leading.md) identifies the linear leading coefficient with a sum of hyperbolic volumes and the quadratic coefficient with a multiple of $\pi/6$. In finite volume with unbounded diameter the [tail is asymptotic to a single exponential](research/g04/tail.md). The [examples](research/g04/examples.md) include a movable quotient with leading volume $4\pi R$. The full scalar space, particle regulator and independent audit remain separate questions.
 
 ### Duality actions on charge lattices
 
@@ -619,9 +619,9 @@ Read an arrow as a deduction with the stated hypotheses. It makes no assertion t
 
 | Assessment | Entries |
 | --- | ---: |
-| Unsolved | 48 |
+| Unsolved | 47 |
 | Debated | 36 |
-| Partial | 51 |
+| Partial | 52 |
 | Disproved | 7 |
 | Disproved here (draft) | 11 |
 | Disproved here (submitted) | 1 |
@@ -700,7 +700,7 @@ The three scores in each row give **importance / research fit / approachability*
 | <a name="g01"></a>G01 | [No continuous free parameters (OV 0)](https://arxiv.org/abs/hep-th/0605264v1) | **Unsolved** | 9/7/4 | Continuous choices within a quantum-gravity family arise as scalar expectation values. |
 | <a name="g02"></a>G02 | [Infinite diameter (OV 1)](https://arxiv.org/abs/1802.08264v2) | **Unsolved** | 9/9/6 | A positive-dimensional moduli space in the original setting has points arbitrarily far from any base point. |
 | <a name="g03"></a>G03 | [Finite moduli volume](https://arxiv.org/abs/2412.03640v3) | **Partial** | 9/9/6 | The physical scalar space at finite Planck scale should have finite volume, with regulator qualifications in the original proposal. *Finite volume holds in arithmetic locally symmetric examples. [Vector sector criterion](research/g04/README.md) under cone covering hypotheses.* |
-| <a name="g04"></a>G04 | [Compactifiability](https://arxiv.org/abs/2508.18401v1) | **Unsolved** | 9/9/6 | Metric ball volumes should grow no faster than Euclidean volume in the stated dimension, allowing the proposed subpower slack. |
+| <a name="g04"></a>G04 | [Compactifiability](https://arxiv.org/abs/2412.03640v3) | **Partial** | 9/9/6 | Metric ball volumes should grow no faster than Euclidean volume in the stated dimension, allowing the proposed subpower slack. *[Ball expansion](research/g04/leading.md) on the threefold vector sector under a finite cone covering, with an [exact finite-volume tail](research/g04/tail.md). The general case and independent audit remain open.* |
 | <a name="g05"></a>G05 | [Semisimple duality action](https://arxiv.org/abs/2412.03640v3) | **Disproved here (draft)** | 8/10/7 | Delgado et al. propose semisimple charge representations. At T = 9 with nonzero anomaly vector, an internal duality group preserving the Green–Schwarz coupling has semisimple string-charge action only if the image is finite. In the flux-free Schoen example geometric section translations give infinite image at a fixed neutral background. [Proof](papers/semisimple-duality.pdf) · [Audit and checks](research/g05/README.md) |
 | <a name="g06"></a>G06 | [Asymptotic negative curvature (OV 3)](https://arxiv.org/abs/2405.11611v3) | **Disproved** | 8/9/7 | The physical scalar curvature was expected to be negative near infinity in dimension above one. Calabi–Yau examples have positive divergence. |
 | <a name="g07"></a>G07 | [No minimum-length nontrivial loop (OV 4)](https://arxiv.org/abs/hep-th/0605264v1) | **Disproved** | 7/8/6 | No nontrivial loop in moduli space should have minimal length in its homotopy class. Cecotti notes a failure for a Calabi–Yau moduli space and proposes homology classes. Our draft shows failure for type IIB on (T⁴ × E)/Z₄, where the metric is exact and the duality group acts on one modulus through exactly Γ₀(4). For cycles with several components the homology form holds rationally in all 32 cyclic models with sixteen supercharges and λ = 1. [Proof](papers/minimal-loop.pdf) · [Audit and checks](research/g07/README.md) |

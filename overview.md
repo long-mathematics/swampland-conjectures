@@ -317,7 +317,7 @@ For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/
 
 ### Growth of vector multiplet balls
 
-**G03/G04 · 29 December research draft.** [Volume growth from intersection cubics](research/g04/README.md) · [Surface fibers](research/g04/surface.md) · [Genus-one fibers](research/g04/genus-one.md). With the indicated cone covering, the unit-volume threefold quotient has finite, linear or quadratic ball growth. A fibration test distinguishes the cases. The rank cutoffs and the treatment of component monodromy await independent review. The full scalar space remains a separate question.
+**G03/G04 · 30 December research draft.** [Volume growth from intersection cubics](research/g04/README.md) · [Surface fibers](research/g04/surface.md) · [Genus-one fibers](research/g04/genus-one.md). Under the indicated cone covering, the threefold vector quotient has finite, linear or quadratic ball growth. The [two-term expansion](research/g04/leading.md) identifies the linear leading coefficient with a sum of hyperbolic volumes and the quadratic coefficient with a multiple of $\pi/6$. In finite volume with unbounded diameter the [tail is asymptotic to a single exponential](research/g04/tail.md). The [examples](research/g04/examples.md) include a movable quotient with leading volume $4\pi R$. The full scalar space, particle regulator and independent audit remain separate questions.
 
 ### Duality actions on charge lattices
 
