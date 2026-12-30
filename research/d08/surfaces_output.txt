@@ -1,0 +1,4 @@
+Poincare transform: 64 Mukai pairings and the square on all even basis elements.
+Fourth-power test: 32 multiples of eight through 256.
+Integral polarization and charge cases: 576.
+Determinant weights in 24 even dimensions with negative controls, 746 permutations on the double stratum.

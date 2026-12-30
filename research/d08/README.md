@@ -23,6 +23,10 @@
 * The [nonflat argument](nonflat.md) gives nonzero vanishing-cycle cohomology at every even multiple for a [specified orientation](orientation.md), with a sufficient condition for odd multiples too. [Examples and limitations](fiber-tests.md) include the Enriques quotient and a bicubic with a surface fiber.
 * These are separate research drafts with independent review pending. The spectral identification and continuation through flops still require physical input.
 
+### Surface fibers and the combined statement
+
+The [combined statement](transport.md) gives one integral charge with nonzero oriented sheaf cohomology in every positive multiple on the adapted models of the rate theorem. On the genus-one branch there is a common complex plane of classes through changes of model, after choosing signs. On the critical branch the [surface argument](surfaces.md) uses the [sign comparison](surface-signs.md), a [relative transform](abelian.md) for abelian surfaces and [monodromy under birational comparison](families.md). See the [examples and audit questions](surface-tests.md). These are research drafts. A physical tower interpretation remains separate.
+
 ## Local reproduction
 
 From the repository root, with Python 3, SymPy, mpmath, and a standard LaTeX installation, run
@@ -33,6 +37,7 @@ python3 research/d08/check_d08_audit.py
 python3 research/d08/verify_rays.py
 python3 research/d08/verify_rates.py
 python3 research/d08/verify_fibers.py
+python3 research/d08/verify_surfaces.py
 (cd papers && latexmk -pdf -halt-on-error brane-distance.tex)
 ```
 
@@ -43,6 +48,7 @@ python3 research/d08/verify_fibers.py
 | [verify_rays.py](verify_rays.py) | Exact separation and cometric checks, high-precision comparison paths in §4 | [rays_output.txt](rays_output.txt) |
 | [verify_rates.py](verify_rates.py) | Wall cubics, comparison chord, gradient estimates and critical geodesic | [rates_output.txt](rates_output.txt) |
 | [verify_fibers.py](verify_fibers.py) | Chern numbers, sign and torsion identities, triple-point counts | [fibers_output.txt](fibers_output.txt) |
+| [verify_surfaces.py](verify_surfaces.py) | Poincaré transform, dimensions, sign and parity tests | [surfaces_output.txt](surfaces_output.txt) |
 
 These scripts check finite statements and examples. The limits and all-ray quantifiers depend on the proofs in the manuscript and notes. No hosted workflow is needed.
 
