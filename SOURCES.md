@@ -230,3 +230,6 @@
 - [alg-geom/9710020v2](https://arxiv.org/abs/alg-geom/9710020v2) · Birational Calabi–Yau n-folds have equal Betti numbers
 - [math/0209269v2](https://arxiv.org/abs/math/0209269v2) · Birational smooth minimal models have equal Hodge numbers in all dimensions
 - [2612.13855v1](https://arxiv.org/abs/2612.13855v1) · Bounds on the Asymptotic Growth of Field Spaces
+- [hep-th/0702195v3](https://arxiv.org/abs/hep-th/0702195v3) · The Moduli Space and M(atrix) Theory of 9d N=1 Backgrounds of M/String Theory
+- [hep-th/0512045v3](https://arxiv.org/abs/hep-th/0512045v3) · New Type II String Theories with Sixteen Supercharges
+- [2306.16440v1](https://arxiv.org/abs/2306.16440v1) · Running Decompactification, Sliding Towers, and the Distance Conjecture
