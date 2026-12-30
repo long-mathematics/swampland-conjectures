@@ -194,6 +194,8 @@ Theorem 9 applies to geodesics that minimize between every two sufficiently late
 
 For a genus-one fibration, a [sheaf calculation](research/d08/fibers.md) gives $n_{1,mF}=e(B)>0$ at every full fiber multiple when the map is flat over a smooth surface $B$. Even with surface fibers, [nonvanishing in three degrees](research/d08/nonflat.md) holds at every even multiple for a [specified choice of sign](research/d08/orientation.md). [Examples and limits](research/d08/fiber-tests.md) include a case with vanishing genus-zero index. These counting statements require independent review and a physical interpretation.
 
+[Surface fibers](research/d08/surfaces.md) give nonzero oriented sheaf cohomology at every positive multiple of a very ample section on K3 fibers and at every eighth multiple on abelian fibers. The [combined statement](research/d08/transport.md) gives one integral sequence of charges on either branch of the rate theorem. On the genus-one branch a common plane can be identified through flops after sign choices. [Checks and questions for independent review](research/d08/surface-tests.md) · [Orientation comparison](research/d08/surface-signs.md) · [Abelian case](research/d08/abelian.md). The groups are not identified with a physical spectrum.
+
 Semiampleness supplies fibrations. A genus-one fibre need not be a D05 tower class, as the bicubic demonstrates. The spectrum of particles and fundamental strings remains a separate input. The six-dimensional statements concern curve pairings. See [issue #63](https://github.com/long-mathematics/swampland-conjectures/issues/63).
 
 ### Directions of infinite distance

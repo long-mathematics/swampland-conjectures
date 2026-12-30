@@ -222,3 +222,10 @@
 - [2001.00113v2](https://arxiv.org/abs/2001.00113v2) · Orientation data for moduli spaces of coherent sheaves over Calabi–Yau 3-folds
 - [math/0609282v1](https://arxiv.org/abs/math/0609282v1) · On the classification of complex vector bundles of stable rank
 - [1306.6538v4](https://arxiv.org/abs/1306.6538v4) · The Brauer group is not a derived invariant
+- [math/0009001v2](https://arxiv.org/abs/math/0009001v2) · Moduli spaces of stable sheaves on abelian surfaces
+- [2012.10649v1](https://arxiv.org/abs/2012.10649v1) · The second integral cohomology of moduli spaces of sheaves on K3 and Abelian surfaces
+- [2608.23779v1](https://arxiv.org/abs/2608.23779v1) · An approach to curves in abelian surfaces using Fourier–Mukai and quadratic forms
+- [math/0204067v1](https://arxiv.org/abs/math/0204067v1) · The Chow motive of semismall resolutions
+- [math/0306030v2](https://arxiv.org/abs/math/0306030v2) · The Hodge theory of algebraic maps
+- [alg-geom/9710020v2](https://arxiv.org/abs/alg-geom/9710020v2) · Birational Calabi–Yau n-folds have equal Betti numbers
+- [math/0209269v2](https://arxiv.org/abs/math/0209269v2) · Birational smooth minimal models have equal Hodge numbers in all dimensions

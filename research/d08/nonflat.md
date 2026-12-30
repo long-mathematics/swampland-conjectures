@@ -2,7 +2,7 @@
 
 29 December 2026. Proof draft. Independent adversarial review pending.
 
-[Open part of the moduli space](fibers.md) · [Signs](orientation.md) ·
+[Integral charge transport and common plane](transport.md) · [Open part of the moduli space](fibers.md) · [Signs](orientation.md) ·
 [Numerical rates](quotient.md)
 
 Let $f:X\to B$ be a projective surjection with connected fibers
@@ -105,8 +105,9 @@ $$
 every charge $nKq$, $n\ge1$, has a class with (1) on **each**
 adapted model selected this way. Indeed use
 $m=nK/k_i$. The numerical direction and the level spacing are
-independent of time. This does not require an identification of
-the integral torsion lifts on different threefolds. In a fixed
+independent of time. This estimate needs no identification of
+torsion lifts. In fact the [common-fiber argument](transport.md)
+shows all $k_i$ coincide and identifies the integral charges. In a fixed
 fibration the sheaf assertion uses the full integral class.
 
 A precise conditional implication is as follows. Suppose these
@@ -123,7 +124,7 @@ the levels for this exact mass law. The same input gives the
 particle estimate of D08 on this branch, and all its cutoffs
 if $\beta\ge1$. The smaller rates can require a fundamental string
 for the higher cutoffs. The critical branch $\beta=1/\sqrt3$
-uses a surface fibration and requires separate work.
+uses a surface fibration. See the [separate cohomology argument](surfaces.md).
 
 In (1) there is no assertion of a nonzero Euler characteristic.
 Opposite parities can cancel. The orientation outside the smooth

@@ -76,9 +76,9 @@ lemmas simplify. A ray staying on one tail in one fixed finitely
 generated nef cone of the marked ample slice is already covered
 by [the fixed-cone proof](rates.md) without cone conjectures.
 
-[Further work on the genus-one charges](nonflat.md) gives nonvanishing
-in a mathematical counting theory at a common spacing under the
-same finite chart hypothesis.
+[Further work on integral charges](transport.md) gives nonvanishing
+in a mathematical counting theory at a common spacing on both
+branches under the same finite chart hypothesis.
 
 **Physical scope.** These are statements about the specified metric
 and numerical classes. They give weak tower alignment for the
