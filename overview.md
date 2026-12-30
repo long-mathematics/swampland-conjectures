@@ -317,6 +317,8 @@ For $3\le d\le9$ at rank $11-d$, a [pentagon in each transverse plane](research/
 
 ### Growth of vector multiplet balls
 
+**G03 · Conditional counterexample, 30 December research draft.** On the [Klein bottle component](research/g03/README.md) Vafa's single logarithm fails if the full gap remains at least a shape-dependent positive multiple of the inverse size in eleven-dimensional units for each fixed shape. There is also a [fixed-radius test](research/g03/string.md) and an [area calculation for three mass scales](research/g03/towers.md). [Lean checks](research/g03/checks.md) cover the fixed-shape implication and minimization over the specified perturbative spectrum. The hypothesis on all massive excitations needs physical justification and independent review. Euclidean ball growth is compatible with this obstruction.
+
 **G03/G04 · 30 December research draft.** [Volume growth from intersection cubics](research/g04/README.md) · [Surface fibers](research/g04/surface.md) · [Genus-one fibers](research/g04/genus-one.md). Under the indicated cone covering, the threefold vector quotient has finite, linear or quadratic ball growth. The [two-term expansion](research/g04/leading.md) identifies the linear leading coefficient with a sum of hyperbolic volumes and the quadratic coefficient with a multiple of $\pi/6$. In finite volume with unbounded diameter the [tail is asymptotic to a single exponential](research/g04/tail.md). The [examples](research/g04/examples.md) include a movable quotient with leading volume $4\pi R$. The full scalar space, particle regulator and independent audit remain separate questions.
 
 ### Duality actions on charge lattices
