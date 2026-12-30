@@ -229,3 +229,4 @@
 - [math/0306030v2](https://arxiv.org/abs/math/0306030v2) · The Hodge theory of algebraic maps
 - [alg-geom/9710020v2](https://arxiv.org/abs/alg-geom/9710020v2) · Birational Calabi–Yau n-folds have equal Betti numbers
 - [math/0209269v2](https://arxiv.org/abs/math/0209269v2) · Birational smooth minimal models have equal Hodge numbers in all dimensions
+- [2612.13855v1](https://arxiv.org/abs/2612.13855v1) · Bounds on the Asymptotic Growth of Field Spaces
