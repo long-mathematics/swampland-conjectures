@@ -10,11 +10,11 @@ On the cover let $g\in\Gamma$ be the point determined by $\chi$ on a smooth fibe
 |---|---|---|---|---:|
 | Cover | $5\mid r$ | $5\mid m$ | $5\nmid m$ | 35 |
 | Cover | $r=1$ | all | none | 35 |
-| Cover | $r=2$ | $2\mid m$ or $5\mid m$ | $m=1,3$ | 35 |
+| Cover | $r=2$ | all except 1 and 3 | $m=1,3$ | 35 |
 | Six cyclic order-five quotients | any shift | all | none | 7 |
 | Full order-25 quotient | any shift | all | none | 7 |
 
-Only the third row leaves degrees undecided by these tests. In particular **every positive multiple of the characteristic charge is supported**. A nonzero order-five part of the shift gives an exact index five on the cover even without fixing the residual order-two sign. The order-five vanishing holds for arbitrary orientations on the individual moduli spaces.
+The third row includes the [conic-chain calculation](conic-chains.md), needed beyond the tests below. In particular **every positive multiple of the characteristic charge is supported**. A nonzero order-five part of the shift gives an exact index five on the cover even without fixing the residual order-two sign. The order-five vanishing holds for arbitrary orientations on the individual moduli spaces.
 
 ## 1. The free quotient lattice and constant supports
 
@@ -59,6 +59,6 @@ For $r=2$ the six degree-ten double curves likewise give vanishing in odd degree
 
 On each of the six degree-ten scrolls, the structure sheaves of chains of $m$ successive lines give a full smooth elliptic component for each $m\ge1$. Indeed the only identifications in the normalization are the two sections related by the nontorsion step. The [tree stability and tangent calculation](ruling-chains.md#3-smoothness-of-these-components) uses exactly this condition and the two unused endpoints. On a translation loop the character on that component is the $m$-th power of the line character, since the node terms contribute no sign. These loops detect the full character by surjectivity onto the elliptic parameter. Thus $r\mid m$ gives at least 24 dimensions from the six components, proving the remaining support assertions.
 
-For $r=2$ and odd $m\ge5$ the only possible contributions are over the two conic scrolls. The translation test is silent there, since $p_C(\iota)=0$. Degrees divisible by five are already settled by the fixed quintics. For the remaining odd degrees even a class with $j=1$ and $k=(m-5)/2$ is possible numerically. One cannot infer a gap from the absence of line chains with trivial character.
+For $r=2$ and odd $m\ge5$ the only possible contributions are over the two conic scrolls. The translation test is silent there, since $p_C(\iota)=0$. Degrees divisible by five are already settled by the fixed quintics. For the remaining odd degrees even a class with $j=1$ and $k=(m-5)/2$ is possible numerically. The [attached conic chains](conic-chains.md) realize this numerical possibility and have nonzero twisted cohomology by localization. Thus these degrees are supported even though the line-chain character is nontrivial.
 
 This is a calculation of twisted sheaf cohomology. W17 would additionally require control of the actual qualifying particles, the sublattice hypothesis and the physical magnetic readings at the same vacuum. The [finite checks](checks/ten_vertical.py) verify the quotient lattice arithmetic and the common-loop choices.
